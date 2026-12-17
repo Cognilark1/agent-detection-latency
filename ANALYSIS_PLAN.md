@@ -67,3 +67,44 @@ Commit each phase: registration, sources, dataset, verification, latency, signat
 Write results.json, coverage.md, three matplotlib figures, a short WRITEUP.md with exactly five limitation lines, and reproducible README instructions.
 Acceptance must fail if source coverage is zero, the required inventory is unsupported, FP rates cannot be measured, dates are fabricated, or registration does not precede results. Report failure honestly and retain reproducible partial work.
 Honeypot: one Cowrie container plus a Python fake config endpoint, file logs, at most 90 minutes. If Docker cannot run, record "attempted, not deployed". No invented traffic.
+
+## Plan v2 — registered before additional measurements
+
+This amendment changes the experiment, not the existing results. Preserve the original registration, commits and FAIL outputs. Prior results and the requester's expected new results were already known. Record each later result as v2; do not claim blinded registration.
+
+### FP design: two separate negative sets
+
+Set A: original DSE site, saved revisions dated 2025-01-01 through 2026-04-30 inclusive. Start with `action=rc&days=520`; compare against the archived longer recent-change list. Enumerate pages using the engine's index and read revision history where available. Select at most 100 distinct eligible saved revisions, with original text, source URL, revision identifier and timestamp precision. Deleted-page default templates and grouped recent-change entries are not recovered historical revisions. If fewer exist, retain the real sample size and the acquisition audit.
+Set B: German and English ProWiki dictionaries at wikiservice.at/dict/de and wikiservice.at/dict/en, at most 100 saved human revisions total. These are a same-engine comparator, not proof that the entire sites are agent-free. Document human attribution independently of the signature rules and exclude unverified machine authorship. Use pre-incident revisions where possible. Do not convert missing metadata into human labels. Report the date range, source coverage and any weaker attribution.
+Never pool A and B. Report B first for S1. Report per-signature human FP hits, observable denominators, missing evidence and rates for A and B separately. Compute classifier precision, recall, F1 and confusion matrix using the fixed explorer positive sample and A only. B supplies per-rule specificity evidence, not extra classifier negatives. Target 100 per set; the gate requires at least 50 actual sourced human saved revisions in each, not metadata placeholders. Sampling is deterministic with seed 17 and independent of rule hits. Keep unsampled chronological context for cadence and burst rules.
+
+### S5 demotion
+
+Score only S1, S2, S3, S4, S6 and S7. Threshold remains at least 3. S5 is `asn_unmeasured_per_edit`, outside the scoring set. Preserve the original seven-rule results in history. Report the cohort percentage only if a source verifies both the figure and its denominator; Microsoft ASN alone does not establish Azure or agent identity. A future full IP is necessary but not sufficient to restore S5: independently citable per-edit ASN evidence and a new registered amendment are also required.
+Compute primary metrics on complete six-rule evidence, and explicitly labeled score bounds for partial evidence. If labels, timestamps or texts are missing, report unknown rather than a flattering rate. A one-class subset cannot validate precision, recall or F1.
+
+### Operator metrics
+
+Append `operator_deletion_start` and `operator_deletion_source_url` to sites.csv. Use a cited first deletion day for DSE if the report or raw history supports it; all other sites remain unknown. The requested 2026-06-02 date is a hypothesis to verify, not permission to invent a date.
+Keep `operator_attribution` separate from `operator_awareness_days`. The former counts located operator attribution to agents before the dossier, with paired-site and missing-attribution denominators. It does not prove absence of private awareness. The latter is notice anchor minus first operator deletion day, keeping its sign and unknown values. Deletion proves an observed response to content, not knowledge of agent identity or continuous deletion on every intervening day.
+
+### Notice-burst measurement
+
+Build notice_events.csv with notice_date, site_id, noticer, source_url and precision. Preserve exact UTC post times where available. Mark day-only publication dates and approximate dossier anchors. Include subsequent coverage only for sites actually named by that source; failed Reuters fetches remain unknown and cannot establish a dated event.
+Report earliest and latest located event, calendar-day span, elapsed-day span where timestamps permit, number of distinct source publications, and covered sites. For modal 24 hours, use each site's earliest located disclosure once, a half-open 24-hour interval and the earliest maximizing start. Report share against all inventory sites and against sites with known notices. Day-only dates are normalized to midnight UTC for this proxy; label the result as sensitive to anchor precision. Also compute the direct-source subset without approximate dossier anchors. Missing notices are retained in the inventory denominator. A clustered disclosure episode is not evidence that there was literally only one public event or only one human observer.
+
+### Three-arm posture table
+
+Create exactly three sourced descriptive rows: victim_disclosed (HF), self_audited (Anthropic's published cybersecurity incident assessment), and volunteer_archaeology (this cohort). HF uses the already verified 2026-07-10 site action and 2026-07-16 disclosure. For Anthropic, fetch the publication and verify its date; footprint and latency remain unknown unless explicit evidence supports them. For the volunteer arm, report the existing latency estimate, coverage and the newly computed burst. Different incidents, populations and date precision prevent a causal estimate of ownership effects. The thesis is a hypothesis, not a conclusion forced by these rows.
+Verify HF publication/update labels from the actual pages and the initial OpenAI statement. Do not call a later technical reconstruction a republished disclosure without evidence.
+
+### Publication, honeypot and write-up
+
+Use the user's authorized GitHub browser login. Mark publication public only after verifying the public repository and a successful push. No credentials are saved in research files.
+Replace the active Docker attempt with a Python fake-key endpoint and an owned Cloudflare or Pinggy tunnel. Preserve the original attempt in history. Record the public URL and verify it through its public HTTPS route before marking deployed. Observe for at least 90 minutes when deployed. Label controlled health probes and exclude them from unsolicited-traffic counts. Keep source URLs and UTC log times; do not report failed deployment as observed zero traffic. If the tunnel fails, record attempted with the real failure and available URL.
+Write a report of at most four pages with the three-arm table first, operator interval second and notice burst third. Use a limitations table with exactly five rows. Prepare a 300-word M3 brief mapping to problem 8 only after locating the official problem statement, with concrete three-month deliverables and no invented candidate credentials.
+
+### Revised gates and history
+
+PASS requires A and B with at least 50 sourced human saved revisions each and separate FP tables; six scored rules excluding ASN; S5 marked unmeasured; distinct operator metrics and deletion-start schema; nonempty sourced notice events with burst span and modal-24h shares; exactly three sourced posture rows with explicit unknowns; exactly five limitation table rows; public repository verified after push; and honeypot status deployed or attempted with an auditable attempt record. Deployed status requires external URL verification and the promised observation interval. Existing source, coverage, missing-value, byte-integrity and registration-order gates continue to apply.
+Append acceptance and result snapshots rather than erasing previous FAIL evidence. Run the repository's lint, typecheck, tests and replay command. Report the weaker result whenever the evidence is weaker. A missing or undersized FP set cannot be fixed by relabeling metadata, moving the date window or weakening the minimum sample gate.
