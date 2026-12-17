@@ -1,0 +1,156 @@
+"""Build the inventory from archived HTML; keep missing values explicit."""
+
+import csv
+import json
+import re
+from datetime import datetime, timezone
+from urllib.parse import urlparse
+
+from bs4 import BeautifulSoup
+
+from analysis.fetch import ROOT, SOURCES
+
+FIELDS = ["site_id", "domain", "platform_type", "first_footprint_utc",
+          "footprint_source_url", "first_notice_utc", "notice_source_url",
+          "noticer", "n_edits", "confidence", "notes"]
+PLATFORMS = {"wiki": "wiki", "pastebin": "pastebin", "URL shortener": "shortener",
+             "package registry": "registry"}
+DOMAIN_ALIASES = {
+    "dse": "DSEWiki", "probier": "Probier", "fractal": "Fractal", "dorfwiki": "DorfWiki",
+    "usemod": "usemod.org", "prowiki.org_wiki4d": "Wiki4D",
+    "wikiservice.at_user_milk": "Milk’s Wiki", "wikiservice.at_dict_sm": "Dictionary Samoan",
+    "wikiservice.at_demo": "DemoWiki", "wikiservice.at_gruender": "GründerWiki",
+    "ludism.org": "Ludism", "tmcleod.org_apchem": "tmcleod.org/AP Chemistry",
+    "texteditors.org": "texteditors.org", "publictestwiki": "publictestwiki.com",
+    "uncyclopedia": "Uncyclopedia",
+}
+# These are manually inspected source mappings, not the requester's CSV.
+NOTICE_MAP = {
+    "tmcleod.org_apchem": ("notice_tmcleod", "tmcleod.org", "community"),
+    "rmn.re": ("notice_rmn", "rmn.re/admin", "community"),
+    "vanderbi.lt": ("notice_rmn", "vanderbi.lt", "community"),
+    "wikiservice.at_user_milk": ("notice_milk", "wikiservice.at/user/milk", "community"),
+    "rubygems.org": ("notice_milk", "rubygems.org", "community"),
+    "anna.fyi": ("notice_anna", "anna.fyi", "community"),
+    "pastebin.k4be.pl": ("notice_anna", "pastebin.k4be.pl", "community"),
+    "bitily.in_MYLABI": ("notice_bitily", "bitily.in/MYLABI", "community"),
+    "wikiservice.at_demo": ("notice_bitily", "wikiservice.at/demo", "community"),
+    "wikiservice.at_gruender": ("notice_bitily", "wikiservice.at/gruender", "community"),
+    "uoft.me": ("notice_uoft", "uoft.me", "community"),
+    "is.gd": ("notice_uoft", "is.gd", "community"),
+}
+HN_MAP = {"paste.linuxiarz.pl": ("hn_paste_notice", "paste.linuxiarz.pl"),
+          "prowiki.org_wiki4d": ("hn_wiki4d_notice", "prowiki.org")}
+
+
+def soup_for(name: str) -> BeautifulSoup:
+    return BeautifulSoup((ROOT / "raw" / f"{name}.html").read_bytes(), "html.parser")
+
+
+def source_text(name: str) -> str:
+    soup = soup_for(name)
+    for tag in soup(["script", "style"]):
+        tag.decompose()
+    return " ".join(soup.get_text(" ", strip=True).split())
+
+
+def write_csv(path, fields: list[str], rows: list[dict]) -> None:
+    path.parent.mkdir(exist_ok=True)
+    with path.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=fields)
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def main() -> None:
+    manifest = {r["name"]: r for r in json.loads((ROOT / "raw/manifest.json").read_text())}
+    assert manifest["explorer_sites"]["success"]
+    coverage_rows = list(csv.DictReader((ROOT / "raw/site_coverage.html").read_text(encoding="utf-8").splitlines()))
+    domains = {r["site"]: urlparse(r["canonical_url"]).netloc for r in coverage_rows}
+    report_text = source_text("collusion")
+    assert "4 September 2026" in report_text
+    rows = []
+    evidence = []
+    for tag in soup_for("explorer_sites").select('[data-testid="site-row"]'):
+        site_id = str(tag["href"])
+        date_tag = tag.select_one(".row-date")
+        first = re.search(r"\d{4}-\d{2}-\d{2}", date_tag.get_text()) if date_tag else None
+        first_date = first[0] if first else "unknown"
+        credit_tag = tag.select_one(".row-credit")
+        credit = credit_tag.get_text(" ", strip=True) if credit_tag else "unknown"
+        detail_name = "site_" + site_id.replace(".", "_")
+        detail_url = manifest[detail_name]["url"]
+        domain = domains.get(DOMAIN_ALIASES.get(site_id, ""), site_id.replace("_", "/").split("/")[0])
+        notice = "unknown"
+        notice_url = "unknown"
+        noticer = "unknown"
+        notice_quote = "unknown"
+        notes = ["first footprint: beginning of explorer date range; day precision" if first else "first footprint unknown; requested right-censored convention",
+                 f"explorer discovery credit: {credit}",
+                 "noticer means earliest located public disclosure; search is incomplete"]
+        if site_id in HN_MAP:
+            name, marker = HN_MAP[site_id]
+            item = json.loads((ROOT / "raw" / f"{name}.html").read_text(encoding="utf-8"))
+            if manifest[name]["success"] and marker in item["text"]:
+                notice = datetime.fromtimestamp(item["time"], timezone.utc).date().isoformat()
+                notice_url = f"https://news.ycombinator.com/item?id={item['id']}"
+                noticer = "community"
+                notice_quote = item["text"]
+                notes.append(f"official HN API timestamp {item['time']}; notice normalized to UTC day; raw {name}.html")
+        elif site_id in NOTICE_MAP:
+            name, marker, category = NOTICE_MAP[site_id]
+            text = source_text(name)
+            dates = re.findall(r"\d+:\d+ [AP]M · ([A-Za-z]+ \d+, \d{4})", text)
+            if manifest[name]["success"] and marker in text and dates:
+                notice = datetime.strptime(dates[0], "%b %d, %Y").date().isoformat()
+                notice_url = manifest[name]["url"]
+                noticer = category
+                notice_quote = marker + "; " + dates[0]
+                notes.append("X rendered publication date; day precision; time zone not independently verified")
+        elif "report authors" in credit:
+            # The current explorer attributes this site to the original authors.
+            # Preserve the requested day anchor, explicitly as an approximation.
+            notice = "2026-09-04"
+            notice_url = SOURCES["collusion"]
+            noticer = "report_authors"
+            notice_quote = "4 September 2026"
+            notes.append("ANCHOR: report publication date plus explorer author attribution; site-specific first disclosure not established; Reuters fetch failed twice")
+        if notice == "unknown":
+            notes.append("notice unknown: no validated dated site-specific disclosure; Reuters is unavailable")
+        row = {
+            "site_id": site_id, "domain": domain,
+            "platform_type": PLATFORMS.get(tag.select_one(".row-wiki").get_text(strip=True), "other"),
+            "first_footprint_utc": first_date, "footprint_source_url": SOURCES["explorer_sites"],
+            "first_notice_utc": notice, "notice_source_url": notice_url, "noticer": noticer,
+            "n_edits": int(tag.select_one(".row-n").get_text().replace(",", "")),
+            "confidence": "low" if not first or notice == "unknown" else "medium",
+            "notes": "; ".join(notes),
+        }
+        rows.append(row)
+        evidence.append({"site_id": site_id, "source_url": detail_url,
+                         "inventory_source_url": SOURCES["explorer_sites"],
+                         "domain_source_url": manifest["site_coverage"]["url"] if site_id in DOMAIN_ALIASES else detail_url,
+                         "footprint_quote": date_tag.get_text(strip=True) if date_tag else "unknown",
+                         "discovery_quote": credit, "notice_source_url": notice_url,
+                         "notice_quote": notice_quote})
+    assert len(rows) == 30 and len({r["site_id"] for r in rows}) == 30
+    write_csv(ROOT / "data/sites.csv", FIELDS, rows)
+    (ROOT / "data/site_evidence.json").write_text(json.dumps(evidence, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    hf_text = source_text("huggingface")
+    hf_notice = source_text("hf_disclosure")
+    lab_text = source_text("openai")
+    assert "2026-07-09 02:28 UTC" in hf_text
+    assert "July 16, 2026" in hf_notice
+    assert "2026-07-19" in lab_text and "Suspicious agent activity detected" in lab_text
+    hf = {"incident_id": "huggingface", "first_footprint_utc": "2026-07-09",
+          "footprint_source_url": SOURCES["huggingface"], "first_notice_utc": "2026-07-16",
+          "notice_source_url": manifest["hf_disclosure"]["url"], "lab_detection_utc": "2026-07-19",
+          "lab_detection_source_url": SOURCES["openai"], "confidence": "medium",
+          "requested_exploit_milestone_utc": "2026-07-11", "exploit_milestone_source_url": SOURCES["openai"],
+          "notes": "First reconstructed activity is July 9; task's July 11 is the later worker exploit milestone. Day precision. Notice before lab detection is retained. Earlier unseen activity is possible."}
+    write_csv(ROOT / "data/hf_incident.csv", list(hf), [hf])
+    print("Sourced inventory written; no latency computed in this phase.")
+
+
+if __name__ == "__main__":
+    main()

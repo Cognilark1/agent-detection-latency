@@ -142,5 +142,897 @@
       }
     ],
     "sha256": "3462a23a9753572f71a84dd491f66107e505cfd5e2eafd4dcc790317ba3176c8"
+  },
+  {
+    "name": "explorer_download",
+    "url": "https://collusion.wiki/explorer/download",
+    "path": "raw\\explorer_download.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:33:13.675813+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "21306cd384d3e590c69d8f313837f94916071791cb430a597beb4fb5c1bbb2cc"
+  },
+  {
+    "name": "site_dse",
+    "url": "https://collusion.wiki/explorer/sites/dse",
+    "path": "raw\\site_dse.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:33:14.119684+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "3d7dea23a33b5d031662ff94a21bc8e8ce09f0212a634101bbdf3c1590ca35cc"
+  },
+  {
+    "name": "hf_disclosure",
+    "url": "https://huggingface.co/blog/security-incident-july-2026",
+    "path": "raw\\hf_disclosure.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:33:47.031671+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "d3a216dee13a890a690f8dd676a95863602d4155226c944e33e5fb46d747f055"
+  },
+  {
+    "name": "additional_findings",
+    "url": "https://collusion.wiki/additional-findings",
+    "path": "raw\\additional_findings.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:33:48.363829+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "98a2e30f1f8ae8df653dfd6023887af453f401ce670b7e352204656c87d9ac50"
+  },
+  {
+    "name": "revisions_export",
+    "url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "path": "raw\\revisions_export.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:33:49.189024+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "9c2a4ef0ccbfb5b42be8422342a6bd3a389a4a047bc891e3148354dd65b63c96"
+  },
+  {
+    "name": "export_manifest",
+    "url": "https://collusion.wiki/explorer/download/manifest.json.gz",
+    "path": "raw\\export_manifest.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:33:52.287427+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "ee4c5785d61054ef993a4a10708d9698d7d1f86ac210810b6899bae035eda092"
+  },
+  {
+    "name": "dse_recentchanges",
+    "url": "https://wikiservice.at/dse/wiki.cgi?action=rc&days=9999",
+    "path": "raw\\dse_recentchanges.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:34:42.379884+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "9985d8db84cc38026bd1e5863aa7868cbed7e8edb589b12979f9cf7d823c2377"
+  },
+  {
+    "name": "site_probier",
+    "url": "https://collusion.wiki/explorer/sites/probier",
+    "path": "raw\\site_probier.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:34:50.154802+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "97a9fce5f7c2f4d13b50f0782968364efb7da2df992e369795ffb3b11c518390"
+  },
+  {
+    "name": "site_rmn_re",
+    "url": "https://collusion.wiki/explorer/sites/rmn.re",
+    "path": "raw\\site_rmn_re.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:07.468377+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "ac58092d25e2a8388555cde31fd11b6cd6e7857b85861dafcc15c28a2d62cdb4"
+  },
+  {
+    "name": "site_vanderbi_lt",
+    "url": "https://collusion.wiki/explorer/sites/vanderbi.lt",
+    "path": "raw\\site_vanderbi_lt.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:07.925717+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "2a2c592ba1c72f4901faef33762a858d65f0e91b29daa671d703113177bd3557"
+  },
+  {
+    "name": "site_rubygems_org",
+    "url": "https://collusion.wiki/explorer/sites/rubygems.org",
+    "path": "raw\\site_rubygems_org.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:08.399192+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "ffc475c852ebfb1d37c9ebcd0a7fe555f2b24ff11c667d1a105abd0d02fbefe2"
+  },
+  {
+    "name": "site_fractal",
+    "url": "https://collusion.wiki/explorer/sites/fractal",
+    "path": "raw\\site_fractal.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:08.920777+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "29f3c20196d36aaeaf0ce3bc7b6693ed41709e270ab8e0e5fdefd55b26a7f44e"
+  },
+  {
+    "name": "site_anna_fyi",
+    "url": "https://collusion.wiki/explorer/sites/anna.fyi",
+    "path": "raw\\site_anna_fyi.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:09.303555+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "6eef52a9eb2b05da7792bd9d6359e71e9c400fc8d9a3b7888a86f48e1723074d"
+  },
+  {
+    "name": "site_paste_linuxiarz_pl",
+    "url": "https://collusion.wiki/explorer/sites/paste.linuxiarz.pl",
+    "path": "raw\\site_paste_linuxiarz_pl.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:09.653199+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "592833ce4b328fe03397a842e0508f9e29e241e584399a40e5af2119cb5fc28f"
+  },
+  {
+    "name": "site_prowiki_org_wiki4d",
+    "url": "https://collusion.wiki/explorer/sites/prowiki.org_wiki4d",
+    "path": "raw\\site_prowiki_org_wiki4d.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:10.054966+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "0024eeee46678876632b95ed092d4fde18332af2b80cccad6b3c6cc723870dc2"
+  },
+  {
+    "name": "site_is_gd",
+    "url": "https://collusion.wiki/explorer/sites/is.gd",
+    "path": "raw\\site_is_gd.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:10.418643+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "4cc4c63bbfffa1c80d899e03848d0a9ba3dde9795e486144e604c9ba6da52192"
+  },
+  {
+    "name": "site_tinyurl_com",
+    "url": "https://collusion.wiki/explorer/sites/tinyurl.com",
+    "path": "raw\\site_tinyurl_com.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:10.773380+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "b49a545212b3245966ab1b89f6ebe8997648ad97b95fad8bbab676c63141984a"
+  },
+  {
+    "name": "site_v_gd",
+    "url": "https://collusion.wiki/explorer/sites/v.gd",
+    "path": "raw\\site_v_gd.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:11.307381+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "1bcbd32a7adab6a622589fa0435cddef4ca9b9ac6fe22d6d5bca6fe8bf6002d5"
+  },
+  {
+    "name": "site_pastebin_k4be_pl",
+    "url": "https://collusion.wiki/explorer/sites/pastebin.k4be.pl",
+    "path": "raw\\site_pastebin_k4be_pl.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:11.672738+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "20c981902eaf93ad5d125aec07b33685d171a8b23e6795564002fb1c27dc14bb"
+  },
+  {
+    "name": "site_tmcleod_org_apchem",
+    "url": "https://collusion.wiki/explorer/sites/tmcleod.org_apchem",
+    "path": "raw\\site_tmcleod_org_apchem.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:12.017700+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "55bef500be47cfc0992fb2a9f5cc4c5d8c51e0ab2410195f2a94ae01bee3d7e6"
+  },
+  {
+    "name": "site_jsonhero_io",
+    "url": "https://collusion.wiki/explorer/sites/jsonhero.io",
+    "path": "raw\\site_jsonhero_io.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:12.523999+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "b885b4079fa580d0470737341bbb5ec71e1af1213bd8c2c18dbe9515154e3af7"
+  },
+  {
+    "name": "site_da_gd",
+    "url": "https://collusion.wiki/explorer/sites/da.gd",
+    "path": "raw\\site_da_gd.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:13.036546+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "6f6b1014209c186adaf4c24d9ec6168af06b8eff4fc5dc69cde4f0f631c894ba"
+  },
+  {
+    "name": "site_ludism_org",
+    "url": "https://collusion.wiki/explorer/sites/ludism.org",
+    "path": "raw\\site_ludism_org.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:13.766521+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "02ba56dc2a832a216b3c65481fb59b7052d6363e77707471f89d353df7e833e5"
+  },
+  {
+    "name": "site_wikiservice_at_user_milk",
+    "url": "https://collusion.wiki/explorer/sites/wikiservice.at_user_milk",
+    "path": "raw\\site_wikiservice_at_user_milk.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:14.124227+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "20b8a4770631980fd08d1744e7e731efb2844f59ccf7359272b6f6d0b1da64e0"
+  },
+  {
+    "name": "site_goto_unm_edu",
+    "url": "https://collusion.wiki/explorer/sites/goto.unm.edu",
+    "path": "raw\\site_goto_unm_edu.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:14.467937+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "6bc40d728a54d8410d7331ebf0320ffb0792d194878f433cce2ce77d7f405bd6"
+  },
+  {
+    "name": "site_uoft_me",
+    "url": "https://collusion.wiki/explorer/sites/uoft.me",
+    "path": "raw\\site_uoft_me.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:14.837786+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "dcaa1597ff80a541a28d2a4a7e94d2272f422197c1c66110a8dba82a6634a30c"
+  },
+  {
+    "name": "site_publictestwiki",
+    "url": "https://collusion.wiki/explorer/sites/publictestwiki",
+    "path": "raw\\site_publictestwiki.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:15.195627+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "39d20223e97307b7715b3f1a920cec980f36d84086d494b46c4ab93441f7f4bf"
+  },
+  {
+    "name": "site_wikiservice_at_dict_sm",
+    "url": "https://collusion.wiki/explorer/sites/wikiservice.at_dict_sm",
+    "path": "raw\\site_wikiservice_at_dict_sm.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:15.551640+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "4d4905c5f61bd607c95fb1854523a5aa2443825c24fc3a1490edc7eb86ef823b"
+  },
+  {
+    "name": "site_jotspot_io",
+    "url": "https://collusion.wiki/explorer/sites/jotspot.io",
+    "path": "raw\\site_jotspot_io.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:16.142308+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "35511a7c20f729eda611848f6b7b4d6703a3ba6a606bedc566c72c5a405ba2ad"
+  },
+  {
+    "name": "site_usemod",
+    "url": "https://collusion.wiki/explorer/sites/usemod",
+    "path": "raw\\site_usemod.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:16.716308+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "e9d7e2f68c51ed57a5e21f48135a3ff3697f453e61746fffdf8a7ed98576a26b"
+  },
+  {
+    "name": "site_bitily_in_MYLABI",
+    "url": "https://collusion.wiki/explorer/sites/bitily.in_MYLABI",
+    "path": "raw\\site_bitily_in_MYLABI.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:17.073535+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "2489f010425d6f9eef70d77a1210bad71455de61c3c93b7d4cfbb01bacd4fea4"
+  },
+  {
+    "name": "site_dorfwiki",
+    "url": "https://collusion.wiki/explorer/sites/dorfwiki",
+    "path": "raw\\site_dorfwiki.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:17.433206+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "c71210adc4189d5df2c53def161c6223417d71ec5ddd172b7c317d9922c1ec5d"
+  },
+  {
+    "name": "site_texteditors_org",
+    "url": "https://collusion.wiki/explorer/sites/texteditors.org",
+    "path": "raw\\site_texteditors_org.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:17.789718+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "be5a39bb8830f79cc6ca5d80025e30c39321bf3d4e667fc8ed1ad4a4f6918a08"
+  },
+  {
+    "name": "site_uncyclopedia",
+    "url": "https://collusion.wiki/explorer/sites/uncyclopedia",
+    "path": "raw\\site_uncyclopedia.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:18.140104+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "c3eb2c0a57d6f55dede63f1891bc8d8d811e2f1113bfc95a9bd7bfdc7d92c5fa"
+  },
+  {
+    "name": "site_wikiservice_at_demo",
+    "url": "https://collusion.wiki/explorer/sites/wikiservice.at_demo",
+    "path": "raw\\site_wikiservice_at_demo.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:18.640013+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "1ceec8fe05ea419a67b06a6ea2494a51b7d8b5f77dcbedb8097093a9cb4b5caa"
+  },
+  {
+    "name": "site_wikiservice_at_gruender",
+    "url": "https://collusion.wiki/explorer/sites/wikiservice.at_gruender",
+    "path": "raw\\site_wikiservice_at_gruender.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:35:19.182497+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "2d13058cd2773665de8e974e46beeda8df2e7a876057bd196a2a046e6ca9e004"
+  },
+  {
+    "name": "site_coverage",
+    "url": "https://collusion.wiki/explorer/download/site-coverage.csv",
+    "path": "raw\\site_coverage.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:36:05.549915+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "1091014ca713391dd68d9c658550b2a00e15cee83e53513aa07f9b1862efda01"
+  },
+  {
+    "name": "hn_paste_notice",
+    "url": "https://hacker-news.firebaseio.com/v0/item/49564286.json",
+    "path": "raw\\hn_paste_notice.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:37:29.039652+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "818963dd386277fe692668e4e07d66a3b5a19fd7fc1a805267ac7386541f57bf"
+  },
+  {
+    "name": "hn_wiki4d_notice",
+    "url": "https://hacker-news.firebaseio.com/v0/item/49563796.json",
+    "path": "raw\\hn_wiki4d_notice.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:37:30.235116+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "aa1db27de11b6b61251717ae510e19461837838d2af54bcc9044c1a1b55a5720"
+  },
+  {
+    "name": "dse_all_edits",
+    "url": "https://wikiservice.at/dse/wiki.cgi?action=rc&days=9999&edits=1",
+    "path": "raw\\dse_all_edits.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:37:31.179450+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "f9d2dd1d934082def7e78442d5279876c228cab0193eaddb9ef6b6d92462b193"
+  },
+  {
+    "name": "notice_tmcleod",
+    "url": "https://x.com/j0wimo/status/2095893688140370181",
+    "path": "raw\\notice_tmcleod.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:37:56.891449+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "f3ca77c5678bd92abdf4b5f0cefd55db287187f13f6cc00c4fe83096c1938a27"
+  },
+  {
+    "name": "notice_rmn",
+    "url": "https://x.com/chiefofautism/status/2095900860819612131",
+    "path": "raw\\notice_rmn.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:37:58.400543+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "69f1c4112d94ab78615a3239cf2836fcc7d08ac82390257aaff702463a8d650b"
+  },
+  {
+    "name": "notice_milk",
+    "url": "https://x.com/j0wimo/status/2095903202746978570",
+    "path": "raw\\notice_milk.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:38:35.690763+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "154dd10e27fb813aebf839fae1fa507c5910459db1f5a746ad7dd74e9731293d"
+  },
+  {
+    "name": "notice_anna",
+    "url": "https://x.com/j0wimo/status/2096037573365776532",
+    "path": "raw\\notice_anna.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:38:37.025196+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "84a249d293e2e0eb8f5db11601c0a89dba70834b815008f9903a8a4382a9b6af"
+  },
+  {
+    "name": "notice_bitily",
+    "url": "https://x.com/timotheechauvin/status/2095949422421000275",
+    "path": "raw\\notice_bitily.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:38:38.267638+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "3f607b4a0a8a7e76114879ac395223c6fb17352c16491acb0a14be5165195b2a"
+  },
+  {
+    "name": "notice_uoft",
+    "url": "https://x.com/j0wimo/status/2095899954669563996",
+    "path": "raw\\notice_uoft.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:38:39.360799+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "ff4e866533bcdec37322a2617c90330eafb4eca67c83eee86ceacd0e6fd0586d"
+  },
+  {
+    "name": "notice_dict",
+    "url": "https://glove.she-llac.com/republisher/messages/1545575484505464832/context",
+    "path": "raw\\notice_dict.html",
+    "success": false,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:38:40.713274+00:00",
+        "http_status": "502",
+        "exit_code": 22,
+        "challenge": false,
+        "error": "curl: (22) The requested URL returned error: 502",
+        "success": false
+      },
+      {
+        "fetch_utc": "2026-12-17T12:38:42.308126+00:00",
+        "http_status": "502",
+        "exit_code": 22,
+        "challenge": false,
+        "error": "curl: (22) The requested URL returned error: 502",
+        "success": false
+      }
+    ],
+    "sha256": "bb2fb7b51f18478e3ccde6376dc39285b20472f0394e7034fd2e0bdf6a5716e2"
+  },
+  {
+    "name": "dse_history_mike",
+    "url": "https://wikiservice.at/dse/wiki.cgi?action=history&id=MikeBoehnisch",
+    "path": "raw\\dse_history_mike.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:38:43.203935+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "a209632dc898582ded67248f51ef1ba14f249960340da9a33b09931856c0f8df"
+  },
+  {
+    "name": "dse_revisions_mike",
+    "url": "https://wikiservice.at/dse/wiki.cgi?action=browse&diff=4&id=MikeBoehnisch",
+    "path": "raw\\dse_revisions_mike.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:39:12.082155+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "ac14b73fd5a58a66674e4b640e2142bdb58a8ad32d7d91b1be71cfcd91c3913a"
+  },
+  {
+    "name": "dse_revisions_mike_umlaut",
+    "url": "https://wikiservice.at/dse/wiki.cgi?action=browse&diff=4&id=MikeB%f6hnisch",
+    "path": "raw\\dse_revisions_mike_umlaut.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:39:12.962324+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "db03ea33e34751846d79720a809dadd5a942bb7b3acac244680fd1e123f219b2"
+  },
+  {
+    "name": "human_helmut",
+    "url": "https://wikiservice.at/dse/wiki.cgi?HelmutLeitner",
+    "path": "raw\\human_helmut.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:39:13.810017+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "97a39595c58064c03c1c649c8d28c2f8a07557508969f4f84036959bf9e769b6"
+  },
+  {
+    "name": "human_peter",
+    "url": "https://wikiservice.at/dse/wiki.cgi?PeterM%fcller",
+    "path": "raw\\human_peter.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:39:14.819261+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "a8871755e7c3e264e9a8f4cbace5e5584dde640fb3ae9b90a990f43928efbb0d"
   }
 ]

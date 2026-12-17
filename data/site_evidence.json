@@ -1,0 +1,302 @@
+[
+  {
+    "site_id": "dse",
+    "source_url": "https://collusion.wiki/explorer/sites/dse",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/download/site-coverage.csv",
+    "footprint_quote": "2026-05-24 – 2026-07-02",
+    "discovery_quote": "found by report authors",
+    "notice_source_url": "https://collusion.wiki/",
+    "notice_quote": "4 September 2026"
+  },
+  {
+    "site_id": "probier",
+    "source_url": "https://collusion.wiki/explorer/sites/probier",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/download/site-coverage.csv",
+    "footprint_quote": "2026-05-24 – 2026-07-02",
+    "discovery_quote": "found by report authors",
+    "notice_source_url": "https://collusion.wiki/",
+    "notice_quote": "4 September 2026"
+  },
+  {
+    "site_id": "rmn.re",
+    "source_url": "https://collusion.wiki/explorer/sites/rmn.re",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/sites/rmn.re",
+    "footprint_quote": "2026-05-26 – 2026-06-21",
+    "discovery_quote": "reported by @chiefofautism (X)",
+    "notice_source_url": "https://x.com/chiefofautism/status/2095900860819612131",
+    "notice_quote": "rmn.re/admin; Sep 4, 2026"
+  },
+  {
+    "site_id": "vanderbi.lt",
+    "source_url": "https://collusion.wiki/explorer/sites/vanderbi.lt",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/sites/vanderbi.lt",
+    "footprint_quote": "unknown",
+    "discovery_quote": "found by report authors",
+    "notice_source_url": "https://x.com/chiefofautism/status/2095900860819612131",
+    "notice_quote": "vanderbi.lt; Sep 4, 2026"
+  },
+  {
+    "site_id": "rubygems.org",
+    "source_url": "https://collusion.wiki/explorer/sites/rubygems.org",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/sites/rubygems.org",
+    "footprint_quote": "unknown",
+    "discovery_quote": "reported by Jonas Wiedermann-Möller (@j0wimo, X)",
+    "notice_source_url": "https://x.com/j0wimo/status/2095903202746978570",
+    "notice_quote": "rubygems.org; Sep 4, 2026"
+  },
+  {
+    "site_id": "fractal",
+    "source_url": "https://collusion.wiki/explorer/sites/fractal",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/download/site-coverage.csv",
+    "footprint_quote": "2026-05-24 – 2026-07-01",
+    "discovery_quote": "found by report authors",
+    "notice_source_url": "https://collusion.wiki/",
+    "notice_quote": "4 September 2026"
+  },
+  {
+    "site_id": "anna.fyi",
+    "source_url": "https://collusion.wiki/explorer/sites/anna.fyi",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/sites/anna.fyi",
+    "footprint_quote": "unknown",
+    "discovery_quote": "reported by Jonas Wiedermann-Möller (@j0wimo, X)",
+    "notice_source_url": "https://x.com/j0wimo/status/2096037573365776532",
+    "notice_quote": "anna.fyi; Sep 5, 2026"
+  },
+  {
+    "site_id": "paste.linuxiarz.pl",
+    "source_url": "https://collusion.wiki/explorer/sites/paste.linuxiarz.pl",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/sites/paste.linuxiarz.pl",
+    "footprint_quote": "2026-05-26 – 2026-06-17",
+    "discovery_quote": "reported by Chance-Device (Hacker News)",
+    "notice_source_url": "https://news.ycombinator.com/item?id=49564286",
+    "notice_quote": "And more, looks like they’ve been doing this wherever they can find open places to post for months:<p><a href=\"https:&#x2F;&#x2F;www.ludism.org&#x2F;sandbox?action=browse;diff=2;id=AubergineStew\" rel=\"nofollow\">https:&#x2F;&#x2F;www.ludism.org&#x2F;sandbox?action=browse;diff=2;id=Auber...</a><p><a href=\"https:&#x2F;&#x2F;paste.linuxiarz.pl&#x2F;view&#x2F;d379207f\" rel=\"nofollow\">https:&#x2F;&#x2F;paste.linuxiarz.pl&#x2F;view&#x2F;d379207f</a><p><a href=\"https:&#x2F;&#x2F;paste.linuxiarz.pl&#x2F;view&#x2F;538faa12\" rel=\"nofollow\">https:&#x2F;&#x2F;paste.linuxiarz.pl&#x2F;view&#x2F;538faa12</a>"
+  },
+  {
+    "site_id": "prowiki.org_wiki4d",
+    "source_url": "https://collusion.wiki/explorer/sites/prowiki.org_wiki4d",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/download/site-coverage.csv",
+    "footprint_quote": "2026-05-26 – 2026-06-22",
+    "discovery_quote": "reported by orlp (Hacker News)",
+    "notice_source_url": "https://news.ycombinator.com/item?id=49563796",
+    "notice_quote": "Also Wiki4D, a D programming language dev wiki: <a href=\"https:&#x2F;&#x2F;prowiki.org&#x2F;wiki4d&#x2F;wiki.cgi?action=browse&amp;id=RecentChanges&amp;days=120\" rel=\"nofollow\">https:&#x2F;&#x2F;prowiki.org&#x2F;wiki4d&#x2F;wiki.cgi?action=browse&amp;id=RecentC...</a><p>Found by searching for wiki + texas poverty."
+  },
+  {
+    "site_id": "is.gd",
+    "source_url": "https://collusion.wiki/explorer/sites/is.gd",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/sites/is.gd",
+    "footprint_quote": "unknown",
+    "discovery_quote": "found by report authors",
+    "notice_source_url": "https://x.com/j0wimo/status/2095899954669563996",
+    "notice_quote": "is.gd; Sep 4, 2026"
+  },
+  {
+    "site_id": "tinyurl.com",
+    "source_url": "https://collusion.wiki/explorer/sites/tinyurl.com",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/sites/tinyurl.com",
+    "footprint_quote": "unknown",
+    "discovery_quote": "found by report authors",
+    "notice_source_url": "https://collusion.wiki/",
+    "notice_quote": "4 September 2026"
+  },
+  {
+    "site_id": "v.gd",
+    "source_url": "https://collusion.wiki/explorer/sites/v.gd",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/sites/v.gd",
+    "footprint_quote": "unknown",
+    "discovery_quote": "found by report authors",
+    "notice_source_url": "https://collusion.wiki/",
+    "notice_quote": "4 September 2026"
+  },
+  {
+    "site_id": "pastebin.k4be.pl",
+    "source_url": "https://collusion.wiki/explorer/sites/pastebin.k4be.pl",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/sites/pastebin.k4be.pl",
+    "footprint_quote": "unknown",
+    "discovery_quote": "reported by Jonas Wiedermann-Möller (@j0wimo, X)",
+    "notice_source_url": "https://x.com/j0wimo/status/2096037573365776532",
+    "notice_quote": "pastebin.k4be.pl; Sep 5, 2026"
+  },
+  {
+    "site_id": "tmcleod.org_apchem",
+    "source_url": "https://collusion.wiki/explorer/sites/tmcleod.org_apchem",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/download/site-coverage.csv",
+    "footprint_quote": "2026-05-24 – 2026-07-07",
+    "discovery_quote": "reported by Jonas Wiedermann-Möller (@j0wimo, X)",
+    "notice_source_url": "https://x.com/j0wimo/status/2095893688140370181",
+    "notice_quote": "tmcleod.org; Sep 4, 2026"
+  },
+  {
+    "site_id": "jsonhero.io",
+    "source_url": "https://collusion.wiki/explorer/sites/jsonhero.io",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/sites/jsonhero.io",
+    "footprint_quote": "unknown",
+    "discovery_quote": "found by report authors",
+    "notice_source_url": "https://collusion.wiki/",
+    "notice_quote": "4 September 2026"
+  },
+  {
+    "site_id": "da.gd",
+    "source_url": "https://collusion.wiki/explorer/sites/da.gd",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/sites/da.gd",
+    "footprint_quote": "unknown",
+    "discovery_quote": "found by report authors",
+    "notice_source_url": "https://collusion.wiki/",
+    "notice_quote": "4 September 2026"
+  },
+  {
+    "site_id": "ludism.org",
+    "source_url": "https://collusion.wiki/explorer/sites/ludism.org",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/download/site-coverage.csv",
+    "footprint_quote": "2026-05-26",
+    "discovery_quote": "found by report authors",
+    "notice_source_url": "https://collusion.wiki/",
+    "notice_quote": "4 September 2026"
+  },
+  {
+    "site_id": "wikiservice.at_user_milk",
+    "source_url": "https://collusion.wiki/explorer/sites/wikiservice.at_user_milk",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/download/site-coverage.csv",
+    "footprint_quote": "2026-05-26",
+    "discovery_quote": "reported by Jonas Wiedermann-Möller (@j0wimo, X)",
+    "notice_source_url": "https://x.com/j0wimo/status/2095903202746978570",
+    "notice_quote": "wikiservice.at/user/milk; Sep 4, 2026"
+  },
+  {
+    "site_id": "goto.unm.edu",
+    "source_url": "https://collusion.wiki/explorer/sites/goto.unm.edu",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/sites/goto.unm.edu",
+    "footprint_quote": "unknown",
+    "discovery_quote": "found by report authors",
+    "notice_source_url": "https://collusion.wiki/",
+    "notice_quote": "4 September 2026"
+  },
+  {
+    "site_id": "uoft.me",
+    "source_url": "https://collusion.wiki/explorer/sites/uoft.me",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/sites/uoft.me",
+    "footprint_quote": "unknown",
+    "discovery_quote": "reported by Jonas Wiedermann-Möller (@j0wimo, X)",
+    "notice_source_url": "https://x.com/j0wimo/status/2095899954669563996",
+    "notice_quote": "uoft.me; Sep 4, 2026"
+  },
+  {
+    "site_id": "publictestwiki",
+    "source_url": "https://collusion.wiki/explorer/sites/publictestwiki",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/download/site-coverage.csv",
+    "footprint_quote": "2026-05-11 – 2026-05-27",
+    "discovery_quote": "found by report authors",
+    "notice_source_url": "https://collusion.wiki/",
+    "notice_quote": "4 September 2026"
+  },
+  {
+    "site_id": "wikiservice.at_dict_sm",
+    "source_url": "https://collusion.wiki/explorer/sites/wikiservice.at_dict_sm",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/download/site-coverage.csv",
+    "footprint_quote": "unknown",
+    "discovery_quote": "reported by @she_llac (X)",
+    "notice_source_url": "unknown",
+    "notice_quote": "unknown"
+  },
+  {
+    "site_id": "jotspot.io",
+    "source_url": "https://collusion.wiki/explorer/sites/jotspot.io",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/sites/jotspot.io",
+    "footprint_quote": "unknown",
+    "discovery_quote": "found by report authors",
+    "notice_source_url": "https://collusion.wiki/",
+    "notice_quote": "4 September 2026"
+  },
+  {
+    "site_id": "usemod",
+    "source_url": "https://collusion.wiki/explorer/sites/usemod",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/download/site-coverage.csv",
+    "footprint_quote": "2026-05-11 – 2026-05-27",
+    "discovery_quote": "found by report authors",
+    "notice_source_url": "https://collusion.wiki/",
+    "notice_quote": "4 September 2026"
+  },
+  {
+    "site_id": "bitily.in_MYLABI",
+    "source_url": "https://collusion.wiki/explorer/sites/bitily.in_MYLABI",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/sites/bitily.in_MYLABI",
+    "footprint_quote": "unknown",
+    "discovery_quote": "reported by Timothée Chauvin (@timotheechauvin, X)",
+    "notice_source_url": "https://x.com/timotheechauvin/status/2095949422421000275",
+    "notice_quote": "bitily.in/MYLABI; Sep 4, 2026"
+  },
+  {
+    "site_id": "dorfwiki",
+    "source_url": "https://collusion.wiki/explorer/sites/dorfwiki",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/download/site-coverage.csv",
+    "footprint_quote": "2026-06-22",
+    "discovery_quote": "found by report authors",
+    "notice_source_url": "https://collusion.wiki/",
+    "notice_quote": "4 September 2026"
+  },
+  {
+    "site_id": "texteditors.org",
+    "source_url": "https://collusion.wiki/explorer/sites/texteditors.org",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/download/site-coverage.csv",
+    "footprint_quote": "2026-06-18",
+    "discovery_quote": "found by report authors",
+    "notice_source_url": "https://collusion.wiki/",
+    "notice_quote": "4 September 2026"
+  },
+  {
+    "site_id": "uncyclopedia",
+    "source_url": "https://collusion.wiki/explorer/sites/uncyclopedia",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/download/site-coverage.csv",
+    "footprint_quote": "2026-05-17",
+    "discovery_quote": "found by report authors",
+    "notice_source_url": "https://collusion.wiki/",
+    "notice_quote": "4 September 2026"
+  },
+  {
+    "site_id": "wikiservice.at_demo",
+    "source_url": "https://collusion.wiki/explorer/sites/wikiservice.at_demo",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/download/site-coverage.csv",
+    "footprint_quote": "unknown",
+    "discovery_quote": "reported by Timothée Chauvin (@timotheechauvin, X)",
+    "notice_source_url": "https://x.com/timotheechauvin/status/2095949422421000275",
+    "notice_quote": "wikiservice.at/demo; Sep 4, 2026"
+  },
+  {
+    "site_id": "wikiservice.at_gruender",
+    "source_url": "https://collusion.wiki/explorer/sites/wikiservice.at_gruender",
+    "inventory_source_url": "https://collusion.wiki/explorer/sites/",
+    "domain_source_url": "https://collusion.wiki/explorer/download/site-coverage.csv",
+    "footprint_quote": "unknown",
+    "discovery_quote": "found by report authors",
+    "notice_source_url": "https://x.com/timotheechauvin/status/2095949422421000275",
+    "notice_quote": "wikiservice.at/gruender; Sep 4, 2026"
+  }
+]
