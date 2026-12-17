@@ -1,0 +1,146 @@
+[
+  {
+    "name": "explorer_sites",
+    "url": "https://collusion.wiki/explorer/sites/",
+    "path": "raw\\explorer_sites.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:31:57.809337+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "daebcd26f6f0b2d01044fefced60b5d43bfe5853ad24026df1f832202db4957c"
+  },
+  {
+    "name": "collusion",
+    "url": "https://collusion.wiki/",
+    "path": "raw\\collusion.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:31:58.599563+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "ed3837275f149628d018b59f747798467d390af149eae8e6da447cc18079f094"
+  },
+  {
+    "name": "metr",
+    "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+    "path": "raw\\metr.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:31:59.100165+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "6184ad9086b53a51d3629efc1a81c2f5648e6349544750699ce91b99deff9d74"
+  },
+  {
+    "name": "openai",
+    "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+    "path": "raw\\openai.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:32:00.185399+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "aa81c81282621069f0386aaf0828258df67cbc29f045993e95f4c55ee550f15b"
+  },
+  {
+    "name": "huggingface",
+    "url": "https://huggingface.co/blog/agent-intrusion-technical-timeline",
+    "path": "raw\\huggingface.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:32:02.031911+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "216c6a1f449a61977731d16a73130f7d7c9a20814c905ed02015804aeea72471"
+  },
+  {
+    "name": "reuters",
+    "url": "https://www.investing.com/news/economy-news/exclusiveopenais-rogue-agents-used-at-least-10-more-sites-for-unauthorized-comms-researchers-say-4894152",
+    "path": "raw\\reuters.html",
+    "success": false,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:32:03.086348+00:00",
+        "http_status": "403",
+        "exit_code": 22,
+        "challenge": true,
+        "error": "curl: (22) The requested URL returned error: 403",
+        "success": false
+      },
+      {
+        "fetch_utc": "2026-12-17T12:32:03.373213+00:00",
+        "http_status": "403",
+        "exit_code": 22,
+        "challenge": true,
+        "error": "curl: (22) The requested URL returned error: 403",
+        "success": false
+      }
+    ],
+    "sha256": "3310722c33fcc11ef1d27b9fff26e1489d0381904322bfbc2d85181e50ea1d76"
+  },
+  {
+    "name": "fortune",
+    "url": "https://fortune.com/2026/09/09/openai-rogue-ai-agents-reached-12-more-websites/",
+    "path": "raw\\fortune.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:32:03.551519+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "e6e24222013356ff01cfb8c9896e7ecb6585d6679c44c57be70389a67d25d0d2"
+  },
+  {
+    "name": "attribution",
+    "url": "https://majormatters.co/p/rogue-agent-hunt-attribution-infrastructure",
+    "path": "raw\\attribution.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-17T12:32:04.886047+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "3462a23a9753572f71a84dd491f66107e505cfd5e2eafd4dcc790317ba3176c8"
+  }
+]
