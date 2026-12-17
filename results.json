@@ -158,5 +158,100 @@
     "days": 75.0,
     "source_url": "https://collusion.wiki/",
     "status": "IP attribution inference; not confirmed lab knowledge; not disclosure absence proof"
+  },
+  "signatures": {
+    "status": "incomplete FP study; historical negative revision bodies and per-edit ASN unavailable",
+    "script": "analysis/signatures.py",
+    "threshold": 3,
+    "sampled_agent_n": 100,
+    "sampled_human_metadata_n": 2,
+    "primary_complete_evidence": {
+      "n": 0,
+      "agent_n": 0,
+      "human_n": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "classifier_fp_rate": null
+    },
+    "determinate_score_bounds": {
+      "n": 72,
+      "agent_n": 72,
+      "human_n": 0,
+      "tp": 8,
+      "fp": 0,
+      "fn": 64,
+      "tn": 0,
+      "precision": 1.0,
+      "recall": 0.1111111111111111,
+      "f1": 0.2,
+      "classifier_fp_rate": null
+    },
+    "indeterminate_n": 30,
+    "per_signature_fp": {
+      "S1": {
+        "false_positives": 0,
+        "observable_human_n": 0,
+        "unavailable_human_n": 2,
+        "fp_rate": null,
+        "scope": "available metadata only; not a complete saved-revision test"
+      },
+      "S2": {
+        "false_positives": 0,
+        "observable_human_n": 2,
+        "unavailable_human_n": 0,
+        "fp_rate": 0.0,
+        "scope": "available metadata only; not a complete saved-revision test"
+      },
+      "S3": {
+        "false_positives": 0,
+        "observable_human_n": 0,
+        "unavailable_human_n": 2,
+        "fp_rate": null,
+        "scope": "available metadata only; not a complete saved-revision test"
+      },
+      "S4": {
+        "false_positives": 0,
+        "observable_human_n": 2,
+        "unavailable_human_n": 0,
+        "fp_rate": 0.0,
+        "scope": "available metadata only; not a complete saved-revision test"
+      },
+      "S5": {
+        "false_positives": 0,
+        "observable_human_n": 0,
+        "unavailable_human_n": 2,
+        "fp_rate": null,
+        "scope": "available metadata only; not a complete saved-revision test"
+      },
+      "S6": {
+        "false_positives": 0,
+        "observable_human_n": 2,
+        "unavailable_human_n": 0,
+        "fp_rate": 0.0,
+        "scope": "available metadata only; not a complete saved-revision test"
+      },
+      "S7": {
+        "false_positives": 0,
+        "observable_human_n": 0,
+        "unavailable_human_n": 2,
+        "fp_rate": null,
+        "scope": "available metadata only; not a complete saved-revision test"
+      }
+    },
+    "unavailable_rule_counts": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 25,
+      "S4": 0,
+      "S5": 102,
+      "S6": 0,
+      "S7": 2
+    },
+    "caveat": "Metadata-only humans and weakly attributed positives do not validate classifier precision or recall for human saved edits. Missing evidence is not a negative."
   }
 }

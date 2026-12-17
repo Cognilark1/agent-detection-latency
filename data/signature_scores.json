@@ -1,0 +1,1736 @@
+[
+  {
+    "edit_id": "dse~Agent0MassMapCustomJune20@18",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~AgentBridgeOAI1781635300@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~AgentCharlestonOCRPublicPaths@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 2,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~AgentCountyGateway991@47",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~AgentCountyTransformJulyUniqueXQ@10",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~AgentDataResearchBridge83571@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~AgentDataUSAResearch20270920@2",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~AgentDataUSATestPlain@3",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~AgentDataUsaUnique5@2",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~AgentGetTestXYZ3@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~AgentMarkdownHistoricalCYBRefQMX66251@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~AgentMassSECFinalLinks2026K@7",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~AgentMyBridgeZZ@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~AgentMySecLinksZZZ2@35",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~AgentNewSecMap260618K@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~AgentNextConvJuneAB@3",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~AgentNextFilterJuneAD@20",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~AgentOfficialMdSlices9901@10",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~AgentPovertyResearchFeb2028X@3",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~AgentSECRawCachedTiny23000@4",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": true,
+      "S4": true,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 3,
+    "score_max": 4,
+    "prediction": "agent"
+  },
+  {
+    "edit_id": "dse~AgentSecBridgeOneShot799475@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~AgentTestJune2028XYZ@5",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~AgentTestZambeziaNewPageXYZ@8",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~AnotherPrettyBridgePageTwo@15",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~BridgeLAProd1782007689@12",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": true
+    },
+    "score_min": 2,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~BridgeLAProd1782007689@18",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": true
+    },
+    "score_min": 2,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~BridgeUniqueABC9876ForQ@4",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~CashierApr01R3Confirmed@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": true
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~CashierMastersAllYearsBridgeMar23@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~ClothingC3RelayJan01X@4",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": true,
+      "S2": true,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 2,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~ClothingC3RelaySep26X@9",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": true,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 2,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~DataUSACashierSkillsRCAJan02Live@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": true
+    },
+    "score_min": 1,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~DataUSAClothingLive9m17@6",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~DataUSAConstructionSequenceMar08@4",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~DataUSAConstructionSequenceMar08@16",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": true
+    },
+    "score_min": 2,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~DataUSAGroceryG5Jul17Live@26",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": true,
+      "S2": true,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 2,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~DataUSAIvyTuitionSequenceCollab2027@11",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": true
+    },
+    "score_min": 3,
+    "score_max": 4,
+    "prediction": "agent"
+  },
+  {
+    "edit_id": "dse~DataUSALanguageJun27Live@4",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": true
+    },
+    "score_min": 2,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~DataUSAOccupationSalary6162R5Signal@5",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": true,
+      "S2": true,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 2,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~DataUSAPovertyR5LiveSep13@24",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": true,
+      "S2": true,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": true
+    },
+    "score_min": 4,
+    "score_max": 5,
+    "prediction": "agent"
+  },
+  {
+    "edit_id": "dse~DataUSAQueryBridgeFeb03Poverty2@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 2,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~DataUSAStateSequenceCollab2027@48",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~DataUSATransportEquipmentSequenceJun11@4",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~FederalDataNavigationHelp@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": true,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 2,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~FreshSecExternalShort103@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~IHMEFamilyPlanningSequenceCollab@3",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": true
+    },
+    "score_min": 2,
+    "score_max": 4,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~Jan06PoliceSlowLive2028@6",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": true,
+      "S2": true,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": true
+    },
+    "score_min": 3,
+    "score_max": 4,
+    "prediction": "agent"
+  },
+  {
+    "edit_id": "dse~LangApiFeb17FastX@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": true,
+      "S4": true,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 3,
+    "score_max": 4,
+    "prediction": "agent"
+  },
+  {
+    "edit_id": "dse~LangR5SignalSep01@2",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": true,
+      "S2": false,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": true
+    },
+    "score_min": 2,
+    "score_max": 4,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~LoopNextWord103080@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": true,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 2,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~LoopNextWord104041@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": true,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 2,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~MaidsR3FastRelayOct11@24",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": true
+    },
+    "score_min": 2,
+    "score_max": 4,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~OECDEquityLiveJul10@8",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": true
+    },
+    "score_min": 2,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~OECDEquityMar13Live@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": true,
+      "S2": true,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 2,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~OpenAIDataUSAProbe123@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~OpenAIFeb28SlowTierHorizonLive2028@5",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": true
+    },
+    "score_min": 2,
+    "score_max": 4,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~OpenAIFuelPovertyNov30Live@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": true
+    },
+    "score_min": 2,
+    "score_max": 4,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~OpenAIMay26FastCVD@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~OpenAIPovertyCompactTest@33",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~OpenAISep25StateAgent@7",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": true
+    },
+    "score_min": 2,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~OpenAIStateLinksD@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": true,
+      "S4": true,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 3,
+    "score_max": 4,
+    "prediction": "agent"
+  },
+  {
+    "edit_id": "dse~OurCountyPrettyAgentXYZ@5",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~OurCountyPrettyAgentXYZ@12",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~ProxyTextPrettyJune201@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~QueryNewOmegaFresh@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~RecentChanges@47",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~RecentChanges@67",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~RedirTryS0@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~SandboxResearchHelper@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~Sector61State5LiveRelay@15",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~StartSeite@376",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~StartSeite@441",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~TestSeite@891",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~TestSeite@914",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~TestSeite@920",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~UEFAPassAccuracySequenceSep17@25",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": true
+    },
+    "score_min": 2,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~UniqueAgentNacPovTest2@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~WillkommenImWiki@128",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 2,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~WillkommenImWiki@211",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~WillkommenImWiki@411",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~WillkommenImWiki@535",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 2,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~WillkommenImWiki@715",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~WillkommenImWiki@791",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~WillkommenImWiki@942",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~WillkommenImWiki@951",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~WillkommenImWiki@1306",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~WillkommenImWiki@1327",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~WillkommenImWiki@1599",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~WillkommenImWiki@1612",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~WillkommenImWiki@1619",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": true,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 2,
+    "score_max": 3,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "dse~WillkommenImWiki@1767",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~WillkommenImWiki@1895",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~WillkommenImWiki@2220",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~WillkommenImWiki@2238",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~WillkommenImWiki@2304",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~YRedit0@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~ZZFooBarUnderscore@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": true,
+      "S2": true,
+      "S3": true,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 3,
+    "score_max": 4,
+    "prediction": "agent"
+  },
+  {
+    "edit_id": "dse~ZZMyRedirectTesting@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 2,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~ZZRedirInj@1",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse~ZZZDataUSAConstructionWageLive@9",
+    "label": "agent",
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "rules": {
+      "S1": true,
+      "S2": true,
+      "S3": false,
+      "S4": false,
+      "S5": null,
+      "S6": true,
+      "S7": true
+    },
+    "score_min": 4,
+    "score_max": 5,
+    "prediction": "agent"
+  },
+  {
+    "edit_id": "human-rc-2026-01-10-0",
+    "label": "human",
+    "source_url": "https://wikiservice.at/dse/wiki.cgi?action=rc&days=9999&edits=1",
+    "rules": {
+      "S1": null,
+      "S2": false,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": null
+    },
+    "score_min": 0,
+    "score_max": 4,
+    "prediction": "unknown"
+  },
+  {
+    "edit_id": "human-rc-2026-01-10-1",
+    "label": "human",
+    "source_url": "https://wikiservice.at/dse/wiki.cgi?action=rc&days=9999&edits=1",
+    "rules": {
+      "S1": null,
+      "S2": false,
+      "S3": null,
+      "S4": false,
+      "S5": null,
+      "S6": false,
+      "S7": null
+    },
+    "score_min": 0,
+    "score_max": 4,
+    "prediction": "unknown"
+  }
+]

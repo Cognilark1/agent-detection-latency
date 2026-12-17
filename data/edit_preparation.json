@@ -1,0 +1,14 @@
+{
+  "script": "analysis/prepare_edits.py",
+  "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+  "dse_index_entries": 13403,
+  "positive_sample": 100,
+  "negative_window_candidates": 4,
+  "documented_human_entries": 2,
+  "negative_saved_revision_texts": 0,
+  "negative_candidate_years": [
+    "2026"
+  ],
+  "status": "negative set is incomplete; metadata entries are not a saved-revision FP test",
+  "history_source_url": "https://wikiservice.at/dse/wiki.cgi?action=rc&days=9999&edits=1"
+}
