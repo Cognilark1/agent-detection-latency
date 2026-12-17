@@ -1,0 +1,17 @@
+"""Replay the frozen study; preserve acceptance failure as the exit code."""
+
+import subprocess
+import sys
+
+from analysis.fetch import ROOT
+
+
+def main() -> None:
+    for name in ("dataset", "verify", "latency", "prepare_edits", "signatures", "writeup", "acceptance"):
+        result = subprocess.run([sys.executable, "-m", "analysis." + name], cwd=ROOT, check=False)
+        if result.returncode:
+            raise SystemExit(result.returncode)
+
+
+if __name__ == "__main__":
+    main()

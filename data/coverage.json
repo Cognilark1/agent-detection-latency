@@ -9,5 +9,6 @@
   "manual_checked": 6,
   "conflicts": 1,
   "script": "analysis/verify.py",
-  "audit_source": "data/manual_audit.json"
+  "audit_source": "data/manual_audit.json",
+  "source_url": "https://collusion.wiki/explorer/sites/"
 }

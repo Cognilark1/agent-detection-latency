@@ -30,7 +30,8 @@ def main() -> None:
                 "right_censored": len(rows) - datable,
                 "missing_notice": sum(r["first_notice_utc"] == "unknown" for r in rows),
                 "manual_checked": len(audit), "conflicts": sum(r["conflict"] for r in audit),
-                "script": "analysis/verify.py", "audit_source": "data/manual_audit.json"}
+                "script": "analysis/verify.py", "audit_source": "data/manual_audit.json",
+                "source_url": "https://collusion.wiki/explorer/sites/"}
     (ROOT / "data/coverage.json").write_text(json.dumps(coverage, indent=2) + "\n", encoding="utf-8")
     text = ["# Coverage", "", "Computed by `python -m analysis.verify` from `data/sites.csv`.", "",
             f"Total sites: {len(rows)}. Datable sites: {datable}. Paired dates: {paired}.",

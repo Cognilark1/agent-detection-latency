@@ -1,0 +1,8 @@
+{
+  "recorded_utc": "2026-12-17T12:54:14.677779+00:00",
+  "public": false,
+  "pushed": false,
+  "status": "not published; GitHub rejected active credentials (HTTP 401); no valid noninteractive GitHub credential available",
+  "source_url": "https://api.github.com/graphql",
+  "script": "analysis/publish.py"
+}

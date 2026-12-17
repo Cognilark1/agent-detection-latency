@@ -27,7 +27,7 @@
     "footprint_quote": "2026-05-26 – 2026-06-21",
     "discovery_quote": "reported by @chiefofautism (X)",
     "notice_source_url": "https://x.com/chiefofautism/status/2095900860819612131",
-    "notice_quote": "rmn.re/admin; Sep 4, 2026"
+    "notice_quote": "rmn.re/admin; 2026-09-04T15:44:39.000Z"
   },
   {
     "site_id": "vanderbi.lt",
@@ -37,7 +37,7 @@
     "footprint_quote": "unknown",
     "discovery_quote": "found by report authors",
     "notice_source_url": "https://x.com/chiefofautism/status/2095900860819612131",
-    "notice_quote": "vanderbi.lt; Sep 4, 2026"
+    "notice_quote": "vanderbi.lt; 2026-09-04T15:44:39.000Z"
   },
   {
     "site_id": "rubygems.org",
@@ -47,7 +47,7 @@
     "footprint_quote": "unknown",
     "discovery_quote": "reported by Jonas Wiedermann-Möller (@j0wimo, X)",
     "notice_source_url": "https://x.com/j0wimo/status/2095903202746978570",
-    "notice_quote": "rubygems.org; Sep 4, 2026"
+    "notice_quote": "rubygems.org; 2026-09-04T15:53:58.000Z"
   },
   {
     "site_id": "fractal",
@@ -67,7 +67,7 @@
     "footprint_quote": "unknown",
     "discovery_quote": "reported by Jonas Wiedermann-Möller (@j0wimo, X)",
     "notice_source_url": "https://x.com/j0wimo/status/2096037573365776532",
-    "notice_quote": "anna.fyi; Sep 5, 2026"
+    "notice_quote": "anna.fyi; 2026-09-05T00:47:54.000Z"
   },
   {
     "site_id": "paste.linuxiarz.pl",
@@ -97,7 +97,7 @@
     "footprint_quote": "unknown",
     "discovery_quote": "found by report authors",
     "notice_source_url": "https://x.com/j0wimo/status/2095899954669563996",
-    "notice_quote": "is.gd; Sep 4, 2026"
+    "notice_quote": "is.gd; 2026-09-04T15:41:03.000Z"
   },
   {
     "site_id": "tinyurl.com",
@@ -127,7 +127,7 @@
     "footprint_quote": "unknown",
     "discovery_quote": "reported by Jonas Wiedermann-Möller (@j0wimo, X)",
     "notice_source_url": "https://x.com/j0wimo/status/2096037573365776532",
-    "notice_quote": "pastebin.k4be.pl; Sep 5, 2026"
+    "notice_quote": "pastebin.k4be.pl; 2026-09-05T00:47:54.000Z"
   },
   {
     "site_id": "tmcleod.org_apchem",
@@ -137,7 +137,7 @@
     "footprint_quote": "2026-05-24 – 2026-07-07",
     "discovery_quote": "reported by Jonas Wiedermann-Möller (@j0wimo, X)",
     "notice_source_url": "https://x.com/j0wimo/status/2095893688140370181",
-    "notice_quote": "tmcleod.org; Sep 4, 2026"
+    "notice_quote": "tmcleod.org; 2026-09-04T15:16:09.000Z"
   },
   {
     "site_id": "jsonhero.io",
@@ -177,7 +177,7 @@
     "footprint_quote": "2026-05-26",
     "discovery_quote": "reported by Jonas Wiedermann-Möller (@j0wimo, X)",
     "notice_source_url": "https://x.com/j0wimo/status/2095903202746978570",
-    "notice_quote": "wikiservice.at/user/milk; Sep 4, 2026"
+    "notice_quote": "wikiservice.at/user/milk; 2026-09-04T15:53:58.000Z"
   },
   {
     "site_id": "goto.unm.edu",
@@ -197,7 +197,7 @@
     "footprint_quote": "unknown",
     "discovery_quote": "reported by Jonas Wiedermann-Möller (@j0wimo, X)",
     "notice_source_url": "https://x.com/j0wimo/status/2095899954669563996",
-    "notice_quote": "uoft.me; Sep 4, 2026"
+    "notice_quote": "uoft.me; 2026-09-04T15:41:03.000Z"
   },
   {
     "site_id": "publictestwiki",
@@ -247,7 +247,7 @@
     "footprint_quote": "unknown",
     "discovery_quote": "reported by Timothée Chauvin (@timotheechauvin, X)",
     "notice_source_url": "https://x.com/timotheechauvin/status/2095949422421000275",
-    "notice_quote": "bitily.in/MYLABI; Sep 4, 2026"
+    "notice_quote": "bitily.in/MYLABI; 2026-09-04T18:57:37.000Z"
   },
   {
     "site_id": "dorfwiki",
@@ -287,7 +287,7 @@
     "footprint_quote": "unknown",
     "discovery_quote": "reported by Timothée Chauvin (@timotheechauvin, X)",
     "notice_source_url": "https://x.com/timotheechauvin/status/2095949422421000275",
-    "notice_quote": "wikiservice.at/demo; Sep 4, 2026"
+    "notice_quote": "wikiservice.at/demo; 2026-09-04T18:57:37.000Z"
   },
   {
     "site_id": "wikiservice.at_gruender",
@@ -297,6 +297,6 @@
     "footprint_quote": "unknown",
     "discovery_quote": "found by report authors",
     "notice_source_url": "https://x.com/timotheechauvin/status/2095949422421000275",
-    "notice_quote": "wikiservice.at/gruender; Sep 4, 2026"
+    "notice_quote": "wikiservice.at/gruender; 2026-09-04T18:57:37.000Z"
   }
 ]

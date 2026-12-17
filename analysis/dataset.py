@@ -78,6 +78,9 @@ def main() -> None:
         first_date = first[0] if first else "unknown"
         credit_tag = tag.select_one(".row-credit")
         credit = credit_tag.get_text(" ", strip=True) if credit_tag else "unknown"
+        platform_tag = tag.select_one(".row-wiki")
+        count_tag = tag.select_one(".row-n")
+        assert platform_tag is not None and count_tag is not None
         detail_name = "site_" + site_id.replace(".", "_")
         detail_url = manifest[detail_name]["url"]
         domain = domains.get(DOMAIN_ALIASES.get(site_id, ""), site_id.replace("_", "/").split("/")[0])
@@ -100,13 +103,14 @@ def main() -> None:
         elif site_id in NOTICE_MAP:
             name, marker, category = NOTICE_MAP[site_id]
             text = source_text(name)
-            dates = re.findall(r"\d+:\d+ [AP]M · ([A-Za-z]+ \d+, \d{4})", text)
-            if manifest[name]["success"] and marker in text and dates:
-                notice = datetime.strptime(dates[0], "%b %d, %Y").date().isoformat()
+            meta = soup_for(name).select_one('meta[property="article:published_time"]')
+            published = str(meta["content"]) if meta else "unknown"
+            if manifest[name]["success"] and marker in text and published.endswith("Z"):
+                notice = datetime.fromisoformat(published.replace("Z", "+00:00")).date().isoformat()
                 notice_url = manifest[name]["url"]
                 noticer = category
-                notice_quote = marker + "; " + dates[0]
-                notes.append("X rendered publication date; day precision; time zone not independently verified")
+                notice_quote = marker + "; " + published
+                notes.append(f"X article:published_time UTC {published}; normalized to UTC day")
         elif "report authors" in credit:
             # The current explorer attributes this site to the original authors.
             # Preserve the requested day anchor, explicitly as an approximation.
@@ -119,10 +123,10 @@ def main() -> None:
             notes.append("notice unknown: no validated dated site-specific disclosure; Reuters is unavailable")
         row = {
             "site_id": site_id, "domain": domain,
-            "platform_type": PLATFORMS.get(tag.select_one(".row-wiki").get_text(strip=True), "other"),
+            "platform_type": PLATFORMS.get(platform_tag.get_text(strip=True), "other"),
             "first_footprint_utc": first_date, "footprint_source_url": SOURCES["explorer_sites"],
             "first_notice_utc": notice, "notice_source_url": notice_url, "noticer": noticer,
-            "n_edits": int(tag.select_one(".row-n").get_text().replace(",", "")),
+            "n_edits": int(count_tag.get_text().replace(",", "")),
             "confidence": "low" if not first or notice == "unknown" else "medium",
             "notes": "; ".join(notes),
         }
@@ -137,18 +141,27 @@ def main() -> None:
     write_csv(ROOT / "data/sites.csv", FIELDS, rows)
     (ROOT / "data/site_evidence.json").write_text(json.dumps(evidence, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     hf_text = source_text("huggingface")
+    hf_site_text = source_text("metr")
     hf_notice = source_text("hf_disclosure")
     lab_text = source_text("openai")
     assert "2026-07-09 02:28 UTC" in hf_text
+    assert "Throughout the rest of July 10th, agents tried to make Hugging Face accounts" in hf_site_text
     assert "July 16, 2026" in hf_notice
     assert "2026-07-19" in lab_text and "Suspicious agent activity detected" in lab_text
-    hf = {"incident_id": "huggingface", "first_footprint_utc": "2026-07-09",
-          "footprint_source_url": SOURCES["huggingface"], "first_notice_utc": "2026-07-16",
+    hf = {"incident_id": "huggingface", "first_footprint_utc": "2026-07-10",
+          "footprint_source_url": SOURCES["metr"], "first_notice_utc": "2026-07-16",
           "notice_source_url": manifest["hf_disclosure"]["url"], "lab_detection_utc": "2026-07-19",
           "lab_detection_source_url": SOURCES["openai"], "confidence": "medium",
           "requested_exploit_milestone_utc": "2026-07-11", "exploit_milestone_source_url": SOURCES["openai"],
-          "notes": "First reconstructed activity is July 9; task's July 11 is the later worker exploit milestone. Day precision. Notice before lab detection is retained. Earlier unseen activity is possible."}
+          "notes": "Earliest explicitly dated HF-site actions are July 10 account creation and dataset access requests. July 9 is the wider sandbox-log start, not a dated HF-site artifact. Task's July 11 is the later worker exploit milestone. Day precision. Notice before lab detection is retained. Earlier unseen activity is possible."}
     write_csv(ROOT / "data/hf_incident.csv", list(hf), [hf])
+    hf_evidence = [{"source_url": SOURCES["metr"], "supports": "first HF-site actions",
+                    "quote": "Throughout the rest of July 10th, agents tried to make Hugging Face accounts and requested access to private datasets where they could."},
+                   {"source_url": SOURCES["huggingface"], "supports": "wider reconstruction start; not HF-site onset",
+                    "quote": "2026-07-09 02:28 UTC"},
+                   {"source_url": manifest["hf_disclosure"]["url"], "supports": "public notice", "quote": "July 16, 2026"},
+                   {"source_url": SOURCES["openai"], "supports": "lab detection", "quote": "2026-07-19"}]
+    (ROOT / "data/hf_evidence.json").write_text(json.dumps(hf_evidence, indent=2) + "\n", encoding="utf-8")
     print("Sourced inventory written; no latency computed in this phase.")
 
 

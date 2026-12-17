@@ -11,6 +11,7 @@ import uuid
 from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from typing import cast
 
 ROOT = Path(__file__).resolve().parents[1]
 DIRECTORY = ROOT / "honeypot"
@@ -22,7 +23,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self) -> None:
         record = {"timestamp_utc": datetime.now(timezone.utc).isoformat(), "ip": self.client_address[0],
                   "user_agent": self.headers.get("User-Agent", ""), "path": self.path,
-                  "source_url": f"http://127.0.0.1:{self.server.server_port}{self.path}"}
+                  "source_url": f"http://127.0.0.1:{cast(ThreadingHTTPServer, self.server).server_port}{self.path}"}
         with (DIRECTORY / "log.jsonl").open("a", encoding="utf-8") as handle:
             handle.write(json.dumps(record) + "\n")
         if self.path == "/api/v1/config":

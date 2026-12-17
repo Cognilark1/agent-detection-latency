@@ -12,10 +12,10 @@ from bs4 import BeautifulSoup
 from analysis.dataset import source_text, write_csv
 from analysis.fetch import ROOT
 
-EDIT_FIELDS = ["edit_id", "site_id", "label", "timestamp_utc", "timestamp_precision",
+EDIT_FIELDS = ["edit_id", "site_id", "label", "timestamp_utc", "timestamp_local", "timestamp_precision",
                "username", "page_name", "text", "source_ip", "asn", "asn_source_url",
                "source_url", "label_source_url", "context_source_url", "notes"]
-CONTEXT_FIELDS = ["edit_id", "site_id", "timestamp_utc", "timestamp_precision", "username", "page_name", "source_url"]
+CONTEXT_FIELDS = ["edit_id", "site_id", "timestamp_utc", "timestamp_local", "timestamp_precision", "username", "page_name", "source_url"]
 MONTHS = {"Januar": 1, "Februar": 2, "März": 3, "April": 4, "Mai": 5, "Juni": 6,
           "Juli": 7, "August": 8, "September": 9, "Oktober": 10, "November": 11, "Dezember": 12}
 
@@ -41,7 +41,8 @@ def human_candidates() -> list[dict]:
             stamp = date.replace(hour=int(time[1]), minute=int(time[2]))
             records.append({"edit_id": f"human-rc-{date.date()}-{j}", "site_id": "dse",
                             "label": "human" if links[-1].get_text(strip=True) == "HelmutLeitner" else "unknown",
-                            "timestamp_utc": stamp.isoformat(), "timestamp_precision": "minute_local_unverified",
+                            "timestamp_utc": "unknown", "timestamp_local": stamp.replace(tzinfo=None).isoformat(),
+                            "timestamp_precision": "minute_local_unverified",
                             "username": links[-1].get_text(strip=True), "page_name": links[1].get_text(strip=True),
                             "text": "unknown", "source_ip": "unknown", "asn": "unknown", "asn_source_url": "unknown",
                             "source_url": "https://wikiservice.at/dse/wiki.cgi?action=rc&days=9999&edits=1",
@@ -60,7 +61,7 @@ def main() -> None:
     # The compressed export was fetched once. Split metadata from bodies first.
     revisions = [json.loads(line) for line in gzip.decompress((ROOT / "raw/revisions_export.html").read_bytes()).decode().splitlines()]
     dse = [r for r in revisions if r["wiki"] == "dse"]
-    index = [{"edit_id": r["rev_id"], "site_id": r["wiki"], "timestamp_utc": r["time"] or "unknown",
+    index = [{"edit_id": r["rev_id"], "site_id": r["wiki"], "timestamp_utc": r["time"] or "unknown", "timestamp_local": "unknown",
               "timestamp_precision": "second" if r["time_grade"] in ("reqlog", "rclog") else "unknown",
               "username": r["label"] or "unknown", "page_name": r["name"], "source_url": export_url} for r in dse]
     # No body-based or signature-based selection.
@@ -70,7 +71,7 @@ def main() -> None:
         if record["rev_id"] not in selected_ids:
             continue
         chosen.append({"edit_id": record["rev_id"], "site_id": "dse", "label": "agent",
-                       "timestamp_utc": record["time"] or "unknown", "timestamp_precision": "second",
+                       "timestamp_utc": record["time"] or "unknown", "timestamp_local": "unknown", "timestamp_precision": "second",
                        "username": record["label"] or "unknown", "page_name": record["name"], "text": record["body"],
                        "source_ip": "unknown", "asn": "unknown", "asn_source_url": "unknown", "source_url": export_url,
                        "label_source_url": "https://collusion.wiki/explorer/download",
@@ -86,7 +87,7 @@ def main() -> None:
                    "dse_index_entries": len(index), "positive_sample": len(chosen),
                    "negative_window_candidates": len(candidates), "documented_human_entries": len(human),
                    "negative_saved_revision_texts": 0,
-                   "negative_candidate_years": sorted({r["timestamp_utc"][:4] for r in candidates}),
+                   "negative_candidate_years": sorted({r["timestamp_local"][:4] for r in candidates}),
                    "status": "negative set is incomplete; metadata entries are not a saved-revision FP test",
                    "history_source_url": "https://wikiservice.at/dse/wiki.cgi?action=rc&days=9999&edits=1"}
     (ROOT / "data/edit_preparation.json").write_text(json.dumps(preparation, indent=2) + "\n", encoding="utf-8")

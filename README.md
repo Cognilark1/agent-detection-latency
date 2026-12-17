@@ -29,14 +29,23 @@ Every source response is archived under `raw/`. [raw/manifest.json](raw/manifest
 ## Checks
 
 ```powershell
-.venv\Scripts\python.exe -m ruff check analysis tests
-.venv\Scripts\python.exe -m mypy analysis
+.venv\Scripts\python.exe -m ruff check analysis tests honeypot
+.venv\Scripts\python.exe -m mypy analysis honeypot
 .venv\Scripts\python.exe -m unittest discover -s tests -v
 .venv\Scripts\python.exe -m analysis.acceptance
 git log --oneline
 ```
 
 Tests use synthetic cases for timing boundaries, missing evidence and denominator handling. They are not measurement data. Acceptance checks raw hashes, sourced rows, commit order, coverage, missing starts, FP availability and the write-up's limitation lines. Engineering checks can pass while study acceptance fails.
+
+## Honeypot attempt
+
+```powershell
+.venv\Scripts\python.exe -m honeypot.attempt --observe-seconds 5400
+.venv\Scripts\python.exe -m honeypot.metrics
+```
+
+The attempt stops early if Docker is unavailable. With Docker, it uses one local Cowrie container and a Python config endpoint. Fake keys are constants in the script. The endpoint and repo page bind to localhost. Metrics summarize actual endpoint requests; they remain null when deployment failed.
 
 ## Outputs
 
@@ -49,3 +58,5 @@ Tests use synthetic cases for timing boundaries, missing evidence and denominato
 - [honeypot/STATUS.md](honeypot/STATUS.md): deployment attempt. Empty logs are not observed zero traffic.
 
 The earliest documented HF activity predates the requested worker-exploit milestone. Both intervals are reported separately. The wiki lab interval is IP attribution, not confirmed continuous lab knowledge. Source links and caveats are in [NOTES.md](NOTES.md).
+
+Publication attempt: [publication.json](publication.json). The available credentials were rejected. `python -m analysis.publish` can publish committed work once noninteractive GitHub authentication works. It never saves credentials. Study acceptance remains separate from repository visibility.

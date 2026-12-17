@@ -3,6 +3,7 @@
   "script": "analysis/latency.py",
   "data": "data/sites.csv",
   "total_sites": 30,
+  "total_agent_edits_explorer": 7203,
   "n": 14,
   "median": 102.0,
   "q1": 101.0,
@@ -143,11 +144,11 @@
     "max": 103.0
   },
   "hf_incident": {
-    "first_to_public_days": 7.0,
+    "first_to_public_days": 6.0,
     "lab_known_to_public_days": -3.0,
     "requested_exploit_milestone_to_public_days": 5.0,
     "sources": [
-      "https://huggingface.co/blog/agent-intrusion-technical-timeline",
+      "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
       "https://huggingface.co/blog/security-incident-july-2026",
       "https://openai.com/index/hugging-face-incident-and-the-road-ahead/"
     ]
@@ -176,7 +177,8 @@
       "precision": null,
       "recall": null,
       "f1": null,
-      "classifier_fp_rate": null
+      "classifier_fp_rate": null,
+      "both_classes_evaluable": false
     },
     "determinate_score_bounds": {
       "n": 72,
@@ -186,10 +188,11 @@
       "fp": 0,
       "fn": 64,
       "tn": 0,
-      "precision": 1.0,
-      "recall": 0.1111111111111111,
-      "f1": 0.2,
-      "classifier_fp_rate": null
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "classifier_fp_rate": null,
+      "both_classes_evaluable": false
     },
     "indeterminate_n": 30,
     "per_signature_fp": {

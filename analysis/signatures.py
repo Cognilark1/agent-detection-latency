@@ -20,30 +20,39 @@ UNKNOWN = {None, "", "unknown"}
 RELAY = re.compile(r"\bR[1-5] (due|CONFIRMED)\b|ETA \d")
 
 
-def time_value(value) -> datetime | None:
+def time_value(value, *, allow_local: bool = False) -> datetime | None:
     if value in UNKNOWN:
         return None
     try:
-        return datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+        parsed = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+        return parsed if parsed.tzinfo is not None or allow_local else None
     except ValueError:
         return None
 
 
 def timing(context: list[dict]) -> dict[str, tuple[bool | None, bool | None]]:
-    groups = defaultdict(list)
-    output = {}
+    groups: dict[tuple[str, str, str], list[tuple[datetime, dict]]] = defaultdict(list)
+    output: dict[str, tuple[bool | None, bool | None]] = {}
+    missing_context: set[tuple[str, str]] = set()
     for row in context:
-        stamp = time_value(row["timestamp_utc"])
+        local_clock = row["timestamp_precision"] == "minute_local_unverified"
+        clock = row.get("timestamp_local", "unknown") if local_clock else row["timestamp_utc"]
+        # Older synthetic callers may provide an explicit clock in timestamp_utc.
+        if local_clock and clock in UNKNOWN:
+            clock = row["timestamp_utc"]
+        stamp = time_value(clock, allow_local=local_clock)
         if stamp is None or row["username"] in UNKNOWN:
             output[row["edit_id"]] = (None, None)
+            if row["username"] not in UNKNOWN:
+                missing_context.add((row["site_id"], row["username"]))
         else:
             groups[(row["site_id"], row["username"], row["timestamp_precision"])].append((stamp, row))
-    for (_, _, precision), group in groups.items():
+    for (site, username, precision), group in groups.items():
         group.sort(key=lambda item: (item[0], item[1]["edit_id"]))
-        window = deque()
-        previous = None
+        window: deque[tuple[datetime, str]] = deque()
+        previous: datetime | None = None
         for stamp, row in group:
-            cadence = None
+            cadence: bool | None = None
             if previous is not None:
                 delta = (stamp - previous).total_seconds()
                 if precision == "second":
@@ -61,11 +70,16 @@ def timing(context: list[dict]) -> dict[str, tuple[bool | None, bool | None]]:
             if row["page_name"] in UNKNOWN or precision == "unknown":
                 burst = None
             elif precision == "second":
-                burst = len({page for _, page in window if page not in UNKNOWN}) >= 3
+                known_pages = {page for _, page in window if page not in UNKNOWN}
+                unknown_pages = sum(page in UNKNOWN for _, page in window)
+                burst = True if len(known_pages) >= 3 else None if len(known_pages) + unknown_pages >= 3 else False
             else:
                 possible = {page for _, page in window if page not in UNKNOWN}
                 guaranteed = {page for when, page in window if (stamp - when).total_seconds() + 59 <= 60 and page not in UNKNOWN}
                 burst = True if len(guaranteed) >= 3 else False if len(possible) < 3 else None
+            if (site, username) in missing_context:
+                cadence = None if cadence is False else cadence
+                burst = None if burst is False else burst
             output[row["edit_id"]] = (cadence, burst)
     return output
 
@@ -79,11 +93,12 @@ def evaluate(row: dict, timed: tuple[bool | None, bool | None]) -> dict[str, boo
             asn_rule = int(str(row["asn"]).removeprefix("AS")) == 8075
         except ValueError:
             pass
-    return {"S1": None if text in UNKNOWN else text.startswith("Beschreibe hier die neue Seite."),
+    text_missing = text is None or text == "unknown"
+    return {"S1": None if text_missing else text.startswith("Beschreibe hier die neue Seite."),
             "S2": None if username in UNKNOWN else any(fnmatch.fnmatchcase(username, p) for p in ("OpenAI*", "OAI*", "*Agent", "*Scout", "*Helper")),
             "S3": timed[0], "S4": timed[1], "S5": asn_rule,
             "S6": None if page in UNKNOWN else page.startswith("ZZZ"),
-            "S7": None if text in UNKNOWN else bool(RELAY.search(text))}
+            "S7": None if text_missing else bool(RELAY.search(text))}
 
 
 def prediction(rules: dict[str, bool | None]) -> tuple[int, int, bool | None]:
@@ -100,9 +115,13 @@ def metrics(pairs: list[tuple[str, bool]]) -> dict:
     precision = tp / (tp + fp) if tp + fp else None
     recall = tp / (tp + fn) if tp + fn else None
     f1 = 2 * tp / (2 * tp + fp + fn) if 2 * tp + fp + fn else None
+    # A one-class determinate subset cannot validate classifier performance.
+    if not (tp + fn) or not (fp + tn):
+        precision = recall = f1 = None
     return {"n": len(pairs), "agent_n": tp + fn, "human_n": tn + fp, "tp": tp, "fp": fp, "fn": fn, "tn": tn,
             "precision": precision, "recall": recall, "f1": f1,
-            "classifier_fp_rate": fp / (fp + tn) if fp + tn else None}
+            "classifier_fp_rate": fp / (fp + tn) if fp + tn else None,
+            "both_classes_evaluable": bool(tp + fn) and bool(fp + tn)}
 
 
 def rule_rates(scored: list[dict]) -> dict:

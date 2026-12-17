@@ -1,0 +1,59 @@
+{
+  "status": "FAIL",
+  "gates": {
+    "exact_schema": true,
+    "source_url_every_data_row_or_explicit_unknown": true,
+    "unverified_local_clocks_not_fabricated_as_utc": true,
+    "all_explorer_sites_retained": true,
+    "registration_commit_before_results": true,
+    "coverage_printed_and_nonzero": true,
+    "right_censored_counted_without_dropping": true,
+    "per_signature_fp_fields_present": true,
+    "per_signature_fp_actually_measured": false,
+    "classifier_evaluated_with_human_and_agent_evidence": false,
+    "limitations_exactly_five_lines": true,
+    "short_writeup": true,
+    "reproduction_steps": true,
+    "raw_archive_byte_integrity": true,
+    "figures_present": true,
+    "public_repository": false,
+    "committed_study_pushed": false
+  },
+  "failed_gates": [
+    "per_signature_fp_actually_measured",
+    "classifier_evaluated_with_human_and_agent_evidence",
+    "public_repository",
+    "committed_study_pushed"
+  ],
+  "raw_hash_failures": [],
+  "coverage_pct": 46.666666666666664,
+  "right_censored": 16,
+  "number_provenance": [
+    {
+      "field": "wiki_latency",
+      "computed_by": "analysis/latency.py",
+      "input": "data/sites.csv"
+    },
+    {
+      "field": "coverage",
+      "computed_by": "analysis/verify.py",
+      "input": "data/sites.csv"
+    },
+    {
+      "field": "signature_rates",
+      "computed_by": "analysis/signatures.py",
+      "input": "data/edits.csv"
+    },
+    {
+      "field": "HF_intervals",
+      "computed_by": "analysis/latency.py",
+      "input": "data/hf_incident.csv"
+    },
+    {
+      "field": "wiki_IP_interval",
+      "computed_by": "analysis/latency.py",
+      "source_url": "https://collusion.wiki/"
+    }
+  ],
+  "script": "analysis/acceptance.py"
+}

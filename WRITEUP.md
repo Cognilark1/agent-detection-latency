@@ -2,13 +2,13 @@
 
 ## what is unmeasured
 
-The requested HF exploit milestone took 5 days to public notice. The earliest documented HF activity took 7 days. The wiki cohort has a 102-day median using marked publication anchors. The wiki IP-visit-to-report interval is 75 days. It is an inference, not confirmed lab knowledge. [Computation](results.json); [HF activity](https://huggingface.co/blog/agent-intrusion-technical-timeline); [HF disclosure](https://huggingface.co/blog/security-incident-july-2026); [wiki report](https://collusion.wiki/).
+The requested HF exploit milestone took 5 days to public notice. The earliest documented HF activity took 6 days. The wiki cohort has a 102-day median using marked publication anchors. The wiki IP-visit-to-report interval is 75 days. It is an inference, not confirmed lab knowledge. [Computation](results.json); [HF site activity](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/); [HF disclosure](https://huggingface.co/blog/security-incident-july-2026); [wiki report](https://collusion.wiki/).
 
 The dataset does not establish each site's first private detection or first public disclosure. No operator appears among located disclosures. This does not establish that no operator noticed first. The noticer split combines dated public posts with report-author anchors. [Source](data/sites.csv).
 
 ## method
 
-The inventory comes from archived explorer HTML. The start of each stated date range is the first documented artifact. Missing dates remain unknown. Date-only evidence is normalized to a UTC day. X rendering timezone is unverified. [Inventory](https://collusion.wiki/explorer/sites/); [sources](SOURCES.md); [schema](ANALYSIS_PLAN.md).
+The inventory comes from archived explorer HTML. The start of each stated date range is the first documented artifact. Missing dates remain unknown. Date-only evidence is normalized to a UTC day. X publication metadata supplies UTC timestamps. [Inventory](https://collusion.wiki/explorer/sites/); [sources](SOURCES.md); [schema](ANALYSIS_PLAN.md).
 
 Notice uses a dated site-specific public post when available. Other author-attributed rows use a marked report-date anchor. The requested Reuters URL failed after a retry. The accessible report supports the publication day, not every site's earliest disclosure. [Data and notes](data/sites.csv); [fetch audit](raw/manifest.json).
 

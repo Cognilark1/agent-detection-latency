@@ -43,6 +43,7 @@ def main() -> None:
     results = {
         "status": "descriptive pilot; disclosure anchors are approximations",
         "script": "analysis/latency.py", "data": "data/sites.csv", "total_sites": len(frame),
+        "total_agent_edits_explorer": int(frame["n_edits"].sum()),
         **stats(frame["latency_days"]), "coverage": len(paired) / len(frame),
         "coverage_pct": len(paired) / len(frame) * 100, "datable_sites": int(first.notna().sum()),
         "right_censored": int(first.isna().sum()), "missing_notice": int(notice.isna().sum()),

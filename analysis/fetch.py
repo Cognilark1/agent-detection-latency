@@ -3,6 +3,7 @@
 import argparse
 import hashlib
 import json
+import os
 import re
 import subprocess
 from datetime import datetime, timezone
@@ -28,7 +29,36 @@ SUPPORTS = {
     "reuters": "Site-specific public notice and publication date; anchor requires verification.",
     "fortune": "Additional public disclosures; verify article text.",
     "attribution": "Independent IP attribution and chronology; verify article text.",
+    "explorer_download": "Export schema, raw download links, checksums and redaction limits.",
+    "hf_disclosure": "Original HF public disclosure date and scope.",
+    "additional_findings": "Dated community discoveries and artifact links.",
+    "revisions_export": "Published agent revision bodies, labels, timestamps and truncated IPs.",
+    "export_manifest": "Export date cut, provenance, populations and timing grades.",
+    "site_coverage": "Canonical site domains; selected coverage is not a full census.",
+    "dse_recentchanges": "Human-window candidate revision metadata; grouped entries and minute precision.",
+    "dse_all_edits": "Human-window metadata including correction entries; not recovered historical bodies.",
+    "dse_history_mike": "Endpoint probe only; invalid action response supports no historical evidence.",
+    "dse_revisions_mike": "Selected historical revision lookup; response is a current new-page template, not historical text.",
+    "dse_revisions_mike_umlaut": "Selected historical revision lookup; response is a current new-page template, not historical text.",
+    "human_helmut": "Participant biography supports human identity; not proof of manual authorship of each edit.",
+    "human_peter": "Participant lookup only; current new-page template does not establish human identity.",
 }
+
+
+def write_sources(manifest: list[dict]) -> None:
+    lines = ["# Sources", "", "Failed responses are saved for audit, not used as evidence.", ""]
+    for row in manifest:
+        support = SUPPORTS.get(row["name"])
+        if support is None:
+            support = ("Site-specific inventory, artifact ranges and discovery attribution; not the publication date."
+                       if row["name"].startswith("site_") else
+                       "Dated site-specific public disclosure; verify body and UTC publication metadata."
+                       if row["name"].startswith(("notice_", "hn_")) else "Raw source; verify its scope before use.")
+        lines.extend([f"- URL: {row['url']}", f"  Supports: {support}",
+                      f"  UTC fetch: {row['attempts'][-1]['fetch_utc']}",
+                      f"  Status: {'fetched; content requires verification' if row['success'] else 'unknown after retry'}; HTTP {row['attempts'][-1]['http_status']}; attempts {len(row['attempts'])}.",
+                      f"  Raw: `{row['path']}`; SHA256: `{row['sha256']}`."])
+    (ROOT / "SOURCES.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def fetch(name: str, url: str) -> dict:
@@ -39,7 +69,7 @@ def fetch(name: str, url: str) -> dict:
     for _ in range(2):
         stamp = datetime.now(timezone.utc).isoformat()
         result = subprocess.run(
-            ["curl.exe", "-sSL", "--fail-with-body", "--connect-timeout", "10",
+            ["curl.exe" if os.name == "nt" else "curl", "-sSL", "--fail-with-body", "--connect-timeout", "10",
              "--max-time", "35", "-A", "detection-latency-study/1.0",
              "-o", str(target), "-w", "%{http_code}", url],
             capture_output=True, text=True, check=False,
@@ -62,14 +92,7 @@ def fetch(name: str, url: str) -> dict:
     manifest = json.loads(manifest_path.read_text()) if manifest_path.exists() else []
     manifest = [row for row in manifest if row["name"] != name] + [record]
     manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
-    lines = ["# Sources", "", "Failed responses are saved for audit, not used as evidence.", ""]
-    for row in manifest:
-        lines.extend([f"- URL: {row['url']}",
-                      f"  Supports: {SUPPORTS.get(row['name'], 'Revision evidence; verify raw content.')}",
-                      f"  UTC fetch: {row['attempts'][-1]['fetch_utc']}",
-                      f"  Status: {'fetched; content requires verification' if row['success'] else 'unknown after retry'}; HTTP {row['attempts'][-1]['http_status']}; attempts {len(row['attempts'])}.",
-                      f"  Raw: `{row['path']}`; SHA256: `{row['sha256']}`."])
-    (ROOT / "SOURCES.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    write_sources(manifest)
     print(json.dumps({"name": name, "success": ok, "http": attempts[-1]["http_status"],
                       "bytes": len(body), "attempts": len(attempts)}), flush=True)
     return record
