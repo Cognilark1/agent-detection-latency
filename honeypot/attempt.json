@@ -1,0 +1,9 @@
+{
+  "status": "attempted, not deployed",
+  "reason": "Docker executable unavailable; no container or endpoint started",
+  "timestamp_utc": "2026-12-17T12:47:34.899314+00:00",
+  "elapsed_seconds": 0.031,
+  "source_url": "https://hub.docker.com/r/cowrie/cowrie",
+  "script": "honeypot/attempt.py",
+  "traffic": null
+}

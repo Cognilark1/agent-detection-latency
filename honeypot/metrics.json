@@ -1,0 +1,8 @@
+{
+  "status": "attempted, not deployed",
+  "unique_ips": null,
+  "user_agent_diversity": null,
+  "sessions_with_cadence_under_2s": null,
+  "script": "honeypot/metrics.py",
+  "source_url": "https://hub.docker.com/r/cowrie/cowrie"
+}
