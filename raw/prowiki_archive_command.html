@@ -1,0 +1,327 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" 
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" 
+xml:lang="de" lang="de" dir="ltr">
+<head>
+<title>ProWikiCenter: Command/ActionArchive</title>
+<meta http-equiv="Content-Type" 
+content="text/html; charset=iso-8859-1">
+<meta name="creation-timestamp" content="2026_12_18 00:55.05">
+<style type="text/css">
+<!--
+
+.aspect {
+  background-color: #dddddd;
+
+  -moz-border-radius:    5px;
+  -webkit-border-radius: 5px;
+  -o-border-radius:      5px;
+  -ms-border-radius:     5px;
+  -khtml-border-radius:  5px;
+  border-radius:         5px;
+
+  margin: 1px 0px 1px 0px;
+  padding: 0px 5px 1px 5px;
+  border: solid 1px black;
+
+  font-size: 7pt;
+  vertical-align: 2px;
+}
+
+body {
+  color:  black;
+}
+
+p  {  margin: 1em 0 1em 0;      }
+ul {  margin: 0.2em 0 0.2em 2em;  }
+
+.content > pre {
+  padding: 1em;
+  border: 1px dashed #669966;
+  background-color: #f8f8f8;
+  line-height: 1.1em;
+}
+
+strong {  color: #35458A;   }
+em {  color: #006633; font-family: Times Roman, serif; font-size: 12pt; }
+
+form {
+  color: black;
+  font-family: Courier New, monospace;
+  font-size: 10pt;
+}
+.wiki {
+  font-family: verdana, arial, sans-serif;
+  font-size: 14pt;
+  text-decoration: none;
+  color: #000099;
+}
+.navbar {
+  background: #ffffff;
+  color:  black;
+  font-family: verdana, arial, sans-serif;
+  font-size: 10pt;
+  text-align:right;
+  padding: 2pt;
+}
+
+ul {
+  list-style:;
+}
+
+dl { margin: 0 0 0 0; }
+.titlestem { 
+  font-size: 9pt; 
+  font-weight: normal; 
+  background: #cccccc;
+}
+.pcom { 
+  font-size: 9pt; 
+  line-height: 20pt;
+  font-weight: normal; 
+}
+
+a { 
+  color: #000099; 
+  text-decoration:none; 
+  border-bottom: dotted 1px #eebb99; 
+}
+a:link { 
+  color: #000099; 
+  border-bottom: dotted 1px #000099; 
+}
+a:active { color:#000; border-bottom: dotted 1px #000; }
+a:visited { 
+  color: #003366;  
+  border-bottom: dotted 1px #003366; 
+}
+a:hover { background-color: #ff9999; }
+
+a:hover .nohover { background-color: none; }
+a:active .nohover { border-bottom: solid 1px white; }
+a:link .nohover { border-bottom: solid 1px white; }
+a:visited .nohover { border-bottom: solid 1px white; }
+
+.sidebar {
+  background: white;
+  xtext-align: justify;
+  color:  black;
+  font-family: verdana, arial, sans-serif;
+  font-size: 10pt;
+  line-height: 13pt;
+}
+.content {
+  background: white;
+  xtext-align: justify;
+  color:  black;
+  font-family: verdana, arial, sans-serif;
+  font-size: 10pt;
+  line-height: 13.5pt;
+  padding: 3em 2em 5em 4em;
+}
+
+td {
+  color:  black;
+  font-family: verdana, arial, sans-serif;
+  font-size: 10pt;
+  line-height: 13.5pt;
+}
+
+h1,h2,h3,h4,h5,h6 { 
+  font-family: "Gill Sans", "Trebuchet MS", Verdana, sans-serif; 
+  padding: 0.2em 0.1em 0.2em 0.1em;
+  margin-left: 0em;
+  border-bottom: solid medium #c00; 
+  color: #000099;  
+  line-height: 0.9em;
+}
+
+h1 { font-size : 256%; border-bottom: solid 3px #cc0000; }
+h2 { font-size : 188%; border-bottom: solid 3px #990000; }
+h3 { font-size : 150%; border-bottom: solid 2px #000000; }
+h4 { font-size : 132%; border-bottom: solid 2px #666666; }
+h5 { font-size : 116%; border-bottom: solid 1px #000000; }
+h6 { font-size : 100%; border-bottom: solid 1px #666666; }
+
+
+.sidebar h1, .sidebar h2, .sidebar h3, .sidebar h4, 
+.sidebar h5, .sidebar h6 {
+  font-family: Verdana, sans-serif; 
+  font-size: 10pt; 
+  line-height:13pt;
+  font-weight: 400;
+  background-color:#cccccc;
+  text-align:center;
+  padding-bottom: 2px;
+  border-bottom: solid 2px white;
+  margin: 3px 0 0 0;
+}
+
+.sidebar {
+  line-height:14pt;
+}
+
+.submitbuttons {
+ font-family: verdana, arial, sans-serif;
+ text-align: right;
+}
+
+.titlebanner {
+  vertical-align:-7px; border: solid 1px; border-color:black; 
+}
+.titletext {
+  margin:1mm; font-weight:bold; line-height:10pt; font-size:9pt;
+  font-family: Verdana, sans-serif; color:#ff6600;
+  display:inline; 
+}
+
+//-->
+</style>
+</head>
+
+<body background="/image/bg/bg_ffee99.gif">
+<table border=0 cellspacing=0 cellpadding=0 width=100%>
+<tr>
+<td width="170" valign="top">
+<table cellpadding="0" cellspacing="0" border="0" 
+width="170">
+<tr><td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%" >
+<tr>
+<td width="170" 
+height="120" align="center">
+<img src="ProWikiGold96.gif" border="0" style="padding:5px;" />
+<a href="http://sourceforge.net/projects/prowiki" target="_blank" 
+style=" background-color: transparent; border-bottom:solid 0px white;"><img 
+src="http://sflogo.sourceforge.net/sflogo.php?group_id=167751&type=2" 
+width="125" height="37" border="0" alt="SourceForge.net Logo" 
+style="padding:5px;" /></a>
+</td>
+</tr>
+<tr>
+<td width="170" valign="top" 
+style="border-top:solid #cccccc 1px; 
+border-bottom:solid #cccccc 1px; 
+border-left:solid #cccccc 1px; padding:2px;" class="sidebar">
+  <div style='display:inline; position:relative; top:-50pt;'><a name='General'></a></div><h3 style=" background:#dddddd; color:#000066;">General</h3><a href='wiki.cgi?FrontPage' class='body'>FrontPage</a><br />
+<a href='wiki.cgi?AboutWiki' class='body'>AboutWiki</a> - <a href='wiki.cgi?WhyProWiki' class='body'>WhyProWiki</a><br />
+<a href='wiki.cgi?SystemRequirements' class='body'>SystemRequirements</a><br />
+<a href='wiki.cgi?DownloadAndInstall' class='body'>DownloadAndInstall</a><br />
+<a href='wiki.cgi?ContactUs' class='body'>ContactUs</a><br />
+<div style='display:inline; position:relative; top:-50pt;'><a name='Documentation'></a></div><h3 style=" background:#dddddd; color:#000066;">Documentation</h3><a href='wiki.cgi?OnlineReference' class='body'>OnlineReference</a><br />
+<a href='wiki.cgi?Markup' class='body'>Markups</a> - <a href='wiki.cgi?CdmlElements' class='body'>CdmlElements</a>
+<a href='wiki.cgi?Commands' class='body'>Commands</a> - <a href='wiki.cgi?Option' class='body'>Options</a>
+<a href='wiki.cgi?HowTo' class='body'>HowTo</a> - <a href='wiki.cgi?HowToAdmin' class='body'>HowToAdmin</a><br />
+<a href='wiki.cgi?OrderAndStructure' class='body'>OrderAndStructure</a><br />
+<a href='wiki.cgi?ProWikiFaq' class='body'>ProWikiFaq</a><br />
+<a href='wiki.cgi?WikiFaq' class='body'>WikiFaq</a><br />
+<div style='display:inline; position:relative; top:-50pt;'><a name='Help'></a><a name='HelpampCommunication'></a></div><h3 style=" background:#dddddd; color:#000066;"><a href='wiki.cgi?Help' class='body'>Help</a> &amp; Communication</h3><a href='wiki.cgi?HelpDesk' class='body'>HelpDesk</a> - <a href='wiki.cgi?GuestBook' class='body'>GuestBook</a><br />
+<a href='wiki.cgi?ForumPage' class='body'>ForumPage</a><br />
+<a href='wiki.cgi?FeatureRequests' class='body'>FeatureRequests</a><br />
+<a href='wiki.cgi?BugReports' class='body'>BugReports</a><br />
+<a href='wiki.cgi?TestPage' class='body'>TestPage</a> - <a href='wiki.cgi?SandBox' class='body'>SandBox</a><br />
+<a href='wiki.cgi?PleaseContribute' class='body'>PleaseContribute</a><br />
+<div style='display:inline; position:relative; top:-50pt;'><a name='Navigation'></a><a name='NavigationampSearch'></a></div><h3 style=" background:#dddddd; color:#000066;">Navigation &amp; <a href='wiki.cgi?Search' class='body'>Search</a></h3><a href='wiki.cgi?Search' class='body'>Search</a> <br />
+<a href='/prowiki/wiki.cgi?action=index' class='body'>Index</a> (all pages)<br />
+<a href='/prowiki/wiki.cgi?FolderFolders' class='body'>Folders</a> (aka categories)<br />
+<a href='/prowiki/wiki.cgi?FolderContributors' class='body'>Contributors</a><br />
+<div style='display:inline; position:relative; top:-50pt;'><a name='Local'></a><a name='Localadministration'></a></div><h3 style=" background:#dddddd; color:#000066;">Local administration</h3><a href='wiki.cgi?SideBar' class='body'>SideBar</a><br />
+<a href='/prowiki/wiki.cgi?Context' class='body'>Top Wiki Context</a><br />
+<a href='/prowiki/wiki.cgi?Admin/Template/SB' class='body'>Local Template</a>
+
+</td>
+</tr>
+<tr>
+  <td align="right" valign=top style="padding:2px 5px 0 0;"> 
+<font face="Verdana,Geneva,Arial,Helvetica" size="2" 
+color="#666666">May 31, 2006</font> 
+  </td>
+</tr>
+<tr>
+  <td align="right" valign="top" style="padding:0 5px 0 0;"> 
+<font face="Verdana,Geneva,Arial,Helvetica" size="2" 
+color="#666666">© GPL</font> </td>
+</tr>
+</table>
+</td></tr>
+</table></td>
+<td style="background-color:#ffee99; 
+border-left:solid #cccccc 1px;" valign="top" > 
+<table cellpadding="0" cellspacing="0" border="0" width=100%>
+<tr>
+<td background="logo_pers.jpg" width="100%" 
+height="64" colspan="2"> </td>
+</tr>
+<tr>
+<td style="background-color:#ffee99; 
+padding:0 0 0 10px; " valign="center" class="wiki">ProWikiCenter</td>
+<td style="background-color:#ffee99;"
+class="navbar" valign="bottom" align="right"><a href='wiki.cgi?action=browse&amp;id=RecentChanges' class='nav' title='recent changes'>RecentChanges</a> <a href='wiki.cgi?action=editprefs&amp;oldid=Command/ActionArchive&amp;id=Command/ActionArchive' class='nav' title='edit user preferences'>Preferences</a> <a href='wiki.cgi?action=browse&amp;id=WelcomeVisitor&amp;continue=Command/ActionArchive' class='nav edit' title='edit page Command/ActionArchive' rel='nofollow'>Edit</a><br />
+</td>
+</tr>
+<tr>
+<td valign="top" style="border-top: solid #cccccc 1px; 
+border-bottom: solid #cccccc 1px; 
+border-right: solid #cccccc 1px;" 
+class="content" colspan="2">
+  <font size=5><b><span class='titlestem'><a href='wiki.cgi?Command'>Command</a> / </span><br />
+<a href='wiki.cgi?search=ActionArchive&amp;title=off&amp;word=on&amp;case=on&amp;bl=on&amp;mp=Command' class='title' rel='nofollow'>Action Archive</a></b>
+</font><font size=3><br><span class="pcom"></span></font>
+  <font size=3> <br></font>
+  <strong>ActionArchive</strong> interfaces to the <a href='wiki.cgi?ProWiki' class='body'>ProWiki</a> page revision system which is implemented using <a href='wiki.cgi?RCS' class='body'>RCS</a>. There should be only rare situation where there is a need to access this command interface directly. 
+<p>
+General syntax:
+<ul>
+<li>...wiki.cgi?<span style=' background-color: #99ffcc;'>action=archive</span>&amp;<span style=' background-color: #ffffaa;'>id=pagename</span>&amp;<span style=' background-color: #aaccff;'>cmd=commandname</span></li>
+<li>...wiki.cgi?<span style=' background-color: #99ffcc;'>action=archive</span>&amp;<span style=' background-color: #ffffaa;'>id=pagename</span>&amp;<span style=' background-color: #aaccff;'>cmd=commandname</span>&amp;<span style=' background-color: #ffddbb;'>version=singlerevisionorrange</span></li>
+<p>
+</ul>
+Valid commands are:
+<ul>
+<li><span style=' background-color: #aaccff;'>list</span> ... display the list of all stored revisions (the usual entry point of the <a href='wiki.cgi?UserInterface' class='body'>UserInterface</a><a href='wiki.cgi?action=multilink&amp;id=Command/ActionArchive&amp;link=UserInterface' class='body' title='multilink'><img src='/image/icon_multi.gif' border='0' height='16' width='16'  style='vertical-align: -4px;'></a>)</li>
+<li><span style=' background-color: #aaccff;'>page</span> ... display a page (needs version parameter, single revision)</li>
+<li><span style=' background-color: #aaccff;'>diff</span> ... display a page and its diff (needs version parameter, single revision)</li>
+<li><span style=' background-color: #aaccff;'>delete</span> ... delete a single revision or range (needs version parameter, single revision or range)</li>
+<li><span style=' background-color: #aaccff;'>deletefile</span> ... delete whole revision file for the page</li>
+<li><span style=' background-color: #aaccff;'>full</span> ... displays the complete revision log (raw data)</li>
+<p>
+</ul>
+The "single revision or range" part may be:
+<ul>
+<li>e. g. <span style=' background-color: #ffddbb;'>version=1.27</span>   (a single revision)</li>
+<li>e. g. <span style=' background-color: #ffddbb;'>version=1.27:1.30</span>   (a range of revisions)</li>
+<p>
+</ul>
+See also:
+<ul>
+<li><a href='wiki.cgi?PageArchive' class='body'>PageArchive</a> -- general description of the page archive</li>
+<li><a href='wiki.cgi?Option/ArchiveMode' class='body'>Option/ArchiveMode</a> -- tuning the archive system</li>
+<li><a href='wiki.cgi?HowToAdmin/DeletePageRevision' class='body'>HowToAdmin/DeletePageRevision</a> -- how to remove parts of the <a href='wiki.cgi?PageHistory' class='body'>PageHistory</a></li>
+<p>
+</ul>
+<hr>
+<a href='wiki.cgi?FolderCommands' class='body'>FolderCommands</a>
+<p>
+
+
+</td>
+<td>
+<img src="image/p1trans.gif" border="0" width="1" height="600" />
+</td>
+</tr>
+<tr>
+  <td style="background-color:#ffee99;" 
+  class="navbar" align="right" valign="top" colspan="2"><a href='wiki.cgi?action=browse&amp;id=RecentChanges' class='nav' title='recent changes'>RecentChanges</a> <a href='wiki.cgi?action=editprefs&amp;oldid=Command/ActionArchive&amp;id=Command/ActionArchive' class='nav' title='edit user preferences'>Preferences</a> <a href='wiki.cgi?action=browse&amp;id=WelcomeVisitor&amp;continue=Command/ActionArchive' class='nav edit' title='edit page Command/ActionArchive' rel='nofollow'>Edit</a><br />
+</td>
+</tr>
+<tr>
+  <td style="background-color:#ffee99;" 
+  class="navbar" align="right" valign="top" 
+  colspan="2"></td>
+</tr>
+</table>
+</td>
+</tr></table>
+
+</body>
+</html>

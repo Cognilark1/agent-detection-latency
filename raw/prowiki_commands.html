@@ -1,0 +1,412 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" 
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" 
+xml:lang="de" lang="de" dir="ltr">
+<head>
+<title>ProWikiCenter: Command</title>
+<meta http-equiv="Content-Type" 
+content="text/html; charset=iso-8859-1">
+<meta name="creation-timestamp" content="2026_12_18 00:55.00">
+<style type="text/css">
+<!--
+
+.aspect {
+  background-color: #dddddd;
+
+  -moz-border-radius:    5px;
+  -webkit-border-radius: 5px;
+  -o-border-radius:      5px;
+  -ms-border-radius:     5px;
+  -khtml-border-radius:  5px;
+  border-radius:         5px;
+
+  margin: 1px 0px 1px 0px;
+  padding: 0px 5px 1px 5px;
+  border: solid 1px black;
+
+  font-size: 7pt;
+  vertical-align: 2px;
+}
+
+body {
+  color:  black;
+}
+
+p  {  margin: 1em 0 1em 0;      }
+ul {  margin: 0.2em 0 0.2em 2em;  }
+
+.content > pre {
+  padding: 1em;
+  border: 1px dashed #669966;
+  background-color: #f8f8f8;
+  line-height: 1.1em;
+}
+
+strong {  color: #35458A;   }
+em {  color: #006633; font-family: Times Roman, serif; font-size: 12pt; }
+
+form {
+  color: black;
+  font-family: Courier New, monospace;
+  font-size: 10pt;
+}
+.wiki {
+  font-family: verdana, arial, sans-serif;
+  font-size: 14pt;
+  text-decoration: none;
+  color: #000099;
+}
+.navbar {
+  background: #ffffff;
+  color:  black;
+  font-family: verdana, arial, sans-serif;
+  font-size: 10pt;
+  text-align:right;
+  padding: 2pt;
+}
+
+ul {
+  list-style:;
+}
+
+dl { margin: 0 0 0 0; }
+.titlestem { 
+  font-size: 9pt; 
+  font-weight: normal; 
+  background: #cccccc;
+}
+.pcom { 
+  font-size: 9pt; 
+  line-height: 20pt;
+  font-weight: normal; 
+}
+
+a { 
+  color: #000099; 
+  text-decoration:none; 
+  border-bottom: dotted 1px #eebb99; 
+}
+a:link { 
+  color: #000099; 
+  border-bottom: dotted 1px #000099; 
+}
+a:active { color:#000; border-bottom: dotted 1px #000; }
+a:visited { 
+  color: #003366;  
+  border-bottom: dotted 1px #003366; 
+}
+a:hover { background-color: #ff9999; }
+
+a:hover .nohover { background-color: none; }
+a:active .nohover { border-bottom: solid 1px white; }
+a:link .nohover { border-bottom: solid 1px white; }
+a:visited .nohover { border-bottom: solid 1px white; }
+
+.sidebar {
+  background: white;
+  xtext-align: justify;
+  color:  black;
+  font-family: verdana, arial, sans-serif;
+  font-size: 10pt;
+  line-height: 13pt;
+}
+.content {
+  background: white;
+  xtext-align: justify;
+  color:  black;
+  font-family: verdana, arial, sans-serif;
+  font-size: 10pt;
+  line-height: 13.5pt;
+  padding: 3em 2em 5em 4em;
+}
+
+td {
+  color:  black;
+  font-family: verdana, arial, sans-serif;
+  font-size: 10pt;
+  line-height: 13.5pt;
+}
+
+h1,h2,h3,h4,h5,h6 { 
+  font-family: "Gill Sans", "Trebuchet MS", Verdana, sans-serif; 
+  padding: 0.2em 0.1em 0.2em 0.1em;
+  margin-left: 0em;
+  border-bottom: solid medium #c00; 
+  color: #000099;  
+  line-height: 0.9em;
+}
+
+h1 { font-size : 256%; border-bottom: solid 3px #cc0000; }
+h2 { font-size : 188%; border-bottom: solid 3px #990000; }
+h3 { font-size : 150%; border-bottom: solid 2px #000000; }
+h4 { font-size : 132%; border-bottom: solid 2px #666666; }
+h5 { font-size : 116%; border-bottom: solid 1px #000000; }
+h6 { font-size : 100%; border-bottom: solid 1px #666666; }
+
+
+.sidebar h1, .sidebar h2, .sidebar h3, .sidebar h4, 
+.sidebar h5, .sidebar h6 {
+  font-family: Verdana, sans-serif; 
+  font-size: 10pt; 
+  line-height:13pt;
+  font-weight: 400;
+  background-color:#cccccc;
+  text-align:center;
+  padding-bottom: 2px;
+  border-bottom: solid 2px white;
+  margin: 3px 0 0 0;
+}
+
+.sidebar {
+  line-height:14pt;
+}
+
+.submitbuttons {
+ font-family: verdana, arial, sans-serif;
+ text-align: right;
+}
+
+.titlebanner {
+  vertical-align:-7px; border: solid 1px; border-color:black; 
+}
+.titletext {
+  margin:1mm; font-weight:bold; line-height:10pt; font-size:9pt;
+  font-family: Verdana, sans-serif; color:#ff6600;
+  display:inline; 
+}
+
+//-->
+</style>
+</head>
+
+<body background="/image/bg/bg_ffee99.gif">
+<table border=0 cellspacing=0 cellpadding=0 width=100%>
+<tr>
+<td width="170" valign="top">
+<table cellpadding="0" cellspacing="0" border="0" 
+width="170">
+<tr><td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%" >
+<tr>
+<td width="170" 
+height="120" align="center">
+<img src="ProWikiGold96.gif" border="0" style="padding:5px;" />
+<a href="http://sourceforge.net/projects/prowiki" target="_blank" 
+style=" background-color: transparent; border-bottom:solid 0px white;"><img 
+src="http://sflogo.sourceforge.net/sflogo.php?group_id=167751&type=2" 
+width="125" height="37" border="0" alt="SourceForge.net Logo" 
+style="padding:5px;" /></a>
+</td>
+</tr>
+<tr>
+<td width="170" valign="top" 
+style="border-top:solid #cccccc 1px; 
+border-bottom:solid #cccccc 1px; 
+border-left:solid #cccccc 1px; padding:2px;" class="sidebar">
+  <div style='display:inline; position:relative; top:-50pt;'><a name='General'></a></div><h3 style=" background:#dddddd; color:#000066;">General</h3><a href='wiki.cgi?FrontPage' class='body'>FrontPage</a><br />
+<a href='wiki.cgi?AboutWiki' class='body'>AboutWiki</a> - <a href='wiki.cgi?WhyProWiki' class='body'>WhyProWiki</a><br />
+<a href='wiki.cgi?SystemRequirements' class='body'>SystemRequirements</a><br />
+<a href='wiki.cgi?DownloadAndInstall' class='body'>DownloadAndInstall</a><br />
+<a href='wiki.cgi?ContactUs' class='body'>ContactUs</a><br />
+<div style='display:inline; position:relative; top:-50pt;'><a name='Documentation'></a></div><h3 style=" background:#dddddd; color:#000066;">Documentation</h3><a href='wiki.cgi?OnlineReference' class='body'>OnlineReference</a><br />
+<a href='wiki.cgi?Markup' class='body'>Markups</a> - <a href='wiki.cgi?CdmlElements' class='body'>CdmlElements</a>
+<a href='wiki.cgi?Commands' class='body'>Commands</a> - <a href='wiki.cgi?Option' class='body'>Options</a>
+<a href='wiki.cgi?HowTo' class='body'>HowTo</a> - <a href='wiki.cgi?HowToAdmin' class='body'>HowToAdmin</a><br />
+<a href='wiki.cgi?OrderAndStructure' class='body'>OrderAndStructure</a><br />
+<a href='wiki.cgi?ProWikiFaq' class='body'>ProWikiFaq</a><br />
+<a href='wiki.cgi?WikiFaq' class='body'>WikiFaq</a><br />
+<div style='display:inline; position:relative; top:-50pt;'><a name='Help'></a><a name='HelpampCommunication'></a></div><h3 style=" background:#dddddd; color:#000066;"><a href='wiki.cgi?Help' class='body'>Help</a> &amp; Communication</h3><a href='wiki.cgi?HelpDesk' class='body'>HelpDesk</a> - <a href='wiki.cgi?GuestBook' class='body'>GuestBook</a><br />
+<a href='wiki.cgi?ForumPage' class='body'>ForumPage</a><br />
+<a href='wiki.cgi?FeatureRequests' class='body'>FeatureRequests</a><br />
+<a href='wiki.cgi?BugReports' class='body'>BugReports</a><br />
+<a href='wiki.cgi?TestPage' class='body'>TestPage</a> - <a href='wiki.cgi?SandBox' class='body'>SandBox</a><br />
+<a href='wiki.cgi?PleaseContribute' class='body'>PleaseContribute</a><br />
+<div style='display:inline; position:relative; top:-50pt;'><a name='Navigation'></a><a name='NavigationampSearch'></a></div><h3 style=" background:#dddddd; color:#000066;">Navigation &amp; <a href='wiki.cgi?Search' class='body'>Search</a></h3><a href='wiki.cgi?Search' class='body'>Search</a> <br />
+<a href='/prowiki/wiki.cgi?action=index' class='body'>Index</a> (all pages)<br />
+<a href='/prowiki/wiki.cgi?FolderFolders' class='body'>Folders</a> (aka categories)<br />
+<a href='/prowiki/wiki.cgi?FolderContributors' class='body'>Contributors</a><br />
+<div style='display:inline; position:relative; top:-50pt;'><a name='Local'></a><a name='Localadministration'></a></div><h3 style=" background:#dddddd; color:#000066;">Local administration</h3><a href='wiki.cgi?SideBar' class='body'>SideBar</a><br />
+<a href='/prowiki/wiki.cgi?Context' class='body'>Top Wiki Context</a><br />
+<a href='/prowiki/wiki.cgi?Admin/Template/SB' class='body'>Local Template</a>
+
+</td>
+</tr>
+<tr>
+  <td align="right" valign=top style="padding:2px 5px 0 0;"> 
+<font face="Verdana,Geneva,Arial,Helvetica" size="2" 
+color="#666666">September 6, 2011</font> 
+  </td>
+</tr>
+<tr>
+  <td align="right" valign="top" style="padding:0 5px 0 0;"> 
+<font face="Verdana,Geneva,Arial,Helvetica" size="2" 
+color="#666666">© GPL</font> </td>
+</tr>
+</table>
+</td></tr>
+</table></td>
+<td style="background-color:#ffee99; 
+border-left:solid #cccccc 1px;" valign="top" > 
+<table cellpadding="0" cellspacing="0" border="0" width=100%>
+<tr>
+<td background="logo_pers.jpg" width="100%" 
+height="64" colspan="2"> </td>
+</tr>
+<tr>
+<td style="background-color:#ffee99; 
+padding:0 0 0 10px; " valign="center" class="wiki">ProWikiCenter</td>
+<td style="background-color:#ffee99;"
+class="navbar" valign="bottom" align="right"><a href='wiki.cgi?action=browse&amp;id=RecentChanges' class='nav' title='recent changes'>RecentChanges</a> <a href='wiki.cgi?action=editprefs&amp;oldid=Command&amp;id=Command' class='nav' title='edit user preferences'>Preferences</a> <a href='wiki.cgi?action=browse&amp;id=WelcomeVisitor&amp;continue=Command' class='nav edit' title='edit page Command' rel='nofollow'>Edit</a><br />
+</td>
+</tr>
+<tr>
+<td valign="top" style="border-top: solid #cccccc 1px; 
+border-bottom: solid #cccccc 1px; 
+border-right: solid #cccccc 1px;" 
+class="content" colspan="2">
+  <font size=5><b><a href='wiki.cgi?search=Command&amp;title=off&amp;word=on&amp;case=on&amp;bl=on' class='title' rel='nofollow'>Command</a></b>
+</font><font size=3><br><span class="pcom">(<a href='wiki.cgi?edit=Commands' class='pcom' rel='nofollow'>redirection</a> from <a href='wiki.cgi?search=Commands&amp;title=off&amp;word=on&amp;case=on&amp;bl=on' class='pcom' rel='nofollow'>Commands</a>)<br />
+</span></font>
+  <font size=3> <br></font>
+  Technically <a href='wiki.cgi?Commands' class='body'>Commands</a> are the primary interface to <a href='wiki.cgi?ProWiki' class='body'>ProWiki</a>. For example the command
+<p>
+<dl>
+<dt></dt><dd><a href='http://prowiki.org/prowiki/wiki.cgi?action=index' class='body' target='_blank'><img src='image/icon_world.gif' border='0' style='vertical-align: -4px;'> http://prowiki.org/prowiki/wiki.cgi?action=index</a>
+<p>
+</dl>
+produces the list of all pages of this wiki. Only the part after the question mark (in this example "action=index") is of interest because the part before the question mark is identical for all commands that access a specific wiki. 
+<p>
+The commands are usually hidden behind the labeled links of the <a href='wiki.cgi?UserInterface' class='body'>UserInterface</a><a href='wiki.cgi?action=multilink&amp;id=Command&amp;link=UserInterface' class='body' title='multilink'><img src='/image/icon_multi.gif' border='0' height='16' width='16'  style='vertical-align: -4px;'></a>. Sometimes they are written directly into pages. One can use "<a href='wiki.cgi?ThisWiki' class='body'>ThisWiki</a>" as a kind of "local <a href='wiki.cgi?InterWiki' class='body'>InterWiki</a>" abbreviation to write commands, e. g. <a href='/prowiki/wiki.cgi?action=index' class='body'>ThisWiki:action=index</a>.
+<p>
+<div style='display:inline; position:relative; top:-50pt;'><a name='Who'></a><a name='Whoneedstoknowaboutcommands'></a><a name='section1'></a></div><h3 style=" background:#dddddd; color:#000066;"><div style=' float:right;'><a href='wiki.cgi?action=edit&id=Command&section=1'><img src='/image/icon_edit.gif' border='0'></a></div>Who needs to know about commands?</h3><p>
+A normal user does not need to know commands, although he will ocassionally notice their appearance in the <a href='wiki.cgi?BrowserCommandLine' class='body'>BrowserCommandLine</a>.
+<p>
+<a href='wiki.cgi?Admin' class='body'>Admins</a> should know about <a href='wiki.cgi?Commands' class='body'>Commands</a>, because they embody the total set of functions of <a href='wiki.cgi?ProWiki' class='body'>ProWiki</a>. They can be written into pages and <a href='wiki.cgi?SideBar' class='body'>SideBars</a> to improve the <a href='wiki.cgi?UserInterface' class='body'>UserInterface</a><a href='wiki.cgi?action=multilink&amp;id=Command&amp;link=UserInterface' class='body' title='multilink'><img src='/image/icon_multi.gif' border='0' height='16' width='16'  style='vertical-align: -4px;'></a> in search for maximum usability. 
+<p>
+Advanced users may enter <a href='wiki.cgi?Commands' class='body'>Commands</a> directly that are not offered by the <a href='wiki.cgi?UserInterface' class='body'>UserInterface</a><a href='wiki.cgi?action=multilink&amp;id=Command&amp;link=UserInterface' class='body' title='multilink'><img src='/image/icon_multi.gif' border='0' height='16' width='16'  style='vertical-align: -4px;'></a>.
+<p>
+<div style='display:inline; position:relative; top:-50pt;'><a name='The'></a><a name='Thesyntaxofcommands'></a><a name='section2'></a></div><h3 style=" background:#dddddd; color:#000066;"><div style=' float:right;'><a href='wiki.cgi?action=edit&id=Command&section=2'><img src='/image/icon_edit.gif' border='0'></a></div>The syntax of commands</h3><p>
+The three syntax-forms of commands are:
+<p>
+<dl>
+<dt></dt><dd>...wiki.cgi?<span style=' background-color: #99ffcc;'>action=commandname&amp;parametername=value&amp;par2=val2&amp;...</span>
+<dt></dt><dd>...wiki.cgi?<span style=' background-color: #ffffaa;'>commandname=pagename&amp;par1=val1&amp;par2=val2&amp;...</span>
+<dt></dt><dd>...wiki.cgi?<span style=' background-color: #aaccff;'>pagename</span>
+<p>
+</dl>
+The first form (green) is the most general and every command can be written this way, as a list of assignments separated by ampersands.
+<p>
+The second form (yellow) is an abbreviation for a few common commands, effectively replacing "action=commandname&amp;id=pagename" by a shorter "commandname=pagename". 
+<p>
+The third form (blue) is the most common command used to display pages, effectively replacing "browse=pagename" or "action=browse&amp;id=pagename". 
+<p>
+So in effect each command can be written as an Action and the term <strong>Command</strong> and Action are often used interchangeably.
+<p>
+<div style='display:inline; position:relative; top:-50pt;'><a name='General'></a><a name='Generalparameters'></a><a name='section3'></a></div><h3 style=" background:#dddddd; color:#000066;"><div style=' float:right;'><a href='wiki.cgi?action=edit&id=Command&section=3'><img src='/image/icon_edit.gif' border='0'></a></div>General parameters</h3><p>
+<a href='wiki.cgi?Command/Parameter' class='body'>Parameters</a> may change the result of a <strong>Command</strong> and are documented together with the specific <strong>Command</strong>. A number of parameters have a general meaning and are used in an number of commands.
+<p>
+They are documented in the <a href='wiki.cgi?Command/Parameter' class='body'>Command/Parameter</a> branch.
+<p>
+<div style='display:inline; position:relative; top:-50pt;'><a name='Command'></a><a name='Commandlist'></a><a name='section4'></a></div><h3 style=" background:#dddddd; color:#000066;"><div style=' float:right;'><a href='wiki.cgi?action=edit&id=Command&section=4'><img src='/image/icon_edit.gif' border='0'></a></div><strong>Command</strong> list</h3><p>
+<ul>
+<li><a href='wiki.cgi?ActionAbort' class='body'>ActionAbort</a> -- testing the abort procedure (testing)</li>
+<li><a href='wiki.cgi?Command/ActionAdmin' class='body'>ActionAdmin</a> -- the <a href='wiki.cgi?UserAdministration' class='body'>UserAdministration</a> form</li>
+<li><a href='wiki.cgi?Command/ActionArchive' class='body'>ActionArchive</a> -- the page revision history</li>
+<li><a href='wiki.cgi?Command/ActionBegging' class='body'>ActionBegging</a> -- links that miss corresponding pages</li>
+<li><a href='wiki.cgi?Command/ActionBhs' class='body'>ActionBhs</a> -- manually building <a href='wiki.cgi?CdmlHotspots' class='body'>CdmlHotspots</a> </li>
+<li><a href='wiki.cgi?Command/ActionBpx' class='body'>ActionBpx</a> -- manually building the page index (and its cache)</li>
+<li><a href='wiki.cgi?Command/ActionBrowse' class='body'>ActionBrowse</a> -- show a page (almost the same as <a href='wiki.cgi?Command/Pagename' class='body'>Command/Pagename</a>)</li>
+<li><a href='wiki.cgi?Command/ActionContext' class='body'>ActionContext</a> -- shows the content of the context (programming, debugging)</li>
+<li><a href='wiki.cgi?ActionCookielogin' class='body'>ActionCookielogin</a> -- login to cookie information (debugging)</li>
+<li><a href='wiki.cgi?action=browse&amp;id=WelcomeVisitor&amp;continue=Command/ActionCreate&amp;list=Command/ActionCreate|ActionCreate|FeatureRequests/ActionCreate|Option/ActionCreate|Variable/ActionCreate|Command/ActionCreate|Function/ActionCreate' class='body' title='edit page Command/ActionCreate' rel='nofollow'><font color='#990000'>ActionCreate</font></a> -- create a page from the command line (optionally using another page as template)</li>
+<li><a href='wiki.cgi?Command/ActionDw2Db' class='body'>ActionDw2Db</a> -- integrate external pages as <a href='wiki.cgi?ProWiki' class='body'>ProWiki</a> pages (administration)</li>
+<li><a href='wiki.cgi?Command/ActionDelete' class='body'>ActionDelete</a> -- delete a page</li>
+<li><a href='wiki.cgi?action=browse&amp;id=WelcomeVisitor&amp;continue=Command/ActionDict&amp;list=Command/ActionDict|ActionDict|FeatureRequests/ActionDict|Option/ActionDict|Variable/ActionDict|Command/ActionDict|Function/ActionDict' class='body' title='edit page Command/ActionDict' rel='nofollow'><font color='#990000'>ActionDict</font></a> -- show and edit the dictionaries used for spell-checking (experimental)</li>
+<li><a href='wiki.cgi?action=browse&amp;id=WelcomeVisitor&amp;continue=Command/ActionDocument&amp;list=Command/ActionDocument|ActionDocument|FeatureRequests/ActionDocument|Option/ActionDocument|Variable/ActionDocument|Command/ActionDocument|Function/ActionDocument' class='body' title='edit page Command/ActionDocument' rel='nofollow'><font color='#990000'>ActionDocument</font></a> -- show a document from a group of pages</li>
+<li><a href='wiki.cgi?ActionEdit' class='body'>ActionEdit</a> -- edit a page</li>
+<li><a href='wiki.cgi?ActionEditprefs' class='body'>ActionEditprefs</a> -- edit the preferences</li>
+<li><a href='wiki.cgi?Command/ActionEditprefsnew' class='body'>ActionEditprefsnew</a> -- edit the preferences but like a new user who is getting a new cookie (debugging)</li>
+<li><a href='wiki.cgi?Command/ActionEnv' class='body'>ActionEnv</a> -- display the Unix environment (<a href='wiki.cgi?Supervisor' class='body'>Supervisor</a>)</li>
+<li><a href='wiki.cgi?ActionFolders' class='body'>ActionFolders</a> -- show the folder index </li>
+<li><a href='wiki.cgi?Command/ActionFrontPage' class='body'>ActionFrontPage</a> -- show the default page of a wiki</li>
+<li><a href='wiki.cgi?ActionIndex' class='body'>ActionIndex</a> -- show the page index (list of all pages)  	</li>
+<li><a href='wiki.cgi?ActionIndexc' class='body'>ActionIndexc</a> -- show the index for an optional <a href='wiki.cgi?WikiCluster' class='body'>WikiCluster</a></li>
+<li><a href='wiki.cgi?Command/ActionIndexg' class='body'>ActionIndexg</a> -- show the index for an optional <a href='wiki.cgi?WikiGroup' class='body'>WikiGroup</a></li>
+<li><a href='wiki.cgi?Command/ActionInterweb' class='body'>ActionInterweb</a> -- show the interweb (<a href='wiki.cgi?InterWiki' class='body'>InterWiki</a>) table file</li>
+<li><a href='wiki.cgi?Command/ActionKill' class='body'>ActionKill</a> -- put an IP address in a killfile and block its access to the wiki</li>
+<li><a href='wiki.cgi?Command/ActionLinks' class='body'>ActionLinks</a> -- displays the links from all pages (programming)</li>
+<li><a href='wiki.cgi?Command/ActionLog' class='body'>ActionLog</a> -- display the user sessions </li>
+<li><a href='wiki.cgi?Command/ActionLogg' class='body'>ActionLogg</a>  -- display the user sessions for an optional <a href='wiki.cgi?WikiGroup' class='body'>WikiGroup</a></li>
+<li><a href='wiki.cgi?Command/ActionLog' class='body'>ActionLogs</a>  -- display the user sessions for all wikis on a server</li>
+<li><a href='wiki.cgi?Command/ActionLogin' class='body'>ActionLogin</a> -- login as a registered user</li>
+<li><a href='wiki.cgi?Command/ActionLogout' class='body'>ActionLogout</a> -- undo the login</li>
+<li><a href='wiki.cgi?ActionMembers' class='body'>ActionMembers</a> -- show the members folder  	</li>
+<li><a href='wiki.cgi?ActionPagesall' class='body'>ActionPagesall</a> -- show all pages in one page</li>
+<li><a href='wiki.cgi?Command/ActionProjects' class='body'>ActionProjects</a> -- show the projects folder  	</li>
+<li><a href='wiki.cgi?action=browse&amp;id=WelcomeVisitor&amp;continue=Command/ActionPublish&amp;list=Command/ActionPublish|ActionPublish|FeatureRequests/ActionPublish|Option/ActionPublish|Variable/ActionPublish|Command/ActionPublish|Function/ActionPublish' class='body' title='edit page Command/ActionPublish' rel='nofollow'><font color='#990000'>ActionPublish</font></a> -- publish a page (copy pages between <a href='wiki.cgi?Branch' class='body'>Branches</a>)</li>
+<li><a href='wiki.cgi?Command/ActionRandom' class='body'>ActionRandom</a> -- show a random page  	</li>
+<li><a href='wiki.cgi?Command/ActionRc' class='body'>ActionRc</a> -- show the <a href='wiki.cgi?RecentChanges' class='body'>RecentChanges</a>, many options</li>
+<li><a href='wiki.cgi?Command/ActionRcc' class='body'>ActionRcc</a> -- show the <a href='wiki.cgi?RecentChanges' class='body'>RecentChanges</a> for an optionalWikiCluster</li>
+<li><a href='wiki.cgi?Command/ActionRcg' class='body'>ActionRcg</a> -- show the <a href='wiki.cgi?RecentChanges' class='body'>RecentChanges</a> for an optional <a href='wiki.cgi?WikiGroup' class='body'>WikiGroup</a></li>
+<li><a href='wiki.cgi?Command/ActionRc' class='body'>ActionRcs</a> -- show the <a href='wiki.cgi?RecentChanges' class='body'>RecentChanges</a> for all wikis of a server</li>
+<li><a href='wiki.cgi?action=browse&amp;id=WelcomeVisitor&amp;continue=Command/ActionRsk&amp;list=Command/ActionRsk|ActionRsk|FeatureRequests/ActionRsk|Option/ActionRsk|Variable/ActionRsk|Command/ActionRsk|Function/ActionRsk' class='body' title='edit page Command/ActionRsk' rel='nofollow'><font color='#990000'>ActionRsk</font></a> -- check the spelling of a page (experimental)</li>
+<li><a href='wiki.cgi?Command/ActionReferer' class='body'>ActionReferer</a> -- show the referer statistics</li>
+<li><a href='wiki.cgi?Command/ActionResults' class='body'>ActionResults</a> -- (internal) evaluation of <a href='wiki.cgi?CdmlQuestion' class='body'>CdmlQuestion</a></li>
+<li><a href='wiki.cgi?Command/ActionRss' class='body'>ActionRss</a> -- return RSS feed corresponding to <a href='wiki.cgi?RecentChanges' class='body'>RecentChanges</a></li>
+<li><a href='wiki.cgi?action=browse&amp;id=WelcomeVisitor&amp;continue=Command/ActionRtf&amp;list=Command/ActionRtf|ActionRtf|FeatureRequests/ActionRtf|Option/ActionRtf|Variable/ActionRtf|Command/ActionRtf|Function/ActionRtf' class='body' title='edit page Command/ActionRtf' rel='nofollow'><font color='#990000'>ActionRtf</font></a> -- convert page to RTF (still experimental)</li>
+<li><a href='wiki.cgi?ActionSearch' class='body'>ActionSearch</a> -- search for text in the <a href='wiki.cgi?LocalWiki' class='body'>LocalWiki</a></li>
+<li><a href='wiki.cgi?Command/ActionSearchg' class='body'>ActionSearchg</a> -- search for text in an optional <a href='wiki.cgi?WikiGroup' class='body'>WikiGroup</a></li>
+<li><a href='wiki.cgi?Command/ActionSearchs' class='body'>ActionSearchs</a><a href='wiki.cgi?action=multilink&amp;id=Command&amp;link=ActionSearchs' class='body' title='multilink'><img src='/image/icon_multi.gif' border='0' height='16' width='16'  style='vertical-align: -4px;'></a> -- search for text in all wikis of a server</li>
+<li><a href='wiki.cgi?Command/ActionSet' class='body'>ActionSet</a> -- display and set variables in the wiki.cfg (<a href='wiki.cgi?WikiConfigFile' class='body'>WikiConfigFile</a>)</li>
+<li><a href='wiki.cgi?Command/ActionSisters' class='body'>ActionSisters</a> -- adminstrative function to handle <a href='wiki.cgi?SisterSite' class='body'>SisterSite</a> information</li>
+<li><a href='wiki.cgi?Command/ActionStat' class='body'>ActionStat</a> -- show the access statistics of the <a href='wiki.cgi?LocalWiki' class='body'>LocalWiki</a></li>
+<li><a href='wiki.cgi?Command/ActionStatg' class='body'>ActionStatg</a> -- show the access statistics of an optional <a href='wiki.cgi?WikiGroup' class='body'>WikiGroup</a></li>
+<li><a href='wiki.cgi?Command/ActionStat' class='body'>ActionStats</a> -- show the access statistics of all wikis of the server</li>
+<li><a href='wiki.cgi?ActionTextall' class='body'>ActionTextall</a> -- show the compiled text of all pages</li>
+<li><a href='wiki.cgi?Command/ActionToobig' class='body'>ActionToobig</a> -- show the pages which are unreasonably large</li>
+<li><a href='wiki.cgi?Command/ActionToosmall' class='body'>ActionToosmall</a> -- show pages that are unreasonably small</li>
+<li><a href='wiki.cgi?Command/ActionTop' class='body'>ActionTop</a> -- show the pages with the highest access rates</li>
+<li><a href='wiki.cgi?Command/ActionUnlock' class='body'>ActionUnlock</a> -- remove an erreonous lock of the wiki (Administration)  	</li>
+<li><a href='wiki.cgi?Command/ActionUpload' class='body'>ActionUpload</a> -- upload a file to a server directory, put the link on the current page  	</li>
+<li><a href='wiki.cgi?Command/ActionUserdata' class='body'>ActionUserdata</a> -- edit the data of a registered user </li>
+<li><a href='wiki.cgi?Command/ActionVarinfo' class='body'>ActionVarinfo</a> -- show the value of a variable in a selectable context</li>
+<li><a href='wiki.cgi?Command/ActionVersion' class='body'>ActionVersion</a> -- displays the release of the <a href='wiki.cgi?ProWikiScript' class='body'>ProWikiScript</a> in use</li>
+<li><a href='wiki.cgi?action=browse&amp;id=WelcomeVisitor&amp;continue=Command/ActionVida&amp;list=Command/ActionVida|ActionVida|FeatureRequests/ActionVida|Option/ActionVida|Variable/ActionVida|Command/ActionVida|Function/ActionVida' class='body' title='edit page Command/ActionVida' rel='nofollow'><font color='#990000'>ActionVida</font></a> -- evaluate <a href='wiki.cgi?VirtualData' class='body'>VirtualData</a> (experimental)</li>
+<li><a href='wiki.cgi?Command/ActionWikinet' class='body'>ActionWikinet</a> -- provide information to scripts for connecting <a href='wiki.cgi?ProWikiServer' class='body'>ProWikiServers</a></li>
+<li><a href='wiki.cgi?Command/ActionWordindex' class='body'>ActionWordindex</a> -- display a page index based on the words used in page names</li>
+<li><a href='wiki.cgi?ActionWordsall' class='body'>ActionWordsall</a> -- show a word list extracted from all wiki pages (experimental)</li>
+<li><a href='wiki.cgi?BrowsePage' class='body'>BrowsePage</a> -- short for <a href='wiki.cgi?Command/ActionBrowse' class='body'>ActionBrowse</a></li>
+<li><a href='wiki.cgi?Command/DeletePage' class='body'>DeletePage</a> -- short for <a href='wiki.cgi?Command/ActionDelete' class='body'>ActionDelete</a></li>
+<li><a href='wiki.cgi?EditPage' class='body'>EditPage</a> -- short for <a href='wiki.cgi?ActionEdit' class='body'>ActionEdit</a></li>
+<p>
+</ul>
+Deprecated (will be removed in release 2.0.39):
+<ul>
+<li><a href='wiki.cgi?ActionPageprop' class='body'>ActionPageprop</a> -- page properties form (deprecated, Administrator)</li>
+<p>
+</ul>
+<hr>
+<a href='wiki.cgi?FolderWikiFeatures' class='body'>FolderWikiFeatures</a> <a href='wiki.cgi?FolderActions' class='body'>FolderActions</a>  
+
+
+</td>
+<td>
+<img src="image/p1trans.gif" border="0" width="1" height="600" />
+</td>
+</tr>
+<tr>
+  <td style="background-color:#ffee99;" 
+  class="navbar" align="right" valign="top" colspan="2"><a href='wiki.cgi?action=browse&amp;id=RecentChanges' class='nav' title='recent changes'>RecentChanges</a> <a href='wiki.cgi?action=editprefs&amp;oldid=Command&amp;id=Command' class='nav' title='edit user preferences'>Preferences</a> <a href='wiki.cgi?action=browse&amp;id=WelcomeVisitor&amp;continue=Command' class='nav edit' title='edit page Command' rel='nofollow'>Edit</a><br />
+</td>
+</tr>
+<tr>
+  <td style="background-color:#ffee99;" 
+  class="navbar" align="right" valign="top" 
+  colspan="2"></td>
+</tr>
+</table>
+</td>
+</tr></table>
+
+</body>
+</html>

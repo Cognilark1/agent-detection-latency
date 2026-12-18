@@ -1,0 +1,29 @@
+{
+  "script": "analysis/fp_acquire.py",
+  "blocked_fetch_names": [
+    "fp_archive_dict_de_db4b583ea9681846",
+    "fp_archive_dict_de_c244f21b4112ad3a",
+    "fp_archive_dict_de_46b8734ef9daae41",
+    "fp_archive_dict_de_df9608cc8107dd30",
+    "fp_archive_dict_de_237e2ecebd3707db",
+    "fp_archive_dict_de_561cff39a61cc2d0",
+    "fp_archive_dict_de_2e9202beab788cec",
+    "fp_archive_dict_de_a6e600a10fede40f",
+    "fp_archive_dict_de_28746927fd17428d",
+    "fp_archive_dict_de_50976ad58f5da02b",
+    "fp_archive_dict_de_cf95e1c70fb246cf",
+    "fp_archive_dict_de_51c62d69a62c78d9",
+    "fp_archive_dict_de_e2fab59bf700171b",
+    "fp_archive_dict_de_568cfef572328144",
+    "fp_archive_dict_de_766e751873ec8857",
+    "fp_archive_dict_en_a6e600a10fede40f",
+    "fp_archive_dict_en_59e4ac81104a4f6e",
+    "fp_archive_dict_en_afa37c88bbb1c4e2",
+    "fp_archive_dict_en_c5b255fe657811ad",
+    "fp_archive_dict_en_e2fab59bf700171b",
+    "fp_archive_dict_en_d6e21286621a8586",
+    "fp_archive_dict_en_14f22c3ccfb754c8",
+    "fp_archive_dict_en_749ab2c0d06c42ae"
+  ],
+  "status": "rate limit detected; no failed body used as evidence"
+}

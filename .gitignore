@@ -3,3 +3,6 @@ __pycache__/
 .ruff_cache/
 .mypy_cache/
 *.pyc
+tools/*.exe
+honeypot/known_hosts
+raw/study_cookie*.txt

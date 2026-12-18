@@ -1,0 +1,31 @@
+{
+  "script": "analysis/fp_acquire.py",
+  "scan": "data/fp_archive_scan.json",
+  "sets": {
+    "A": {
+      "eligible_known_human_revisions": 0,
+      "sampled": 0,
+      "saved_human_revisions": 0,
+      "target": 100,
+      "first_date": "unknown",
+      "last_date": "unknown",
+      "source_urls": [
+        "https://wikiservice.at/dse/wiki.cgi?action=index"
+      ],
+      "status": "undersized"
+    },
+    "B": {
+      "eligible_known_human_revisions": 5,
+      "sampled": 5,
+      "saved_human_revisions": 1,
+      "target": 100,
+      "first_date": "2002-08-14T20:14:29+00:00",
+      "last_date": "2002-08-14T20:14:29+00:00",
+      "source_urls": [
+        "https://wikiservice.at/dict/de/wiki.cgi?action=index",
+        "https://wikiservice.at/dict/en/wiki.cgi?action=index"
+      ],
+      "status": "undersized"
+    }
+  }
+}

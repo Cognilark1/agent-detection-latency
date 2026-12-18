@@ -76,7 +76,7 @@ def fetch(name: str, url: str) -> dict:
         )
         body = target.read_bytes() if target.exists() else b""
         challenge = bool(re.search(
-            rb"<title>\s*(Just a moment|Access Denied|Attention Required)|cf-chl-|verify you are human",
+            rb"<title>\s*(Just a moment|Access Denied|Attention Required)|cf-chl-|verify you are human|your access rate is too high|You don't have access to this WikiWeb",
             body, re.I,
         ))
         ok = result.returncode == 0 and result.stdout.startswith("2") and bool(body) and not challenge
