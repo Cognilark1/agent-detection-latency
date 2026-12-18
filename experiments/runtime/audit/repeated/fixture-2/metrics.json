@@ -1,0 +1,584 @@
+{
+  "resourceMetrics": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "agent-runtime-lab"
+            }
+          }
+        ]
+      },
+      "scopeMetrics": [
+        {
+          "scope": {
+            "name": "agent-runtime-lab",
+            "version": "1"
+          },
+          "metrics": [
+            {
+              "name": "runtime.client.duration",
+              "unit": "s",
+              "histogram": {
+                "aggregationTemporality": 2,
+                "dataPoints": [
+                  {
+                    "attributes": [
+                      {
+                        "key": "runtime.scenario",
+                        "value": {
+                          "stringValue": "stream"
+                        }
+                      },
+                      {
+                        "key": "runtime.instrumented",
+                        "value": {
+                          "boolValue": false
+                        }
+                      },
+                      {
+                        "key": "runtime.outcome",
+                        "value": {
+                          "stringValue": "success"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1797618840579006100",
+                    "timeUnixNano": "1797618845996029800",
+                    "count": "100",
+                    "sum": 1.3753933,
+                    "min": 0.0088352,
+                    "max": 0.032819299999999996,
+                    "explicitBounds": [
+                      0.001,
+                      0.005,
+                      0.01,
+                      0.025,
+                      0.05,
+                      0.1,
+                      0.25,
+                      0.5,
+                      1.0,
+                      5.0,
+                      10.0,
+                      30.0,
+                      60.0
+                    ],
+                    "bucketCounts": [
+                      "0",
+                      "0",
+                      "5",
+                      "85",
+                      "10",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0"
+                    ]
+                  },
+                  {
+                    "attributes": [
+                      {
+                        "key": "runtime.scenario",
+                        "value": {
+                          "stringValue": "stream"
+                        }
+                      },
+                      {
+                        "key": "runtime.instrumented",
+                        "value": {
+                          "boolValue": true
+                        }
+                      },
+                      {
+                        "key": "runtime.outcome",
+                        "value": {
+                          "stringValue": "success"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1797618840579006100",
+                    "timeUnixNano": "1797618845996029800",
+                    "count": "100",
+                    "sum": 1.4241105,
+                    "min": 0.0096367,
+                    "max": 0.0354251,
+                    "explicitBounds": [
+                      0.001,
+                      0.005,
+                      0.01,
+                      0.025,
+                      0.05,
+                      0.1,
+                      0.25,
+                      0.5,
+                      1.0,
+                      5.0,
+                      10.0,
+                      30.0,
+                      60.0
+                    ],
+                    "bucketCounts": [
+                      "0",
+                      "0",
+                      "3",
+                      "87",
+                      "10",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0"
+                    ]
+                  },
+                  {
+                    "attributes": [
+                      {
+                        "key": "runtime.scenario",
+                        "value": {
+                          "stringValue": "empty"
+                        }
+                      },
+                      {
+                        "key": "runtime.instrumented",
+                        "value": {
+                          "boolValue": true
+                        }
+                      },
+                      {
+                        "key": "runtime.outcome",
+                        "value": {
+                          "stringValue": "failure"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1797618840579006100",
+                    "timeUnixNano": "1797618845996029800",
+                    "count": "1",
+                    "sum": 0.0027475,
+                    "min": 0.0027475,
+                    "max": 0.0027475,
+                    "explicitBounds": [
+                      0.001,
+                      0.005,
+                      0.01,
+                      0.025,
+                      0.05,
+                      0.1,
+                      0.25,
+                      0.5,
+                      1.0,
+                      5.0,
+                      10.0,
+                      30.0,
+                      60.0
+                    ],
+                    "bucketCounts": [
+                      "0",
+                      "1",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0"
+                    ]
+                  },
+                  {
+                    "attributes": [
+                      {
+                        "key": "runtime.scenario",
+                        "value": {
+                          "stringValue": "error"
+                        }
+                      },
+                      {
+                        "key": "runtime.instrumented",
+                        "value": {
+                          "boolValue": true
+                        }
+                      },
+                      {
+                        "key": "runtime.outcome",
+                        "value": {
+                          "stringValue": "failure"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1797618840579006100",
+                    "timeUnixNano": "1797618845996029800",
+                    "count": "1",
+                    "sum": 0.0195247,
+                    "min": 0.0195247,
+                    "max": 0.0195247,
+                    "explicitBounds": [
+                      0.001,
+                      0.005,
+                      0.01,
+                      0.025,
+                      0.05,
+                      0.1,
+                      0.25,
+                      0.5,
+                      1.0,
+                      5.0,
+                      10.0,
+                      30.0,
+                      60.0
+                    ],
+                    "bucketCounts": [
+                      "0",
+                      "0",
+                      "0",
+                      "1",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "name": "runtime.client.first_sse_event",
+              "unit": "s",
+              "histogram": {
+                "aggregationTemporality": 2,
+                "dataPoints": [
+                  {
+                    "attributes": [
+                      {
+                        "key": "runtime.scenario",
+                        "value": {
+                          "stringValue": "stream"
+                        }
+                      },
+                      {
+                        "key": "runtime.instrumented",
+                        "value": {
+                          "boolValue": false
+                        }
+                      },
+                      {
+                        "key": "runtime.outcome",
+                        "value": {
+                          "stringValue": "success"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1797618840579006100",
+                    "timeUnixNano": "1797618845996029800",
+                    "count": "100",
+                    "sum": 0.5995015,
+                    "min": 0.0020246,
+                    "max": 0.0248892,
+                    "explicitBounds": [
+                      0.001,
+                      0.005,
+                      0.01,
+                      0.025,
+                      0.05,
+                      0.1,
+                      0.25,
+                      0.5,
+                      1.0,
+                      5.0,
+                      10.0,
+                      30.0,
+                      60.0
+                    ],
+                    "bucketCounts": [
+                      "0",
+                      "82",
+                      "1",
+                      "17",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0"
+                    ]
+                  },
+                  {
+                    "attributes": [
+                      {
+                        "key": "runtime.scenario",
+                        "value": {
+                          "stringValue": "stream"
+                        }
+                      },
+                      {
+                        "key": "runtime.instrumented",
+                        "value": {
+                          "boolValue": true
+                        }
+                      },
+                      {
+                        "key": "runtime.outcome",
+                        "value": {
+                          "stringValue": "success"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1797618840579006100",
+                    "timeUnixNano": "1797618845996029800",
+                    "count": "100",
+                    "sum": 0.5960746,
+                    "min": 0.0021772000000000002,
+                    "max": 0.026677299999999998,
+                    "explicitBounds": [
+                      0.001,
+                      0.005,
+                      0.01,
+                      0.025,
+                      0.05,
+                      0.1,
+                      0.25,
+                      0.5,
+                      1.0,
+                      5.0,
+                      10.0,
+                      30.0,
+                      60.0
+                    ],
+                    "bucketCounts": [
+                      "0",
+                      "82",
+                      "3",
+                      "14",
+                      "1",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0"
+                    ]
+                  },
+                  {
+                    "attributes": [
+                      {
+                        "key": "runtime.scenario",
+                        "value": {
+                          "stringValue": "empty"
+                        }
+                      },
+                      {
+                        "key": "runtime.instrumented",
+                        "value": {
+                          "boolValue": true
+                        }
+                      },
+                      {
+                        "key": "runtime.outcome",
+                        "value": {
+                          "stringValue": "failure"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1797618840579006100",
+                    "timeUnixNano": "1797618845996029800",
+                    "count": "1",
+                    "sum": 0.0022155,
+                    "min": 0.0022155,
+                    "max": 0.0022155,
+                    "explicitBounds": [
+                      0.001,
+                      0.005,
+                      0.01,
+                      0.025,
+                      0.05,
+                      0.1,
+                      0.25,
+                      0.5,
+                      1.0,
+                      5.0,
+                      10.0,
+                      30.0,
+                      60.0
+                    ],
+                    "bucketCounts": [
+                      "0",
+                      "1",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "name": "runtime.client.first_content",
+              "unit": "s",
+              "histogram": {
+                "aggregationTemporality": 2,
+                "dataPoints": [
+                  {
+                    "attributes": [
+                      {
+                        "key": "runtime.scenario",
+                        "value": {
+                          "stringValue": "stream"
+                        }
+                      },
+                      {
+                        "key": "runtime.instrumented",
+                        "value": {
+                          "boolValue": false
+                        }
+                      },
+                      {
+                        "key": "runtime.outcome",
+                        "value": {
+                          "stringValue": "success"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1797618840579006100",
+                    "timeUnixNano": "1797618845996029800",
+                    "count": "100",
+                    "sum": 0.9631705,
+                    "min": 0.0051955,
+                    "max": 0.0283182,
+                    "explicitBounds": [
+                      0.001,
+                      0.005,
+                      0.01,
+                      0.025,
+                      0.05,
+                      0.1,
+                      0.25,
+                      0.5,
+                      1.0,
+                      5.0,
+                      10.0,
+                      30.0,
+                      60.0
+                    ],
+                    "bucketCounts": [
+                      "0",
+                      "0",
+                      "82",
+                      "12",
+                      "6",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0"
+                    ]
+                  },
+                  {
+                    "attributes": [
+                      {
+                        "key": "runtime.scenario",
+                        "value": {
+                          "stringValue": "stream"
+                        }
+                      },
+                      {
+                        "key": "runtime.instrumented",
+                        "value": {
+                          "boolValue": true
+                        }
+                      },
+                      {
+                        "key": "runtime.outcome",
+                        "value": {
+                          "stringValue": "success"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1797618840579006100",
+                    "timeUnixNano": "1797618845996029800",
+                    "count": "100",
+                    "sum": 0.9657183,
+                    "min": 0.0054637,
+                    "max": 0.030489000000000002,
+                    "explicitBounds": [
+                      0.001,
+                      0.005,
+                      0.01,
+                      0.025,
+                      0.05,
+                      0.1,
+                      0.25,
+                      0.5,
+                      1.0,
+                      5.0,
+                      10.0,
+                      30.0,
+                      60.0
+                    ],
+                    "bucketCounts": [
+                      "0",
+                      "0",
+                      "82",
+                      "12",
+                      "6",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0"
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

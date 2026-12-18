@@ -1,0 +1,119 @@
+{
+  "tools": {
+    "order_strata": {
+      "False": {
+        "n": 53,
+        "median_true_minus_false_ms": -7.738800000000001
+      },
+      "True": {
+        "n": 47,
+        "median_true_minus_false_ms": -7.221599999999999
+      }
+    },
+    "conservative_median_interval": {
+      "n": 100,
+      "rank": 40,
+      "lower": -7.698999999999998,
+      "upper": -7.169900000000002,
+      "coverage_under_iid_continuous": 0.9647997997822952,
+      "scope": "Conservative sign/order-statistic interval under independent continuous paired differences; not a guarantee under serial dependence."
+    },
+    "block_sensitivity": [
+      {
+        "block_length": 1,
+        "resamples": 10000,
+        "seed": 20261218,
+        "lower_95_ms": -7.670499999999999,
+        "upper_95_ms": -7.193200000000001,
+        "rng": "CPython random; distinct from the original NumPy bootstrap",
+        "scope": "Post-hoc circular-block sensitivity, not a validated dependence model."
+      },
+      {
+        "block_length": 2,
+        "resamples": 10000,
+        "seed": 20261218,
+        "lower_95_ms": -7.684749999999998,
+        "upper_95_ms": -7.193200000000001,
+        "rng": "CPython random; distinct from the original NumPy bootstrap",
+        "scope": "Post-hoc circular-block sensitivity, not a validated dependence model."
+      },
+      {
+        "block_length": 5,
+        "resamples": 10000,
+        "seed": 20261218,
+        "lower_95_ms": -7.654399999999999,
+        "upper_95_ms": -7.193200000000001,
+        "rng": "CPython random; distinct from the original NumPy bootstrap",
+        "scope": "Post-hoc circular-block sensitivity, not a validated dependence model."
+      },
+      {
+        "block_length": 10,
+        "resamples": 10000,
+        "seed": 20261218,
+        "lower_95_ms": -7.63315,
+        "upper_95_ms": -7.2074,
+        "rng": "CPython random; distinct from the original NumPy bootstrap",
+        "scope": "Post-hoc circular-block sensitivity, not a validated dependence model."
+      }
+    ]
+  },
+  "profile": {
+    "order_strata": {
+      "False": {
+        "n": 5,
+        "median_true_minus_false_ms": 83.44310000000002
+      },
+      "True": {
+        "n": 5,
+        "median_true_minus_false_ms": 65.3657
+      }
+    },
+    "conservative_median_interval": {
+      "n": 10,
+      "rank": 2,
+      "lower": -109.44590000000005,
+      "upper": 165.54100000000005,
+      "coverage_under_iid_continuous": 0.978515625,
+      "scope": "Conservative sign/order-statistic interval under independent continuous paired differences; not a guarantee under serial dependence."
+    },
+    "block_sensitivity": [
+      {
+        "block_length": 1,
+        "resamples": 10000,
+        "seed": 20261218,
+        "lower_95_ms": -98.99180000000001,
+        "upper_95_ms": 155.61290000000002,
+        "rng": "CPython random; distinct from the original NumPy bootstrap",
+        "scope": "Post-hoc circular-block sensitivity, not a validated dependence model."
+      },
+      {
+        "block_length": 2,
+        "resamples": 10000,
+        "seed": 20261218,
+        "lower_95_ms": -104.21885000000003,
+        "upper_95_ms": 157.04480000000004,
+        "rng": "CPython random; distinct from the original NumPy bootstrap",
+        "scope": "Post-hoc circular-block sensitivity, not a validated dependence model."
+      },
+      {
+        "block_length": 5,
+        "resamples": 10000,
+        "seed": 20261218,
+        "lower_95_ms": 56.29359999999997,
+        "upper_95_ms": 83.44310000000002,
+        "rng": "CPython random; distinct from the original NumPy bootstrap",
+        "scope": "Post-hoc circular-block sensitivity, not a validated dependence model."
+      },
+      {
+        "block_length": 10,
+        "resamples": 10000,
+        "seed": 20261218,
+        "lower_95_ms": 74.40440000000001,
+        "upper_95_ms": 74.40440000000001,
+        "rng": "CPython random; distinct from the original NumPy bootstrap",
+        "scope": "Post-hoc circular-block sensitivity, not a validated dependence model."
+      }
+    ]
+  },
+  "interpretation": "Tool contrast is confined to the randomized read-only fixture. Profile differences include large negative and positive pairs; its conservative interval includes zero. At n=10, a circular block of length 10 merely rotates the same sample and produces a degenerate interval. Block sensitivity is not a precision guarantee."
+}

@@ -1,0 +1,98 @@
+{
+  "mode": "owned loopback fixture benchmark; no LLM inference",
+  "status": "PASS",
+  "gates": {
+    "successful_pairs": true,
+    "quality": true,
+    "latency_budget": true,
+    "failure_controls": true,
+    "export_integrity": true,
+    "deterministic_replay": true,
+    "tools_equivalent": true
+  },
+  "summary": {
+    "attempts": 202,
+    "successes": 200,
+    "failures": 2,
+    "quality_passes": 200,
+    "success_total": {
+      "n": 200,
+      "p50_ms": 11.9001,
+      "p95_ms": 30.069249999999975,
+      "p99_ms": 34.92162499999999
+    },
+    "failure_total": {
+      "n": 2,
+      "p50_ms": 22.87825,
+      "p95_ms": 24.550494999999998,
+      "p99_ms": 24.699139
+    },
+    "client_first_content": {
+      "n": 200,
+      "p50_ms": 7.3355,
+      "p95_ms": 26.065419999999985,
+      "p99_ms": 29.791878999999987
+    },
+    "content_goodput_rps": 42.569450302178176,
+    "slo_qualifying_requests": 200,
+    "measured_window_seconds": 4.6982049,
+    "token_goodput_rps": null,
+    "scope": "Per-request first-content and total SLO with exact fixture quality. No token-clock SLO or deployment throughput inference."
+  },
+  "overhead": {
+    "n": 100,
+    "median_ms": 0.21280000000000054,
+    "lower_95_ms": -0.1626450000000005,
+    "upper_95_ms": 0.5518999999999998,
+    "scope": "Paired, seeded ordering; includes asynchronous writer contention. Negative differences are retained; no universal overhead percentage."
+  },
+  "export": {
+    "written": 696,
+    "dropped": 0,
+    "export_errors": 0,
+    "capacity": 4096,
+    "memory_preview_n": 696,
+    "external_export": false
+  },
+  "metrics": {
+    "attempts_included": 202,
+    "endpoint_n": 0,
+    "export_errors": 0,
+    "scope": "All attempts before trace sampling; custom runtime metrics in seconds. No engine phase or token metrics."
+  },
+  "tools": {
+    "False": {
+      "n": 10,
+      "p50_ms": 22.7915,
+      "p95_ms": 37.53004,
+      "p99_ms": 37.540408
+    },
+    "True": {
+      "n": 10,
+      "p50_ms": 13.6417,
+      "p95_ms": 27.549769999999995,
+      "p99_ms": 29.713154000000003
+    }
+  },
+  "replay": {
+    "n": 100,
+    "total_ms": 53.0396,
+    "mean_ms": 0.530396
+  },
+  "environment": {
+    "python": "3.12.10",
+    "system": "Windows",
+    "cpu_count": 8
+  },
+  "source_commit": "b1bc2cad28bb7c7aefd3bb2bd65b64fa3dc780af",
+  "contract_sha256": "a0b5ba4215b9aa9bf8b90423da134bdf01e1e5b0c4dc0ab00598dbf84a7e7092",
+  "code_sha256": {
+    "benchmark.py": "da3a6ab525a273d3f343e015b4b0b54262a0066c4dff3c3c522b84c6d83a6619",
+    "client.py": "0aa12a04636ea9f9a4bb6f777f8f9fc34afc5b4d03530538ee45aceda4400567",
+    "telemetry.py": "5c8841549923ed6066f860a914fabcc92fe93b9e166d7ee7f4d0c149400a4182",
+    "metrics.py": "a2711325b7badb3b9632e4207f0485d23433d9132cd756e30ca452b1c16032d8"
+  },
+  "reduced": false,
+  "engine_breakdown": "NOT_RUN; no trusted engine clocks",
+  "external_validation": "NOT_RUN; no deployment, model quality, 10k-trace/s or AA benchmark claim"
+}

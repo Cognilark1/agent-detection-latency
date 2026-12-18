@@ -1,0 +1,122 @@
+[
+  {
+    "pair": 0,
+    "position": 0,
+    "profiled": true,
+    "total_ms": 356.5658
+  },
+  {
+    "pair": 0,
+    "position": 1,
+    "profiled": false,
+    "total_ms": 291.2001
+  },
+  {
+    "pair": 1,
+    "position": 0,
+    "profiled": true,
+    "total_ms": 320.1077
+  },
+  {
+    "pair": 1,
+    "position": 1,
+    "profiled": false,
+    "total_ms": 460.6622
+  },
+  {
+    "pair": 2,
+    "position": 0,
+    "profiled": true,
+    "total_ms": 371.5404
+  },
+  {
+    "pair": 2,
+    "position": 1,
+    "profiled": false,
+    "total_ms": 480.9863
+  },
+  {
+    "pair": 3,
+    "position": 0,
+    "profiled": true,
+    "total_ms": 444.7373
+  },
+  {
+    "pair": 3,
+    "position": 1,
+    "profiled": false,
+    "total_ms": 296.1887
+  },
+  {
+    "pair": 4,
+    "position": 0,
+    "profiled": false,
+    "total_ms": 227.6487
+  },
+  {
+    "pair": 4,
+    "position": 1,
+    "profiled": true,
+    "total_ms": 373.3335
+  },
+  {
+    "pair": 5,
+    "position": 0,
+    "profiled": false,
+    "total_ms": 331.6304
+  },
+  {
+    "pair": 5,
+    "position": 1,
+    "profiled": true,
+    "total_ms": 387.924
+  },
+  {
+    "pair": 6,
+    "position": 0,
+    "profiled": false,
+    "total_ms": 457.187
+  },
+  {
+    "pair": 6,
+    "position": 1,
+    "profiled": true,
+    "total_ms": 358.1952
+  },
+  {
+    "pair": 7,
+    "position": 0,
+    "profiled": false,
+    "total_ms": 269.5197
+  },
+  {
+    "pair": 7,
+    "position": 1,
+    "profiled": true,
+    "total_ms": 352.9628
+  },
+  {
+    "pair": 8,
+    "position": 0,
+    "profiled": false,
+    "total_ms": 303.9712
+  },
+  {
+    "pair": 8,
+    "position": 1,
+    "profiled": true,
+    "total_ms": 653.4754
+  },
+  {
+    "pair": 9,
+    "position": 0,
+    "profiled": true,
+    "total_ms": 538.5361
+  },
+  {
+    "pair": 9,
+    "position": 1,
+    "profiled": false,
+    "total_ms": 372.9951
+  }
+]

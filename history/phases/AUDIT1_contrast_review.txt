@@ -1,0 +1,24 @@
+{
+  "tool_interval": {
+    "n": 100,
+    "rank": 40,
+    "lower": -7.698999999999998,
+    "upper": -7.169900000000002,
+    "coverage_under_iid_continuous": 0.9647997997822952,
+    "scope": "Conservative sign/order-statistic interval under independent continuous paired differences; not a guarantee under serial dependence."
+  },
+  "profile_interval": {
+    "n": 10,
+    "rank": 2,
+    "lower": -109.44590000000005,
+    "upper": 165.54100000000005,
+    "coverage_under_iid_continuous": 0.978515625,
+    "scope": "Conservative sign/order-statistic interval under independent continuous paired differences; not a guarantee under serial dependence."
+  },
+  "interpretation": "Tool contrast is confined to the randomized read-only fixture. Profile differences include large negative and positive pairs; its conservative interval includes zero. At n=10, a circular block of length 10 merely rotates the same sample and produces a degenerate interval. Block sensitivity is not a precision guarantee.",
+  "manifest_scope": "Current package provenance only. The original smoke report pinned the launcher but omitted DLL hashes; this audit cannot attest their historical state. Future smoke runs capture packaged library hashes.",
+  "current_version": {
+    "exit_code": 0,
+    "output": "version: 1.2.0-dev (build 13368, commit 7b923e60a)\r\nbuilt with Clang 22.1.8 for Windows x86_64\r\n"
+  }
+}

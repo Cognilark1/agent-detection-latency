@@ -1,0 +1,182 @@
+[
+  {
+    "parallel": false,
+    "total_ms": 21.02,
+    "result": [
+      "a",
+      "b"
+    ],
+    "scope": "Only independent read-only owned fixture tools; no side-effect speculation."
+  },
+  {
+    "parallel": false,
+    "total_ms": 37.5142,
+    "result": [
+      "a",
+      "b"
+    ],
+    "scope": "Only independent read-only owned fixture tools; no side-effect speculation."
+  },
+  {
+    "parallel": false,
+    "total_ms": 21.8069,
+    "result": [
+      "a",
+      "b"
+    ],
+    "scope": "Only independent read-only owned fixture tools; no side-effect speculation."
+  },
+  {
+    "parallel": false,
+    "total_ms": 30.4207,
+    "result": [
+      "a",
+      "b"
+    ],
+    "scope": "Only independent read-only owned fixture tools; no side-effect speculation."
+  },
+  {
+    "parallel": false,
+    "total_ms": 20.8142,
+    "result": [
+      "a",
+      "b"
+    ],
+    "scope": "Only independent read-only owned fixture tools; no side-effect speculation."
+  },
+  {
+    "parallel": false,
+    "total_ms": 37.2262,
+    "result": [
+      "a",
+      "b"
+    ],
+    "scope": "Only independent read-only owned fixture tools; no side-effect speculation."
+  },
+  {
+    "parallel": false,
+    "total_ms": 23.7761,
+    "result": [
+      "a",
+      "b"
+    ],
+    "scope": "Only independent read-only owned fixture tools; no side-effect speculation."
+  },
+  {
+    "parallel": false,
+    "total_ms": 21.6012,
+    "result": [
+      "a",
+      "b"
+    ],
+    "scope": "Only independent read-only owned fixture tools; no side-effect speculation."
+  },
+  {
+    "parallel": false,
+    "total_ms": 37.543,
+    "result": [
+      "a",
+      "b"
+    ],
+    "scope": "Only independent read-only owned fixture tools; no side-effect speculation."
+  },
+  {
+    "parallel": false,
+    "total_ms": 21.5257,
+    "result": [
+      "a",
+      "b"
+    ],
+    "scope": "Only independent read-only owned fixture tools; no side-effect speculation."
+  },
+  {
+    "parallel": true,
+    "total_ms": 13.1174,
+    "result": [
+      "a",
+      "b"
+    ],
+    "scope": "Only independent read-only owned fixture tools; no side-effect speculation."
+  },
+  {
+    "parallel": true,
+    "total_ms": 30.254,
+    "result": [
+      "a",
+      "b"
+    ],
+    "scope": "Only independent read-only owned fixture tools; no side-effect speculation."
+  },
+  {
+    "parallel": true,
+    "total_ms": 13.4229,
+    "result": [
+      "a",
+      "b"
+    ],
+    "scope": "Only independent read-only owned fixture tools; no side-effect speculation."
+  },
+  {
+    "parallel": true,
+    "total_ms": 13.5468,
+    "result": [
+      "a",
+      "b"
+    ],
+    "scope": "Only independent read-only owned fixture tools; no side-effect speculation."
+  },
+  {
+    "parallel": true,
+    "total_ms": 13.7822,
+    "result": [
+      "a",
+      "b"
+    ],
+    "scope": "Only independent read-only owned fixture tools; no side-effect speculation."
+  },
+  {
+    "parallel": true,
+    "total_ms": 13.7366,
+    "result": [
+      "a",
+      "b"
+    ],
+    "scope": "Only independent read-only owned fixture tools; no side-effect speculation."
+  },
+  {
+    "parallel": true,
+    "total_ms": 24.2446,
+    "result": [
+      "a",
+      "b"
+    ],
+    "scope": "Only independent read-only owned fixture tools; no side-effect speculation."
+  },
+  {
+    "parallel": true,
+    "total_ms": 12.8292,
+    "result": [
+      "a",
+      "b"
+    ],
+    "scope": "Only independent read-only owned fixture tools; no side-effect speculation."
+  },
+  {
+    "parallel": true,
+    "total_ms": 13.1739,
+    "result": [
+      "a",
+      "b"
+    ],
+    "scope": "Only independent read-only owned fixture tools; no side-effect speculation."
+  },
+  {
+    "parallel": true,
+    "total_ms": 14.0268,
+    "result": [
+      "a",
+      "b"
+    ],
+    "scope": "Only independent read-only owned fixture tools; no side-effect speculation."
+  }
+]

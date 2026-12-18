@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "checks": {
+    "fixture_0_raw_counts": true,
+    "fixture_0_percentiles": true,
+    "fixture_0_trace_count": true,
+    "fixture_0_separate_attempt_keys": true,
+    "fixture_0_raw_responses": true,
+    "fixture_1_raw_counts": true,
+    "fixture_1_percentiles": true,
+    "fixture_1_trace_count": true,
+    "fixture_1_separate_attempt_keys": true,
+    "fixture_1_raw_responses": true,
+    "fixture_2_raw_counts": true,
+    "fixture_2_percentiles": true,
+    "fixture_2_trace_count": true,
+    "fixture_2_separate_attempt_keys": true,
+    "fixture_2_raw_responses": true,
+    "tools_randomization_and_roster": true,
+    "tools_paired_median": true,
+    "profiles_randomization_and_roster": true,
+    "profiles_paired_median": true,
+    "contract_recorded_before_runs": true,
+    "original_evidence_unchanged": true
+  },
+  "scope": "Independent arithmetic, randomized assignment and evidence integrity; not universal correctness or independent field replication."
+}

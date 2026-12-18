@@ -82,6 +82,8 @@ def run(binary: Path, model: Path, output: Path) -> dict:
         model_hash = hashlib.file_digest(handle, "sha256").hexdigest()
     gates = {"all_attempts_present": len(rows) == options["pairs"] * 2,
              "quality": all(row["ok"] and row["quality_pass"] for row in rows) and bool(rows),
+             "request_slos": all(row["first_content_ms"] is not None and row["first_content_ms"] <= options["slo_ms"]["first_content"]
+                                 and row["total_ms"] <= options["slo_ms"]["total"] for row in rows) and bool(rows),
              "export_integrity": export["dropped"] == 0 and export["export_errors"] == 0}
     result = {"status": "PASS" if all(gates.values()) else "FAIL", "gates": gates,
               "scope": "reduced CPU smoke timing; tiny repeated task, not AA full-context, held-out quality or production benchmark",

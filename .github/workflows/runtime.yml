@@ -28,6 +28,10 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - name: Reconcile archived performance evidence and pinned code
         run: python -m experiments.runtime.verify
+      - name: Independently recalculate archived numbers and order sensitivity
+        run: python -m experiments.runtime.independent
+      - name: Reconcile repeated attempts and frozen randomized assignments
+        run: python -m experiments.runtime.audit_verify
       - name: Owned fixture output, latency and export gates
         run: python -m experiments.runtime.benchmark --output runtime-ci
       - name: Preserve original failed research pilot

@@ -1,0 +1,333 @@
+{
+  "label": "post-hoc audit extension; original measurements remain unchanged",
+  "fixture_runs": [
+    {
+      "status": "PASS",
+      "summary": {
+        "attempts": 202,
+        "successes": 200,
+        "failures": 2,
+        "quality_passes": 200,
+        "success_total": {
+          "n": 200,
+          "p50_ms": 11.429549999999999,
+          "p95_ms": 27.179169999999996,
+          "p99_ms": 31.968175999999993
+        },
+        "failure_total": {
+          "n": 2,
+          "p50_ms": 2.9982499999999996,
+          "p95_ms": 3.128345,
+          "p99_ms": 3.139909
+        },
+        "client_first_content": {
+          "n": 200,
+          "p50_ms": 7.0618,
+          "p95_ms": 22.957619999999988,
+          "p99_ms": 27.62695599999999
+        },
+        "content_goodput_rps": 46.14551156452666,
+        "slo_qualifying_requests": 200,
+        "measured_window_seconds": 4.334116,
+        "token_goodput_rps": null,
+        "scope": "Per-request first-content and total SLO with exact fixture quality. No token-clock SLO or deployment throughput inference."
+      },
+      "export": {
+        "written": 696,
+        "dropped": 0,
+        "export_errors": 0,
+        "capacity": 4096,
+        "memory_preview_n": 696,
+        "external_export": false
+      },
+      "overhead": {
+        "n": 100,
+        "median_ms": 0.41799999999999926,
+        "lower_95_ms": 0.08417250000000082,
+        "upper_95_ms": 0.6246500000000008,
+        "scope": "Paired, seeded ordering; includes asynchronous writer contention. Negative differences are retained; no universal overhead percentage."
+      }
+    },
+    {
+      "status": "PASS",
+      "summary": {
+        "attempts": 202,
+        "successes": 200,
+        "failures": 2,
+        "quality_passes": 200,
+        "success_total": {
+          "n": 200,
+          "p50_ms": 11.9001,
+          "p95_ms": 30.069249999999975,
+          "p99_ms": 34.92162499999999
+        },
+        "failure_total": {
+          "n": 2,
+          "p50_ms": 22.87825,
+          "p95_ms": 24.550494999999998,
+          "p99_ms": 24.699139
+        },
+        "client_first_content": {
+          "n": 200,
+          "p50_ms": 7.3355,
+          "p95_ms": 26.065419999999985,
+          "p99_ms": 29.791878999999987
+        },
+        "content_goodput_rps": 42.569450302178176,
+        "slo_qualifying_requests": 200,
+        "measured_window_seconds": 4.6982049,
+        "token_goodput_rps": null,
+        "scope": "Per-request first-content and total SLO with exact fixture quality. No token-clock SLO or deployment throughput inference."
+      },
+      "export": {
+        "written": 696,
+        "dropped": 0,
+        "export_errors": 0,
+        "capacity": 4096,
+        "memory_preview_n": 696,
+        "external_export": false
+      },
+      "overhead": {
+        "n": 100,
+        "median_ms": 0.21280000000000054,
+        "lower_95_ms": -0.1626450000000005,
+        "upper_95_ms": 0.5518999999999998,
+        "scope": "Paired, seeded ordering; includes asynchronous writer contention. Negative differences are retained; no universal overhead percentage."
+      }
+    },
+    {
+      "status": "PASS",
+      "summary": {
+        "attempts": 202,
+        "successes": 200,
+        "failures": 2,
+        "quality_passes": 200,
+        "success_total": {
+          "n": 200,
+          "p50_ms": 11.608,
+          "p95_ms": 29.90645,
+          "p99_ms": 33.03691699999999
+        },
+        "failure_total": {
+          "n": 2,
+          "p50_ms": 11.136099999999999,
+          "p95_ms": 18.68584,
+          "p99_ms": 19.356928
+        },
+        "client_first_content": {
+          "n": 200,
+          "p50_ms": 7.4137,
+          "p95_ms": 25.759219999999996,
+          "p99_ms": 28.322338999999996
+        },
+        "content_goodput_rps": 43.77543133683514,
+        "slo_qualifying_requests": 200,
+        "measured_window_seconds": 4.5687728,
+        "token_goodput_rps": null,
+        "scope": "Per-request first-content and total SLO with exact fixture quality. No token-clock SLO or deployment throughput inference."
+      },
+      "export": {
+        "written": 696,
+        "dropped": 0,
+        "export_errors": 0,
+        "capacity": 4096,
+        "memory_preview_n": 696,
+        "external_export": false
+      },
+      "overhead": {
+        "n": 100,
+        "median_ms": 0.5865999999999998,
+        "lower_95_ms": 0.1286000000000005,
+        "upper_95_ms": 0.840705,
+        "scope": "Paired, seeded ordering; includes asynchronous writer contention. Negative differences are retained; no universal overhead percentage."
+      }
+    }
+  ],
+  "tools": {
+    "n": 100,
+    "median_true_minus_false_ms": -7.3915500000000005,
+    "raw_deltas_ms": [
+      -7.044999999999998,
+      -8.051700000000002,
+      7.001899999999999,
+      -7.411900000000001,
+      -7.3497,
+      -7.791599999999999,
+      -4.202999999999998,
+      -7.169900000000002,
+      -6.692300000000001,
+      -23.828199999999995,
+      -16.581699999999998,
+      -7.738800000000001,
+      -8.530499999999998,
+      -9.6231,
+      -4.4411000000000005,
+      -6.9115,
+      -8.080499999999999,
+      -8.010299999999999,
+      -7.9206,
+      -7.1356,
+      -6.947899999999999,
+      -5.493599999999999,
+      -8.6203,
+      -10.561399999999999,
+      -8.2427,
+      -7.193200000000001,
+      -6.218299999999999,
+      -7.6279,
+      -7.336000000000002,
+      -8.412600000000001,
+      -30.903299999999998,
+      -25.3433,
+      -7.7559999999999985,
+      -7.918000000000001,
+      -7.2490999999999985,
+      -7.638299999999999,
+      -7.567400000000001,
+      14.527699999999996,
+      -7.628,
+      -7.670499999999999,
+      -6.466200000000001,
+      -7.0121,
+      -7.698999999999998,
+      -7.221599999999999,
+      -6.2143000000000015,
+      -8.435899999999998,
+      10.998999999999999,
+      -8.097800000000001,
+      8.482499999999998,
+      -6.9815000000000005,
+      -6.919899999999998,
+      -8.0029,
+      -6.9,
+      -8.348199999999999,
+      -7.870599999999998,
+      -7.3027,
+      -7.5159,
+      -8.0335,
+      -7.079000000000001,
+      -7.4815999999999985,
+      -6.040699999999999,
+      -7.794599999999999,
+      -8.741900000000001,
+      -7.914199999999999,
+      -6.4374,
+      -7.523999999999999,
+      -7.988599999999998,
+      -22.400399999999998,
+      -7.369499999999999,
+      -7.121699999999999,
+      -7.712,
+      -6.803899999999999,
+      -6.276700000000002,
+      2.240400000000001,
+      -8.9742,
+      -5.851000000000001,
+      -7.588800000000001,
+      -7.3712,
+      -8.166099999999998,
+      -7.155499999999998,
+      -9.0824,
+      -4.746700000000001,
+      -6.914300000000001,
+      1.8047000000000004,
+      -2.921800000000001,
+      -8.4569,
+      -6.682099999999998,
+      -7.331999999999999,
+      -20.7239,
+      13.913199999999996,
+      10.445500000000003,
+      -7.832900000000002,
+      -4.929099999999998,
+      -6.0052,
+      -6.1751000000000005,
+      -7.249699999999999,
+      -22.435899999999997,
+      4.1960000000000015,
+      -8.094000000000001,
+      -46.0205
+    ],
+    "arms": {
+      "False": {
+        "n": 100,
+        "p50_ms": 18.8973,
+        "p95_ms": 33.173114999999996,
+        "p99_ms": 42.291192000000095
+      },
+      "True": {
+        "n": 100,
+        "p50_ms": 11.325199999999999,
+        "p95_ms": 27.320724999999996,
+        "p99_ms": 32.36295500000001
+      }
+    },
+    "block_sensitivity": {
+      "block_length": 5,
+      "resamples": 10000,
+      "seed": 20261218,
+      "lower_95_ms": -7.654399999999999,
+      "upper_95_ms": -7.193200000000001,
+      "rng": "CPython random; distinct from the original NumPy bootstrap",
+      "scope": "Post-hoc circular-block sensitivity, not a validated dependence model."
+    }
+  },
+  "profile": {
+    "n": 10,
+    "median_true_minus_false_ms": 74.40440000000001,
+    "raw_deltas_ms": [
+      65.3657,
+      -140.55449999999996,
+      -109.44590000000005,
+      148.54860000000002,
+      145.68480000000002,
+      56.29359999999997,
+      -98.99180000000001,
+      83.44310000000002,
+      349.5042,
+      165.54100000000005
+    ],
+    "arms": {
+      "False": {
+        "n": 10,
+        "p50_ms": 317.8008,
+        "p95_ms": 471.84045499999996,
+        "p99_ms": 479.15713100000005
+      },
+      "True": {
+        "n": 10,
+        "p50_ms": 372.43695,
+        "p95_ms": 601.7527149999999,
+        "p99_ms": 643.1308630000001
+      }
+    },
+    "block_sensitivity": {
+      "block_length": 5,
+      "resamples": 10000,
+      "seed": 20261218,
+      "lower_95_ms": 56.29359999999997,
+      "upper_95_ms": 83.44310000000002,
+      "rng": "CPython random; distinct from the original NumPy bootstrap",
+      "scope": "Post-hoc circular-block sensitivity, not a validated dependence model."
+    }
+  },
+  "tool_export": {
+    "written": 630,
+    "dropped": 0,
+    "export_errors": 0,
+    "capacity": 4096,
+    "memory_preview_n": 630,
+    "external_export": false
+  },
+  "gates": {
+    "all_fixture_gates": true,
+    "tools_equal": true,
+    "tool_export_integrity": true
+  },
+  "source_commit": "b1bc2cad28bb7c7aefd3bb2bd65b64fa3dc780af",
+  "contract_sha256": "9a1989d83175e483d8e27f7d5fd764600500f285d34dc1a67e116a1a58ba8352",
+  "code_sha256": "5452109cbe0a0aafde11adef940dd5c1302d7da357e100007253f4d7f5e5b5fd",
+  "python": "3.12.10",
+  "system": "Windows",
+  "scope": "Repeatability and randomized fixture contrasts on one host. No production, detector or cross-model qualification."
+}
