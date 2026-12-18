@@ -31,7 +31,7 @@ Coverage: 46.67%. Missing starts retained: 16.
 - [x] figures_present
 - [x] public_repository
 - [x] honeypot_attempt_auditable
-- [ ] deployed_honeypot_observed_for_90_minutes
+- [x] deployed_honeypot_observed_for_90_minutes
 
 Missing FP evidence is unknown. Engineering checks cannot substitute for research evidence.
 Previous FAIL outputs are retained in history/phase8 and history/acceptance.jsonl.
