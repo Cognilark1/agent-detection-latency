@@ -8,7 +8,7 @@
 | self audited | 2026-09-09 | unknown (onset unavailable; no latency inference) | [Source](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents) |
 | volunteer archaeology | 2026-09-04 | 102 days (median paired site intervals; common approximate notice anchors) | [Source](https://collusion.wiki/explorer/sites/) |
 
-The moderator was already responding to the content: the dossier dates a changelog repair to 2 June. The gap to the notice anchor is 94 calendar days. The exact repair-time calculation gives 93.025 days. The first deletion date and the date of agent recognition are unknown. [Dossier](https://collusion.wiki/); [computation](analysis/operator_metrics.py).
+The moderator was already responding to the content: the dossier dates a changelog repair to 2 June. The gap to the notice anchor is 94 calendar days. Using the repair's UTC timestamp and a midnight notice anchor gives 93.025 days. The first deletion date and the date of agent recognition are unknown. [Dossier](https://collusion.wiki/); [computation](analysis/operator_metrics.py).
 
 The first notices cluster around 4-5 September. Their span is 1 calendar day and 1.033 elapsed days. The midnight-normalized modal 24-hour proxy contains 27/30 sites (90%); among known notices, 93.1%. Without approximate anchors, 14/14 directly dated sites fit within 24 hours. Many rows share the 4 September publication anchor. That makes the latency distribution mechanically tight. The records contain several publications in a short window. [Events](data/notice_events.csv); [computation](analysis/notice_burst.py).
 

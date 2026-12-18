@@ -22,7 +22,7 @@ def main() -> None:
     for row in results["disclosure_postures"]["rows"]:
         lines.append(f"| {row['posture'].replace('_', ' ')} | {row['first_notice_utc']} | {value(row['latency_days'], ' days')} ({row['metric']}) | [Source]({row['source_url']}) |")
     lines += ["", f"The moderator was already responding to the content: the dossier dates a changelog repair to 2 June. The gap to the notice anchor is {value(awareness[0]['days'])} calendar days. "
-              f"The exact repair-time calculation gives {value(awareness[0]['elapsed_days_sensitivity'])} days. "
+              f"Using the repair's UTC timestamp and a midnight notice anchor gives {value(awareness[0]['elapsed_days_sensitivity'])} days. "
               "The first deletion date and the date of agent recognition are unknown. "
               "[Dossier](https://collusion.wiki/); [computation](analysis/operator_metrics.py).", "",
               f"The first notices cluster around 4-5 September. Their span is {burst['span_days']} calendar day and {burst['elapsed_span_days']:.3f} elapsed days. "

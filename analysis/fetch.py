@@ -85,7 +85,7 @@ def fetch(name: str, url: str) -> dict:
                          "error": result.stderr.strip(), "success": ok})
         if ok:
             break
-    record = {"name": name, "url": url, "path": str(target.relative_to(ROOT)),
+    record = {"name": name, "url": url, "path": target.relative_to(ROOT).as_posix(),
               "success": ok, "attempts": attempts,
               "sha256": hashlib.sha256(body).hexdigest() if body else None}
     manifest_path = raw / "manifest.json"
