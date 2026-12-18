@@ -9,9 +9,9 @@ DIRECTORY = Path(__file__).resolve().parent
 
 
 def main() -> None:
-    attempt = json.loads((DIRECTORY / "attempt.json").read_text())
+    attempt = json.loads((DIRECTORY / "attempt.json").read_text(encoding="utf-8"))
     path = DIRECTORY / "log.jsonl"
-    rows = [json.loads(line) for line in path.read_text().splitlines() if line.strip()] if path.exists() else []
+    rows = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()] if path.exists() else []
     rows = [row for row in rows if row.get("attempt_id") == attempt.get("attempt_id")]
     probes = [row for row in rows if row.get("controlled_probe", False)]
     traffic = [row for row in rows if not row.get("controlled_probe", False)]

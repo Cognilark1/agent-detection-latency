@@ -56,7 +56,7 @@ def human_candidates() -> list[dict]:
 
 def main() -> None:
     assert "selbständiger SoftwareEntwickler" in source_text("human_helmut")
-    manifest = {r["name"]: r for r in json.loads((ROOT / "raw/manifest.json").read_text())}
+    manifest = {r["name"]: r for r in json.loads((ROOT / "raw/manifest.json").read_text(encoding="utf-8"))}
     export_url = manifest["revisions_export"]["url"]
     # The compressed export was fetched once. Split metadata from bodies first.
     revisions = [json.loads(line) for line in gzip.decompress((ROOT / "raw/revisions_export.html").read_bytes()).decode().splitlines()]

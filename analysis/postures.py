@@ -9,9 +9,9 @@ from analysis.latency import interval
 
 
 def main() -> None:
-    results = json.loads((ROOT / "results.json").read_text())
+    results = json.loads((ROOT / "results.json").read_text(encoding="utf-8"))
     hf = next(csv.DictReader((ROOT / "data/hf_incident.csv").open(encoding="utf-8")))
-    manifest = {r["name"]: r for r in json.loads((ROOT / "raw/manifest.json").read_text())}
+    manifest = {r["name"]: r for r in json.loads((ROOT / "raw/manifest.json").read_text(encoding="utf-8"))}
     source = manifest["anthropic_assessment"]
     assert source["success"]
     publication = soup_for("anthropic_assessment").select_one("time[datetime]")

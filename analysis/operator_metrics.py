@@ -35,7 +35,7 @@ def attribution(rows: list[dict], events: list[dict]) -> dict:
 
 def main() -> None:
     rows = list(csv.DictReader((ROOT / "data/sites.csv").open(encoding="utf-8")))
-    results = json.loads((ROOT / "results.json").read_text())
+    results = json.loads((ROOT / "results.json").read_text(encoding="utf-8"))
     paired = [r for r in rows if r["first_footprint_utc"] != "unknown" and r["first_notice_utc"] != "unknown"]
     events = list(csv.DictReader((ROOT / "data/notice_events.csv").open(encoding="utf-8")))
     results["operator_attribution"] = attribution(rows, events)

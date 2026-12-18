@@ -138,8 +138,8 @@ def independent_rules(row, context):
 def main() -> None:
     data = rows("sites.csv")
     events = rows("notice_events.csv")
-    results = json.loads((ROOT / "results.json").read_text())
-    manifest = json.loads((ROOT / "raw/manifest.json").read_text())
+    results = json.loads((ROOT / "results.json").read_text(encoding="utf-8"))
+    manifest = json.loads((ROOT / "raw/manifest.json").read_text(encoding="utf-8"))
     sources = {r["name"]: r for r in manifest}
     parser = InventoryParser()
     parser.feed((ROOT / sources["explorer_sites"]["path"]).read_text(encoding="utf-8"))
@@ -177,7 +177,7 @@ def main() -> None:
     archive = [{**r, "timestamp_precision": "second", "timestamp_local": "unknown"} for r in rows("fp_archive_metadata.csv")]
     sample = {(r["edit_id"], name): r for name, sample_rows in (("positive", [r for r in rows("edits.csv") if r["label"] == "agent"]),
               ("A", rows("fp_set_a.csv")), ("B", rows("fp_set_b.csv"))) for r in sample_rows}
-    scores = json.loads((ROOT / "data/signature_scores.json").read_text())
+    scores = json.loads((ROOT / "data/signature_scores.json").read_text(encoding="utf-8"))
     rule_mismatches = []
     for scored in scores:
         row = sample[(scored["edit_id"], scored["set"])]
@@ -187,7 +187,7 @@ def main() -> None:
         predicted = "agent" if low >= 3 else "human" if high < 3 else "unknown"
         if computed != scored["rules"] or (low, high, predicted) != (scored["score_min"], scored["score_max"], scored["prediction"]):
             rule_mismatches.append(scored["edit_id"])
-    clock_source = (ROOT / sources["audit_snowflake"]["path"]).read_text()
+    clock_source = (ROOT / sources["audit_snowflake"]["path"]).read_text(encoding="utf-8")
     epoch_match = re.search(r"\btwepoch\s*=\s*(\d+)", clock_source)
     assert epoch_match is not None
     epoch = int(epoch_match[1])
@@ -262,9 +262,9 @@ def main() -> None:
         if longest > 2:
             repeated_failures.append({"source_url": source_url, "longest_recorded_failure_streak": longest,
                                       "scope": "Legacy acquisition/probe phases. Failed responses are excluded; the audit did not retry this endpoint."})
-    attempt = json.loads((ROOT / "honeypot/attempt.json").read_text())
-    metrics = json.loads((ROOT / "honeypot/metrics.json").read_text())
-    traffic = [json.loads(line) for line in (ROOT / "honeypot/log.jsonl").read_text().splitlines() if line.strip()]
+    attempt = json.loads((ROOT / "honeypot/attempt.json").read_text(encoding="utf-8"))
+    metrics = json.loads((ROOT / "honeypot/metrics.json").read_text(encoding="utf-8"))
+    traffic = [json.loads(line) for line in (ROOT / "honeypot/log.jsonl").read_text(encoding="utf-8").splitlines() if line.strip()]
     traffic = [r for r in traffic if r.get("attempt_id") == attempt["attempt_id"] and not r.get("controlled_probe") and
                stamp(attempt["observation_start_utc"]) <= stamp(r["timestamp_utc"]) <= stamp(attempt["observation_end_utc"])]
     sessions = defaultdict(list)
@@ -297,7 +297,7 @@ def main() -> None:
              "burst_change": {"before": baseline["notice_burst"]["first_notices"], "after": nominal},
              "excluded_notice_candidates": [{"site_id": r["site_id"], "source_url": r["notice_candidate_source_url"],
                      "post_timestamp": r["notice_candidate_date"], "quote": r["notice_candidate_quote"]}
-                     for r in json.loads((ROOT / "data/site_evidence.json").read_text()) if r["notice_candidate_source_url"] != "unknown"],
+                     for r in json.loads((ROOT / "data/site_evidence.json").read_text(encoding="utf-8")) if r["notice_candidate_source_url"] != "unknown"],
              "noticer_change": {"before": baseline["noticer_counts_paired"], "after": results["noticer_counts_paired"],
                                 "corrected_sites": ["ludism.org", "texteditors.org"]},
              "x_clock_checks": clock_checks,

@@ -10,7 +10,7 @@ from analysis.fetch import ROOT, SOURCES, fetch
 
 def main() -> None:
     soup = BeautifulSoup((ROOT / "raw/explorer_sites.html").read_text(encoding="utf-8"), "html.parser")
-    manifest = json.loads((ROOT / "raw/manifest.json").read_text())
+    manifest = json.loads((ROOT / "raw/manifest.json").read_text(encoding="utf-8"))
     saved = {row["name"] for row in manifest}
     for tag in soup.select('[data-testid="site-row"]'):
         site_id = str(tag["href"])

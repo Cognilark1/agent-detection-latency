@@ -176,7 +176,7 @@ def main() -> None:
            "cohort_pct": 98.5, "cohort_denominator": "approximately 17,000 agent-like DSEWiki edits; not the explorer's 7,203-edit census",
            "source_url": "https://collusion.wiki/", "full_ip_available_in_negative_archives": True,
            "caveat": "Full archive IPs do not supply independently verified per-edit ASN; S5 stays outside scoring."}
-    results = json.loads((ROOT / "results.json").read_text())
+    results = json.loads((ROOT / "results.json").read_text(encoding="utf-8"))
     results["signatures"] = result
     results["asn_unmeasured_per_edit"] = asn
     (ROOT / "results.json").write_text(json.dumps(results, indent=2, allow_nan=False) + "\n", encoding="utf-8")

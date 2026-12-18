@@ -34,7 +34,7 @@ def burst(events: list[dict], total_sites: int) -> dict:
 
 def events_from_archive() -> tuple[list[dict], list[dict]]:
     sites = list(csv.DictReader((ROOT / "data/sites.csv").open(encoding="utf-8")))
-    manifest = {r["name"]: r for r in json.loads((ROOT / "raw/manifest.json").read_text())}
+    manifest = {r["name"]: r for r in json.loads((ROOT / "raw/manifest.json").read_text(encoding="utf-8"))}
     events = []
     for row in sites:
         site = row["site_id"]
@@ -43,7 +43,7 @@ def events_from_archive() -> tuple[list[dict], list[dict]]:
         stamp, precision = row["first_notice_utc"], "approximate_anchor"
         if site in HN_MAP:
             name, marker = HN_MAP[site]
-            item = json.loads((ROOT / f"raw/{name}.html").read_text())
+            item = json.loads((ROOT / f"raw/{name}.html").read_text(encoding="utf-8"))
             assert manifest[name]["success"] and marker in item["text"]
             stamp = datetime.fromtimestamp(item["time"], timezone.utc).isoformat()
             precision = "second"
@@ -80,7 +80,7 @@ def events_from_archive() -> tuple[list[dict], list[dict]]:
 def main() -> None:
     events, audit = events_from_archive()
     write_csv(ROOT / "data/notice_events.csv", FIELDS, events)
-    results = json.loads((ROOT / "results.json").read_text())
+    results = json.loads((ROOT / "results.json").read_text(encoding="utf-8"))
     all_result = burst(events, results["total_sites"])
     all_times = [datetime.fromisoformat(r["notice_date"].replace("Z", "+00:00")).replace(tzinfo=timezone.utc)
                  for r in events]

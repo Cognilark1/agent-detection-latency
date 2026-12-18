@@ -9,7 +9,7 @@ def value(number, suffix="") -> str:
 
 
 def main() -> None:
-    results = json.loads((ROOT / "results.json").read_text())
+    results = json.loads((ROOT / "results.json").read_text(encoding="utf-8"))
     signatures = results["signatures"]
     awareness = results["operator_awareness_days"]["observations"]
     operator = results["operator_attribution"]

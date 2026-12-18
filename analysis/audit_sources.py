@@ -20,7 +20,7 @@ ACCOUNTS = [
 def main() -> None:
     records = []
     for name, family, source_url, markers in ACCOUNTS:
-        manifest = json.loads((ROOT / "raw/manifest.json").read_text())
+        manifest = json.loads((ROOT / "raw/manifest.json").read_text(encoding="utf-8"))
         record = next((r for r in manifest if r["name"] == name), None)
         if record is None:
             record = fetch(name, source_url)

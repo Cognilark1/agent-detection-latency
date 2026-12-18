@@ -64,7 +64,7 @@ def session(site: str) -> str:
 def request_raw(name: str, url: str, cookie: str) -> dict:
     target = ROOT / "raw" / f"{name}.html"
     manifest_path = ROOT / "raw/manifest.json"
-    manifest = json.loads(manifest_path.read_text())
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     prior = next((r for r in manifest if r["name"] == name and r["url"] == url), None)
     if prior is not None and (prior["success"] or len(prior["attempts"]) >= 2):
         return prior
@@ -134,7 +134,7 @@ def parse_archive(body: bytes, site: str, page: str, url: str, raw_path: str) ->
 
 def commit_manifest(records: list[dict]) -> None:
     path = ROOT / "raw/manifest.json"
-    manifest = json.loads(path.read_text())
+    manifest = json.loads(path.read_text(encoding="utf-8"))
     names = {r["name"] for r in records}
     manifest = [r for r in manifest if r["name"] not in names] + records
     path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
@@ -174,7 +174,7 @@ def acquire() -> None:
 def sample(metadata: list[dict], *, fetch_bodies: bool = True) -> None:
     records: list[dict] = []
     audit: dict[str, Any] = {"script": "analysis/fp_acquire.py", "scan": "data/fp_archive_scan.json", "sets": {}}
-    manifest = json.loads((ROOT / "raw/manifest.json").read_text())
+    manifest = json.loads((ROOT / "raw/manifest.json").read_text(encoding="utf-8"))
     for name, sites in (("a", {"dse"}), ("b", {"dict_de", "dict_en"})):
         known = [r for r in metadata if r["site_id"] in sites and r["human_label_source_url"] != "unknown"
                  and r["timestamp_utc"] != "unknown"]
@@ -229,7 +229,7 @@ def main() -> None:
     else:
         import csv
         metadata = list(csv.DictReader((ROOT / "data/fp_archive_metadata.csv").open(encoding="utf-8")))
-        manifest = json.loads((ROOT / "raw/manifest.json").read_text())
+        manifest = json.loads((ROOT / "raw/manifest.json").read_text(encoding="utf-8"))
         scan = []
         for site in BASES:
             records = [r for r in manifest if r["name"].startswith(f"fp_archive_{site}_")]

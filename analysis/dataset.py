@@ -102,7 +102,7 @@ def write_csv(path, fields: list[str], rows: list[dict]) -> None:
 
 
 def main() -> None:
-    manifest = {r["name"]: r for r in json.loads((ROOT / "raw/manifest.json").read_text())}
+    manifest = {r["name"]: r for r in json.loads((ROOT / "raw/manifest.json").read_text(encoding="utf-8"))}
     assert manifest["explorer_sites"]["success"]
     coverage_rows = list(csv.DictReader((ROOT / "raw/site_coverage.html").read_text(encoding="utf-8").splitlines()))
     domains = {r["site"]: urlparse(r["canonical_url"]).netloc for r in coverage_rows}

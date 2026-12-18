@@ -89,7 +89,7 @@ def fetch(name: str, url: str) -> dict:
               "success": ok, "attempts": attempts,
               "sha256": hashlib.sha256(body).hexdigest() if body else None}
     manifest_path = raw / "manifest.json"
-    manifest = json.loads(manifest_path.read_text()) if manifest_path.exists() else []
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else []
     manifest = [row for row in manifest if row["name"] != name] + [record]
     manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     write_sources(manifest)

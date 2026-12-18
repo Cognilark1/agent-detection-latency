@@ -44,7 +44,7 @@ def registration_order() -> bool:
 
 
 def raw_integrity() -> tuple[bool, list[str]]:
-    manifest = json.loads((ROOT / "raw/manifest.json").read_text())
+    manifest = json.loads((ROOT / "raw/manifest.json").read_text(encoding="utf-8"))
     failures = []
     queries = []
     for record in manifest:
@@ -100,9 +100,9 @@ def main() -> None:
     from analysis.notice_burst import burst
     from analysis.signatures import rule_rates
     rows = csv_rows(ROOT / "data/sites.csv")
-    results = json.loads((ROOT / "results.json").read_text())
-    scores = json.loads((ROOT / "data/signature_scores.json").read_text())
-    provenance = json.loads((ROOT / "data/site_evidence.json").read_text())
+    results = json.loads((ROOT / "results.json").read_text(encoding="utf-8"))
+    scores = json.loads((ROOT / "data/signature_scores.json").read_text(encoding="utf-8"))
+    provenance = json.loads((ROOT / "data/site_evidence.json").read_text(encoding="utf-8"))
     events = csv_rows(ROOT / "data/notice_events.csv")
     postures = csv_rows(ROOT / "data/disclosure_postures.csv")
     sets = {name: csv_rows(ROOT / f"data/fp_set_{name.lower()}.csv") for name in ("A", "B")}
@@ -129,15 +129,15 @@ def main() -> None:
                            for name in ("A", "B") for info in signatures["negative_sets"][name]["per_signature_fp"].values())
     primary = signatures["primary_complete_evidence"]
     hashes_ok, hash_failures = raw_integrity()
-    publication = json.loads((ROOT / "publication.json").read_text())
-    honeypot = json.loads((ROOT / "honeypot/attempt.json").read_text())
+    publication = json.loads((ROOT / "publication.json").read_text(encoding="utf-8"))
+    honeypot = json.loads((ROOT / "honeypot/attempt.json").read_text(encoding="utf-8"))
     verified = publication.get("verified_commit", "unknown")
     published_commit = subprocess.run(["git", "cat-file", "-e", verified + "^{commit}"], capture_output=True, cwd=ROOT, check=False).returncode == 0
     generated_burst = burst(events, len(rows))
     asn = results.get("asn_unmeasured_per_edit", {})
     brief = (ROOT / "M3_BRIEF.md").read_text(encoding="utf-8")
     audit_path = ROOT / "data/deep_audit.json"
-    deep = json.loads(audit_path.read_text()) if audit_path.exists() else {}
+    deep = json.loads(audit_path.read_text(encoding="utf-8")) if audit_path.exists() else {}
     gates = {
         "exact_schema": bool(rows) and list(rows[0]) == FIELDS,
         "source_url_every_data_row_or_explicit_unknown": source_rows,
@@ -160,7 +160,7 @@ def main() -> None:
         "limitations_exactly_five_table_rows": len(table) == 7 and table[0].startswith("| Limitation |") and "however" not in " ".join(table).lower(),
         "short_writeup": len(writeup.split()) <= 1800,
         "m3_brief_300_words_with_program_source": len(brief.split()) == 300 and "https://m3fellowship.com/" in brief,
-        "reproduction_steps": "python.exe -m analysis.run" in (ROOT / "README.md").read_text(),
+        "reproduction_steps": "python.exe -m analysis.run" in (ROOT / "README.md").read_text(encoding="utf-8"),
         "raw_archive_byte_integrity": hashes_ok,
         "independent_arithmetic_and_source_audit": bool(deep.get("consistency_checks")) and all(deep["consistency_checks"].values()),
         "figures_present": all((ROOT / "figures" / name).exists() and (ROOT / "figures" / name).stat().st_size > 0 for name in ("fig1_latency_strip.png", "fig2_noticer_split.png", "fig3_fp_by_signature.png")),
