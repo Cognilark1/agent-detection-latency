@@ -119,7 +119,7 @@ The separate honeypot keeps controlled-probe exclusions and completed observatio
 
 ## What this metric can and cannot identify
 
-The footprint-to-disclosure interval (exposure_days) ends at a shared public burst. The 102-day estimate is a footprint-to-burst interval; no private site detection clock is recorded. Direct first-notice calendar span 1 day versus paired IQR 2 days triggers the specified heuristic: **site-level detection timing not identifiable**. Differences below the burst width are unresolved by these public endpoints. Notice contributes 0.0000% of summed marginal variance under independence; paired day-normalized notices have zero variance; footprint variance dominates. [Decomposition](data/identifiability.json).
+The footprint-to-disclosure interval (exposure_days) ends at a shared public burst. The 102-day estimate is a footprint-to-burst interval; no private site detection clock is recorded. Direct first-notice calendar span 1 day versus paired IQR 2 days triggers the specified heuristic: **site-level detection timing not identifiable**. Burst width describes publication clustering; it supplies no resolution bound for an unobserved private detection clock. Notice contributes 0.0000% of summed marginal variance under independence; paired day-normalized notices have zero variance; footprint variance dominates. [Decomposition](data/identifiability.json).
 
 ## Statistical uncertainty
 

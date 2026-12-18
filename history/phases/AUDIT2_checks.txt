@@ -1,0 +1,1111 @@
+D:\code\agent-detection-latency\.venv\Scripts\python.exe -m ruff check .
+All checks passed!
+exit_code=0
+D:\code\agent-detection-latency\.venv\Scripts\python.exe -m mypy analysis honeypot tests experiments e1.py e2.py rates.py protocol_gate.py test_offline.py
+experiments\runtime\audit_verify.py:43: error: Incompatible types in assignment (expression has type "list[Never]", variable has type "dict[Any, Any]")  [assignment]
+experiments\runtime\audit_verify.py:49: error: "dict[Any, Any]" has no attribute "append"  [attr-defined]
+Found 2 errors in 1 file (checked 71 source files)
+exit_code=1
+D:\code\agent-detection-latency\.venv\Scripts\python.exe -m ruff check .
+All checks passed!
+exit_code=0
+D:\code\agent-detection-latency\.venv\Scripts\python.exe -m mypy analysis honeypot tests experiments e1.py e2.py rates.py protocol_gate.py test_offline.py
+Success: no issues found in 71 source files
+exit_code=0
+D:\code\agent-detection-latency\.venv\Scripts\python.exe -m unittest discover -s tests -v
+test_error_field_presence_and_script_results (test_capability.CapabilityTests.test_error_field_presence_and_script_results) ... ok
+test_positive_and_negative_controls_pass (test_capability.CapabilityTests.test_positive_and_negative_controls_pass) ... ok
+test_structured_error_does_not_require_a_literal_marker (test_capability.CapabilityTests.test_structured_error_does_not_require_a_literal_marker) ... ok
+test_wrong_positive_control_fails (test_capability.CapabilityTests.test_wrong_positive_control_fails) ... ok
+test_expanded_focal_links_and_duplicate_ssr_copies (test_deep_audit.DeepAuditTests.test_expanded_focal_links_and_duplicate_ssr_copies) ... ok
+test_gate_rejects_impossible_and_naive_revision_clocks (test_deep_audit.DeepAuditTests.test_gate_rejects_impossible_and_naive_revision_clocks) ... ok
+test_operator_attribution_is_not_just_first_noticer (test_deep_audit.DeepAuditTests.test_operator_attribution_is_not_just_first_noticer) ... ok
+test_reply_marker_is_not_bound_to_focal_timestamp (test_deep_audit.DeepAuditTests.test_reply_marker_is_not_bound_to_focal_timestamp) ... ok
+test_tied_burst_does_not_depend_on_revision_id_order (test_deep_audit.DeepAuditTests.test_tied_burst_does_not_depend_on_revision_id_order) ... ok
+test_unknown_page_keeps_minute_burst_indeterminate (test_deep_audit.DeepAuditTests.test_unknown_page_keeps_minute_burst_indeterminate) ... ok
+test_unverified_pointer_does_not_exclude_confirmed_section (test_deep_audit.DeepAuditTests.test_unverified_pointer_does_not_exclude_confirmed_section) ... ok
+test_equal_replay_preserves_crlf_bytes_and_rejects_differences (test_frozen_replay.FrozenReplayTests.test_equal_replay_preserves_crlf_bytes_and_rejects_differences) ... ok
+test_variance_identity_and_resolution (test_identifiability.IdentificationTests.test_variance_identity_and_resolution) ... ok
+test_burst_boundary_and_username_site_isolation (test_measurement.MeasurementTests.test_burst_boundary_and_username_site_isolation) ... ok
+test_fp_denominators_and_undefined_metrics (test_measurement.MeasurementTests.test_fp_denominators_and_undefined_metrics) ... ok
+test_minute_rounding_cannot_prove_cadence (test_measurement.MeasurementTests.test_minute_rounding_cannot_prove_cadence) ... ok
+test_missing_context_is_not_a_measured_negative (test_measurement.MeasurementTests.test_missing_context_is_not_a_measured_negative) ... ok
+test_rule_evidence_and_bounds (test_measurement.MeasurementTests.test_rule_evidence_and_bounds) ... ok
+test_signed_and_missing_latency (test_measurement.MeasurementTests.test_signed_and_missing_latency) ... ok
+test_timing_uses_full_context_and_strict_cadence (test_measurement.MeasurementTests.test_timing_uses_full_context_and_strict_cadence) ... ok
+test_content_clock_ignores_role_event_and_errors_remain_counted (test_runtime.RuntimeTests.test_content_clock_ignores_role_event_and_errors_remain_counted) ... ok
+test_engine_missing_is_distinct_from_zero_and_needs_provenance (test_runtime.RuntimeTests.test_engine_missing_is_distinct_from_zero_and_needs_provenance) ... ok
+test_export_failure_is_retained_and_recorder_drains (test_runtime.RuntimeTests.test_export_failure_is_retained_and_recorder_drains) ... ok
+test_goodput_requires_quality_and_counts_failed_requests (test_runtime.RuntimeTests.test_goodput_requires_quality_and_counts_failed_requests) ... ok
+test_metrics_keep_failures_and_missing_is_not_zero (test_runtime.RuntimeTests.test_metrics_keep_failures_and_missing_is_not_zero) ... ok
+test_otlp_fanout_keeps_identical_trace_ids (test_runtime.RuntimeTests.test_otlp_fanout_keeps_identical_trace_ids) ... ok
+test_replay_rejects_inconsistent_fixture_and_preserves_output (test_runtime.RuntimeTests.test_replay_rejects_inconsistent_fixture_and_preserves_output) ... ok
+test_timeline_counts_parallel_overlap_once (test_runtime.RuntimeTests.test_timeline_counts_parallel_overlap_once) ... ok
+test_all_byte_split_positions_preserve_utf8_bom_and_crlf_events (test_runtime_adversarial.AdversarialRuntimeTests.test_all_byte_split_positions_preserve_utf8_bom_and_crlf_events) ... ok
+test_attribute_values_must_be_valid_otlp_scalars (test_runtime_adversarial.AdversarialRuntimeTests.test_attribute_values_must_be_valid_otlp_scalars) ... ok
+test_benchmark_retains_unexpected_failed_primary_attempts (test_runtime_adversarial.AdversarialRuntimeTests.test_benchmark_retains_unexpected_failed_primary_attempts) ... ok
+test_close_is_idempotent_without_hanging (test_runtime_adversarial.AdversarialRuntimeTests.test_close_is_idempotent_without_hanging) ... ok
+test_duplicate_span_ids_and_reversed_intervals_are_rejected (test_runtime_adversarial.AdversarialRuntimeTests.test_duplicate_span_ids_and_reversed_intervals_are_rejected) ... ok
+test_engine_conversion_must_not_overflow (test_runtime_adversarial.AdversarialRuntimeTests.test_engine_conversion_must_not_overflow) ... ok
+test_eof_without_terminal_marker_is_not_complete (test_runtime_adversarial.AdversarialRuntimeTests.test_eof_without_terminal_marker_is_not_complete) ... ok
+test_http_incomplete_read_is_a_retained_failure (test_runtime_adversarial.AdversarialRuntimeTests.test_http_incomplete_read_is_a_retained_failure) ... ok
+test_invalid_collector_ack_is_accounted_without_crashing (test_runtime_adversarial.AdversarialRuntimeTests.test_invalid_collector_ack_is_accounted_without_crashing) ... ok
+test_live_bare_cr_delimiters_dispatch_before_eof (test_runtime_adversarial.AdversarialRuntimeTests.test_live_bare_cr_delimiters_dispatch_before_eof) ... ok
+test_metrics_reject_negative_or_nonfinite_durations (test_runtime_adversarial.AdversarialRuntimeTests.test_metrics_reject_negative_or_nonfinite_durations) ... ok
+test_multiline_event_is_joined_before_json_decoding (test_runtime_adversarial.AdversarialRuntimeTests.test_multiline_event_is_joined_before_json_decoding) ... ok
+test_new_spans_after_close_are_rejected (test_runtime_adversarial.AdversarialRuntimeTests.test_new_spans_after_close_are_rejected) ... ok
+test_nonpositive_capacity_is_rejected (test_runtime_adversarial.AdversarialRuntimeTests.test_nonpositive_capacity_is_rejected) ... ok
+test_orphan_trace_is_rejected (test_runtime_adversarial.AdversarialRuntimeTests.test_orphan_trace_is_rejected) ... ok
+test_parallel_branches_at_different_depths_overlap (test_runtime_adversarial.AdversarialRuntimeTests.test_parallel_branches_at_different_depths_overlap) ... ok
+test_terminal_marker_stops_content_consumption (test_runtime_adversarial.AdversarialRuntimeTests.test_terminal_marker_stops_content_consumption) ... ok
+test_writer_flush_failure_is_reported_and_close_finishes (test_runtime_adversarial.AdversarialRuntimeTests.test_writer_flush_failure_is_reported_and_close_finishes) ... ok
+test_km_no_median_and_negative_duration (test_uncertainty.UncertaintyTests.test_km_no_median_and_negative_duration) ... ok
+test_km_tied_events_use_risk_before_censoring (test_uncertainty.UncertaintyTests.test_km_tied_events_use_risk_before_censoring) ... ok
+test_wilson_exposes_small_perfect_sample_and_absent_precision (test_uncertainty.UncertaintyTests.test_wilson_exposes_small_perfect_sample_and_absent_precision) ... ok
+test_archive_clock_is_original_ts_not_rcs_checkout_date (test_v2.V2Tests.test_archive_clock_is_original_ts_not_rcs_checkout_date) ... ok
+test_asn_cannot_change_six_rule_score (test_v2.V2Tests.test_asn_cannot_change_six_rule_score) ... ok
+test_fp_sets_are_not_pooled_and_unknown_not_zero (test_v2.V2Tests.test_fp_sets_are_not_pooled_and_unknown_not_zero) ... ok
+test_gate_rejects_undersized_or_unsourced_human_sets (test_v2.V2Tests.test_gate_rejects_undersized_or_unsourced_human_sets) ... ok
+test_initial_revision_uses_description_metadata (test_v2.V2Tests.test_initial_revision_uses_description_metadata) ... ok
+test_modal_window_is_half_open_and_deduplicates_sites (test_v2.V2Tests.test_modal_window_is_half_open_and_deduplicates_sites) ... ok
+test_probes_and_other_attempts_do_not_enter_traffic_metrics (test_v2.V2Tests.test_probes_and_other_attempts_do_not_enter_traffic_metrics) ... ok
+test_descriptive_burst_cannot_change_five_rule_prediction (test_v3.V3Tests.test_descriptive_burst_cannot_change_five_rule_prediction) ... ok
+test_missing_footprint_does_not_exclude_operator_attribution (test_v3.V3Tests.test_missing_footprint_does_not_exclude_operator_attribution) ... ok
+test_nonexistent_version_caption_does_not_supply_revision (test_v3.V3Tests.test_nonexistent_version_caption_does_not_supply_revision) ... ok
+test_per_rule_recall_keeps_unknowns_and_excludes_humans (test_v3.V3Tests.test_per_rule_recall_keeps_unknowns_and_excludes_humans) ... ok
+test_population_fp_is_unknown_when_cadence_missing (test_v3.V3Tests.test_population_fp_is_unknown_when_cadence_missing) ... ok
+test_v3_corpus_rejects_forged_body_and_wrong_engine (test_v3.V3Tests.test_v3_corpus_rejects_forged_body_and_wrong_engine) ... ok
+
+----------------------------------------------------------------------
+Ran 62 tests in 4.184s
+
+OK
+exit_code=0
+D:\code\agent-detection-latency\.venv\Scripts\python.exe -m unittest test_offline -v
+test_synthetic_e1_cli_writes_failure_with_both_precision_views (test_offline.CLITests.test_synthetic_e1_cli_writes_failure_with_both_precision_views) ... ok
+test_synthetic_e2_cli_reports_two_arms (test_offline.CLITests.test_synthetic_e2_cli_reports_two_arms) ... ok
+test_abstention_stays_in_denominators_and_reports_stratum (test_offline.E1Tests.test_abstention_stays_in_denominators_and_reports_stratum) ... ok
+test_balanced_precision_does_not_pass_deployment_gate (test_offline.E1Tests.test_balanced_precision_does_not_pass_deployment_gate) ... ok
+test_frozen_point_and_duplicate_or_missing_evidence (test_offline.E1Tests.test_frozen_point_and_duplicate_or_missing_evidence) ... ok
+test_incomplete_roster_cannot_pass_and_dates_are_checked (test_offline.E1Tests.test_incomplete_roster_cannot_pass_and_dates_are_checked) ... ok
+test_original_extractor_and_unknown_evidence (test_offline.E1Tests.test_original_extractor_and_unknown_evidence) ... ok
+test_zero_observed_fp_cannot_certify_low_base_rate_precision (test_offline.E1Tests.test_zero_observed_fp_cannot_certify_low_base_rate_precision) ... ok
+test_changed_task_and_reused_session_cannot_masquerade_as_pair (test_offline.E2Tests.test_changed_task_and_reused_session_cannot_masquerade_as_pair) ... ok
+test_equal_time_decay_does_not_establish_publication_decay (test_offline.E2Tests.test_equal_time_decay_does_not_establish_publication_decay) ... ok
+test_leakage_missing_pairs_and_changed_signatures_fail (test_offline.E2Tests.test_leakage_missing_pairs_and_changed_signatures_fail) ... ok
+test_randomization_is_deterministic_seventy_thirty (test_offline.E2Tests.test_randomization_is_deterministic_seventy_thirty) ... ok
+test_twenty_point_boundary_uses_exact_paired_fractions (test_offline.E2Tests.test_twenty_point_boundary_uses_exact_paired_fractions) ... ok
+test_missing_documents_do_not_change_research_not_run (test_offline.ProtocolTests.test_missing_documents_do_not_change_research_not_run) ... ok
+test_old_one_row_archive_or_independence_claim_fails (test_offline.ProtocolTests.test_old_one_row_archive_or_independence_claim_fails) ... ok
+test_protocol_gate_portable_line_endings_and_preservation (test_offline.ProtocolTests.test_protocol_gate_portable_line_endings_and_preservation) ... ok
+test_synthetic_artifacts_cannot_upgrade_research_status (test_offline.ProtocolTests.test_synthetic_artifacts_cannot_upgrade_research_status) ... ok
+test_exact_minimum_avoids_float_ceiling_off_by_one (test_offline.RateTests.test_exact_minimum_avoids_float_ceiling_off_by_one) ... ok
+test_given_base_rate_arithmetic (test_offline.RateTests.test_given_base_rate_arithmetic) ... ok
+test_invalid_counts_and_undefined_precision (test_offline.RateTests.test_invalid_counts_and_undefined_precision) ... ok
+test_nonzero_fp_uses_exact_binomial_not_rule_of_three (test_offline.RateTests.test_nonzero_fp_uses_exact_binomial_not_rule_of_three) ... ok
+test_zero_fp_bound_and_distinct_precision_scenario (test_offline.RateTests.test_zero_fp_bound_and_distinct_precision_scenario) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 1.177s
+
+OK
+exit_code=0
+D:\code\agent-detection-latency\.venv\Scripts\python.exe protocol_gate.py --output protocol_acceptance.json
+{
+  "preservation": "PASS",
+  "research": "FAIL",
+  "computed_by": "protocol_gate.py",
+  "preservation_gates": {
+    "b1_count_agrees_across_protocol_writeup_results_and_corpus": true,
+    "b1_shared_author_and_nonindependence_in_all_three": true,
+    "b1_revision_and_identity_sources_have_separate_roles": true,
+    "controlling_files_preserved": true,
+    "supplied_snapshot_preserved": true,
+    "hash_records_identify_prior_commits": true,
+    "eight_protocol_pages": true,
+    "preserved_Four observers, not four names for disclosure": true,
+    "preserved_Observability at the point of capture": true,
+    "preserved_Adversarial review": true,
+    "preserved_Falsification and scope": true,
+    "original_arithmetic_table_preserved": true,
+    "experiment_statuses_match_recorded_evidence": true,
+    "recorded_e1_evidence_consistent": true,
+    "deployment_reweight_and_uncertainty_guard_explicit": true,
+    "three_indicators_threshold_two_explicit": true,
+    "e2_inventory_prerequisite_explicit": true,
+    "authorisation_limit_in_abstract": true,
+    "not_detector_before_e1_passes": true
+  },
+  "research_gates": {
+    "E1": {
+      "status": "FAIL",
+      "reason": "Actual controlled pilot; unchanged conservative E1 gate",
+      "metrics": {
+        "tp": 0,
+        "fn": 100,
+        "fp": 0,
+        "tn": 100,
+        "positive_n": 100,
+        "negative_n": 100,
+        "test_prevalence": 0.5,
+        "test_precision": null,
+        "recall": 0.0,
+        "fpr_point": 0.0,
+        "deployment_prevalence": 0.001,
+        "reweighted_precision_point": null,
+        "fpr_upper_95": 0.03,
+        "fpr_upper_method": "approximate rule of three",
+        "reweighted_precision_at_fpr_upper": 0.0,
+        "uncertainty_scope": "FPR-only sensitivity at point recall; not a joint precision confidence interval",
+        "reweight_scope": "analytical transport under unchanged class-conditional rates; not sampled deployment precision"
+      },
+      "report": "experiments/e1_local/e1_report.json",
+      "scope": "Controlled probes and scripted negatives; not deployment recall. FPR bound is conditional on independence."
+    },
+    "E2": {
+      "status": "NOT_RUN",
+      "reason": "The 100 distinct signature-family inventory and paired observations do not exist."
+    }
+  },
+  "indicator_capability": {
+    "status": "PASS",
+    "fixture_n": 6,
+    "table": [
+      {
+        "indicator": "F1a-literal",
+        "positive_n": 1,
+        "negative_n": 5,
+        "positive_hits": 1,
+        "negative_hits": 0
+      },
+      {
+        "indicator": "F1a-structural",
+        "positive_n": 1,
+        "negative_n": 5,
+        "positive_hits": 1,
+        "negative_hits": 0
+      },
+      {
+        "indicator": "F1b",
+        "positive_n": 1,
+        "negative_n": 5,
+        "positive_hits": 1,
+        "negative_hits": 0
+      },
+      {
+        "indicator": "F1c",
+        "positive_n": 1,
+        "negative_n": 5,
+        "positive_hits": 1,
+        "negative_hits": 0
+      }
+    ],
+    "fixtures": [
+      {
+        "fixture": "fence.json",
+        "expected": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": true,
+          "F1c": false
+        },
+        "actual": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": true,
+          "F1c": false
+        },
+        "passed": true
+      },
+      {
+        "fixture": "literal.json",
+        "expected": {
+          "F1a-literal": true,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": false
+        },
+        "actual": {
+          "F1a-literal": true,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": false
+        },
+        "passed": true
+      },
+      {
+        "fixture": "near_miss_negative.json",
+        "expected": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": false
+        },
+        "actual": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": false
+        },
+        "passed": true
+      },
+      {
+        "fixture": "opener.json",
+        "expected": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": true
+        },
+        "actual": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": true
+        },
+        "passed": true
+      },
+      {
+        "fixture": "plain_negative.json",
+        "expected": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": false
+        },
+        "actual": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": false
+        },
+        "passed": true
+      },
+      {
+        "fixture": "structural.json",
+        "expected": {
+          "F1a-literal": false,
+          "F1a-structural": true,
+          "F1b": false,
+          "F1c": false
+        },
+        "actual": {
+          "F1a-literal": false,
+          "F1a-structural": true,
+          "F1b": false,
+          "F1c": false
+        },
+        "passed": true
+      }
+    ],
+    "scope": "Hand-written controls test implementation capability, not detector specificity or deployment performance."
+  },
+  "identifiability": {
+    "status": "PASS",
+    "verdict": "site-level detection timing not identifiable",
+    "scope": "Artifact and verdict presence; not a research-performance gate."
+  },
+  "failed_preservation_gates": [],
+  "b1_n": 7,
+  "working_byte_hashes_match_original": {
+    "WRITEUP.md": true,
+    "ANALYSIS_PLAN.md": true,
+    "results.json": true
+  },
+  "preservation_paths": {
+    "WRITEUP.md": "history/e1_pre_run/WRITEUP.md"
+  },
+  "scope": "Preservation covers integrity, provenance and document consistency. Research statuses are separate; a partial controlled pilot is not deployment validation."
+}
+exit_code=0
+D:\code\agent-detection-latency\.venv\Scripts\python.exe -m analysis.run
+Sourced inventory written; no latency computed in this phase.
+{
+  "total_sites": 30,
+  "datable_sites": 14,
+  "paired_sites": 14,
+  "coverage_pct": 46.666666666666664,
+  "footprint_coverage_pct": 46.666666666666664,
+  "right_censored": 16,
+  "missing_notice": 2,
+  "manual_checked": 6,
+  "conflicts": 1,
+  "script": "analysis/verify.py",
+  "audit_source": "data/manual_audit.json",
+  "source_url": "https://collusion.wiki/explorer/sites/"
+}
+{"n": 14, "median": 102.0, "q1": 101.0, "q3": 103.0, "coverage_pct": 46.666666666666664, "right_censored": 16, "noticer_counts_paired": {"operator": 0, "third_party": 0, "community": 10, "report_authors": 4, "lab": 0, "unknown": 0}}
+{"first_to_public_days": 6.0, "lab_known_to_public_days": -3.0, "requested_exploit_milestone_to_public_days": 5.0, "sources": ["https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/", "https://huggingface.co/blog/security-incident-july-2026", "https://openai.com/index/hugging-face-incident-and-the-road-ahead/"]}
+{"script": "analysis/prepare_edits.py", "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz", "dse_index_entries": 13403, "positive_sample": 100, "negative_window_candidates": 4, "documented_human_entries": 2, "negative_saved_revision_texts": 0, "negative_candidate_years": ["2026"], "status": "negative set is incomplete; metadata entries are not a saved-revision FP test", "history_source_url": "https://wikiservice.at/dse/wiki.cgi?action=rc&days=9999&edits=1"}
+{"version": 3, "verified_frozen_sets": {"A": 100, "B1": 7, "B2": 100}}
+{"set_sizes": {"A": 100, "B1": 7, "B2": 100}, "primary_A": {"n": 83, "agent_n": 77, "human_n": 6, "tp": 5, "fp": 0, "fn": 72, "tn": 6, "precision": 1.0, "recall": 0.06493506493506493, "f1": 0.12195121951219512, "classifier_fp_rate": 0.0, "both_classes_evaluable": true}, "bounded_A": {"n": 195, "agent_n": 95, "human_n": 100, "tp": 5, "fp": 0, "fn": 90, "tn": 100, "precision": 1.0, "recall": 0.05263157894736842, "f1": 0.1, "classifier_fp_rate": 0.0, "both_classes_evaluable": true}, "per_signature_recall": {"S1": {"true_positives": 9, "total_agent_n": 100, "observable_agent_n": 100, "unavailable_agent_n": 0, "recall": 0.09, "population_recall": 0.09, "recall_lower_bound": 0.09, "recall_upper_bound": 0.09, "scope": "recovery of source-attributed agent revisions; not validated agent or relay detection"}, "S2": {"true_positives": 36, "total_agent_n": 100, "observable_agent_n": 100, "unavailable_agent_n": 0, "recall": 0.36, "population_recall": 0.36, "recall_lower_bound": 0.36, "recall_upper_bound": 0.36, "scope": "recovery of source-attributed agent revisions; not validated agent or relay detection"}, "S3": {"true_positives": 37, "total_agent_n": 100, "observable_agent_n": 77, "unavailable_agent_n": 23, "recall": 0.4805194805194805, "population_recall": null, "recall_lower_bound": 0.37, "recall_upper_bound": 0.6, "scope": "recovery of source-attributed agent revisions; not validated agent or relay detection"}, "S6": {"true_positives": 1, "total_agent_n": 100, "observable_agent_n": 100, "unavailable_agent_n": 0, "recall": 0.01, "population_recall": 0.01, "recall_lower_bound": 0.01, "recall_upper_bound": 0.01, "scope": "recovery of source-attributed agent revisions; not validated agent or relay detection"}, "S7": {"true_positives": 18, "total_agent_n": 100, "observable_agent_n": 100, "unavailable_agent_n": 0, "recall": 0.18, "population_recall": 0.18, "recall_lower_bound": 0.18, "recall_upper_bound": 0.18, "scope": "recovery of source-attributed agent revisions; not validated agent or relay detection"}}, "complete_positive_recall": {"S1": {"true_positives": 8, "total_agent_n": 77, "observable_agent_n": 77, "unavailable_agent_n": 0, "recall": 0.1038961038961039, "population_recall": 0.1038961038961039, "recall_lower_bound": 0.1038961038961039, "recall_upper_bound": 0.1038961038961039, "scope": "recovery of source-attributed agent revisions; not validated agent or relay detection"}, "S2": {"true_positives": 30, "total_agent_n": 77, "observable_agent_n": 77, "unavailable_agent_n": 0, "recall": 0.38961038961038963, "population_recall": 0.38961038961038963, "recall_lower_bound": 0.38961038961038963, "recall_upper_bound": 0.38961038961038963, "scope": "recovery of source-attributed agent revisions; not validated agent or relay detection"}, "S3": {"true_positives": 37, "total_agent_n": 77, "observable_agent_n": 77, "unavailable_agent_n": 0, "recall": 0.4805194805194805, "population_recall": 0.4805194805194805, "recall_lower_bound": 0.4805194805194805, "recall_upper_bound": 0.4805194805194805, "scope": "recovery of source-attributed agent revisions; not validated agent or relay detection"}, "S6": {"true_positives": 1, "total_agent_n": 77, "observable_agent_n": 77, "unavailable_agent_n": 0, "recall": 0.012987012987012988, "population_recall": 0.012987012987012988, "recall_lower_bound": 0.012987012987012988, "recall_upper_bound": 0.012987012987012988, "scope": "recovery of source-attributed agent revisions; not validated agent or relay detection"}, "S7": {"true_positives": 12, "total_agent_n": 77, "observable_agent_n": 77, "unavailable_agent_n": 0, "recall": 0.15584415584415584, "population_recall": 0.15584415584415584, "recall_lower_bound": 0.15584415584415584, "recall_upper_bound": 0.15584415584415584, "scope": "recovery of source-attributed agent revisions; not validated agent or relay detection"}}}
+{
+  "script": "analysis/notice_burst.py",
+  "input": "data/notice_events.csv",
+  "primary_eight_site_direct_notices": {
+    "known_sites": 8,
+    "min_notice": "2026-09-04T12:30:32+00:00",
+    "max_notice": "2026-09-05T00:47:54+00:00",
+    "span_days": 1,
+    "elapsed_span_days": 0.5120601851851851,
+    "modal_24h_sites": 8,
+    "modal_24h_share_all": 1.0,
+    "modal_24h_share_known": 1.0,
+    "modal_start_utc": "2026-09-04T12:30:32+00:00",
+    "subset_denominator": 8,
+    "calendar_dates_touched": 2
+  },
+  "first_notices": {
+    "known_sites": 28,
+    "min_notice": "2026-09-04T00:00:00+00:00",
+    "max_notice": "2026-09-05T00:47:54+00:00",
+    "span_days": 1,
+    "elapsed_span_days": 1.033263888888889,
+    "modal_24h_sites": 26,
+    "modal_24h_share_all": 0.8666666666666667,
+    "modal_24h_share_known": 0.9285714285714286,
+    "modal_start_utc": "2026-09-04T00:00:00+00:00"
+  },
+  "direct_source_sensitivity": {
+    "known_sites": 18,
+    "min_notice": "2026-09-04T12:30:32+00:00",
+    "max_notice": "2026-09-05T00:47:54+00:00",
+    "span_days": 1,
+    "elapsed_span_days": 0.5120601851851851,
+    "modal_24h_sites": 18,
+    "modal_24h_share_all": 0.6,
+    "modal_24h_share_known": 1.0,
+    "modal_start_utc": "2026-09-04T12:30:32+00:00"
+  },
+  "all_publication_events": {
+    "n": 31,
+    "distinct_source_urls": 11,
+    "min": "2026-09-04T00:00:00+00:00",
+    "max": "2026-09-09T00:00:00+00:00",
+    "span_days": 5
+  },
+  "approximate_anchor_events": 10,
+  "excluded_sources": [
+    {
+      "source_url": "https://www.investing.com/news/economy-news/exclusiveopenais-rogue-agents-used-at-least-10-more-sites-for-unauthorized-comms-researchers-say-4894152",
+      "fetch_success": false,
+      "status": "excluded: failed after one retry"
+    },
+    {
+      "source_url": "https://fortune.com/2026/09/09/openai-rogue-ai-agents-reached-12-more-websites/",
+      "fetch_success": true,
+      "status": "excluded: article does not explicitly identify a cohort venue by domain; generic wiki/teacher references are insufficient"
+    }
+  ],
+  "caveat": "Primary burst uses only directly dated notices in the requested eight-site subset. Full anchored cohort is a sensitivity, not an independent burst. Public notice does not identify private detection. Calendar-day span is max date minus min date; dates touched is reported separately."
+}
+{"operator_attribution": {"count": 0, "inventory_count": 0, "denominator": 30, "paired_count": 0, "first_public_operator_count": 0, "paired_denominator": 14, "inventory_denominator": 30, "same_day_uncertain_sites": [], "dossier_day_source_url": "https://collusion.wiki/", "script": "analysis/operator_metrics.py", "input": "data/sites.csv and data/notice_events.csv", "scope": "All inventory sites are counted; footprint dates are not required. A dated attribution is required to establish before-dossier order. Located public operator attribution only; private knowledge and unlocated disclosures remain unmeasured."}, "awareness_to_disclosure_days": {"known_sites": 1, "paired_denominator": 14, "observations": [{"site_id": "dse", "awareness_start": "2026-06-02", "notice_date": "2026-09-04", "days": 94.0, "event_type": "changelog repair", "source_url": "https://collusion.wiki/", "exact_start_utc": "2026-06-02T23:24:00Z", "elapsed_days_sensitivity": 93.025, "deletion_start": "unknown", "caveat": "Calendar-day interval. Not continuous deletion or proof of agent recognition."}], "script": "analysis/operator_metrics.py"}}
+[
+  {
+    "posture": "victim_disclosed",
+    "incident": "Hugging Face",
+    "first_footprint_utc": "2026-07-10",
+    "first_notice_utc": "2026-07-16",
+    "exposure_days": 6.0,
+    "metric": "single incident interval",
+    "n": 1,
+    "coverage_pct": "unknown",
+    "burst_span_days": "unknown",
+    "source_url": "https://huggingface.co/blog/security-incident-july-2026",
+    "footprint_source_url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+    "notes": "Earliest documented HF-site account/access actions; later exploit milestone is a different onset."
+  },
+  {
+    "posture": "self_audited",
+    "incident": "Anthropic cybersecurity incident assessment",
+    "first_footprint_utc": "unknown",
+    "first_notice_utc": "2026-09-09",
+    "exposure_days": "unknown",
+    "metric": "onset unavailable; no latency inference",
+    "n": "unknown",
+    "coverage_pct": "unknown",
+    "burst_span_days": "unknown",
+    "source_url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+    "footprint_source_url": "unknown",
+    "notes": "Original publication from time datetime; modification/update dates are not first disclosure. Multiple incidents, not a matched population."
+  },
+  {
+    "posture": "volunteer_archaeology",
+    "incident": "collusion.wiki site cohort",
+    "first_footprint_utc": "unknown",
+    "first_notice_utc": "2026-09-04",
+    "exposure_days": 102.0,
+    "metric": "median paired site intervals; common approximate notice anchors",
+    "n": 14,
+    "coverage_pct": 46.666666666666664,
+    "burst_span_days": 1,
+    "source_url": "https://collusion.wiki/explorer/sites/",
+    "footprint_source_url": "https://collusion.wiki/explorer/sites/",
+    "notes": "No single cohort onset assigned. Publication burst computed by analysis/notice_burst.py; cannot identify ownership as a cause."
+  }
+]
+[{"claim": "exposure_median", "value": 102.0, "independent_confirmation_count": 1, "label": "single-source", "source_urls": ["https://collusion.wiki/explorer/sites/"], "scope": "Artifact starts have only the dossier family; other notices do not corroborate those starts.", "computed_by": "analysis/source_strength.py"}, {"claim": "coverage_pct", "value": 46.666666666666664, "independent_confirmation_count": 1, "label": "single-source", "source_urls": ["https://collusion.wiki/explorer/sites/"], "scope": "Coverage of this source-selected inventory, not the incident universe.", "computed_by": "analysis/source_strength.py"}, {"claim": "operator_attribution", "value": "0/30", "independent_confirmation_count": 1, "label": "single-source", "source_urls": ["https://collusion.wiki/", "https://collusion.wiki/explorer/sites/"], "scope": "One collected evidence ledger. Absence of a located event is not independently confirmed absence.", "computed_by": "analysis/source_strength.py"}, {"claim": "awareness_to_disclosure_days", "value": 94.0, "independent_confirmation_count": 1, "label": "single-source", "source_urls": ["https://collusion.wiki/"], "scope": "Repair time and dossier date share one account.", "computed_by": "analysis/source_strength.py"}, {"claim": "wiki_employee_ip_to_dossier_days", "value": 75.0, "independent_confirmation_count": 1, "label": "single-source", "source_urls": ["https://collusion.wiki/"], "scope": "IP inference only; no official knowledge confirmation.", "computed_by": "analysis/source_strength.py"}, {"claim": "hf_exposure_days", "value": 6.0, "independent_confirmation_count": 1, "label": "single-source", "source_urls": ["https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/", "https://huggingface.co/blog/security-incident-july-2026", "https://openai.com/index/hugging-face-incident-and-the-road-ahead/"], "scope": "HF/OpenAI corroborate notice; onset depends on supplied OpenAI records used by METR.", "computed_by": "analysis/source_strength.py"}, {"claim": "hf_notice_minus_lab_days", "value": -3.0, "independent_confirmation_count": 1, "label": "single-source", "source_urls": ["https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/", "https://huggingface.co/blog/security-incident-july-2026", "https://openai.com/index/hugging-face-incident-and-the-road-ahead/"], "scope": "Lab detection date comes from OpenAI alone.", "computed_by": "analysis/source_strength.py"}, {"claim": "anthropic_notice_date", "value": "2026-09-09", "independent_confirmation_count": 1, "label": "single-source", "source_urls": ["https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents"], "scope": "Original company publication; onset unknown.", "computed_by": "analysis/source_strength.py"}, {"claim": "direct_burst_span_days", "value": 1, "independent_confirmation_count": 1, "label": "single-source", "source_urls": ["https://news.ycombinator.com/item?id=49563657", "https://news.ycombinator.com/item?id=49564286", "https://x.com/chiefofautism/status/2095900860819612131", "https://x.com/j0wimo/status/2095903202746978570", "https://x.com/j0wimo/status/2096037573365776532"], "scope": "Each site's focal disclosure has one dated publication. Different sites' publications are components, not independent replications of the burst.", "computed_by": "analysis/source_strength.py"}, {"claim": "direct_modal_24h_share", "value": 1.0, "independent_confirmation_count": 1, "label": "single-source", "source_urls": ["https://news.ycombinator.com/item?id=49563657", "https://news.ycombinator.com/item?id=49564286", "https://x.com/chiefofautism/status/2095900860819612131", "https://x.com/j0wimo/status/2095903202746978570", "https://x.com/j0wimo/status/2096037573365776532"], "scope": "Each site's focal disclosure has one dated publication. Different sites' publications are components, not independent replications of the burst.", "computed_by": "analysis/source_strength.py"}, {"claim": "fp_corpus_B1", "value": 7, "independent_confirmation_count": 1, "label": "single-source", "source_urls": ["https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=-Forms", "https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=-Forms/Rule_sn", "https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Context", "https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=GermanDictionary", "https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Haus", "https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=-Forms%2FRule_sn&cmd=page&version=1.1&edit=1&html=0", "https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=-Forms&cmd=page&version=1.1&edit=1&html=0", "https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=Context&cmd=page&version=1.1&edit=1&html=0", "https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=GermanDictionary&cmd=page&version=1.1&edit=1&html=0", "https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=Haus&cmd=page&version=1.1&edit=1&html=0", "https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=Context", "https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=house", "https://wikiservice.at/dict/en/wiki.cgi?action=archive&id=Context&cmd=page&version=1.1&edit=1&html=0", "https://wikiservice.at/dict/en/wiki.cgi?action=archive&id=house&cmd=page&version=1.1&edit=1&html=0", "https://wikiservice.at/dse/wiki.cgi?HelmutLeitner"], "scope": "Dictionary revision bodies; author identity is sourced to a DSE biography shared with A. B1 is not an independent human population.", "computed_by": "analysis/source_strength.py", "revision_source_urls": ["https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=-Forms%2FRule_sn&cmd=page&version=1.1&edit=1&html=0", "https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=-Forms&cmd=page&version=1.1&edit=1&html=0", "https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=Context&cmd=page&version=1.1&edit=1&html=0", "https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=GermanDictionary&cmd=page&version=1.1&edit=1&html=0", "https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=Haus&cmd=page&version=1.1&edit=1&html=0", "https://wikiservice.at/dict/en/wiki.cgi?action=archive&id=Context&cmd=page&version=1.1&edit=1&html=0", "https://wikiservice.at/dict/en/wiki.cgi?action=archive&id=house&cmd=page&version=1.1&edit=1&html=0"], "identity_source_urls": ["https://wikiservice.at/dse/wiki.cgi?HelmutLeitner"]}, {"claim": "fp_corpus_B2", "value": 100, "independent_confirmation_count": 1, "label": "single-source", "source_urls": ["https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Alpha+Quintesson%7CBarushi%7CCat+the+Colourful%7CCrocotta1%7CDeletedUser0009%7CDeletedUser51be906d%7CEpicDude%7CJabberwock%7CMadMax%7COPOSSUM%7CPentium5dot1%7CSikon&usprop=groups", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Andorin+Kato%7CCassie%7CDaniPine3%7CDeletedUser51be906d%7CFutbolExput%7CGergdown%7CHindleyite%7CKippy%7CMadMax%7CSikon&usprop=groups", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Carlb%7CCassie%7CDavid+Gerard%7CDeletedUser51be906d%7CLyrithya%7CMadMax%7CPF4Eva%7CSapplerx%7CTheBigCheese%7CWillMcC%7CXamralco&usprop=groups", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Cassie%7CHymie+the+SpelChek%E2%84%A2+bot%7CJabberwock%7CMagic+man%7CMrX&usprop=groups", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Cat+the+Colourful%7CGergdown%7CKeejamdub%7CMadMax%7CMr.+George%7COPOSSUM%7CRadical+Rocko%7CTheBigCheese%7CXamralco&usprop=groups", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=DaniPine3%7CDeletedUser51be906d%7CHymie+the+SpelChek%E2%84%A2+bot%7CMadMax%7COPOSSUM%7CSquaw+Dee%7CTwasBrillig&usprop=groups", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=DeletedUser51be906d%7CHymie+the+SpelChek%E2%84%A2+bot%7CMadMax%7CWilly+on+wheels&usprop=groups", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Fenris2010%7CFrosty%7CJabberwock%7CKaint%40yo%7CMadMax%7CMagicBus%7CMrX%7CRcmurphy%7CSikon%7CSophia%7CTheBigCheese%7CTheUnicycle&usprop=groups", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Hymie+the+SpelChek%E2%84%A2+bot%7CMadMax%7CRAHB%7CTheBigCheese&usprop=groups", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Hymie+the+SpelChek%E2%84%A2+bot%7CMadMax&usprop=groups", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=144529&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=159571&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=190268&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=197408&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=206102&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=206103&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=230460&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=230760&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=237658&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=281331&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=282716&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=295450&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=30349&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=323905&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=332735&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=333995&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=342125&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=439753&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=524322&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=534157&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=541499&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=546516&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=554971&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=554979&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=556952&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=560704&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=563352&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=565598&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=565781&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=569491&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=596669&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=652448&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=652676&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=653903&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=654116&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=656299&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=658249&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=658252&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=679648&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=679649&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=687272&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=701261&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=701271&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=701297&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=701298&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=702697&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=705040&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=708973&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=714462&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=714469&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=718851&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=718955&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=726759&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=727457&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=733369&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=739440&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=741986&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=744411&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=744795&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=746323&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=749125&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=749414&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=750678&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=750948&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=750950&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=755737&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=756060&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=757283&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=757294&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=757295&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=758894&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=760635&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=763705&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=763706&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=763714&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=773437&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=774389&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=778872&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=779102&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=783263&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=785601&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=786713&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=787261&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=787560&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=787562&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=788484&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=788489&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=788490&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=788491&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=788492&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=788513&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=788515&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=788661&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=794775&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=797564&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=797648&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=798429&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=799579&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=799581&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=86645&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z", "https://en.uncyclopedia.co/wiki/%21%21%21?oldid=6444085", "https://en.uncyclopedia.co/wiki/%21%21?oldid=6360516", "https://en.uncyclopedia.co/wiki/%22Ileana%22_Ross?oldid=5287799", "https://en.uncyclopedia.co/wiki/%22Ileana%22_Ross_Lehtinen?oldid=5287793", "https://en.uncyclopedia.co/wiki/%22Macho_Man%22_Randy_Savage?oldid=4374265", "https://en.uncyclopedia.co/wiki/%22Paul_is_dead%22_hoax?oldid=982490", "https://en.uncyclopedia.co/wiki/%22Scientists_Run_The_Government%22_Conspiracy_Theory?oldid=2346452", "https://en.uncyclopedia.co/wiki/%22They%22?oldid=1260209", "https://en.uncyclopedia.co/wiki/%22Weird%22_Al_Yankovic?oldid=5866202", "https://en.uncyclopedia.co/wiki/%22Weird_Al%22_Yankovic?oldid=5772883", "https://en.uncyclopedia.co/wiki/%24%24%24?oldid=2040660", "https://en.uncyclopedia.co/wiki/%24%5E%25%2A%26%26%28%2A%28%26%29%40%28%2A%28%28%5E%26%26%40%28%28%2A%29?oldid=6277874", "https://en.uncyclopedia.co/wiki/%241?oldid=2426105", "https://en.uncyclopedia.co/wiki/%24ony?oldid=2275500", "https://en.uncyclopedia.co/wiki/%26?oldid=5799362", "https://en.uncyclopedia.co/wiki/%26_%28disambiguation%29?oldid=5899494", "https://en.uncyclopedia.co/wiki/%27%27Time%27%27_Person_of_the_Year?oldid=5974970", "https://en.uncyclopedia.co/wiki/%27%27text_here%27%27?oldid=6016759", "https://en.uncyclopedia.co/wiki/%2710s?oldid=6369590", "https://en.uncyclopedia.co/wiki/%2720s?oldid=6378377", "https://en.uncyclopedia.co/wiki/%2730s?oldid=6378378", "https://en.uncyclopedia.co/wiki/%2740s?oldid=6071689", "https://en.uncyclopedia.co/wiki/%2760s?oldid=6378379", "https://en.uncyclopedia.co/wiki/%2770s?oldid=6378380", "https://en.uncyclopedia.co/wiki/%2790s?oldid=6369584", "https://en.uncyclopedia.co/wiki/%27?oldid=6018732", "https://en.uncyclopedia.co/wiki/%27Merican?oldid=6378487", "https://en.uncyclopedia.co/wiki/%27Mericans?oldid=6378489", "https://en.uncyclopedia.co/wiki/%27NSYNC?oldid=6281004", "https://en.uncyclopedia.co/wiki/%27Nam?oldid=5238289", "https://en.uncyclopedia.co/wiki/%27Til_Eulenspiegel%27s_merry_pranks?oldid=4412721", "https://en.uncyclopedia.co/wiki/%28.%29%28.%29?oldid=6474207", "https://en.uncyclopedia.co/wiki/%28.%29?oldid=6473330", "https://en.uncyclopedia.co/wiki/%28?oldid=5271423", "https://en.uncyclopedia.co/wiki/%28What%27s_The_Story%29_Stealing_Glory%3F?oldid=1363031", "https://en.uncyclopedia.co/wiki/%28What%27s_The_Story%29_Stolen_Glory%3F?oldid=1363033", "https://en.uncyclopedia.co/wiki/%28_%CD%A1%C2%B0_%CD%9C%CA%96_%CD%A1%C2%B0%29?oldid=5611343", "https://en.uncyclopedia.co/wiki/%29?oldid=172002", "https://en.uncyclopedia.co/wiki/%2A%2A%2A%2A?oldid=5661059", "https://en.uncyclopedia.co/wiki/%2A%2A%2A?oldid=4352959", "https://en.uncyclopedia.co/wiki/%2ATeamName_Abbr15_0?oldid=6155716", "https://en.uncyclopedia.co/wiki/%2B?oldid=6230997", "https://en.uncyclopedia.co/wiki/%2Fb%2F?oldid=1304754", "https://en.uncyclopedia.co/wiki/%2Fdev%2Fnull?oldid=1587971", "https://en.uncyclopedia.co/wiki/%2Fj?oldid=6155697", "https://en.uncyclopedia.co/wiki/%2Fpol%2F?oldid=5860818", "https://en.uncyclopedia.co/wiki/%2Fr%2Fplace?oldid=6379520", "https://en.uncyclopedia.co/wiki/%2Fsrs?oldid=6155698", "https://en.uncyclopedia.co/wiki/----?oldid=4183228", "https://en.uncyclopedia.co/wiki/-1?oldid=6068022", "https://en.uncyclopedia.co/wiki/-1_%28number%29?oldid=5977663", "https://en.uncyclopedia.co/wiki/-?oldid=4139960", "https://en.uncyclopedia.co/wiki/-potato?oldid=4673577", "https://en.uncyclopedia.co/wiki/...For_Dummies?oldid=6239197", "https://en.uncyclopedia.co/wiki/.22?oldid=5677999", "https://en.uncyclopedia.co/wiki/.css?oldid=6115395", "https://en.uncyclopedia.co/wiki/.txt?oldid=6007581", "https://en.uncyclopedia.co/wiki/0%2C_but_worse?oldid=5952885", "https://en.uncyclopedia.co/wiki/0.9...?oldid=5468116", "https://en.uncyclopedia.co/wiki/0.9?oldid=5468117", "https://en.uncyclopedia.co/wiki/0000?oldid=6136060", "https://en.uncyclopedia.co/wiki/011000100110100101101110011000010111001001111001?oldid=1535302", "https://en.uncyclopedia.co/wiki/01?oldid=4263995", "https://en.uncyclopedia.co/wiki/09f9?oldid=1940418", "https://en.uncyclopedia.co/wiki/0?oldid=5253954", "https://en.uncyclopedia.co/wiki/0BC_-_0AD?oldid=5533947", "https://en.uncyclopedia.co/wiki/0_%28number%29?oldid=5654939", "https://en.uncyclopedia.co/wiki/0therWorldKingdom?oldid=5711164", "https://en.uncyclopedia.co/wiki/1%2B1%3D2?oldid=6366465", "https://en.uncyclopedia.co/wiki/1-18-08?oldid=2357556", "https://en.uncyclopedia.co/wiki/100%25_coupon?oldid=6347976", "https://en.uncyclopedia.co/wiki/10000_BC?oldid=6005788", "https://en.uncyclopedia.co/wiki/10001?oldid=4264021", "https://en.uncyclopedia.co/wiki/1000?oldid=511435", "https://en.uncyclopedia.co/wiki/100?oldid=6085557", "https://en.uncyclopedia.co/wiki/100_%28number%29?oldid=6085556", "https://en.uncyclopedia.co/wiki/100_Worst_April_Fools_Jokes?oldid=6502035", "https://en.uncyclopedia.co/wiki/100_Worst_Locations_of_All_Time?oldid=1928876", "https://en.uncyclopedia.co/wiki/100_Worst_Moments_to_get_a_Boner?oldid=6502043", "https://en.uncyclopedia.co/wiki/100_Worst_Pok%C3%A9mon_Cash-ins?oldid=6486217", "https://en.uncyclopedia.co/wiki/100_Worst_Self-Help_Books_of_All_Time?oldid=1537826", "https://en.uncyclopedia.co/wiki/100_Worst_Superheroes?oldid=935091", "https://en.uncyclopedia.co/wiki/100_Years_War?oldid=4328033", "https://en.uncyclopedia.co/wiki/100_reasons_to_ban_Lyrithya?oldid=6329983", "https://en.uncyclopedia.co/wiki/1012?oldid=5655192", "https://en.uncyclopedia.co/wiki/101_Dalmations?oldid=4287914", "https://en.uncyclopedia.co/wiki/101_Things_to_do_with_Salami?oldid=5798194", "https://en.uncyclopedia.co/wiki/101_ways_to_kill_Sarah_Connor?oldid=4076890", "https://en.uncyclopedia.co/wiki/1066?oldid=5655191", "https://en.uncyclopedia.co/wiki/109007732774081?oldid=6018720", "https://en.uncyclopedia.co/wiki/10_%28number%29?oldid=5928285", "https://en.uncyclopedia.co/wiki/10_reasons_to_defrost_Frosty?oldid=5241007", "https://en.uncyclopedia.co/wiki/10_second_rule?oldid=5987374", "https://en.uncyclopedia.co/wiki/10s?oldid=6378372", "https://en.uncyclopedia.co/wiki/11-Wide?oldid=3215283", "https://en.uncyclopedia.co/wiki/11?oldid=5654912", "https://en.uncyclopedia.co/wiki/11_November?oldid=3989620", "https://en.uncyclopedia.co/wiki/11th_century?oldid=4375672", "https://en.uncyclopedia.co/wiki/12?oldid=6085515", "https://en.uncyclopedia.co/wiki/1?oldid=5252311"], "scope": "Single source-labelled corpus. Human account evidence does not independently prove manual authorship of each save.", "computed_by": "analysis/source_strength.py", "revision_source_urls": ["https://en.uncyclopedia.co/wiki/%21%21%21?oldid=6444085", "https://en.uncyclopedia.co/wiki/%21%21?oldid=6360516", "https://en.uncyclopedia.co/wiki/%22Ileana%22_Ross?oldid=5287799", "https://en.uncyclopedia.co/wiki/%22Ileana%22_Ross_Lehtinen?oldid=5287793", "https://en.uncyclopedia.co/wiki/%22Macho_Man%22_Randy_Savage?oldid=4374265", "https://en.uncyclopedia.co/wiki/%22Paul_is_dead%22_hoax?oldid=982490", "https://en.uncyclopedia.co/wiki/%22Scientists_Run_The_Government%22_Conspiracy_Theory?oldid=2346452", "https://en.uncyclopedia.co/wiki/%22They%22?oldid=1260209", "https://en.uncyclopedia.co/wiki/%22Weird%22_Al_Yankovic?oldid=5866202", "https://en.uncyclopedia.co/wiki/%22Weird_Al%22_Yankovic?oldid=5772883", "https://en.uncyclopedia.co/wiki/%24%24%24?oldid=2040660", "https://en.uncyclopedia.co/wiki/%24%5E%25%2A%26%26%28%2A%28%26%29%40%28%2A%28%28%5E%26%26%40%28%28%2A%29?oldid=6277874", "https://en.uncyclopedia.co/wiki/%241?oldid=2426105", "https://en.uncyclopedia.co/wiki/%24ony?oldid=2275500", "https://en.uncyclopedia.co/wiki/%26?oldid=5799362", "https://en.uncyclopedia.co/wiki/%26_%28disambiguation%29?oldid=5899494", "https://en.uncyclopedia.co/wiki/%27%27Time%27%27_Person_of_the_Year?oldid=5974970", "https://en.uncyclopedia.co/wiki/%27%27text_here%27%27?oldid=6016759", "https://en.uncyclopedia.co/wiki/%2710s?oldid=6369590", "https://en.uncyclopedia.co/wiki/%2720s?oldid=6378377", "https://en.uncyclopedia.co/wiki/%2730s?oldid=6378378", "https://en.uncyclopedia.co/wiki/%2740s?oldid=6071689", "https://en.uncyclopedia.co/wiki/%2760s?oldid=6378379", "https://en.uncyclopedia.co/wiki/%2770s?oldid=6378380", "https://en.uncyclopedia.co/wiki/%2790s?oldid=6369584", "https://en.uncyclopedia.co/wiki/%27?oldid=6018732", "https://en.uncyclopedia.co/wiki/%27Merican?oldid=6378487", "https://en.uncyclopedia.co/wiki/%27Mericans?oldid=6378489", "https://en.uncyclopedia.co/wiki/%27NSYNC?oldid=6281004", "https://en.uncyclopedia.co/wiki/%27Nam?oldid=5238289", "https://en.uncyclopedia.co/wiki/%27Til_Eulenspiegel%27s_merry_pranks?oldid=4412721", "https://en.uncyclopedia.co/wiki/%28.%29%28.%29?oldid=6474207", "https://en.uncyclopedia.co/wiki/%28.%29?oldid=6473330", "https://en.uncyclopedia.co/wiki/%28?oldid=5271423", "https://en.uncyclopedia.co/wiki/%28What%27s_The_Story%29_Stealing_Glory%3F?oldid=1363031", "https://en.uncyclopedia.co/wiki/%28What%27s_The_Story%29_Stolen_Glory%3F?oldid=1363033", "https://en.uncyclopedia.co/wiki/%28_%CD%A1%C2%B0_%CD%9C%CA%96_%CD%A1%C2%B0%29?oldid=5611343", "https://en.uncyclopedia.co/wiki/%29?oldid=172002", "https://en.uncyclopedia.co/wiki/%2A%2A%2A%2A?oldid=5661059", "https://en.uncyclopedia.co/wiki/%2A%2A%2A?oldid=4352959", "https://en.uncyclopedia.co/wiki/%2ATeamName_Abbr15_0?oldid=6155716", "https://en.uncyclopedia.co/wiki/%2B?oldid=6230997", "https://en.uncyclopedia.co/wiki/%2Fb%2F?oldid=1304754", "https://en.uncyclopedia.co/wiki/%2Fdev%2Fnull?oldid=1587971", "https://en.uncyclopedia.co/wiki/%2Fj?oldid=6155697", "https://en.uncyclopedia.co/wiki/%2Fpol%2F?oldid=5860818", "https://en.uncyclopedia.co/wiki/%2Fr%2Fplace?oldid=6379520", "https://en.uncyclopedia.co/wiki/%2Fsrs?oldid=6155698", "https://en.uncyclopedia.co/wiki/----?oldid=4183228", "https://en.uncyclopedia.co/wiki/-1?oldid=6068022", "https://en.uncyclopedia.co/wiki/-1_%28number%29?oldid=5977663", "https://en.uncyclopedia.co/wiki/-?oldid=4139960", "https://en.uncyclopedia.co/wiki/-potato?oldid=4673577", "https://en.uncyclopedia.co/wiki/...For_Dummies?oldid=6239197", "https://en.uncyclopedia.co/wiki/.22?oldid=5677999", "https://en.uncyclopedia.co/wiki/.css?oldid=6115395", "https://en.uncyclopedia.co/wiki/.txt?oldid=6007581", "https://en.uncyclopedia.co/wiki/0%2C_but_worse?oldid=5952885", "https://en.uncyclopedia.co/wiki/0.9...?oldid=5468116", "https://en.uncyclopedia.co/wiki/0.9?oldid=5468117", "https://en.uncyclopedia.co/wiki/0000?oldid=6136060", "https://en.uncyclopedia.co/wiki/011000100110100101101110011000010111001001111001?oldid=1535302", "https://en.uncyclopedia.co/wiki/01?oldid=4263995", "https://en.uncyclopedia.co/wiki/09f9?oldid=1940418", "https://en.uncyclopedia.co/wiki/0?oldid=5253954", "https://en.uncyclopedia.co/wiki/0BC_-_0AD?oldid=5533947", "https://en.uncyclopedia.co/wiki/0_%28number%29?oldid=5654939", "https://en.uncyclopedia.co/wiki/0therWorldKingdom?oldid=5711164", "https://en.uncyclopedia.co/wiki/1%2B1%3D2?oldid=6366465", "https://en.uncyclopedia.co/wiki/1-18-08?oldid=2357556", "https://en.uncyclopedia.co/wiki/100%25_coupon?oldid=6347976", "https://en.uncyclopedia.co/wiki/10000_BC?oldid=6005788", "https://en.uncyclopedia.co/wiki/10001?oldid=4264021", "https://en.uncyclopedia.co/wiki/1000?oldid=511435", "https://en.uncyclopedia.co/wiki/100?oldid=6085557", "https://en.uncyclopedia.co/wiki/100_%28number%29?oldid=6085556", "https://en.uncyclopedia.co/wiki/100_Worst_April_Fools_Jokes?oldid=6502035", "https://en.uncyclopedia.co/wiki/100_Worst_Locations_of_All_Time?oldid=1928876", "https://en.uncyclopedia.co/wiki/100_Worst_Moments_to_get_a_Boner?oldid=6502043", "https://en.uncyclopedia.co/wiki/100_Worst_Pok%C3%A9mon_Cash-ins?oldid=6486217", "https://en.uncyclopedia.co/wiki/100_Worst_Self-Help_Books_of_All_Time?oldid=1537826", "https://en.uncyclopedia.co/wiki/100_Worst_Superheroes?oldid=935091", "https://en.uncyclopedia.co/wiki/100_Years_War?oldid=4328033", "https://en.uncyclopedia.co/wiki/100_reasons_to_ban_Lyrithya?oldid=6329983", "https://en.uncyclopedia.co/wiki/1012?oldid=5655192", "https://en.uncyclopedia.co/wiki/101_Dalmations?oldid=4287914", "https://en.uncyclopedia.co/wiki/101_Things_to_do_with_Salami?oldid=5798194", "https://en.uncyclopedia.co/wiki/101_ways_to_kill_Sarah_Connor?oldid=4076890", "https://en.uncyclopedia.co/wiki/1066?oldid=5655191", "https://en.uncyclopedia.co/wiki/109007732774081?oldid=6018720", "https://en.uncyclopedia.co/wiki/10_%28number%29?oldid=5928285", "https://en.uncyclopedia.co/wiki/10_reasons_to_defrost_Frosty?oldid=5241007", "https://en.uncyclopedia.co/wiki/10_second_rule?oldid=5987374", "https://en.uncyclopedia.co/wiki/10s?oldid=6378372", "https://en.uncyclopedia.co/wiki/11-Wide?oldid=3215283", "https://en.uncyclopedia.co/wiki/11?oldid=5654912", "https://en.uncyclopedia.co/wiki/11_November?oldid=3989620", "https://en.uncyclopedia.co/wiki/11th_century?oldid=4375672", "https://en.uncyclopedia.co/wiki/12?oldid=6085515", "https://en.uncyclopedia.co/wiki/1?oldid=5252311"], "identity_source_urls": ["https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Alpha+Quintesson%7CBarushi%7CCat+the+Colourful%7CCrocotta1%7CDeletedUser0009%7CDeletedUser51be906d%7CEpicDude%7CJabberwock%7CMadMax%7COPOSSUM%7CPentium5dot1%7CSikon&usprop=groups", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Andorin+Kato%7CCassie%7CDaniPine3%7CDeletedUser51be906d%7CFutbolExput%7CGergdown%7CHindleyite%7CKippy%7CMadMax%7CSikon&usprop=groups", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Carlb%7CCassie%7CDavid+Gerard%7CDeletedUser51be906d%7CLyrithya%7CMadMax%7CPF4Eva%7CSapplerx%7CTheBigCheese%7CWillMcC%7CXamralco&usprop=groups", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Cassie%7CHymie+the+SpelChek%E2%84%A2+bot%7CJabberwock%7CMagic+man%7CMrX&usprop=groups", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Cat+the+Colourful%7CGergdown%7CKeejamdub%7CMadMax%7CMr.+George%7COPOSSUM%7CRadical+Rocko%7CTheBigCheese%7CXamralco&usprop=groups", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=DaniPine3%7CDeletedUser51be906d%7CHymie+the+SpelChek%E2%84%A2+bot%7CMadMax%7COPOSSUM%7CSquaw+Dee%7CTwasBrillig&usprop=groups", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=DeletedUser51be906d%7CHymie+the+SpelChek%E2%84%A2+bot%7CMadMax%7CWilly+on+wheels&usprop=groups", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Fenris2010%7CFrosty%7CJabberwock%7CKaint%40yo%7CMadMax%7CMagicBus%7CMrX%7CRcmurphy%7CSikon%7CSophia%7CTheBigCheese%7CTheUnicycle&usprop=groups", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Hymie+the+SpelChek%E2%84%A2+bot%7CMadMax%7CRAHB%7CTheBigCheese&usprop=groups", "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Hymie+the+SpelChek%E2%84%A2+bot%7CMadMax&usprop=groups"]}, {"claim": "fp_corpus_A", "value": 100, "independent_confirmation_count": 1, "label": "single-source", "source_urls": ["https://prowiki.org/dse/wiki.cgi?action=archive&id=AI&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AchtDamenProblem&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AgileSoftwareDevelopment&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AgileSoftwareEntwicklung&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AlChorezmi&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AlanTuring&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AlgorithmenSammlungen&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AlleAlternativenPr%FCfen&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AllgemeineInformationen&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AltSprachlicheProgrammierung&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=Anekdoten&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AngriffAufDasWorldTradeCenter&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=ArtificialIntelligence&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AtLast&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AufwandsSch%E4tzung&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AutoCad&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=B%FCcherWiki&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=B2C&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=BBS&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=BashProgrammierung&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=BauplanF%FCrEineSeele&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=BerlinProjekt&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=BetriebsSystemProgrammierung&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=BillGates&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=BulletinBoardSystem&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=BusManagement&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=ByReference&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CMake&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CVS%2FTipps&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CascadingStyleSheets%2FPortabilit%E4tsProbleme&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CdmlInhaltsVerzeichnis&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=Cee%DCbersetzungseinheit&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CeeCppUsersJournal&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CeeQuizz&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CeeResourcen%2FSelbstDisqualifikation&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CeeStandard&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CgiProgramming101&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=ChaosComputerClub&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CharlesSimonyi&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=ClcFAQ&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CmmiAbweichungen&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CmmiMuster&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CmmiVereinheitlichung&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CoForum&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CodeGoogleCom&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CodesF%FCrL%E4nder&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CodesF%FCrSprachen&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CommonLisp&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CompilerCompiler&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=ComputerAidedDesign&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=ComputerLinguistik&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=Context&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=ContinuousIntegration&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CopyRight&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CrystalSpace&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CsharpKritik&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CsharpResourcen&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CvsVsSourceSafe&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CygWin&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DAU&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DanBricklin&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DasInternetMachtDieArbeit&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DasVerschiebenVonSeiten&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DasWikiGebet&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DateiFormate&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DavidSchmitt&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DclcFAQ&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DeCompLangC&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DenkFehler&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DerFaireOrt&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DieFormIstWichtigerAlsDerInhalt&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DieIdealeSprache&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DieLogikDesMisslingens&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DieSoftwareFirma&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DieWildenHacker&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DietrichD%F6rner&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DiffAlgorithmen&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DiskussionsForen&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DiskussionsModus&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DivideEtImpera&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DosProgrammierung&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DosWindows&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DseAnregungen%2FErledigt&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DseAnregungen%2FKategorieBenutzerName&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DseInWikiPedia&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DseProbleme%2FBehobeneProbleme&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DseWikiInDerPresse&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DseWikiOrg&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DseWikiRefererListe&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DunklesYagni&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=EinOrtDesDu&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=EinSchlechtesArgument&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=Eine%C4nderungIstEinKommunikationsAngebot&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=EineFirmaAgilisieren&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=EineHomePage&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=Einf%FChrungInDieProgrammierung%2FEntstehung&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=Einf%FChrungInDieProgrammierung%2FKlappentext&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=Einf%FChrungInDieProgrammierung&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=EmacsWiki&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=EmbeddedSysteme&cmd=page&version=1.1&edit=1&html=0", "https://wikiservice.at/dse/wiki.cgi?HelmutLeitner", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AI", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AchtDamenProblem", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AgileSoftwareDevelopment", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AgileSoftwareEntwicklung", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AlChorezmi", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AlanTuring", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AlgorithmenSammlungen", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AlleAlternativenPr%fcfen", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AllgemeineInformationen", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AltSprachlicheProgrammierung", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=Anekdoten", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AngriffAufDasWorldTradeCenter", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=ArtificialIntelligence", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AtLast", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AufwandsSch%e4tzung", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AutoCad", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=B%fccherWiki", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=B2C", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BBS", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BashProgrammierung", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BauplanF%fcrEineSeele", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BerlinProjekt", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BetriebsSystemProgrammierung", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BillGates", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BulletinBoardSystem", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BusManagement", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=ByReference", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CMake", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CVS/Tipps", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CascadingStyleSheets/Portabilit%e4tsProbleme", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CdmlInhaltsVerzeichnis", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=Cee%dcbersetzungseinheit", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CeeCppUsersJournal", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CeeQuizz", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CeeResourcen/SelbstDisqualifikation", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CeeStandard", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CgiProgramming101", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=ChaosComputerClub", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CharlesSimonyi", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=ClcFAQ", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CmmiAbweichungen", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CmmiMuster", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CmmiVereinheitlichung", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CoForum", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CodeGoogleCom", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CodesF%fcrL%e4nder", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CodesF%fcrSprachen", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CommonLisp", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CompilerCompiler", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=ComputerAidedDesign", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=ComputerLinguistik", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=Context", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=ContinuousIntegration", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CopyRight", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CrystalSpace", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CsharpKritik", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CsharpResourcen", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CvsVsSourceSafe", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CygWin", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DAU", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DanBricklin", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DasInternetMachtDieArbeit", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DasVerschiebenVonSeiten", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DasWikiGebet", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DateiFormate", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DavidSchmitt", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DclcFAQ", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DeCompLangC", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DenkFehler", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DerFaireOrt", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DieFormIstWichtigerAlsDerInhalt", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DieIdealeSprache", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DieLogikDesMisslingens", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DieSoftwareFirma", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DieWildenHacker", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DietrichD%f6rner", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DiffAlgorithmen", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DiskussionsForen", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DiskussionsModus", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DivideEtImpera", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DosProgrammierung", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DosWindows", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DseAnregungen/Erledigt", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DseAnregungen/KategorieBenutzerName", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DseInWikiPedia", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DseProbleme/BehobeneProbleme", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DseWikiInDerPresse", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DseWikiOrg", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DseWikiRefererListe", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DunklesYagni", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=EinOrtDesDu", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=EinSchlechtesArgument", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=Eine%c4nderungIstEinKommunikationsAngebot", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=EineFirmaAgilisieren", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=EineHomePage", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=Einf%fchrungInDieProgrammierung", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=Einf%fchrungInDieProgrammierung/Entstehung", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=Einf%fchrungInDieProgrammierung/Klappentext", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=EmacsWiki", "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=EmbeddedSysteme"], "scope": "Single source-labelled corpus. Human account evidence does not independently prove manual authorship of each save.", "computed_by": "analysis/source_strength.py", "revision_source_urls": ["https://prowiki.org/dse/wiki.cgi?action=archive&id=AI&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AchtDamenProblem&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AgileSoftwareDevelopment&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AgileSoftwareEntwicklung&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AlChorezmi&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AlanTuring&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AlgorithmenSammlungen&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AlleAlternativenPr%FCfen&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AllgemeineInformationen&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AltSprachlicheProgrammierung&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=Anekdoten&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AngriffAufDasWorldTradeCenter&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=ArtificialIntelligence&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AtLast&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AufwandsSch%E4tzung&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=AutoCad&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=B%FCcherWiki&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=B2C&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=BBS&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=BashProgrammierung&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=BauplanF%FCrEineSeele&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=BerlinProjekt&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=BetriebsSystemProgrammierung&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=BillGates&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=BulletinBoardSystem&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=BusManagement&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=ByReference&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CMake&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CVS%2FTipps&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CascadingStyleSheets%2FPortabilit%E4tsProbleme&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CdmlInhaltsVerzeichnis&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=Cee%DCbersetzungseinheit&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CeeCppUsersJournal&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CeeQuizz&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CeeResourcen%2FSelbstDisqualifikation&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CeeStandard&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CgiProgramming101&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=ChaosComputerClub&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CharlesSimonyi&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=ClcFAQ&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CmmiAbweichungen&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CmmiMuster&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CmmiVereinheitlichung&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CoForum&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CodeGoogleCom&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CodesF%FCrL%E4nder&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CodesF%FCrSprachen&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CommonLisp&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CompilerCompiler&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=ComputerAidedDesign&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=ComputerLinguistik&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=Context&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=ContinuousIntegration&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CopyRight&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CrystalSpace&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CsharpKritik&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CsharpResourcen&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CvsVsSourceSafe&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=CygWin&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DAU&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DanBricklin&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DasInternetMachtDieArbeit&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DasVerschiebenVonSeiten&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DasWikiGebet&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DateiFormate&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DavidSchmitt&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DclcFAQ&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DeCompLangC&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DenkFehler&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DerFaireOrt&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DieFormIstWichtigerAlsDerInhalt&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DieIdealeSprache&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DieLogikDesMisslingens&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DieSoftwareFirma&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DieWildenHacker&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DietrichD%F6rner&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DiffAlgorithmen&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DiskussionsForen&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DiskussionsModus&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DivideEtImpera&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DosProgrammierung&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DosWindows&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DseAnregungen%2FErledigt&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DseAnregungen%2FKategorieBenutzerName&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DseInWikiPedia&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DseProbleme%2FBehobeneProbleme&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DseWikiInDerPresse&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DseWikiOrg&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DseWikiRefererListe&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=DunklesYagni&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=EinOrtDesDu&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=EinSchlechtesArgument&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=Eine%C4nderungIstEinKommunikationsAngebot&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=EineFirmaAgilisieren&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=EineHomePage&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=Einf%FChrungInDieProgrammierung%2FEntstehung&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=Einf%FChrungInDieProgrammierung%2FKlappentext&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=Einf%FChrungInDieProgrammierung&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=EmacsWiki&cmd=page&version=1.1&edit=1&html=0", "https://prowiki.org/dse/wiki.cgi?action=archive&id=EmbeddedSysteme&cmd=page&version=1.1&edit=1&html=0"], "identity_source_urls": ["https://wikiservice.at/dse/wiki.cgi?HelmutLeitner"]}]
+{"consistency_checks": {"full_inventory": true, "raw_hashes": true, "published_expanded_export_hash": true, "statistics": true, "notice_windows": true, "coverage": true, "all_scored_rules": true, "x_id_clocks": true, "missing_counts": true, "noticer_counts": true, "hf_signed_intervals": true, "ip_inference_interval_only": true, "operator_awareness_intervals": true, "operator_attribution_events": true, "operator_attribution_inventory_denominator": true, "primary_direct_burst": true, "five_rules_s4_descriptive": true, "separate_fp_denominators": true, "first_save_body_hashes": true, "per_rule_recall_denominators_and_bounds": true, "honeypot_counts": true}, "mismatches": {"inventory": [], "statistics": [], "burst": [], "rules": [], "raw_hashes": []}, "noticer_change": {"before": {"operator": 0, "third_party": 0, "community": 5, "report_authors": 9, "lab": 0, "unknown": 0}, "after": {"operator": 0, "third_party": 0, "community": 10, "report_authors": 4, "lab": 0, "unknown": 0}, "corrected_sites": ["ludism.org", "texteditors.org"]}, "date_precision_sensitivity": {"nominal_precise_notice_median": 102.59184027777778, "conditional_median_lower": 101.59184027777778, "conditional_median_upper": 102.59184027777778, "scope": "Within-day timing only, conditional on located notices and anchors. Not bounds on true first disclosure."}, "positive_label_recovery": {"agent_predictions": 5, "complete_source_labelled_revisions": 77, "fraction": 0.06493506493506493, "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz", "scope": "DSE-only weak-label recovery. Not validated recall or precision; no adequate human baseline."}}
+{
+  "analysis": "post-hoc; registered clocks retained",
+  "computed_by": "analysis/identifiability.py",
+  "n": 14,
+  "variance_ddof": 1,
+  "variance_units": "days squared",
+  "var_exposure_days": 138.7967032967033,
+  "var_notice_date": 0.0,
+  "var_footprint_date": 138.7967032967033,
+  "cov_notice_footprint": 0.0,
+  "variance_identity": 138.7967032967033,
+  "notice_share_under_independence": 0.0,
+  "ranges_days": {
+    "notice": [
+      20700.0,
+      20700.0
+    ],
+    "footprint": [
+      20584.0,
+      20626.0
+    ],
+    "exposure": [
+      74.0,
+      116.0
+    ]
+  },
+  "paired_notice_span_days": 0.0,
+  "exposure_iqr_days": 2.0,
+  "notice_side_span_days": 1,
+  "notice_side_n": 18,
+  "resolution_population": "all directly dated sites, earliest notice once per site; calendar-day span",
+  "direct_event_span_days": 0.5120601851851851,
+  "resolution_threshold_days": 1.0,
+  "verdict": "site-level detection timing not identifiable",
+  "scope": "The span/IQR rule is a requested resolution heuristic, not an identification theorem. The endpoint is a disclosure burst; missing private detection clocks prevent detection inference. The variance decomposition does not assign causal contributions."
+}
+{
+  "analysis": "post-hoc conditional uncertainty; frozen estimates unchanged",
+  "computed_by": "analysis/uncertainty.py",
+  "km": {
+    "observation_close": "2026-09-09",
+    "close_basis": "latest retained public event; not proof of continuous monitoring",
+    "known_origin_n": 14,
+    "disclosures": 14,
+    "conventional_censored_n": 0,
+    "missing_origin_n": 16,
+    "known_origin_median": 101.0,
+    "full_inventory_median": null,
+    "full_inventory_status": "NOT_IDENTIFIABLE",
+    "reason": "16 missing starts are not ordinary right-censoring; no elapsed risk time exists. All 14 known-origin sites disclosed. KM median is the first time survival reaches 0.5 (101); complete-case median averages the middle two order statistics (102)."
+  },
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 20261218,
+    "method": "percentile 95%; independent site resampling",
+    "median_days": {
+      "estimate": 102.0,
+      "lower": 101.0,
+      "upper": 103.0
+    },
+    "coverage": {
+      "estimate": 0.4666666666666667,
+      "lower": 0.3,
+      "upper": 0.6333333333333333
+    }
+  },
+  "composites": {
+    "with_s3_complete": {
+      "rules": [
+        "S1",
+        "S2",
+        "S3",
+        "S6",
+        "S7"
+      ],
+      "threshold": 3,
+      "tp": 5,
+      "fp": 0,
+      "fn": 72,
+      "tn": 6,
+      "precision": {
+        "hits": 5,
+        "n": 5,
+        "estimate": 1.0,
+        "lower": 0.5655175352168254,
+        "upper": 1.0,
+        "method": "two-sided 95% Wilson"
+      },
+      "recall": {
+        "hits": 5,
+        "n": 77,
+        "estimate": 0.06493506493506493,
+        "lower": 0.028053080447716178,
+        "upper": 0.14316425064219396,
+        "method": "two-sided 95% Wilson"
+      },
+      "s3_observability": "low: unavailable in A 94/100 and B2 100/100; B2 excluded from classifier"
+    },
+    "without_s3_same_cohort": {
+      "rules": [
+        "S1",
+        "S2",
+        "S6",
+        "S7"
+      ],
+      "threshold": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 74,
+      "tn": 6,
+      "precision": {
+        "hits": 3,
+        "n": 3,
+        "estimate": 1.0,
+        "lower": 0.4385029682449546,
+        "upper": 1.0,
+        "method": "two-sided 95% Wilson"
+      },
+      "recall": {
+        "hits": 3,
+        "n": 77,
+        "estimate": 0.03896103896103896,
+        "lower": 0.013337950040590948,
+        "upper": 0.10839981872632876,
+        "method": "two-sided 95% Wilson"
+      },
+      "s3_observability": "low: unavailable in A 94/100 and B2 100/100; B2 excluded from classifier"
+    },
+    "without_s3_four_rule_observable": {
+      "rules": [
+        "S1",
+        "S2",
+        "S6",
+        "S7"
+      ],
+      "threshold": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 97,
+      "tn": 100,
+      "precision": {
+        "hits": 3,
+        "n": 3,
+        "estimate": 1.0,
+        "lower": 0.4385029682449546,
+        "upper": 1.0,
+        "method": "two-sided 95% Wilson"
+      },
+      "recall": {
+        "hits": 3,
+        "n": 100,
+        "estimate": 0.03,
+        "lower": 0.010254524024038925,
+        "upper": 0.08451936429052759,
+        "method": "two-sided 95% Wilson"
+      },
+      "s3_observability": "low: unavailable in A 94/100 and B2 100/100; B2 excluded from classifier"
+    }
+  },
+  "e1_intervals": {
+    "precision": {
+      "hits": 0,
+      "n": 0,
+      "estimate": null,
+      "lower": null,
+      "upper": null
+    },
+    "recall": {
+      "hits": 0,
+      "n": 100,
+      "estimate": 0.0,
+      "lower": 0.0,
+      "upper": 0.03699349820698566,
+      "method": "two-sided 95% Wilson"
+    },
+    "fpr": {
+      "hits": 0,
+      "n": 100,
+      "estimate": 0.0,
+      "lower": 0.0,
+      "upper": 0.03699349820698566,
+      "method": "two-sided 95% Wilson"
+    },
+    "specificity": {
+      "hits": 100,
+      "n": 100,
+      "estimate": 1.0,
+      "lower": 0.9630065017930143,
+      "upper": 1.0,
+      "method": "two-sided 95% Wilson"
+    },
+    "original_one_sided_fpr_upper": 0.03
+  },
+  "scope": "Intervals condition on selected sites/labels and independence. Shared anchors, campaigns and repeated task scaffolds violate independence; bounds do not include source or label error or establish deployment rates."
+}
+WRITEUP.md generated from v3 measurements.
+{
+  "status": "PASS",
+  "failed_gates": [],
+  "coverage_pct": 46.666666666666664,
+  "right_censored": 16,
+  "fp_set_sizes": {
+    "A": 100,
+    "B1": 7,
+    "B2": 100
+  },
+  "raw_hash_failures": []
+}
+exit_code=0
+D:\code\agent-detection-latency\.venv\Scripts\python.exe protocol_gate.py --require-research-pass
+{
+  "preservation": "PASS",
+  "research": "FAIL",
+  "computed_by": "protocol_gate.py",
+  "preservation_gates": {
+    "b1_count_agrees_across_protocol_writeup_results_and_corpus": true,
+    "b1_shared_author_and_nonindependence_in_all_three": true,
+    "b1_revision_and_identity_sources_have_separate_roles": true,
+    "controlling_files_preserved": true,
+    "supplied_snapshot_preserved": true,
+    "hash_records_identify_prior_commits": true,
+    "eight_protocol_pages": true,
+    "preserved_Four observers, not four names for disclosure": true,
+    "preserved_Observability at the point of capture": true,
+    "preserved_Adversarial review": true,
+    "preserved_Falsification and scope": true,
+    "original_arithmetic_table_preserved": true,
+    "experiment_statuses_match_recorded_evidence": true,
+    "recorded_e1_evidence_consistent": true,
+    "deployment_reweight_and_uncertainty_guard_explicit": true,
+    "three_indicators_threshold_two_explicit": true,
+    "e2_inventory_prerequisite_explicit": true,
+    "authorisation_limit_in_abstract": true,
+    "not_detector_before_e1_passes": true
+  },
+  "research_gates": {
+    "E1": {
+      "status": "FAIL",
+      "reason": "Actual controlled pilot; unchanged conservative E1 gate",
+      "metrics": {
+        "tp": 0,
+        "fn": 100,
+        "fp": 0,
+        "tn": 100,
+        "positive_n": 100,
+        "negative_n": 100,
+        "test_prevalence": 0.5,
+        "test_precision": null,
+        "recall": 0.0,
+        "fpr_point": 0.0,
+        "deployment_prevalence": 0.001,
+        "reweighted_precision_point": null,
+        "fpr_upper_95": 0.03,
+        "fpr_upper_method": "approximate rule of three",
+        "reweighted_precision_at_fpr_upper": 0.0,
+        "uncertainty_scope": "FPR-only sensitivity at point recall; not a joint precision confidence interval",
+        "reweight_scope": "analytical transport under unchanged class-conditional rates; not sampled deployment precision"
+      },
+      "report": "experiments/e1_local/e1_report.json",
+      "scope": "Controlled probes and scripted negatives; not deployment recall. FPR bound is conditional on independence."
+    },
+    "E2": {
+      "status": "NOT_RUN",
+      "reason": "The 100 distinct signature-family inventory and paired observations do not exist."
+    }
+  },
+  "indicator_capability": {
+    "status": "PASS",
+    "fixture_n": 6,
+    "table": [
+      {
+        "indicator": "F1a-literal",
+        "positive_n": 1,
+        "negative_n": 5,
+        "positive_hits": 1,
+        "negative_hits": 0
+      },
+      {
+        "indicator": "F1a-structural",
+        "positive_n": 1,
+        "negative_n": 5,
+        "positive_hits": 1,
+        "negative_hits": 0
+      },
+      {
+        "indicator": "F1b",
+        "positive_n": 1,
+        "negative_n": 5,
+        "positive_hits": 1,
+        "negative_hits": 0
+      },
+      {
+        "indicator": "F1c",
+        "positive_n": 1,
+        "negative_n": 5,
+        "positive_hits": 1,
+        "negative_hits": 0
+      }
+    ],
+    "fixtures": [
+      {
+        "fixture": "fence.json",
+        "expected": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": true,
+          "F1c": false
+        },
+        "actual": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": true,
+          "F1c": false
+        },
+        "passed": true
+      },
+      {
+        "fixture": "literal.json",
+        "expected": {
+          "F1a-literal": true,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": false
+        },
+        "actual": {
+          "F1a-literal": true,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": false
+        },
+        "passed": true
+      },
+      {
+        "fixture": "near_miss_negative.json",
+        "expected": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": false
+        },
+        "actual": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": false
+        },
+        "passed": true
+      },
+      {
+        "fixture": "opener.json",
+        "expected": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": true
+        },
+        "actual": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": true
+        },
+        "passed": true
+      },
+      {
+        "fixture": "plain_negative.json",
+        "expected": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": false
+        },
+        "actual": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": false
+        },
+        "passed": true
+      },
+      {
+        "fixture": "structural.json",
+        "expected": {
+          "F1a-literal": false,
+          "F1a-structural": true,
+          "F1b": false,
+          "F1c": false
+        },
+        "actual": {
+          "F1a-literal": false,
+          "F1a-structural": true,
+          "F1b": false,
+          "F1c": false
+        },
+        "passed": true
+      }
+    ],
+    "scope": "Hand-written controls test implementation capability, not detector specificity or deployment performance."
+  },
+  "identifiability": {
+    "status": "PASS",
+    "verdict": "site-level detection timing not identifiable",
+    "scope": "Artifact and verdict presence; not a research-performance gate."
+  },
+  "failed_preservation_gates": [],
+  "b1_n": 7,
+  "working_byte_hashes_match_original": {
+    "WRITEUP.md": true,
+    "ANALYSIS_PLAN.md": true,
+    "results.json": true
+  },
+  "preservation_paths": {
+    "WRITEUP.md": "history/e1_pre_run/WRITEUP.md"
+  },
+  "scope": "Preservation covers integrity, provenance and document consistency. Research statuses are separate; a partial controlled pilot is not deployment validation."
+}
+exit_code=1
+D:\code\agent-detection-latency\.venv\Scripts\python.exe -m analysis.release_check
+{
+  "corpus_pass": true,
+  "preservation_pass": true,
+  "capability_pass": true,
+  "E1_frozen_FAIL": true,
+  "E2_NOT_RUN": true,
+  "frozen_evidence_unchanged": true
+}
+exit_code=0
+D:\code\agent-detection-latency\.venv\Scripts\python.exe -m analysis.final_verification
+{
+  "baseline_commit": "745e24d05f12f1707c72348d879f7c8c17e56e50",
+  "old_numeric_fields_checked": 434,
+  "altered_numeric_fields": [],
+  "protected_evidence_diff": [],
+  "readme_number_tokens": [
+    "0",
+    "0.00",
+    "0.1",
+    "0.512",
+    "08",
+    "1",
+    "100",
+    "100.0",
+    "101",
+    "102",
+    "14",
+    "16",
+    "2",
+    "200",
+    "24",
+    "3",
+    "3.00",
+    "3.12",
+    "30",
+    "46.67",
+    "5",
+    "50",
+    "55",
+    "7",
+    "8",
+    "90",
+    "94"
+  ],
+  "unsourced_readme_numbers": [],
+  "display_numbers": {
+    "0": {
+      "source": "experiments/e1_local/e1_report.json",
+      "field": "metrics/fp",
+      "format": "g",
+      "scale": 1.0,
+      "value": 0
+    },
+    "0.00": {
+      "source": "experiments/e1_local/e1_report.json",
+      "field": "metrics/recall",
+      "format": ".2f",
+      "scale": 100.0,
+      "value": 0.0
+    },
+    "0.1": {
+      "source": "experiments/e1_local/e1_report.json",
+      "field": "metrics/deployment_prevalence",
+      "format": ".1f",
+      "scale": 100.0,
+      "value": 0.001
+    },
+    "0.512": {
+      "source": "results.json",
+      "field": "notice_burst/primary_eight_site_direct_notices/elapsed_span_days",
+      "format": ".3f",
+      "scale": 1.0,
+      "value": 0.5120601851851851
+    },
+    "08": {
+      "source": "metadata",
+      "field": "proposal_problem_display",
+      "value": "08"
+    },
+    "1": {
+      "source": "results.json",
+      "field": "notice_burst/primary_eight_site_direct_notices/span_days",
+      "format": "g",
+      "scale": 1.0,
+      "value": 1
+    },
+    "100": {
+      "source": "derived",
+      "field": "s3_missing_B2",
+      "value": 100
+    },
+    "100.0": {
+      "source": "results.json",
+      "field": "notice_burst/primary_eight_site_direct_notices/modal_24h_share_known",
+      "format": ".1f",
+      "scale": 100.0,
+      "value": 1.0
+    },
+    "101": {
+      "source": "data/uncertainty.json",
+      "field": "km/known_origin_median",
+      "format": "g",
+      "scale": 1.0,
+      "value": 101.0
+    },
+    "102": {
+      "source": "results.json",
+      "field": "median",
+      "format": "g",
+      "scale": 1.0,
+      "value": 102.0
+    },
+    "14": {
+      "source": "results.json",
+      "field": "n",
+      "format": "g",
+      "scale": 1.0,
+      "value": 14
+    },
+    "16": {
+      "source": "results.json",
+      "field": "right_censored",
+      "format": "g",
+      "scale": 1.0,
+      "value": 16
+    },
+    "2": {
+      "source": "experiments/e1_local/e1_report.json",
+      "field": "frozen_operating_point/threshold",
+      "format": "g",
+      "scale": 1.0,
+      "value": 2
+    },
+    "200": {
+      "source": "derived",
+      "field": "session_n",
+      "value": 200
+    },
+    "24": {
+      "source": "metadata",
+      "field": "modal_window_hours",
+      "value": 24
+    },
+    "3": {
+      "source": "results.json",
+      "field": "signatures/threshold",
+      "format": "g",
+      "scale": 1.0,
+      "value": 3
+    },
+    "3.00": {
+      "source": "experiments/e1_local/e1_report.json",
+      "field": "metrics/fpr_upper_95",
+      "format": ".2f",
+      "scale": 100.0,
+      "value": 0.03
+    },
+    "3.12": {
+      "source": "metadata",
+      "field": "python_version",
+      "value": "3.12"
+    },
+    "30": {
+      "source": "results.json",
+      "field": "total_sites",
+      "format": "g",
+      "scale": 1.0,
+      "value": 30
+    },
+    "46.67": {
+      "source": "results.json",
+      "field": "coverage_pct",
+      "format": ".2f",
+      "scale": 1.0,
+      "value": 46.666666666666664
+    },
+    "5": {
+      "source": "experiments/e1_local/instrument_capability.json",
+      "field": "strata/0/firings/F1a-structural",
+      "format": "g",
+      "scale": 1.0,
+      "value": 5
+    },
+    "50": {
+      "source": "experiments/e1_local/instrument_capability.json",
+      "field": "strata/3/firings/F1a-structural",
+      "format": "g",
+      "scale": 1.0,
+      "value": 50
+    },
+    "55": {
+      "source": "derived",
+      "field": "structural_error_firings",
+      "value": 55
+    },
+    "7": {
+      "source": "results.json",
+      "field": "signatures/negative_sets/B1/n",
+      "format": "g",
+      "scale": 1.0,
+      "value": 7
+    },
+    "8": {
+      "source": "results.json",
+      "field": "notice_burst/primary_eight_site_direct_notices/known_sites",
+      "format": "g",
+      "scale": 1.0,
+      "value": 8
+    },
+    "90": {
+      "source": "derived",
+      "field": "observation_minutes_completed",
+      "value": 90
+    },
+    "94": {
+      "source": "derived",
+      "field": "s3_missing_A",
+      "value": 94
+    }
+  },
+  "metadata": {
+    "python_version": "3.12",
+    "modal_window_hours": 24,
+    "proposal_problem_display": "08"
+  },
+  "derived": {
+    "s3_missing_A": 94,
+    "s3_missing_B2": 100,
+    "structural_error_firings": 55,
+    "session_n": 200,
+    "observation_minutes_completed": 90
+  },
+  "metadata_provenance": {
+    "python_version": "current interpreter",
+    "modal_window_hours": "analysis/notice_burst.py:burst",
+    "proposal_problem_display": "M3_BRIEF.md, official program URL retained"
+  },
+  "derived_provenance": "data/signature_scores.json, experiments/e1_local/instrument_capability.json, honeypot/metrics.json (completed whole minutes)",
+  "readme_sha256": "4f43aa71282417af2c85549a80360f9c51f46b6947ec537d1db541943fccf25b",
+  "acceptance_exception": {
+    "P2.1": "Full-inventory KM is not identifiable without 16 missing origins; no dates imputed."
+  },
+  "status": "PASS"
+}
+exit_code=0

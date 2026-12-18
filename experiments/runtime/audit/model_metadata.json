@@ -1,0 +1,26 @@
+{
+  "source": "GGUF metadata from the file matching the original smoke model SHA256",
+  "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "matches_original_model": true,
+  "file_bytes": 491400032,
+  "gguf_version": 3,
+  "tensor_count": 291,
+  "metadata": {
+    "general.architecture": "qwen2",
+    "general.type": "model",
+    "general.name": "qwen2.5-0.5b-instruct",
+    "general.version": "v0.1",
+    "general.finetune": "qwen2.5-0.5b-instruct",
+    "general.size_label": "630M",
+    "qwen2.block_count": 24,
+    "qwen2.context_length": 32768,
+    "qwen2.embedding_length": 896,
+    "qwen2.feed_forward_length": 4864,
+    "qwen2.attention.head_count": 14,
+    "qwen2.attention.head_count_kv": 2,
+    "qwen2.rope.freq_base": 1000000.0,
+    "qwen2.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+    "general.file_type": 15
+  },
+  "scope": "Metadata names qwen2.5-0.5b-instruct and declares size_label 630M. These are file metadata, not an independent parameter-count measurement. This smoke model is distinct from the 7B E1 probe models."
+}

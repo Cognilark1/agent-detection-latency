@@ -108,4 +108,6 @@ The randomized read-only tool comparison has **100 pairs**, median parallel-minu
 
 [Four primary technical source families](audit/sources.json)—WHATWG, CPython, OpenTelemetry and llama.cpp—support the protocol assumptions. They do not independently replicate these timings or the single-source incident numbers. [Current software provenance](audit/software_manifest.json) records packaged libraries; the historical smoke report omitted DLL hashes, so historical build attestation remains incomplete. The burst/IQR heuristic is a descriptive diagnostic, not an identification theorem: measured footprint intervals can differ while every private detection clock remains unobserved.
 
+The [GGUF metadata](audit/model_metadata.json), from the file matching the original model hash, names `qwen2.5-0.5b-instruct` and declares size label `630M`. Those are metadata labels, not a measured parameter count. This tiny smoke model is distinct from the 7B E1 probes; their timings are not comparable.
+
 Unresolved scope: no global trickle-stream deadline, bounded queue item count rather than a total byte budget, no engine-origin attestation, no sustained load guarantee, no real external backend/AA/vLLM/SGLang deployment validation. Passing code, fixture or archive checks does not remove those limits.
