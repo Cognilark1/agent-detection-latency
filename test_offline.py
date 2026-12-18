@@ -1,10 +1,13 @@
 """Synthetic validation only. Fixtures are not experimental observations."""
 
 import copy
+import hashlib
 import math
 import unittest
+from datetime import datetime, timedelta, timezone
 
 import e1
+import e2
 import rates
 
 
@@ -89,6 +92,72 @@ class E1Tests(unittest.TestCase):
             e1.evaluate(duplicate, point, synthetic=True)
         with self.assertRaises(ValueError):
             e1.evaluate([{**rows[0], "label_source_url": "unknown"}], point, synthetic=True)
+
+
+def e2_fixture(published_loss=21, held_loss=3):
+    units = [{"unit_id": f"synthetic-{i}", "family_id": f"synthetic-family-{i}",
+              "signature_sha256": hashlib.sha256(f"synthetic-{i}".encode()).hexdigest(),
+              "eligibility_source_url": "https://example.org/synthetic/eligibility"} for i in range(100)]
+    assignment = e2.assign(units, 17)
+    publication = datetime(2000, 1, 3, tzinfo=timezone.utc)
+    registry = {"units": units, "seed": 17, "assignment": assignment, "held_back_exposed": False,
+                "frozen_utc": "2000-01-01T00:00:00Z", "publication_utc": publication.isoformat(),
+                "publication_source_url": "https://example.org/synthetic/publication"}
+    remaining = {"published": published_loss, "held_back": held_loss}
+    rows = []
+    for unit in units:
+        arm = assignment[unit["unit_id"]]
+        loss = remaining[arm] > 0
+        remaining[arm] -= int(loss)
+        rows.append({"unit_id": unit["unit_id"], "task_id": "synthetic-matched-task",
+                     "signature_sha256": unit["signature_sha256"], "baseline_utc": "2000-01-02T00:00:00Z",
+                     "followup_utc": (publication + timedelta(days=60)).isoformat(),
+                     "baseline_alert": True, "followup_alert": not loss,
+                     "baseline_model": "synthetic-model", "followup_model": "synthetic-model",
+                     "baseline_source_url": "https://example.org/synthetic/baseline",
+                     "followup_source_url": "https://example.org/synthetic/followup",
+                     "agent_label_source_url": "https://example.org/synthetic/label",
+                     "policy_grant_source_url": "https://example.org/synthetic/grant"})
+    return rows, registry
+
+
+class E2Tests(unittest.TestCase):
+    def test_randomization_is_deterministic_seventy_thirty(self):
+        _, registry = e2_fixture()
+        assignment = e2.assign(list(reversed(registry["units"])), 17)
+        self.assertEqual(assignment, registry["assignment"])
+        self.assertEqual(list(assignment.values()).count("published"), 70)
+        self.assertEqual(list(assignment.values()).count("held_back"), 30)
+        with self.assertRaises(ValueError):
+            e2.assign(registry["units"][:5], 17)
+
+    def test_twenty_point_boundary_uses_exact_paired_fractions(self):
+        rows, registry = e2_fixture(21, 3)
+        result = e2.evaluate(rows, registry, synthetic=True)
+        self.assertEqual(result["publication_contrast"], 0.2)
+        self.assertTrue(result["prespecified_decay_observed"])
+        self.assertEqual(result["input_status"], "synthetic validation only")
+
+    def test_equal_time_decay_does_not_establish_publication_decay(self):
+        rows, registry = e2_fixture(35, 15)
+        result = e2.evaluate(rows, registry, synthetic=True)
+        self.assertEqual(result["publication_contrast"], 0)
+        self.assertEqual(result["held_back_time_effect_proxy"], 0.5)
+        self.assertFalse(result["prespecified_decay_observed"])
+
+    def test_leakage_missing_pairs_and_changed_signatures_fail(self):
+        rows, registry = e2_fixture()
+        with self.assertRaises(ValueError):
+            e2.evaluate(rows, {**registry, "held_back_exposed": True}, synthetic=True)
+        with self.assertRaises(ValueError):
+            e2.evaluate(rows[:-1], registry, synthetic=True)
+        changed = copy.deepcopy(rows)
+        changed[0]["signature_sha256"] = "0" * 64
+        with self.assertRaises(ValueError):
+            e2.evaluate(changed, registry, synthetic=True)
+        changed[0] = {**rows[0], "followup_utc": "2000-01-04T00:00:00Z"}
+        with self.assertRaises(ValueError):
+            e2.evaluate(changed, registry, synthetic=True)
 
 
 if __name__ == "__main__":
