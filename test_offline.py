@@ -9,6 +9,7 @@ from datetime import datetime, timedelta, timezone
 import e1
 import e2
 import rates
+from protocol_gate import b1_checks
 
 
 def e1_fixture(agent_hits=50, bot_hits=0):
@@ -158,6 +159,25 @@ class E2Tests(unittest.TestCase):
         changed[0] = {**rows[0], "followup_utc": "2000-01-04T00:00:00Z"}
         with self.assertRaises(ValueError):
             e2.evaluate(changed, registry, synthetic=True)
+
+
+class ProtocolTests(unittest.TestCase):
+    def test_old_one_row_archive_or_independence_claim_fails(self):
+        rows = [{"source_url": f"https://example.org/dict/body-{i}", "label_source_url": "https://example.org/dse/person"} for i in range(7)]
+        bodies = sorted({r["source_url"] for r in rows})
+        identities = ["https://example.org/dse/person"]
+        result = {"signatures": {"negative_sets": {"B1": {"n": 7}}, "b1_provenance": {
+            "independence": "not established; shared author and identity evidence with A", "revision_source_urls": bodies,
+            "identity_source_urls": identities, "shared_authors_with_a": ["synthetic-author"], "shared_identity_sources_with_a": identities}},
+            "source_strength": [{"claim": "fp_corpus_B1", "value": 7, "revision_source_urls": bodies, "identity_source_urls": identities}]}
+        protocol = "B1_N: 7\nB1_INDEPENDENCE: shared_author_identity_with_A; not_independent_human_baseline\nA/B1 share author and identity evidence."
+        writeup = "| B1 / ProWiki | 7 (single-source) | not independent. |\nA/B1 share author and identity evidence."
+        self.assertTrue(all(b1_checks(protocol, writeup, result, rows).values()))
+        self.assertFalse(all(b1_checks(protocol.replace("B1_N: 7", "B1_N: 1"), writeup, result, rows).values()))
+        old = copy.deepcopy(result)
+        old["signatures"]["negative_sets"]["B1"]["n"] = 1
+        self.assertFalse(all(b1_checks(protocol, writeup, old, rows).values()))
+        self.assertFalse(all(b1_checks(protocol, writeup.replace("not independent.", "independent."), result, rows).values()))
 
 
 if __name__ == "__main__":

@@ -79,6 +79,8 @@ B1 contains 7 dictionary revisions. A/B1 share author and identity evidence. B1 
 
 The protocol consistency gate must fail when the B1 count or independence claims disagree across PROTOCOL.md, WRITEUP.md and results.json. Preserve the controlling files and retrospective history; this repair does not rerun retrospective measurements. Research gates, synthetic test success and actual experiment success are separate states.
 
+Run `python protocol_gate.py --output protocol_acceptance.json`. This checks the corpus, three documents and the controlling-file hashes in [protocol_evidence.json](protocol_evidence.json). PASS means documentary consistency, not that either experiment passed.
+
 External preregistration, E2 signature publication and live probe collection have not occurred. Evasion costs are hypotheses; no operational bypass was tested. These signatures do not establish private lab knowledge, permission or cross-platform validity.
 
 ## 8. Reproduce and preserve

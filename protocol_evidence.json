@@ -1,0 +1,9 @@
+{
+  "source_commit": "a777d500b2d19d420233e7b0b1024ee9043b7799",
+  "scope": "Controlling retrospective evidence; no retrospective recomputation",
+  "sha256": {
+    "WRITEUP.md": "ad849419a42671248e7cdf30f0f3a344c2c997eeeffcb58724c4630adae5cdf3",
+    "ANALYSIS_PLAN.md": "0b3248b49b33f8700961869b53b2a7e073434322282450c4549f36297dc7aa26",
+    "results.json": "3a5870d943a415b654811a4ed13d9b14fd55b5a790d68aae327973afb1b8c3bf"
+  }
+}
