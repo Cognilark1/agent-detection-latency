@@ -19,6 +19,7 @@ Read README, WRITEUP and results first; then the method and audits. Historical r
 | --- | --- |
 | ANALYSIS_PLAN.md | Original registration and chronological amendments. |
 | PROTOCOL.md | Observer clocks, prospective experiments and collection prerequisites. |
+| protocol_rates.json | Fixed prevalence scenarios and arithmetic from the protocol. |
 
 ## Audit
 
@@ -30,6 +31,7 @@ Read README, WRITEUP and results first; then the method and audits. Historical r
 | acceptance.json | Machine-readable corpus checks and prior-failure references. |
 | protocol_acceptance.json | Preservation, capability and separate research status. |
 | protocol_evidence.json | Historical content hashes and recording commits. |
+| publication.json | Historical public-repository and push verification record. |
 
 ## History
 

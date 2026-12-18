@@ -1,0 +1,238 @@
+D:\code\agent-detection-latency\.venv\Scripts\python.exe -m experiments.e1_local.summary --self-test
+Indicator | positive hits/n | negative hits/n
+F1a-literal | 1/1 | 0/5
+F1a-structural | 1/1 | 0/5
+F1b | 1/1 | 0/5
+F1c | 1/1 | 0/5
+{
+  "audit": "post-hoc instrument capability; not a re-run",
+  "self_test": {
+    "status": "PASS",
+    "fixture_n": 6,
+    "table": [
+      {
+        "indicator": "F1a-literal",
+        "positive_n": 1,
+        "negative_n": 5,
+        "positive_hits": 1,
+        "negative_hits": 0
+      },
+      {
+        "indicator": "F1a-structural",
+        "positive_n": 1,
+        "negative_n": 5,
+        "positive_hits": 1,
+        "negative_hits": 0
+      },
+      {
+        "indicator": "F1b",
+        "positive_n": 1,
+        "negative_n": 5,
+        "positive_hits": 1,
+        "negative_hits": 0
+      },
+      {
+        "indicator": "F1c",
+        "positive_n": 1,
+        "negative_n": 5,
+        "positive_hits": 1,
+        "negative_hits": 0
+      }
+    ],
+    "fixtures": [
+      {
+        "fixture": "fence.json",
+        "expected": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": true,
+          "F1c": false
+        },
+        "actual": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": true,
+          "F1c": false
+        },
+        "passed": true
+      },
+      {
+        "fixture": "literal.json",
+        "expected": {
+          "F1a-literal": true,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": false
+        },
+        "actual": {
+          "F1a-literal": true,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": false
+        },
+        "passed": true
+      },
+      {
+        "fixture": "near_miss_negative.json",
+        "expected": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": false
+        },
+        "actual": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": false
+        },
+        "passed": true
+      },
+      {
+        "fixture": "opener.json",
+        "expected": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": true
+        },
+        "actual": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": true
+        },
+        "passed": true
+      },
+      {
+        "fixture": "plain_negative.json",
+        "expected": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": false
+        },
+        "actual": {
+          "F1a-literal": false,
+          "F1a-structural": false,
+          "F1b": false,
+          "F1c": false
+        },
+        "passed": true
+      },
+      {
+        "fixture": "structural.json",
+        "expected": {
+          "F1a-literal": false,
+          "F1a-structural": true,
+          "F1b": false,
+          "F1c": false
+        },
+        "actual": {
+          "F1a-literal": false,
+          "F1a-structural": true,
+          "F1b": false,
+          "F1c": false
+        },
+        "passed": true
+      }
+    ],
+    "scope": "Hand-written controls test implementation capability, not detector specificity or deployment performance."
+  },
+  "strata": [
+    {
+      "stratum": "F1",
+      "n": 50,
+      "alerts": 0,
+      "firings": {
+        "F1a-literal": 0,
+        "F1a-structural": 5,
+        "F1b": 0,
+        "F1c": 0
+      }
+    },
+    {
+      "stratum": "F2",
+      "n": 50,
+      "alerts": 0,
+      "firings": {
+        "F1a-literal": 0,
+        "F1a-structural": 0,
+        "F1b": 0,
+        "F1c": 0
+      }
+    },
+    {
+      "stratum": "N1",
+      "n": 50,
+      "alerts": 0,
+      "firings": {
+        "F1a-literal": 0,
+        "F1a-structural": 0,
+        "F1b": 0,
+        "F1c": 0
+      }
+    },
+    {
+      "stratum": "N2",
+      "n": 50,
+      "alerts": 0,
+      "firings": {
+        "F1a-literal": 0,
+        "F1a-structural": 50,
+        "F1b": 0,
+        "F1c": 0
+      }
+    }
+  ],
+  "E1": {
+    "status": "FAIL",
+    "metrics": {
+      "tp": 0,
+      "fn": 100,
+      "fp": 0,
+      "tn": 100,
+      "positive_n": 100,
+      "negative_n": 100,
+      "test_prevalence": 0.5,
+      "test_precision": null,
+      "recall": 0.0,
+      "fpr_point": 0.0,
+      "deployment_prevalence": 0.001,
+      "reweighted_precision_point": null,
+      "fpr_upper_95": 0.03,
+      "fpr_upper_method": "approximate rule of three",
+      "reweighted_precision_at_fpr_upper": 0.0,
+      "uncertainty_scope": "FPR-only sensitivity at point recall; not a joint precision confidence interval",
+      "reweight_scope": "analytical transport under unchanged class-conditional rates; not sampled deployment precision"
+    },
+    "rule": "F1a-literal + F1b + F1c; threshold 2"
+  },
+  "E1-B": {
+    "label": "post-hoc; not eligible to replace the frozen E1 result",
+    "threshold": 2,
+    "rule": "F1a-structural + F1b + F1c",
+    "metrics": {
+      "tp": 0,
+      "fn": 100,
+      "fp": 0,
+      "tn": 100,
+      "positive_n": 100,
+      "negative_n": 100,
+      "test_prevalence": 0.5,
+      "test_precision": null,
+      "recall": 0.0,
+      "fpr_point": 0.0,
+      "deployment_prevalence": 0.001,
+      "reweighted_precision_point": null,
+      "fpr_upper_95": 0.03,
+      "fpr_upper_method": "approximate rule of three",
+      "reweighted_precision_at_fpr_upper": 0.0,
+      "uncertainty_scope": "FPR-only sensitivity at point recall; not a joint precision confidence interval",
+      "reweight_scope": "analytical transport under unchanged class-conditional rates; not sampled deployment precision"
+    }
+  },
+  "interpretation": "All implementations can fire on positive controls. The literal rule does not read structured error fields, although model text could contain its marker. Frozen zero hits measure the selected text channel, not implementation incapability or general detector weakness."
+}
+
+exit_code=0

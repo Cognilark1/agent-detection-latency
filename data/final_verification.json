@@ -1,0 +1,234 @@
+{
+  "baseline_commit": "745e24d05f12f1707c72348d879f7c8c17e56e50",
+  "old_numeric_fields_checked": 434,
+  "altered_numeric_fields": [],
+  "protected_evidence_diff": [],
+  "readme_number_tokens": [
+    "0",
+    "0.00",
+    "0.1",
+    "0.512",
+    "08",
+    "1",
+    "100",
+    "100.0",
+    "101",
+    "102",
+    "14",
+    "16",
+    "2",
+    "200",
+    "24",
+    "3",
+    "3.00",
+    "3.12",
+    "30",
+    "46.67",
+    "5",
+    "50",
+    "55",
+    "7",
+    "8",
+    "90",
+    "94"
+  ],
+  "unsourced_readme_numbers": [],
+  "display_numbers": {
+    "0": {
+      "source": "experiments/e1_local/e1_report.json",
+      "field": "metrics/fp",
+      "format": "g",
+      "scale": 1.0,
+      "value": 0
+    },
+    "0.00": {
+      "source": "experiments/e1_local/e1_report.json",
+      "field": "metrics/recall",
+      "format": ".2f",
+      "scale": 100.0,
+      "value": 0.0
+    },
+    "0.1": {
+      "source": "experiments/e1_local/e1_report.json",
+      "field": "metrics/deployment_prevalence",
+      "format": ".1f",
+      "scale": 100.0,
+      "value": 0.001
+    },
+    "0.512": {
+      "source": "results.json",
+      "field": "notice_burst/primary_eight_site_direct_notices/elapsed_span_days",
+      "format": ".3f",
+      "scale": 1.0,
+      "value": 0.5120601851851851
+    },
+    "08": {
+      "source": "metadata",
+      "field": "proposal_problem_display",
+      "value": "08"
+    },
+    "1": {
+      "source": "results.json",
+      "field": "notice_burst/primary_eight_site_direct_notices/span_days",
+      "format": "g",
+      "scale": 1.0,
+      "value": 1
+    },
+    "100": {
+      "source": "derived",
+      "field": "s3_missing_B2",
+      "value": 100
+    },
+    "100.0": {
+      "source": "results.json",
+      "field": "notice_burst/primary_eight_site_direct_notices/modal_24h_share_known",
+      "format": ".1f",
+      "scale": 100.0,
+      "value": 1.0
+    },
+    "101": {
+      "source": "data/uncertainty.json",
+      "field": "km/known_origin_median",
+      "format": "g",
+      "scale": 1.0,
+      "value": 101.0
+    },
+    "102": {
+      "source": "results.json",
+      "field": "median",
+      "format": "g",
+      "scale": 1.0,
+      "value": 102.0
+    },
+    "14": {
+      "source": "results.json",
+      "field": "n",
+      "format": "g",
+      "scale": 1.0,
+      "value": 14
+    },
+    "16": {
+      "source": "results.json",
+      "field": "right_censored",
+      "format": "g",
+      "scale": 1.0,
+      "value": 16
+    },
+    "2": {
+      "source": "experiments/e1_local/e1_report.json",
+      "field": "frozen_operating_point/threshold",
+      "format": "g",
+      "scale": 1.0,
+      "value": 2
+    },
+    "200": {
+      "source": "derived",
+      "field": "session_n",
+      "value": 200
+    },
+    "24": {
+      "source": "metadata",
+      "field": "modal_window_hours",
+      "value": 24
+    },
+    "3": {
+      "source": "results.json",
+      "field": "signatures/threshold",
+      "format": "g",
+      "scale": 1.0,
+      "value": 3
+    },
+    "3.00": {
+      "source": "experiments/e1_local/e1_report.json",
+      "field": "metrics/fpr_upper_95",
+      "format": ".2f",
+      "scale": 100.0,
+      "value": 0.03
+    },
+    "3.12": {
+      "source": "metadata",
+      "field": "python_version",
+      "value": "3.12"
+    },
+    "30": {
+      "source": "results.json",
+      "field": "total_sites",
+      "format": "g",
+      "scale": 1.0,
+      "value": 30
+    },
+    "46.67": {
+      "source": "results.json",
+      "field": "coverage_pct",
+      "format": ".2f",
+      "scale": 1.0,
+      "value": 46.666666666666664
+    },
+    "5": {
+      "source": "experiments/e1_local/instrument_capability.json",
+      "field": "strata/0/firings/F1a-structural",
+      "format": "g",
+      "scale": 1.0,
+      "value": 5
+    },
+    "50": {
+      "source": "experiments/e1_local/instrument_capability.json",
+      "field": "strata/3/firings/F1a-structural",
+      "format": "g",
+      "scale": 1.0,
+      "value": 50
+    },
+    "55": {
+      "source": "derived",
+      "field": "structural_error_firings",
+      "value": 55
+    },
+    "7": {
+      "source": "results.json",
+      "field": "signatures/negative_sets/B1/n",
+      "format": "g",
+      "scale": 1.0,
+      "value": 7
+    },
+    "8": {
+      "source": "results.json",
+      "field": "notice_burst/primary_eight_site_direct_notices/known_sites",
+      "format": "g",
+      "scale": 1.0,
+      "value": 8
+    },
+    "90": {
+      "source": "derived",
+      "field": "observation_minutes_completed",
+      "value": 90
+    },
+    "94": {
+      "source": "derived",
+      "field": "s3_missing_A",
+      "value": 94
+    }
+  },
+  "metadata": {
+    "python_version": "3.12",
+    "modal_window_hours": 24,
+    "proposal_problem_display": "08"
+  },
+  "derived": {
+    "s3_missing_A": 94,
+    "s3_missing_B2": 100,
+    "structural_error_firings": 55,
+    "session_n": 200,
+    "observation_minutes_completed": 90
+  },
+  "metadata_provenance": {
+    "python_version": "current interpreter",
+    "modal_window_hours": "analysis/notice_burst.py:burst",
+    "proposal_problem_display": "M3_BRIEF.md, official program URL retained"
+  },
+  "derived_provenance": "data/signature_scores.json, experiments/e1_local/instrument_capability.json, honeypot/metrics.json (completed whole minutes)",
+  "readme_sha256": "6574ba5fda663ab7d20833e8955f595a79592714345fa985b65a643e1b10d4f6",
+  "acceptance_exception": {
+    "P2.1": "Full-inventory KM is not identifiable without 16 missing origins; no dates imputed."
+  },
+  "status": "PASS"
+}

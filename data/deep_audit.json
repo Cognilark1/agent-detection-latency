@@ -1,6 +1,6 @@
 {
   "computed_by": "analysis/deep_audit.py",
-  "computed_utc": "2026-12-18T09:12:55.585211+00:00",
+  "computed_utc": "2026-12-18T14:01:08.957821+00:00",
   "baseline_source_url": "https://github.com/Cognilark1/agent-detection-latency/tree/f35e87b4d5979539a2de3e936bfe3f9d04886a78",
   "consistency_checks": {
     "full_inventory": true,
