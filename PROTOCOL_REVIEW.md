@@ -2,6 +2,8 @@
 
 Status: the protocol archive, PROTOCOL.md, e1.py, e2.py, rates.py, test_offline.py and its nine-commit history are not present in this checkout. The original archive location has been requested. This document does not replace the protocol or certify those deliverables.
 
+The user supplied the controlling WRITEUP text in reply, rather than an archive path. Add new prospective protocol/harness files from the supplied specification to this checkout, preserving the existing study. Do not claim to have recovered or verified an unseen nine-commit archive. Keep the supplied observer definitions and objection paragraphs verbatim. E2 requires a future inventory of real signature units; synthetic test identifiers never become that inventory.
+
 ## Phase 10: prevalence and uncertainty
 
 The labelled E1 design has 100 agent and 100 other-automation sessions: test prevalence 50%. Deployment prevalence 0.1% is an analytical reweight, not an observed sample. Keep the frozen operating point. Report balanced precision, reweighted point precision and precision at the negative FPR upper bound. A proposed conservative acceptance requires reweighted precision at that upper bound at least 0.80 and observed recall at least 0.50. Balanced precision cannot pass the deployment criterion.
