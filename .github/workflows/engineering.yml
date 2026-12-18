@@ -40,3 +40,5 @@ jobs:
         run: python protocol_gate.py
       - name: Additive revision sensitivity and interpretation checks
         run: python -m analysis.v5_gate
+      - name: Revision semantics, identity ablation and four-page report
+        run: python -m analysis.v6_gate

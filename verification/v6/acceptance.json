@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "gate_kind": "audit_integrity_and_report_construction",
+  "gates": {
+    "short_writeup": true,
+    "actual_four_page_pdf_matches_report_source": true,
+    "rev1_semantics_recorded_and_rederived": true,
+    "historical_version_matches_frozen_body_and_differs_from_later_version": true,
+    "history_not_misrepresented_as_creation_text": true,
+    "three_way_recall_rederived_and_before_results": true,
+    "name_invariant_behavioral_path_and_challenge_recorded": true,
+    "three_tier_components_and_counts_rederive": true,
+    "five_limitations_and_two_prospective_paragraphs": true,
+    "prior_v5_integrity_and_frozen_E1_retained": true,
+    "research_outcomes_replayed_without_promotion": true,
+    "published_numbers_retained_README.md": true,
+    "published_numbers_retained_WRITEUP.md": true,
+    "published_numbers_retained_PROTOCOL.md": true,
+    "published_numbers_retained_SOURCE_STRENGTH.md": true
+  },
+  "failed_gates": [],
+  "pages": 4,
+  "recall": {
+    "S2-alone": 0.36,
+    "S2-removed": 0.08,
+    "composite": 0.29
+  },
+  "source_tier_counts": {
+    "single-source": 13,
+    "corroborated": 0,
+    "replicated": 0
+  },
+  "rev1_creation_comparison": "UNMEASURED",
+  "E1": "FAIL",
+  "E2": "NOT_RUN",
+  "scope": "Audit/report gate, not improved deployment validation. cmd=full is history, not a creation-body oracle. Name mutation is synthetic metadata intervention. Every published measurement and the frozen E1 FAIL remain."
+}

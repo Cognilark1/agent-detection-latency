@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "results_semantically_equal": true,
+  "corpus": "PASS",
+  "frozen_evidence_unchanged": true,
+  "commands": [
+    {
+      "command": [
+        "git",
+        "worktree",
+        "add",
+        "--detach",
+        "D:\\code\\agent-runtime-private\\scratch\\public-v6-replay-33m1wsiz",
+        "HEAD"
+      ],
+      "exit": 0
+    },
+    {
+      "command": [
+        "D:\\code\\agent-detection-latency\\.venv\\Scripts\\python.exe",
+        "-m",
+        "analysis.run"
+      ],
+      "exit": 0
+    },
+    {
+      "command": [
+        "D:\\code\\agent-detection-latency\\.venv\\Scripts\\python.exe",
+        "-m",
+        "analysis.v6_gate"
+      ],
+      "exit": 0
+    },
+    {
+      "command": [
+        "git",
+        "worktree",
+        "remove",
+        "--force",
+        "D:\\code\\agent-runtime-private\\scratch\\public-v6-replay-33m1wsiz"
+      ],
+      "exit": 0
+    }
+  ]
+}

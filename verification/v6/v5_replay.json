@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "gate_kind": "additive_replay_and_document_integration",
+  "gates": {
+    "writeup_within_unchanged_registered_word_limit": true,
+    "registered_limitations_table_retained": true,
+    "frozen_evidence_and_existing_results_match_source_commit": true,
+    "five_rule_sensitivity_replays": true,
+    "E1_and_E1b_replay_without_conflating_units": true,
+    "three_sensitivity_rows_and_original_fixed_three": true,
+    "S6_descriptive_and_S3_observability_explicit": true,
+    "B1_is_single_author_control": true,
+    "negative_interval_dedicated_paragraph": true,
+    "later_spec_failure_front_page": true,
+    "both_variants_and_sensitivity_in_writeup": true,
+    "published_numbers_retained_README.md": true,
+    "published_numbers_retained_WRITEUP.md": true,
+    "published_numbers_retained_PROTOCOL.md": true,
+    "published_numbers_retained_SOURCE_STRENGTH.md": true
+  },
+  "failed_gates": [],
+  "E1": {
+    "name": "E1 (frozen session pilot)",
+    "rules": "three submission indicators",
+    "threshold": 2,
+    "status": "FAIL",
+    "metrics": {
+      "tp": 0,
+      "fn": 100,
+      "fp": 0,
+      "tn": 100,
+      "positive_n": 100,
+      "negative_n": 100,
+      "test_prevalence": 0.5,
+      "test_precision": null,
+      "recall": 0.0,
+      "fpr_point": 0.0,
+      "deployment_prevalence": 0.001,
+      "reweighted_precision_point": null,
+      "fpr_upper_95": 0.03,
+      "fpr_upper_method": "approximate rule of three",
+      "reweighted_precision_at_fpr_upper": 0.0,
+      "uncertainty_scope": "FPR-only sensitivity at point recall; not a joint precision confidence interval",
+      "reweight_scope": "analytical transport under unchanged class-conditional rates; not sampled deployment precision"
+    }
+  },
+  "E1b": {
+    "name": "E1b (post-hoc four-rule revision sensitivity)",
+    "status": "POST_HOC_NOT_VALIDATED",
+    "unit": "saved revision, not session",
+    "metrics": {
+      "tp": 29,
+      "fn": 71,
+      "fp": 0,
+      "tn": 100,
+      "agent_n": 100,
+      "human_n": 100,
+      "agent_abstentions": 0,
+      "human_abstentions": 0,
+      "recall": 0.29,
+      "precision": 1.0,
+      "fpr": 0.0,
+      "recall_full_lower_bound": 0.29,
+      "recall_full_upper_bound": 0.29,
+      "scope": "Source-label recovery, positive revisions plus A only; abstentions excluded from conditional rates and retained in full-sample bounds"
+    },
+    "rules": [
+      "S1",
+      "S2",
+      "S3",
+      "S7"
+    ],
+    "threshold": "max(2, ceil(0.5 * observable))"
+  },
+  "revision_recall": {
+    "0.5": 0.29,
+    "0.6": 0.1,
+    "fixed-3": 0.05263157894736842
+  },
+  "fixed3_complete_evidence_recall": 0.06493506493506493,
+  "scope": "Integration PASS is not research performance PASS. Reused revision labels are not independently validated agent identities or deployment rates. Frozen session E1 remains FAIL. Original acquisition byte hashes are retained; canonical UTF-8 LF source hashes support replay across checkout line endings."
+}
