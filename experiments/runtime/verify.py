@@ -5,7 +5,8 @@ import json
 import math
 import subprocess
 
-from experiments.runtime.benchmark import DIRECTORY, ROOT, distribution
+from experiments.runtime.benchmark import DIRECTORY, ROOT
+from experiments.runtime.independent import distribution
 from experiments.runtime.client import FixtureStore, replay_stream
 from experiments.runtime.diagnostics import timeline
 
@@ -22,7 +23,8 @@ def main() -> None:
         "fixture_gate": summary["status"] == "PASS" and all(summary["gates"].values()),
         "raw_attempts": len(rows) == summary["summary"]["attempts"] == 202,
         "success_and_error_cohorts": sum(r["ok"] for r in rows) == 200 and sum(not r["ok"] for r in rows) == 2,
-        "percentiles_match_raw": distribution([r["total_ms"] for r in rows if r["ok"]]) == summary["summary"]["success_total"],
+        "percentiles_match_raw": all(math.isclose(value, summary["summary"]["success_total"][key], rel_tol=1e-12)
+                                     for key, value in distribution([r["total_ms"] for r in rows if r["ok"]]).items()),
         "trace_count": len(spans) == summary["export"]["written"],
         "bounded_burst_accounting": stress["written"] + stress["dropped"] == stress["attempted"] and stress["memory_preview_n"] <= stress["capacity"],
         "local_smoke": len(model["rows"]) == 10 and all(r["ok"] and r["quality_pass"] for r in model["rows"]),

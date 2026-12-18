@@ -2,6 +2,7 @@
 
 import contextvars
 import json
+import math
 import queue
 import threading
 import time
@@ -18,6 +19,12 @@ def attributes(values: dict) -> list[dict]:
     for key, value in values.items():
         if value is None:
             continue
+        if type(value) not in (bool, int, float, str):
+            raise TypeError("recorder attributes require scalar values")
+        if isinstance(value, float) and not math.isfinite(value):
+            raise ValueError("attribute must be finite")
+        if type(value) is int and not -(2 ** 63) <= value < 2 ** 63:
+            raise ValueError("OTLP integer out of signed 64-bit range")
         kind = "boolValue" if isinstance(value, bool) else "intValue" if isinstance(value, int) else "doubleValue" if isinstance(value, float) else "stringValue"
         result.append({"key": key, "value": {kind: str(value) if kind == "intValue" else value}})
     return result
@@ -28,13 +35,30 @@ def otlp(spans: list[dict]) -> dict:
                               "scopeSpans": [{"scope": {"name": "agent-runtime-lab", "version": "1"}, "spans": spans}]}]}
 
 
+def rejected(result: object, field: str, maximum: int) -> int:
+    if not isinstance(result, dict) or not isinstance(result.get("partialSuccess", {}), dict):
+        raise ValueError("invalid OTLP acknowledgement")
+    value = result.get("partialSuccess", {}).get(field, 0)
+    if type(value) not in (int, str):
+        raise ValueError("invalid OTLP rejection count")
+    number = int(value)
+    if not 0 <= number <= maximum:
+        raise ValueError("OTLP rejection count outside submitted batch")
+    return number
+
+
 class Recorder:
     def __init__(self, path: Path, *, enabled: bool = True, capacity: int = 4096, endpoints: list[str] | None = None):
+        if type(capacity) is not int or capacity <= 0:
+            raise ValueError("capacity must be a positive integer")
         self.enabled, self.path, self.endpoints = enabled, path, list(endpoints or [])
         self.pending: queue.Queue[dict | None] = queue.Queue(maxsize=capacity)
         self.dropped = self.export_errors = self.written = 0
         self.spans: list[dict] = []
         self.worker: threading.Thread | None = None
+        self.lock, self.close_lock = threading.Lock(), threading.Lock()
+        self.closed = False
+        self.report: dict | None = None
         if enabled:
             path.parent.mkdir(parents=True, exist_ok=True)
             self.handle = path.open("w", encoding="utf-8", newline="\n")
@@ -42,13 +66,13 @@ class Recorder:
             self.worker.start()
 
     def _write(self) -> None:
-        with self.handle as handle:
+        try:
             while True:
                 span = self.pending.get()
                 try:
                     if span is None:
-                        return
-                    handle.write(json.dumps(span, separators=(",", ":")) + "\n")
+                        break
+                    self.handle.write(json.dumps(span, separators=(",", ":"), allow_nan=False) + "\n")
                     if len(self.spans) < self.pending.maxsize:
                         self.spans.append(span)
                     self.written += 1
@@ -56,19 +80,29 @@ class Recorder:
                     self.export_errors += 1
                 finally:
                     self.pending.task_done()
+        finally:
+            for action in (self.handle.flush, self.handle.close):
+                try:
+                    action()
+                except (OSError, ValueError):
+                    self.export_errors += 1
 
     @contextmanager
     def span(self, name: str, values: dict | None = None, *, kind: int = 1):
+        if self.closed:
+            raise ValueError("recorder is closed")
         if not self.enabled:
             yield
             return
         parent = _current.get()
+        fields = dict(values or {})
+        attributes(fields)  # Fail before changing the context or running work.
         trace_id = parent[0] if parent else uuid.uuid4().hex
         span_id = uuid.uuid4().hex[:16]
         monotonic = time.perf_counter_ns()
         start = time.time_ns() if parent is None else parent[3] + monotonic - parent[2]
         token = _current.set((trace_id, span_id, parent[2] if parent else monotonic, parent[3] if parent else start))
-        status, fields = {"code": 1}, dict(values or {})
+        status = {"code": 1}
         try:
             yield
         except Exception as error:
@@ -83,12 +117,23 @@ class Recorder:
             if parent:
                 record["parentSpanId"] = parent[1]
             _current.reset(token)
-            try:
-                self.pending.put_nowait(record)
-            except queue.Full:
-                self.dropped += 1
+            with self.lock:
+                if self.closed:
+                    raise ValueError("recorder closed during active span")
+                try:
+                    self.pending.put_nowait(record)
+                except queue.Full:
+                    self.dropped += 1
 
     def close(self) -> dict:
+        with self.close_lock:
+            if self.report is None:
+                with self.lock:
+                    self.closed = True
+                self.report = self._close()
+            return dict(self.report)
+
+    def _close(self) -> dict:
         if self.worker is not None:
             self.pending.put(None)
             self.pending.join()
@@ -123,4 +168,4 @@ class Recorder:
                                          {"Content-Type": "application/json"}, method="POST")
         with urllib.request.urlopen(request, timeout=10) as response:
             result = json.loads(response.read() or b"{}")
-        self.export_errors += int(result.get("partialSuccess", {}).get("rejectedSpans", 0))
+        self.export_errors += rejected(result, "rejectedSpans", len(batch))

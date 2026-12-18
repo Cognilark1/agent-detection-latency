@@ -134,10 +134,18 @@ def run(output: Path, pairs: int | None = None, endpoints: list[str] | None = No
             rng.shuffle(order)
             for instrumented in order:
                 row, body = stream(base + "/chat/stream", enabled if instrumented else disabled)
-                text = replay_stream(body)
-                row.update({"pair": pair, "instrumented": instrumented, "scenario": "stream", "quality_pass": text == "OK"})
+                text = ""
+                try:
+                    if row["ok"]:
+                        text = replay_stream(body)
+                except (ValueError, TypeError, IndexError, AttributeError) as error:
+                    row.update({"ok": False, "error_type": type(error).__name__})
+                key = f"stream-{pair}-{instrumented}"
+                row.update({"pair": pair, "instrumented": instrumented, "scenario": "stream", "quality_pass": row["ok"] and text == "OK", "request_key": key})
                 rows.append(row)
-                store.put(f"stream-{pair}", row["http_status"], body)
+                store.put(key, row["http_status"], body)
+                if instrumented == order[0]:
+                    store.put(f"stream-{pair}", row["http_status"], body)
         for scenario in ("empty", "error"):
             row, body = stream(base + "/chat/" + scenario, enabled)
             row.update({"pair": -1, "instrumented": True, "scenario": scenario, "quality_pass": False})
@@ -146,7 +154,12 @@ def run(output: Path, pairs: int | None = None, endpoints: list[str] | None = No
         window = (time.perf_counter_ns() - start) / 1e9
         comparisons = [tools(base, enabled, parallel) for parallel in (False, True) for _ in range(10)]
         replay_start = time.perf_counter_ns()
-        replay_hashes = [hashlib.sha256(replay_stream(store.get(f"stream-{i}")[1]).encode()).hexdigest() for i in range(count)]
+        replay_hashes: list[str | None] = []
+        for i in range(count):
+            try:
+                replay_hashes.append(hashlib.sha256(replay_stream(store.get(f"stream-{i}")[1]).encode()).hexdigest())
+            except (ValueError, TypeError, IndexError, AttributeError):
+                replay_hashes.append(None)
         replay_ms = (time.perf_counter_ns() - replay_start) / 1e6
     finally:
         export = enabled.close()
@@ -160,7 +173,7 @@ def run(output: Path, pairs: int | None = None, endpoints: list[str] | None = No
     limits = contract["ci_gates"]
     gates = {"successful_pairs": report["successes"] == count * 2 and count >= limits["minimum_successful_pairs"],
              "quality": report["quality_passes"] == count * 2,
-             "latency_budget": report["success_total"]["p95_ms"] <= limits["max_p95_fixture_total_ms"],
+             "latency_budget": report["success_total"]["p95_ms"] is not None and report["success_total"]["p95_ms"] <= limits["max_p95_fixture_total_ms"],
              "failure_controls": report["failures"] == limits["required_failure_cases"],
              "export_integrity": export["dropped"] <= limits["max_export_drops"] and export["export_errors"] == 0 and metric_report["export_errors"] == 0,
              "deterministic_replay": all(value == hashlib.sha256(b"OK").hexdigest() for value in replay_hashes),
@@ -172,13 +185,13 @@ def run(output: Path, pairs: int | None = None, endpoints: list[str] | None = No
               "environment": {"python": platform.python_version(), "system": platform.system(), "cpu_count": os.cpu_count()},
               "source_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT).decode().strip(),
               "contract_sha256": hashlib.sha256(contract_path.read_bytes()).hexdigest(),
-              "code_sha256": {name: hashlib.sha256((DIRECTORY / name).read_bytes()).hexdigest() for name in ("benchmark.py", "client.py", "telemetry.py")},
+              "code_sha256": {name: hashlib.sha256((DIRECTORY / name).read_bytes()).hexdigest() for name in ("benchmark.py", "client.py", "telemetry.py", "metrics.py")},
               "reduced": count != contract["pairs"], "engine_breakdown": "NOT_RUN; no trusted engine clocks",
               "external_validation": "NOT_RUN; no deployment, model quality, 10k-trace/s or AA benchmark claim"}
     (output / "turns.jsonl").write_text("".join(json.dumps(row) + "\n" for row in rows), encoding="utf-8")
     (output / "tools.json").write_text(json.dumps(comparisons, indent=2) + "\n", encoding="utf-8")
     (output / "summary.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
-    if not gates["latency_budget"]:
+    if report["success_total"]["p95_ms"] is not None and not gates["latency_budget"] and replay_hashes[0] is not None:
         from experiments.runtime.diagnostics import profile_replay
         profile_replay(output / "fixtures.sqlite", output / "regression_profile.json", "stream-0")
     return result

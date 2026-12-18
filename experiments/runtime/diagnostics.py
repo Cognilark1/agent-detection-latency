@@ -18,28 +18,39 @@ def timeline(spans: list[dict]) -> dict:
     for span in spans:
         by_trace[span["traceId"]].append(span)
     expected = anomalies = 0
-    for root in roots:
+    if spans and not roots:
+        raise ValueError("trace has no root")
+    for records in by_trace.values():
+        trace_roots = [s for s in records if "parentSpanId" not in s]
+        if len(trace_roots) != 1 or len({s["spanId"] for s in records}) != len(records):
+            raise ValueError("trace needs one root and unique span IDs")
+        root = trace_roots[0]
         start, end = int(root["startTimeUnixNano"]), int(root["endTimeUnixNano"])
         expected += end - start
-        records = by_trace[root["traceId"]]
         lookup = {s["spanId"]: s for s in records}
-        depths = {}
+        ancestors: dict[str, set[str]] = {}
         for span in records:
-            parent, depth, seen = span.get("parentSpanId"), 0, set()
+            left, right = int(span["startTimeUnixNano"]), int(span["endTimeUnixNano"])
+            if left > right:
+                raise ValueError("span time runs backwards")
+            parent, seen = span.get("parentSpanId"), set()
             while parent is not None:
                 if parent in seen or parent not in lookup:
                     raise ValueError("invalid trace ancestry")
                 seen.add(parent)
-                depth += 1
+                ancestor = lookup[parent]
+                if left < int(ancestor["startTimeUnixNano"]) or right > int(ancestor["endTimeUnixNano"]):
+                    raise ValueError("child outside parent interval")
                 parent = lookup[parent].get("parentSpanId")
-            depths[span["spanId"]] = depth
+            ancestors[span["spanId"]] = seen
             anomalies += int(int(span["startTimeUnixNano"]) < start or int(span["endTimeUnixNano"]) > end)
         boundaries = sorted({start, end, *(max(start, min(end, int(s[key]))) for s in records
                                          for key in ("startTimeUnixNano", "endTimeUnixNano"))})
         for left, right in zip(boundaries, boundaries[1:]):
             active = [s for s in records if int(s["startTimeUnixNano"]) <= left and int(s["endTimeUnixNano"]) >= right]
-            max_depth = max(depths[s["spanId"]] for s in active)
-            deepest = [s for s in active if depths[s["spanId"]] == max_depth]
+            # Active leaf branches can have unequal depths; depth-max drops work.
+            parent_ids = set().union(*(ancestors[s["spanId"]] for s in active))
+            deepest = [s for s in active if s["spanId"] not in parent_ids]
             label = deepest[0]["name"] if len(deepest) == 1 else "parallel overlap"
             totals[label] += right - left
     return {"root_n": len(roots), "root_elapsed_ms": expected / 1e6, "partition_ms": {k: v / 1e6 for k, v in totals.items()},

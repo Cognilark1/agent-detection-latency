@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "checks": {
+    "success_percentiles": true,
+    "first_content_percentiles": true,
+    "paired_median": true,
+    "study_points": true,
+    "request_clocks_ordered": true,
+    "original_successes_quality": true
+  },
+  "original_fixture": {
+    "totals": {
+      "n": 200,
+      "p50_ms": 27.79005,
+      "p95_ms": 31.900319999999997,
+      "p99_ms": 32.961259
+    },
+    "first_content": {
+      "n": 200,
+      "p50_ms": 23.7838,
+      "p95_ms": 28.011595,
+      "p99_ms": 28.595382999999995
+    },
+    "paired_median_ms": 0.34699999999999953,
+    "paired_mean_ms": 0.5193289999999998,
+    "order_strata": {
+      "False": {
+        "n": 53,
+        "median_delta_ms": -2.1138000000000012
+      },
+      "True": {
+        "n": 47,
+        "median_delta_ms": 1.603399999999997
+      }
+    },
+    "completed_request_seconds": 4.4181656,
+    "non_request_window_seconds": 0.4368143,
+    "window_scope": "Request window also includes SQLite writes and loop bookkeeping; goodput is harness-window throughput."
+  },
+  "dependence_sensitivity": [
+    {
+      "block_length": 1,
+      "resamples": 10000,
+      "seed": 20261218,
+      "lower_95_ms": -1.429199999999999,
+      "upper_95_ms": 2.0808,
+      "rng": "CPython random; distinct from the original NumPy bootstrap",
+      "scope": "Post-hoc circular-block sensitivity, not a validated dependence model."
+    },
+    {
+      "block_length": 5,
+      "resamples": 10000,
+      "seed": 20261218,
+      "lower_95_ms": -1.4045999999999985,
+      "upper_95_ms": 2.0808,
+      "rng": "CPython random; distinct from the original NumPy bootstrap",
+      "scope": "Post-hoc circular-block sensitivity, not a validated dependence model."
+    },
+    {
+      "block_length": 10,
+      "resamples": 10000,
+      "seed": 20261218,
+      "lower_95_ms": -0.8873499999999996,
+      "upper_95_ms": 1.9827999999999992,
+      "rng": "CPython random; distinct from the original NumPy bootstrap",
+      "scope": "Post-hoc circular-block sensitivity, not a validated dependence model."
+    }
+  ],
+  "study_recalculation": {
+    "n": 14,
+    "median": 102.0,
+    "q1": 101.0,
+    "q3": 103.0,
+    "min": 74.0,
+    "max": 116.0,
+    "coverage_pct": 46.666666666666664,
+    "variance": 138.7967032967033
+  },
+  "identification_limit": "The burst/IQR heuristic is not an identification theorem. Footprint intervals differ measurably; no magnitude of those differences identifies an unobserved private detection clock.",
+  "source_limit": "Four primary technical source families do not corroborate the local timings or the single-source wiki incident numbers independently.",
+  "scope": "Post-hoc stdlib recalculation and sensitivity; no frozen number replaced, no causal instrumentation or tool speedup estimated."
+}

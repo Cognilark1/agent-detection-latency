@@ -58,9 +58,13 @@ def run(binary: Path, model: Path, output: Path) -> dict:
             for pair in range(options["pairs"]):
                 for instrumented in ((False, True) if pair % 2 == 0 else (True, False)):
                     row, body = stream(base + "/v1/chat/completions", enabled if instrumented else disabled, payload=payload, timeout=60, model=model.stem)
-                    text = replay_stream(body) if row["http_status"] == 200 else ""
+                    try:
+                        text = replay_stream(body) if row["ok"] else ""
+                    except (ValueError, TypeError, IndexError, AttributeError) as error:
+                        text = ""
+                        row.update({"ok": False, "error_type": type(error).__name__})
                     row.update({"pair": pair, "scenario": "stream", "instrumented": instrumented,
-                                "quality_pass": text.strip() == options["expected_text"]})
+                                "quality_pass": row["ok"] and text.strip() == options["expected_text"]})
                     rows.append(row)
                     store.put(f"model-{pair}-{instrumented}", row["http_status"], body)
             seconds = (time.perf_counter_ns() - start) / 1e9
@@ -76,11 +80,18 @@ def run(binary: Path, model: Path, output: Path) -> dict:
             store.close()
     with model.open("rb") as handle:
         model_hash = hashlib.file_digest(handle, "sha256").hexdigest()
-    result = {"scope": "reduced CPU smoke timing; tiny repeated task, not AA full-context, held-out quality or production benchmark",
+    gates = {"all_attempts_present": len(rows) == options["pairs"] * 2,
+             "quality": all(row["ok"] and row["quality_pass"] for row in rows) and bool(rows),
+             "export_integrity": export["dropped"] == 0 and export["export_errors"] == 0}
+    result = {"status": "PASS" if all(gates.values()) else "FAIL", "gates": gates,
+              "scope": "reduced CPU smoke timing; tiny repeated task, not AA full-context, held-out quality or production benchmark",
               "reduced": True, "summary": summarize(rows, seconds, contract | {"client_slo_ms": options["slo_ms"]}), "export": export,
               "slo_ms": options["slo_ms"],
               "overhead": paired_overhead(rows, contract["seed"]), "model_sha256": model_hash,
               "binary_sha256": hashlib.sha256(binary.read_bytes()).hexdigest(), "request": payload,
+              "packaged_library_sha256": {path.name: hashlib.sha256(path.read_bytes()).hexdigest() for path in sorted(binary.parent.iterdir())
+                                          if path.is_file() and (path.suffix.lower() in (".dll", ".dylib") or ".so" in path.name)},
+              "library_manifest_scope": "Packaged libraries at execution time; no attestation of system libraries or historical DLL state.",
               "context_tokens": 3072, "cache_state": "Repeated prompt after one warmup; internal cache hits not observed",
               "source_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=DIRECTORY).decode().strip(),
               "contract_sha256": hashlib.sha256((DIRECTORY / "contract.json").read_bytes()).hexdigest(),
@@ -96,7 +107,9 @@ def main() -> None:
     parser.add_argument("--model", type=Path, required=True)
     parser.add_argument("--output", type=Path, default=DIRECTORY / "results/local_model")
     args = parser.parse_args()
-    print(json.dumps(run(args.binary, args.model, args.output), indent=2))
+    result = run(args.binary, args.model, args.output)
+    print(json.dumps(result, indent=2))
+    raise SystemExit(0 if result["status"] == "PASS" else 1)
 
 
 if __name__ == "__main__":

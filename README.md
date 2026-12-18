@@ -13,7 +13,7 @@ Validated: the archived corpus passes its registered evidence and reproduction c
 | --- | --- | --- |
 | Public disclosure burst | **8/8** primary sites in a **1-day** calendar span; **0.512** elapsed days; **100.0%** in the modal 24 hours | Requested directly dated subset; single-source components, not an independent burst replication. |
 | Located operator notices | **0/30** inventory sites | Earliest located public attribution; incomplete searches and anchors leave private awareness unobserved. |
-| Resolution limit | **1-day** direct first-notice span versus **2-day** paired IQR | Specified heuristic emits "site-level detection timing not identifiable"; paired day-normalized notices have zero variance. |
+| Resolution diagnostic | **1-day** direct first-notice span versus **2-day** paired IQR | Requested heuristic, not an identification theorem or a bound on private detection timing; paired day-normalized notices have zero variance. |
 | Instrument capability | Literal error **0/200**; structural error **55/200**; E1 and E1-B alerts **0/200** | Hand-written controls pass; E1-B is post-hoc and retains threshold two. Frozen E1 remains FAIL. |
 
 [Findings](results.json) | [Resolution](data/identifiability.json) | [Capability](experiments/e1_local/instrument_capability.json) | [Write-up](WRITEUP.md).

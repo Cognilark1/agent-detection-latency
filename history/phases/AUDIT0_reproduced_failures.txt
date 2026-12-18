@@ -1,0 +1,210 @@
+.venv/Scripts/python.exe : test_attribute_values_must_be_valid_otlp_scalars 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_attribute_values_must_be_valid_otlp_scalars) ... FAIL
+At line:2 char:32
++ ... NG='utf-8'; .venv/Scripts/python.exe -m unittest tests.test_runtime_a ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_attribute_...alars) ... FAIL:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_close_is_idempotent_without_hanging 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_close_is_idempotent_without_hanging) ... ERROR
+test_engine_conversion_must_not_overflow 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_engine_conversion_must_not_overflow) ... FAIL
+test_eof_without_terminal_marker_is_not_complete 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_eof_without_terminal_marker_is_not_complete) ... FAIL
+test_http_incomplete_read_is_a_retained_failure 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_http_incomplete_read_is_a_retained_failure) ... ERROR
+test_invalid_collector_ack_is_accounted_without_crashing 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_invalid_collector_ack_is_accounted_without_crashing) ... 
+ERROR
+test_metrics_reject_negative_or_nonfinite_durations 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_metrics_reject_negative_or_nonfinite_durations) ... FAIL
+test_multiline_event_is_joined_before_json_decoding 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_multiline_event_is_joined_before_json_decoding) ... ERROR
+test_nonpositive_capacity_is_rejected 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_nonpositive_capacity_is_rejected) ... FAIL
+test_orphan_trace_is_rejected (tests.test_runtime_adversarial.AdversarialRuntimeTests.test_orphan_trace_is_rejected) 
+... FAIL
+test_parallel_branches_at_different_depths_overlap 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_parallel_branches_at_different_depths_overlap) ... FAIL
+test_terminal_marker_stops_content_consumption 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_terminal_marker_stops_content_consumption) ... ERROR
+
+======================================================================
+ERROR: test_close_is_idempotent_without_hanging 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_close_is_idempotent_without_hanging)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\code\agent-detection-latency\tests\test_runtime_adversarial.py", line 69, in 
+test_close_is_idempotent_without_hanging
+    result = subprocess.run([sys.executable, "-c", script], capture_output=True, timeout=3)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Cavid\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Cavid\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Cavid\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1630, in _communicate
+    raise TimeoutExpired(self.args, orig_timeout)
+subprocess.TimeoutExpired: Command '['D:\\code\\agent-detection-latency\\.venv\\Scripts\\python.exe', '-c', "from 
+pathlib import Path\nfrom tempfile import TemporaryDirectory\nfrom experiments.runtime.telemetry import Recorder\nwith 
+TemporaryDirectory() as d:\n r=Recorder(Path(d)/'trace.jsonl')\n with r.span('owned'):\n  pass\n a=r.close()\n 
+b=r.close()\n assert a==b\n"]' timed out after 3 seconds
+
+======================================================================
+ERROR: test_http_incomplete_read_is_a_retained_failure 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_http_incomplete_read_is_a_retained_failure)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\code\agent-detection-latency\tests\test_runtime_adversarial.py", line 46, in 
+test_http_incomplete_read_is_a_retained_failure
+    result, body = stream("http://owned.invalid", recorder)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\code\agent-detection-latency\experiments\runtime\client.py", line 51, in stream
+    for line in response:
+                ^^^^^^^^
+  File "D:\code\agent-detection-latency\tests\test_runtime_adversarial.py", line 41, in __iter__
+    raise http.client.IncompleteRead(b"partial", 12)
+http.client.IncompleteRead: IncompleteRead(7 bytes read, 12 more expected)
+
+======================================================================
+ERROR: test_invalid_collector_ack_is_accounted_without_crashing 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_invalid_collector_ack_is_accounted_without_crashing)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\code\agent-detection-latency\tests\test_runtime_adversarial.py", line 115, in 
+test_invalid_collector_ack_is_accounted_without_crashing
+    result = recorder.close()
+             ^^^^^^^^^^^^^^^^
+  File "D:\code\agent-detection-latency\experiments\runtime\telemetry.py", line 109, in close
+    self._safe_export(batch, endpoint)
+  File "D:\code\agent-detection-latency\experiments\runtime\telemetry.py", line 117, in _safe_export
+    self._export(batch, endpoint)
+  File "D:\code\agent-detection-latency\experiments\runtime\telemetry.py", line 126, in _export
+    self.export_errors += int(result.get("partialSuccess", {}).get("rejectedSpans", 0))
+                              ^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'get'
+
+======================================================================
+ERROR: test_multiline_event_is_joined_before_json_decoding 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_multiline_event_is_joined_before_json_decoding)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\code\agent-detection-latency\tests\test_runtime_adversarial.py", line 22, in 
+test_multiline_event_is_joined_before_json_decoding
+    self.assertEqual(replay_stream(body), "OK")
+                     ^^^^^^^^^^^^^^^^^^^
+  File "D:\code\agent-detection-latency\experiments\runtime\client.py", line 94, in replay_stream
+    payload = json.loads(line[5:])
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Cavid\AppData\Local\Programs\Python\Python312\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Cavid\AppData\Local\Programs\Python\Python312\Lib\json\decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Cavid\AppData\Local\Programs\Python\Python312\Lib\json\decoder.py", line 356, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 13 (char 12)
+
+======================================================================
+ERROR: test_terminal_marker_stops_content_consumption 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_terminal_marker_stops_content_consumption)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\code\agent-detection-latency\tests\test_runtime_adversarial.py", line 30, in 
+test_terminal_marker_stops_content_consumption
+    self.assertEqual(replay_stream(body), "OK")
+                     ^^^^^^^^^^^^^^^^^^^
+  File "D:\code\agent-detection-latency\experiments\runtime\client.py", line 94, in replay_stream
+    payload = json.loads(line[5:])
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Cavid\AppData\Local\Programs\Python\Python312\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Cavid\AppData\Local\Programs\Python\Python312\Lib\json\decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Cavid\AppData\Local\Programs\Python\Python312\Lib\json\decoder.py", line 356, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 2 (char 1)
+
+======================================================================
+FAIL: test_attribute_values_must_be_valid_otlp_scalars 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_attribute_values_must_be_valid_otlp_scalars)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\code\agent-detection-latency\tests\test_runtime_adversarial.py", line 74, in 
+test_attribute_values_must_be_valid_otlp_scalars
+    with self.assertRaises((ValueError, TypeError)):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (<class 'ValueError'>, <class 'TypeError'>) not raised
+
+======================================================================
+FAIL: test_engine_conversion_must_not_overflow 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_engine_conversion_must_not_overflow)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\code\agent-detection-latency\tests\test_runtime_adversarial.py", line 91, in 
+test_engine_conversion_must_not_overflow
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_eof_without_terminal_marker_is_not_complete 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_eof_without_terminal_marker_is_not_complete)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\code\agent-detection-latency\tests\test_runtime_adversarial.py", line 25, in 
+test_eof_without_terminal_marker_is_not_complete
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_metrics_reject_negative_or_nonfinite_durations 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_metrics_reject_negative_or_nonfinite_durations)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\code\agent-detection-latency\tests\test_runtime_adversarial.py", line 99, in 
+test_metrics_reject_negative_or_nonfinite_durations
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_nonpositive_capacity_is_rejected 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_nonpositive_capacity_is_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\code\agent-detection-latency\tests\test_runtime_adversarial.py", line 65, in 
+test_nonpositive_capacity_is_rejected
+    self.assertTrue(rejected)
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_orphan_trace_is_rejected 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_orphan_trace_is_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\code\agent-detection-latency\tests\test_runtime_adversarial.py", line 79, in test_orphan_trace_is_rejected
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_parallel_branches_at_different_depths_overlap 
+(tests.test_runtime_adversarial.AdversarialRuntimeTests.test_parallel_branches_at_different_depths_overlap)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\code\agent-detection-latency\tests\test_runtime_adversarial.py", line 88, in 
+test_parallel_branches_at_different_depths_overlap
+    self.assertEqual(result["partition_ms"]["parallel overlap"], 30 / 1e6)
+AssertionError: 1e-05 != 3e-05
+
+----------------------------------------------------------------------
+Ran 12 tests in 3.064s
+
+FAILED (failures=7, errors=5)

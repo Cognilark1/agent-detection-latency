@@ -65,7 +65,7 @@ def report_section(root: Path) -> str:
             "The 102-day estimate is a footprint-to-burst interval; no private site detection clock is recorded. "
             f"Direct first-notice calendar span {r['notice_side_span_days']:g} day versus paired IQR {r['exposure_iqr_days']:g} days "
             f"triggers the specified heuristic: **{r['verdict']}**. "
-            "Differences below the burst width are unresolved by these public endpoints. "
+            "Burst width describes publication clustering; it supplies no resolution bound for an unobserved private detection clock. "
             f"Notice contributes {r['notice_share_under_independence']:.4%} of summed marginal variance under independence; "
             "paired day-normalized notices have zero variance; footprint variance dominates. "
             "[Decomposition](data/identifiability.json).\n")

@@ -1,0 +1,21 @@
+{
+  "label": "post-hoc audit extension; original measurements remain unchanged",
+  "fixture_runs": 3,
+  "pairs_per_fixture_run": 100,
+  "tool_pairs": 100,
+  "tool_warmup_pairs": 5,
+  "profile_pairs": 10,
+  "replays_per_profile_arm": 1000,
+  "seed": 20261218,
+  "order": "CPython random shuffle of the two arms within each tool/profile pair",
+  "bootstrap": "10000 circular-block resamples at block lengths 1, 5 and 10; post-hoc sensitivity",
+  "endpoint": "Own loopback HTTP fixture and read-only SQLite response replay; no paid inference",
+  "rules": [
+    "Preserve original fixture, model, E1 and wiki results; new data use a new directory.",
+    "Client version two timestamps dispatched SSE events, requires the owned chat terminal marker and stores each HTTP attempt separately.",
+    "New fixture-window goodput includes per-attempt SQLite capture; it is not a server-capacity comparison with version one.",
+    "A tool comparison estimates only this randomized read-only fixture contrast; it does not validate general agent speedups.",
+    "Ten profile pairs measure this offline replay contrast; they do not validate live or GPU profiling.",
+    "Do not alter sample counts or thresholds after observing results; retain failed runs."
+  ]
+}

@@ -18,6 +18,9 @@ def attach(row: dict, engine: dict, provenance: dict) -> dict:
             continue
         if type(value) not in (int, float) or not math.isfinite(value) or value < 0:
             raise ValueError("engine duration must be finite nonnegative seconds")
-        result[target] = value * 1000
+        converted = value * 1000
+        if not math.isfinite(converted):
+            raise ValueError("engine milliseconds overflow")
+        result[target] = converted
     result["engine_provenance"] = provenance
     return result
