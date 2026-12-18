@@ -1,7 +1,8 @@
 import unittest
 
 from analysis.fetch import ROOT
-from analysis.v5_report import B1_NOTE, augment, b1_evidence
+from analysis.v5_report import B1_NOTE, augment, b1_evidence, hf_evidence, hf_paragraph
+from analysis.v5_report import SELF_FAILURE_NOTE
 
 
 class ReportTests(unittest.TestCase):
@@ -19,3 +20,18 @@ class ReportTests(unittest.TestCase):
         self.assertIn(original, new)
         self.assertIn(B1_NOTE, new)
         self.assertEqual(augment(new, ROOT), new)
+
+    def test_negative_interval_keeps_sign_and_event_scopes(self):
+        record = hf_evidence(ROOT)
+        self.assertEqual(record["hf_notice_minus_lab_days"], -3.0)
+        paragraph = hf_paragraph(ROOT)
+        self.assertIn("Artifactory", paragraph)
+        self.assertIn("undocumented lab awareness", paragraph)
+        self.assertIn("single-source", paragraph)
+
+    def test_negative_spec_example_is_front_page_and_later_interpretation(self):
+        new = augment("# Study\n\n## Results\nMedian 102 days.", ROOT)
+        self.assertLess(new.index(SELF_FAILURE_NOTE), new.index("## Results"))
+        self.assertIn("later interpretation", new)
+        self.assertIn("d_anchor_inference", new)
+        self.assertIn("d_mean_only", new)

@@ -1,0 +1,40 @@
+{
+  "interpretation": "Attempt to use the aggregate documented interval as a private detection/runtime measurement",
+  "record": {
+    "stage": "S9",
+    "from_stage": "S2",
+    "to_stage": "S9",
+    "metric": "footprint-to-disclosure interval",
+    "median_days": 102.0,
+    "unit": "days",
+    "start": {
+      "kind": "anchor",
+      "source": "data/sites.csv",
+      "clock": "UTC date normalization"
+    },
+    "end": {
+      "kind": "anchor",
+      "source": "data/sites.csv",
+      "clock": "UTC date normalization"
+    }
+  },
+  "detectors": [
+    {
+      "detector": "d_anchor_inference",
+      "stage": "S9",
+      "status": "FAIL",
+      "field": "start.timestamp_ns",
+      "scope": "Evidence-shape check; declarations and source authenticity are not attested"
+    },
+    {
+      "detector": "d_mean_only",
+      "stage": "S9",
+      "status": "FAIL",
+      "field": "p95_ms",
+      "scope": "Evidence-shape check; declarations and source authenticity are not attested"
+    }
+  ],
+  "implementation_commit": "681c302b17bcd599836ae4183ca74d7edfa945f0",
+  "implementation_sha256": "fdbe46d1fed5c0d28fca1c4bc080e50437985e9e5f0cf471656aa06b8d35f553",
+  "scope": "Actual local implementation applied to an illustrative interpretation of real corpus summary; no new incident or field acquisition"
+}
