@@ -1,0 +1,15 @@
+edit_id,site_id,label,timestamp_utc,timestamp_local,timestamp_precision,username,page_name,text,source_ip,asn,asn_source_url,source_url,label_source_url,context_source_url,notes
+dict_de:Haus:1.7,dict_de,human,2002-08-14T20:14:29+00:00,unknown,second,HelmutLeitner,Haus,"* type: sn
+* plural: Häuser
+* rule: das %0, des %0es, dem %0(e), das %0, die %1, der %1, den %1n, die %1
+
+===== Sm:house =
+* translations: En:house
+
+===== Sm:family =
+* examples:
+** ...ein Freund des Hauses...
+** ...der Sohn des Hauses...
+** ...die Tochter des Hauses...
+
+* translations: En:house",unknown,unknown,unknown,https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=Haus&cmd=page&version=1.7&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Haus,Versioned archive body; original save clock from archive TS. Textarea wrapper space/newline removed once; no other stripping. Human account documented independently; manual authorship of every save is unverified. Full IP in archive is not ASN evidence.

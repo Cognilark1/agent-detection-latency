@@ -1,0 +1,7 @@
+signature,false_positives,observable_human_n,unavailable_human_n,fp_rate,scope,script,source_url
+S1,0,0,0,unknown,sourced saved human revisions; observable evidence only,analysis/signatures.py,https://wikiservice.at/dse/wiki.cgi?action=index
+S2,0,0,0,unknown,sourced saved human revisions; observable evidence only,analysis/signatures.py,https://wikiservice.at/dse/wiki.cgi?action=index
+S3,0,0,0,unknown,sourced saved human revisions; observable evidence only,analysis/signatures.py,https://wikiservice.at/dse/wiki.cgi?action=index
+S4,0,0,0,unknown,sourced saved human revisions; observable evidence only,analysis/signatures.py,https://wikiservice.at/dse/wiki.cgi?action=index
+S6,0,0,0,unknown,sourced saved human revisions; observable evidence only,analysis/signatures.py,https://wikiservice.at/dse/wiki.cgi?action=index
+S7,0,0,0,unknown,sourced saved human revisions; observable evidence only,analysis/signatures.py,https://wikiservice.at/dse/wiki.cgi?action=index

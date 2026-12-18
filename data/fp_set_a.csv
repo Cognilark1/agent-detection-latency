@@ -1,1 +1,1825 @@
-edit_id,site_id,label,timestamp_utc,timestamp_local,timestamp_precision,username,page_name,text,source_ip,asn,asn_source_url,source_url,label_source_url,context_source_url,notes
+edit_id,site_id,label,timestamp_utc,timestamp_local,timestamp_precision,username,page_name,text,source_ip,asn,asn_source_url,source_url,label_source_url,context_source_url,notes,set,engine,version,rev1_text_hash,history_source_url,label_basis
+dse:AI:1.1,dse,human,2003-02-15T08:15:51+00:00,unknown,second,HelmutLeitner,AI,#WEITERLEITUNG ArtificialIntelligence,unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=AI&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AI,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,0c0a178c9a487f8086e06b9e4cfc9c705edc2cb867df915a9eab5ef9e1641c34,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AI,pre-incident first save + independently documented human account; single-author selected control
+dse:AchtDamenProblem:1.1,dse,human,2004-05-11T13:12:53+00:00,unknown,second,HelmutLeitner,AchtDamenProblem,"Ein beliebtes Übungsbeispiel mit einem Schach-Hintergund: Wie kann man 8 Dame-Figuren so auf ein Schachbrett stellen, dass keine Dame eine andere Damen bedroht oder schlagen kann:
+
+* WardsWiki:EightQueensProblem
+* WardsWiki:EightQueensInManyProgrammingLanguages
+
+----
+KategorieProgrammierAufgaben",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=AchtDamenProblem&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AchtDamenProblem,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,d4ce0e8d8ee8e5119943f2b56cde566652b464bda24b5c56ec27165e2a90132a,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AchtDamenProblem,pre-incident first save + independently documented human account; single-author selected control
+dse:AgileSoftwareDevelopment:1.1,dse,human,2001-10-13T14:03:20+00:00,unknown,second,HelmutLeitner,AgileSoftwareDevelopment,"'''Agile Software Development''', by AlistairCockburn, ISBN 0201699699, Addison Wesley, Erscheinungsdatum 19. Oktober 2001. 
+
+''Softwareentwicklung als kooperatives Spiel''
+
+Buchseite mit einem Vorwort bei Addison-Wesley: 
+* http://cseng.aw.com/book/0,3828,0201699699,00.html 
+
+----
+KategorieBuch",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=AgileSoftwareDevelopment&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AgileSoftwareDevelopment,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,6cfe5e1320240a02bba70b2ecd99756cb3343b341d57307822863dcd9ba7fd59,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AgileSoftwareDevelopment,pre-incident first save + independently documented human account; single-author selected control
+dse:AgileSoftwareEntwicklung:1.1,dse,human,2001-11-05T11:23:39+00:00,unknown,second,HelmutLeitner,AgileSoftwareEntwicklung,"In den vergangenen Jahren hat eine Schar leichtgewichtiger Entwicklungsprozesse zunehmend von sich Reden gemacht.
+
+Diese agilen Prozesse versprechen Menschen und deren Zusammenarbeit, funktionierende Software, Zusammenarbeit mit dem Kunden und Reaktion auf Veränderung wertzuschätzen.
+
+Vorläufige Information:
+* http://www.frankwestphal.de/AgileSoftwareentwicklung.html
+* http://www.frankwestphal.de/LeichtgewichtigeEntwicklungsprozesse.html
+
+Das Buch:
+* AgileSoftwareDevelopment
+
+----
+Siehe auch WardsWiki:MinimalMethodologies",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=AgileSoftwareEntwicklung&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AgileSoftwareEntwicklung,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,55b295c86f267e81c3336bc5cb64364cf4ad7c8002849e62b7abecf37b3965e3,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AgileSoftwareEntwicklung,pre-incident first save + independently documented human account; single-author selected control
+dse:AlChorezmi:1.1,dse,human,2001-10-03T11:56:11+00:00,unknown,second,HelmutLeitner,AlChorezmi,"Muchammad Ibn Musa Al Chorezmi (773-850), Hofmathematiker des Kalifenreiches in Bagdad, im Jahre 820 Autor eines Buches, welches das etwa 750 von Indien gekommene Stellenwertsystem beschrieb und ihm zum Durchbruch verhalf.
+
+Da dieses Buch die einzelnen Rechenschritte beschreibt, wurde der Name '''Al Chorezmi''' zum Synonym für solche Rechenvorschriften (der '''Algorithmen''').
+
+Die 1200-Jahre-Gedenkmarke der UDSSR aus dem Jahr 1983:
+
+http://www-cs-faculty.stanford.edu/~knuth/alk2.gif
+
+----
+KategorieWissenschaftler KategorieGeschichte",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=AlChorezmi&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AlChorezmi,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,0132eca6a774529a4a50be5a07444db807b808016adf49e00c8e899de1866c3a,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AlChorezmi,pre-incident first save + independently documented human account; single-author selected control
+dse:AlanTuring:1.1,dse,human,2001-12-26T19:05:07+00:00,unknown,second,HelmutLeitner,AlanTuring,"Alan Mathison Turing (1912-1954), englischer Mathematiker, Logiker und Philosoph.
+
+http://www.turing.org.uk/sources/pi/turingmed.jpg
+
+----
+
+Begründer der logischen Theorie einer universellen abstrakten Rechenmaschine, der nach ihm benannte TuringMaschine.
+
+: ''Founder of computer science, mathematician, philosopher, codebreaker, strange visionary and a gay man before his time.''
+
+----
+
+* http://www.turing.org.uk/turing/
+* http://www.philosophenlexikon.de/turing.htm
+
+* The Turing Digital Archive, http://www.turingarchive.org/browse.php3
+
+----
+KategorieWissenschaftler KategorieGeschichte",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=AlanTuring&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AlanTuring,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,dea8467ed782d1843f01b3d144263b95fb18001b45ecbd6d783ec042909cd2f3,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AlanTuring,pre-incident first save + independently documented human account; single-author selected control
+dse:AlgorithmenSammlungen:1.1,dse,human,2004-07-29T07:59:53+00:00,unknown,second,HelmutLeitner,AlgorithmenSammlungen,"Beginn einer Sammlung:
+
+* Simon Tatham's Sammlung: http://www.chiark.greenend.org.uk/~sgtatham/algorithms/
+* ...
+
+----
+KategorieAlgorithmus",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=AlgorithmenSammlungen&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AlgorithmenSammlungen,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,f4100a8fde31f84a6072f7ee2dccf14172891a057b04eb0cf533071142023222,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AlgorithmenSammlungen,pre-incident first save + independently documented human account; single-author selected control
+dse:AlleAlternativenPrüfen:1.1,dse,human,2001-11-10T10:09:17+00:00,unknown,second,HelmutLeitner,AlleAlternativenPrüfen,"Von SoftwareOptimierung (nicht vergessen: [[Rot]optimiere nie])
+----
+
+Das größte Hindernis bei der SoftwareOptimierung ist das eigene Ego: Man '''glaubt''' zu wissen, wie man optimale Software schreibt. Aber: niemand ist perfekt, keine Situation gleicht der anderen, Optimierung ist ein ""moving target"", nach dem man sich ständig neu ausrichten muss.
+
+Deshalb gibt es nur eine sichere Optimierungsstrategie:
+
+:'''AlleAlternativenPrüfen'''
+
+d.h. sie zumindest ansatzweise (als 'Spike') implementieren und vermessen. Fertig ist man dann, wenn man die Messergebnisse verstanden hat und in der Lage ist sie zu interpretieren und zu extrapolieren (Zumindest bis zum nächsten Mal).
+
+----
+Siehe auch: OptimierungsBeispiele
+----
+KategorieOptimierung",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=AlleAlternativenPr%FCfen&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AlleAlternativenPr%fcfen,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,0287f6100b1b94dec239e6643831ac005657ffa83f9d899ae198ee8d570304c8,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AlleAlternativenPr%fcfen,pre-incident first save + independently documented human account; single-author selected control
+dse:AllgemeineInformationen:1.1,dse,human,2001-11-05T11:32:43+00:00,unknown,second,HelmutLeitner,AllgemeineInformationen,"Seite für diverse, nützliche, die Software betreffende Informationen:
+
+* Open Directory Project
+** http://dmoz.org/Computers/
+** http://dmoz.org/Computers/Programming/
+
+* Data Representation (ASCII, EBCDIC, Packed Decimal, Zoned Decimal, ...) 
+** http://cs.senecac.on.ca/~ward/ics124/notes/ics124_datarep_new.html
+
+* DateiFormate
+
+----
+KategorieResourcen",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=AllgemeineInformationen&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AllgemeineInformationen,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,bfd41f5d94641cc0bd9e291c93f6db64d8fe30e1253ef78a0f38dabd8d2f03e3,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AllgemeineInformationen,pre-incident first save + independently documented human account; single-author selected control
+dse:AltSprachlicheProgrammierung:1.1,dse,human,2002-01-29T11:32:18+00:00,unknown,second,HelmutLeitner,AltSprachlicheProgrammierung,"Eine Formulierung, die mir erstmals in dem Artikel von KlausGünther über bausteinorierentierte Programmierung untergekommen ist (siehe LavaResourcen). 
+
+Altsprachliche Programmierung bedeutet:
+* Programmierung in textueller Form
+* mit einem Texteditor (im weitesten Sinne) als Tool
+* unter Beachtung der komplexen Syntax der verwendeten Sprache
+
+Im Gegensatz dazu stehen alle Entwicklungen in Richtung auf visuelle und interaktive Programmierung, die nach KlausGünther in eine NeuSprachlicheProgrammierung gipfeln, in der keine Texteditor mehr verwendet wird und Syntaxfehler schon im Entstehen verhindert werden. Das Entwicklungssystem ist voll integriert, arbeitet mit einem AST (abstract syntax tree) und inkludiert die Funktionen eines RefactoringTools.
+
+Dabei werden sicherlich viele Fragen aufgeworfen:
+* Kann ob sich eine solche Form der Programmierung durchsetzen? 
+* Erzeugt sie tatsächlich eine höhere Produktivität? 
+* Wie kann man die erforderliche Perfektion der IDE (Intuitivität, Vollständigkeit) garantieren?
+* ...",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=AltSprachlicheProgrammierung&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AltSprachlicheProgrammierung,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,8f4fb7cfc359abc0c95c4e1241186bbbba5fc51c2d96e7494c0d6b237608c0ce,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AltSprachlicheProgrammierung,pre-incident first save + independently documented human account; single-author selected control
+dse:Anekdoten:1.1,dse,human,2003-08-22T18:55:08+00:00,unknown,second,HelmutLeitner,Anekdoten,"Beginn einer Sammlung.
+
+* /BillCoxÜberDasLinken
+*
+
+----
+KategorieHumor",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=Anekdoten&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=Anekdoten,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,85538782fa252a81c3c5ba8f05ad1b78a7f0095431af21e629149bf0caec7221,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=Anekdoten,pre-incident first save + independently documented human account; single-author selected control
+dse:AngriffAufDasWorldTradeCenter:1.1,dse,human,2001-09-12T08:10:35+00:00,unknown,second,HelmutLeitner,AngriffAufDasWorldTradeCenter,Beschreibe hier die neue Seite.,unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=AngriffAufDasWorldTradeCenter&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AngriffAufDasWorldTradeCenter,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,19cf2b672ce94d83348d8975e7927d293a5fda6eda7349872eb0f9d83e65e8d6,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AngriffAufDasWorldTradeCenter,pre-incident first save + independently documented human account; single-author selected control
+dse:ArtificialIntelligence:1.1,dse,human,2002-01-13T11:31:29+00:00,unknown,second,HelmutLeitner,ArtificialIntelligence,"AI. Artificial intelligence.
+
+ToDo: Einführung.
+
+----
+Siehe:
+
+* ArtificialIntelligenceProgrammierung
+
+----
+KategorieAbkürzung",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=ArtificialIntelligence&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=ArtificialIntelligence,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,537be5d77aab75c68db079fca2428fbcc71396a3dc64177dba69d60bf68cd09e,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=ArtificialIntelligence,pre-incident first save + independently documented human account; single-author selected control
+dse:AtLast:1.1,dse,human,2002-03-14T10:27:44+00:00,unknown,second,HelmutLeitner,AtLast,"ATLAST. By JohnWalker. ein FORTH-Dialekt in portablem C geschrieben, PublicDomain, zur Integration von Programmierbarkeit in Applikationsprogramme.
+
+* http://www.fourmilab.ch/nav/topics/components.html
+
+----
+KategorieSoftwareTool KategorieForth KategorieCee",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=AtLast&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AtLast,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,4310854f7793d7dc2dd8d6ba4087895f1afac1d2b8e92360028aba7b979f2945,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AtLast,pre-incident first save + independently documented human account; single-author selected control
+dse:AufwandsSchätzung:1.1,dse,human,2004-08-07T09:01:20+00:00,unknown,second,HelmutLeitner,AufwandsSchätzung,"Die Fähigkeit, den Entwicklungsaufwand abschätzen zu können, ist eine wesentliche Voraussetzung, um Softwareprojekte erfolgreich durchzuführen bzw. mit Softwareentwicklung Geld zu verdienen. Es gibt exzellente SoftwareEntwickler, die technisch hervorragend sind, aber wenig Gefühl dafür haben - also kaum abschätzen können -, wie lange sie für eine Aufgabe brauchen werden. Im Grunde sollte kein Softwareentwickler eine Programmieraufgabe beginnen, ohne sich vorher zu überlegen, wie lange er dafür brauchen wird und ohne nachher eine kurze Betrachtung des tatsächlichen Aufwandes und der Gründe für die Abweichungen anzustellen. 
+
+Im Bereich der industriellen Softwareentwicklung versucht man die Aufwandsschätzung zu formalisieren, wiederkehrende Aufgaben zu klassifizieren (Datenerfassung, Datenbankabfrage, ...) und zu bewerten (einfach, mittel, komplex) und so zu übertragbaren Erfahrungswerten zu kommen. Je neuer die Aufgaben sind, je mehr externe Einflüsse (Änderungen im Projekt) hinzukommen, umso schlechter werden die Schätzungen sein. Aber besser eine schlechte Schätzung als gar kein Schätzung. 
+
+Andererseits gibt es heute neue Formen der Softwareentwicklung (ExtremeProgramming, OpenSourceProjekte), die teilweise jenseits von klassischem ProjektPlan und AufwandsSchätzung arbeiten. Bei ExtremeProgramming ist gewissermaßen der Aufwand durch das Entwicklungsteam vorgegeben und es erfolgt eine ständige Neuorientierung in Bezug auf die optimalen kurzfristigen Entwicklungsziele. Bei OpenSource arbeitet man - zumindest teilweise - mit freiwiller externer Entwicklungskapazität, der man üblicherweise nicht ""ins Maul"" des getätigten Zeitaufwandes schauen kann, und der man auch die Ziele nur bedingt vorschreiben kann. 
+
+'''Links:'''
+
+* [http://cip.uni-trier.de/schuh/Aufwanddruck.pdf Software-Aufwandschätzung], Marco Schuh, Uni Trier, 2004
+* ...
+
+----
+KategorieProjektManagement",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=AufwandsSch%E4tzung&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AufwandsSch%e4tzung,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,45b17d97fe44e7afd8f387d581d12393517b19c7813f4e60c4b5a871466627f4,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AufwandsSch%e4tzung,pre-incident first save + independently documented human account; single-author selected control
+dse:AutoCad:1.1,dse,human,2002-03-14T10:42:19+00:00,unknown,second,HelmutLeitner,AutoCad,"Markführende CAD-Software.
+ 
+* http://www.autocad.com
+* AcadWiki
+
+----
+KategorieSoftwareTool",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=AutoCad&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AutoCad,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,5f366777c6480f0d26821f2324c1b2636089ff1c4a22634734b025e33c22f0b4,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AutoCad,pre-incident first save + independently documented human account; single-author selected control
+dse:B2C:1.1,dse,human,2003-09-10T17:23:44+00:00,unknown,second,HelmutLeitner,B2C,"B2C ist die Kurzform vonr ""Business to Consumer"" (ein Begriff im Bereich ECommerce). Hiermit wird beschrieben, dass es sich um die Kommunikation (den Datenaustausch, ein Geschäft) zwischen einer Firma und einem privaten Konsumenten handelt. Im Gegensatz dazu: B2B.
+
+----
+KategorieAbkürzung",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=B2C&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=B2C,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,02578a9d46c8530a38f6cba3d37e6dff52844cfb96155c767b8499b1813c208b,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=B2C,pre-incident first save + independently documented human account; single-author selected control
+dse:BBS:1.1,dse,human,2003-02-02T13:28:46+00:00,unknown,second,HelmutLeitner,BBS,"BBS. Builletin Board System. Ein WebForum, das in Bereiche (Themen) untergliedert ist und das häufig als Grundlage für eine OnlineCommunity verwendet wird. Gewissermaßen also die technische, alteingesessene - Konkurrenz für das WikiWeb.
+
+BBS sind alt, das erste große und bekannte BBS war The Well (1985) und wird von HowardRheingold in seinen Publikationen beschrieben.
+
+----
+KategorieInternet",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=BBS&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BBS,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,a241afe72776735eb1052e4cae0d136b7784d47244d05f7f248c531281b68d06,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BBS,pre-incident first save + independently documented human account; single-author selected control
+dse:BashProgrammierung:1.1,dse,human,2002-02-13T12:31:26+00:00,unknown,second,HelmutLeitner,BashProgrammierung,"bash. Bourne again shell. GNU.
+
+Einführungen, Tutorials, Referenzen:
+* http://hemsidor.torget.se/users/d/Devlin/shell/
+* Aliens Bash Tutorial, http://www.linuxscript.org/bash.tutor
+* http://www.linuxcommand.org/learning_the_shell.html
+* ...
+
+Scriptsammlungen:
+* http://www.linuxscript.org/scripts/
+* ...
+
+----
+KategorieUnix KategorieLinux KategorieProgrammierSprache",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=BashProgrammierung&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BashProgrammierung,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,ca530d25f68edb7e33ecc3865fe97ae1e1e2bc2a56da431df8db58c7a002f474,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BashProgrammierung,pre-incident first save + independently documented human account; single-author selected control
+dse:BauplanFürEineSeele:1.1,dse,human,2002-06-27T19:53:16+00:00,unknown,second,HelmutLeitner,BauplanFürEineSeele,"'''Bauplan für eine Seele.''' Von Dietrich Dörner. ISBN 3-499-61193-7, 1998, 825 Seiten
+
+: ''Was ist das eigentlich - die Seele? Dietrich Dörner antwortet auf die Frage: ""Die Seele ist ein informationsverarbeitendes System. Um zu verstehen, was das bedeutet, bauen wir uns am besten eine"".''
+
+Tatsächlich handelt es sich also um keine psychologisches Buch, sondern um den handfesten Versuch, die Gesamtheit der psychischen Prozesse inklusive des Lernens und der Gefühle auf Grund eines mechanistischen, neuronalen Bildes der Seele als EDV-Prozess zu beschreiben. 
+
+----
+KategorieBuch KategorieArtificialIntelligence",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=BauplanF%FCrEineSeele&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BauplanF%fcrEineSeele,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,6db669683e43952bfc3dc0253f571aa9b16df24639915a2452a5fbc5bdb219e4,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BauplanF%fcrEineSeele,pre-incident first save + independently documented human account; single-author selected control
+dse:BerlinProjekt:1.1,dse,human,2002-05-09T07:52:48+00:00,unknown,second,HelmutLeitner,BerlinProjekt,"OpenSource-Projekt (frühes Stadium [Mai 2002]) zur Entwicklung eines alternativen Windowing-Systems.
+
+* http://www.berlin-consortium.org/
+* mit Wiki als Kommunikationsplattform: http://wiki.fresco.org/index.cgi
+
+ToDo: Charakterisierung
+
+----
+KategorieOpenSource",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=BerlinProjekt&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BerlinProjekt,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,2d244b5481564fafed3c2e71e99b963f3ba7a52b4f0b1c17884acc5165699200,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BerlinProjekt,pre-incident first save + independently documented human account; single-author selected control
+dse:BetriebsSystemProgrammierung:1.1,dse,human,2002-01-13T18:14:12+00:00,unknown,second,HelmutLeitner,BetriebsSystemProgrammierung,"ToDo: Einführung
+
+----
+
+Links:
+
+* http://mega-tokyo.com/os/os-faq.html
+* http://www.osdev.org
+* ...",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=BetriebsSystemProgrammierung&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BetriebsSystemProgrammierung,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,bfd44e6d82485a2d50a4cfacaa729ce48c53aed3c40c9a7e5c3a13621a9722df,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BetriebsSystemProgrammierung,pre-incident first save + independently documented human account; single-author selected control
+dse:BillGates:1.1,dse,human,2002-05-03T06:41:47+00:00,unknown,second,HelmutLeitner,BillGates,"Mitbegründer und Haupteigentümer von MicroSoft.
+
+* ""GPL will eat your economy..."", http://www.theregister.co.uk/content/4/24970.html
+
+----
+KategoriePerson",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=BillGates&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BillGates,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,d08ad3326d06c4c053cde36c1c382ea03d15fa3b727b98ba4533208eb0a23fa1,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BillGates,pre-incident first save + independently documented human account; single-author selected control
+dse:BulletinBoardSystem:1.1,dse,human,2003-02-03T20:12:41+00:00,unknown,second,HelmutLeitner,BulletinBoardSystem,"BBS. Bulletin Board System. Stammt aus der prä-fidonet Ära, als Datenaustausch und digitale Kommunikation über Peer-to-Peer Modemverbindungen liefen. Die zentralen Knoten dieser Subkultur wurden meist von engagierten Privatpersonen betrieben und lieferten eine Fülle von interessanten Infos und Dateien, sowie die Möglichkeit Nachrichten zu schreiben und zu lesen.
+
+[Dann kam das FidoNet]
+
+Später wurden - mit leicht verschobenen Prioritäten - BBS-Klone auf telnet-Basis implementiert. Eines der ätesten Systeme dieser Ära ist die ISCA BBS. Sie ist mit einigen hundert gleichzeitigen Usern auch die gößte ihrer Art. An der Universität Klagenfurt wird von Studenten das [[Link][Url=http://www.karanet.at/]KaraNET] betrieben.
+
+
+Heutzutage wird der Begriff BBS auch für WebForen benutzt. Diese sind ähnlich ihrer Vorgänger in Themenbereiche (Räume/¦Foren) untergliedert. Gewissermaßen also der - sozial primitive - Bruder des WikiWeb.
+
+BBS sind alt, die erste große und bekannte Web?-BBS war The Well (1985) und wird von HowardRheingold in seinen Publikationen beschrieben.
+
+Beispiele für moderne webgestützte BBS:
+
+* http://www.thetolkienforum.com/
+** powered by http://www.vbulletin.org/
+* http://www.gottesbild.de/
+** powered by http://www.phpbb.com/
+* BrainStorms
+** http://www.caucuscare.com/
+----
+KategorieGeschichte",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=BulletinBoardSystem&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BulletinBoardSystem,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,eebbb6f5b67834d28d00b9345e7d27c5f2bd7d9706f2b83951d5699726236a3d,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BulletinBoardSystem,pre-incident first save + independently documented human account; single-author selected control
+dse:BusManagement:1.1,dse,human,2002-07-09T13:14:54+00:00,unknown,second,HelmutLeitner,BusManagement,"International und für alle Fragen in letzter Instanz zuständig ist das englischsprachige MeatBall:BusManagement. 
+
+Fragen oder Probleme, die den rein deutschsprachigen Teil der Organisation betreffen, können auch hier auf dieser Seite eingebracht werden.
+
+----
+
+Deutschsprachige Kontakte:
+
+* HelmutLeitner, mailto:helmut.leitner@chello.at
+* ...
+
+----
+'''Fragen, Probleme, Diskussionen:'''
+
+----
+KategorieWiki",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=BusManagement&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BusManagement,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,c9a7c8cc72dfadb0221c33ff04ac236b3a291e2def183e287ed6e2838eda6586,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=BusManagement,pre-incident first save + independently documented human account; single-author selected control
+dse:ByReference:1.1,dse,human,2001-10-19T07:29:23+00:00,unknown,second,HelmutLeitner,ByReference,"Die Parameterübergabe ByReference (pbr) dient dazu Variablen (und nicht Struktur- oder Arrayelemente) im aufrufenden Programm zu verändern. Das ist praktisch, wenn man MehrereRückgabeWerte an das aufrufende Programm zurückgeben möchte. Die verschiedenen Programmiersprachen stehen dazu recht unterschiedlich.
+
+----
+[[Überschrift]Visual Basic]
+
+In Basic gibt es das Schlüsselwort ByRef:
+
+[[Code]
+   sub ScreenGetWidthHeight(ByRef x%,ByRef y%) {
+     x%= ...;
+     y%= ...;
+   end sub
+   ...
+   dim x%,y%;
+   call ScreenGetWidthHeight(window,x%,y%);
+]
+
+----
+[[Überschrift]C]
+
+In C wird die Adresse einer Variablen dazu benutzt um den Effekt von pbr zu erzeugen. 
+
+[[Code]
+   void ScreenGetWidthHeight(int *px,int *py) {
+     *px=...;
+     *py=...;
+   }
+   ...
+   int x,y;
+   ScreenGetWidthHeight(&x,&y);
+]
+
+Der Effekt ist der gleiche, aber in manchen Diskussionen wird auf diesem Unterschied herumgeritten. 
+Ich habe in solchen Fällen diese Form der Übergabe als ""pbrv"" (pass by reference variation) bezeichnet. Das befriedigt beide Seiten. -- HelmutLeitner
+
+----
+[[Überschrift]Perl]
+
+Perl ähnelt in dieser Hinsicht sehr der Sprache C. Man übergibt explizit die Adresse und man hat im aufgerufenen Programm eine spezielle Syntax für den Zugriff auf die durchgereichte Variable.
+
+[[Code]
+   sub ScreenGetWidthHeight { 
+     my($p_x,$p_y)=@_;
+     $$p_x=...;
+     $$p_y=...;
+   }
+   ...
+   my $x,$y;
+   &ScreenGetWidthHeight(\$x,\$y);
+]
+
+In Perl würde man das Problem, mehrere Wert zurückzugeben in vielen Fällen allerdings anders lösen, weil als Rückgabewert Listen verwendet werden können:
+
+[[Code]
+   sub ScreenRetWidthHeight { 
+      my x=...;
+      my y=...;
+      return (x,y);
+   }
+   ...
+   my ($x,$y)= &ScreenRetWidthHeight();
+]
+
+Andererseits ist die Übergabe pbr gerade in perl für andere Zwecke interessant, weil so große Arrays oder Hashes effizienter übergeben werden können.
+
+----
+",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=ByReference&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=ByReference,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,d14b46eba7dfeab7c13f1514b8199f3a3802784048628c8caf3633f62d287067,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=ByReference,pre-incident first save + independently documented human account; single-author selected control
+dse:BücherWiki:1.1,dse,human,2002-06-21T08:09:10+00:00,unknown,second,HelmutLeitner,BücherWiki,"Ein Wiki für Buchliebhaber. Mit 21.Juni 2002 ''in statu nascendi''.
+
+* BücherWiki:StartSeite
+* BücherWiki:RecentChanges
+* BücherWiki:GästeBuch
+
+Gründung: HelmutLeitner<br>
+GründerVäter: gesucht (siehe in Vorbereitung BücherWiki:DasErstePosting)
+
+Jeder, der Interesse an Büchern oder an ganzheitlichem Wiki-Know-How (das vor allem auch den Aufbau von Gemeinschaft bedingt), ist herzlich eingeladen sich - auch dort - zu beteiligen. 
+
+-- HelmutLeitner
+
+----
+KategorieWiki",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=B%FCcherWiki&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=B%fccherWiki,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,2011a95195f9f02c950e289366abfa5b4e2e0579c0e3c723495cf930808c70ab,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=B%fccherWiki,pre-incident first save + independently documented human account; single-author selected control
+dse:CMake:1.1,dse,human,2003-01-11T21:16:31+00:00,unknown,second,HelmutLeitner,CMake,"Eine in C++ geschriebene OpenSource Software für MultiPlattform BuildManagement. 
+
+* http://www.cmake.org/
+
+----
+KategorieSoftwareTool",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CMake&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CMake,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,94a7c8c719640f99deafc24074124476ed552eeea08e40ee84bc41761953469e,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CMake,pre-incident first save + independently documented human account; single-author selected control
+dse:CVS/Tipps:1.1,dse,human,2003-06-21T12:58:24+00:00,unknown,second,HelmutLeitner,CVS/Tipps,"Seite zum Sammeln nützlicher Hinweise.
+
+[[Posting]
+Rather than going the pserver route, which as you pointed out,
+passes user/password information in plain text, use the
+rsh-related interaction with CVS, but use ssh, rather than rsh
+itself. It's pretty easy: 
+
+setenv CVSROOT bob@bobsbox.woowoo.com:/var/cvs 
+setenv CVS_RSH /my/path/to/ssh 
+
+And that's it. Of course this requires your developers have
+access to the machine (ie. unique unap) but all of mine to
+anyways. 
+
+Using this method, you're bascially talking to the CVS server
+like you were a local user, but it works extremely well. 
+]
+
+----
+
+[[Posting]
+Date: 03/08/02 17:08 
+By: Roger Collins Profile 
+Subject: remove revision number clutter from diffs 
+
+Just discovered a great trick. First the problem. When you are
+comparing source trees each from a different branch and the
+source includes the CVS generated revision number, then every
+file will be different because of that number. 
+
+The -I option to diff will ignore the lines that match a
+regular expression. You can use this option to get a clean
+diff! 
+
+Here's the line from my diffdir script: 
+
+diff -I'$Id.*$' -c $i $2/$i 
+]
+
+----
+
+[[Posting]
+Date: 03/04/01 23:58 
+By: Thierry de Villeneuve 
+Subject: Don't clean up CVS dirs 
+
+Actually, there is no need to remove the CVS trees from the
+DocumentRoot of your site: This Apache rule will prevent and
+browsing attempt. 
+
+<Directory ~ ""/CVS/""> 
+Order allow,deny 
+Deny from all 
+</Directory> 
+
+
+Hope this helps. 
+-Thierry 
+]
+",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CVS%2FTipps&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CVS/Tipps,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,30685e1c1cc9fa5fa54be4d1f7ef9c14cb45efbc07fb051577abd175499bc86b,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CVS/Tipps,pre-incident first save + independently documented human account; single-author selected control
+dse:CascadingStyleSheets/PortabilitätsProbleme:1.1,dse,human,2002-08-06T09:16:58+00:00,unknown,second,HelmutLeitner,CascadingStyleSheets/PortabilitätsProbleme,"Das ist der Beginn einer Sammlung von Problemen, die damit zu tun haben, dass CSS von verschiedenen Browsern unterschiedlich interpretiert wird. Ziel ist natürlich immer ein System von HTML+CCS zu haben, das auf allen Browsern das gleiche oder zumindest ein akzeptables Ergebnis liefert.
+
+=== Hintergrund und Textselektion =
+
+Das ist (wie üblich ein Problem zwischen Netscape und IE), wobei das Problem darin besteht folgenden gleichzeitig zu realisieren:
+* einen dunklen Hintergrund der HTML-Seite
+* einen weißen Texthintergrund mit dunkler Schrift
+* Markierbarkeit des Textes mittels Maus dunkel.
+
+----
+
+Die Trennung von Seitenhintergrund und Texthintergrund ist erst mit CSS möglich. Mitspieler sind:
+* die HTML-body-tags (der alte Seiten- und Texthintergrund)
+* die CSS-body-definition (der neue Seitenhintergrund)
+* die CSS-content-definition (der neue Texthintergrund, ""content"" ist eine beliebig zu wählende Klassenbezeichnung)
+
+Das Problem tritt bei Netscape auf: die Markierung erfolgt weiß mit blauer Schrift und ist auf schwarzer Schrift mit weißem Hintergrund kaum sichtbar. Grund dafür ist, dass sich im Netscape die Markierung im content-Bereich offenbar nicht an den Farbdefinitionen des content-Elements orientiert, sondern an der CSS-body-Definition.
+
+Ein Workaround ist durch Abstimmung der Elemente möglich:
+* die CSS-body-definition darf keine Hintergrundfarbe enthalten. Damit nimmt IE und Netscape die HTML-body-tags
+* der Seitenhintergund kann jedoch nicht über HTML-body-bgcolor eingestellt werden, da bei einer dunklen Farbe Netscape auf helle Markierung umstellt (ein hell eingestellte bgcolor ist redundant, stört aber nicht)
+* der Seitenhintergrund wird über ein HTML-body-background-image (notgedrungen eben einfarbig) eingestellt.
+* der Texthintergrund kann unproblematisch über die content-Definition hell auf dunkel eingestellt werden.
+
+Das ist der letzte Stand der Dinge. Zu besichtigen z.B. in BücherWiki:TestSeite (view source, CSS ist Teil der HTML-Seite).
+
+",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CascadingStyleSheets%2FPortabilit%E4tsProbleme&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CascadingStyleSheets/Portabilit%e4tsProbleme,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,5053792441026cb608da26fa5f22ec4c8d8749eb245abfea9f794bf3b4cf1a51,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CascadingStyleSheets/Portabilit%e4tsProbleme,pre-incident first save + independently documented human account; single-author selected control
+dse:CdmlInhaltsVerzeichnis:1.1,dse,human,2003-04-10T07:32:03+00:00,unknown,second,HelmutLeitner,CdmlInhaltsVerzeichnis,"Eine kleine technische Neuerung in der ProWikiSoftware: Die automatischer Erzeugung eines Inhaltsverzeichnisses zu einer Seite.
+
+CDML-Befehl:
+
+: [¦[Inhaltsverzeichnis]]
+
+Wirkung:
+
+[[Inhaltsverzeichnis][Abstand=40]]
+
+Zusätzliche Informationen:
+* Der kleine weiße Pfeil in den Überschriften ist mit einem Rücksprung zum Inhaltsverzeichnis verbunden. 
+* Der Parameter Abstand (Vorgabewert: 40) kann wie von Tabellen gewohnt zur horizontalen Ausrichtung verwendet werden.
+
+== Einleitung =
+
+x
+
+x
+
+x
+
+x
+
+x
+
+
+x
+
+x
+
+x
+
+== Vorwort =
+
+x
+
+x
+
+
+== Hauptteil =
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+=== Kapitel 1  =
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+=== Kapitel 2 =
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+== Schluss =
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+== Diskussion =
+
+x
+
+x
+
+x
+
+x
+
+x
+
+
+x
+
+x
+
+x
+
+x
+
+x
+
+----
+KategorieWiki ",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CdmlInhaltsVerzeichnis&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CdmlInhaltsVerzeichnis,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,8beb21c120774b5878d4dc6dccbacd5383d1dd8432dddb9b02a70f70ffbf7d7b,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CdmlInhaltsVerzeichnis,pre-incident first save + independently documented human account; single-author selected control
+dse:CeeCppUsersJournal:1.1,dse,human,2004-08-20T07:44:10+00:00,unknown,second,HelmutLeitner,CeeCppUsersJournal,"C / C++ Users Journal. Renomiertes Print-Magazin für die C-Sprachfamilie.
+
+* http://www.cuj.com/
+
+----
+KategorieCee KategorieCpp",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CeeCppUsersJournal&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CeeCppUsersJournal,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,a977f4c939bcecf08ce092079ae0a323516b195df1f33d896bb7c023350a0553,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CeeCppUsersJournal,pre-incident first save + independently documented human account; single-author selected control
+dse:CeeQuizz:1.1,dse,human,2001-10-09T11:22:33+00:00,unknown,second,HelmutLeitner,CeeQuizz,"Dies ist eine Seite, die wie jede andere Seite im WikiWeb von jedem Benutzer editiert werden kann. Sicherlich fallen Euch zusätzliche und bessere Fragen ein. Viel Spaß.
+
+Siehe auch CeeQuizzDiskussion.
+
+[[Frage][Text=Ist dies ein korrektes C-Programm?][Antwort=nnnnnj]
+[Code=
+int main(void) {
+  return 0;
+}
+]
+() Nein, es fehlen die Parameter.
+() Nein, die öffnende Klammer { ist falsch gesetzt (Java).
+() Nein, es fehlt der ausführbare Funktionsrumpf.
+() Nein, es fehlt der import-Befehl.
+() Nein, es fehlt zumindest ein include-Befehl.
+() Ja, das Programm ist korrekt.
+]
+
+[[Frage][Text=Welche dieser Funktionen sollte man aus Sicherheitsgründen  vermeiden?][Antwort=nnjn]
+[] printf
+[] sprintf
+[] gets
+[] fgets
+]
+
+[[Frage][Text=Welche Aussagen zu folgenden Zeilen sind korrekt?][Antwort=nnnjn]
+[Code=
+n=printf(""Hallo"");
+x=i*i++;
+]
+[] dem printf fehlt der obligatorische Zeilenvorschub \n
+[] das printf liefert keinen Rückgabewert, die Zeile kompiliert nicht
+[] das ++ muss geklammert werden, denn ein Produkt kann man nicht inkrementieren
+[] der Wert von x ist durch den C-Standard nicht festgelegt
+[] die Berechnung von x erzeugt einen Absturz
+]
+
+[[Frage]
+[Text=Welche Aussagen zu folgenden Variablendefinitionen sind richtig?]
+[Antwort=jnnjnjn]
+[Code=
+char sa[]=""Hallo"";
+char *sp=""Hallo"";
+]
+[] Die Variante sa benötigt weniger Platz.
+[] Die Variante sp benötigt weniger Platz.
+[] strlen(sa) ist ungleich strlen(sp).
+[] sizeof(sa) ist ungleich sizeof(sp).
+[] strcpy(sa,""Test"") ist problematisch.
+[] strcpy(sp,""Test"") ist problematisch.
+[] Die beiden Definitionen sind völlig gleichwertig.
+]
+
+[[Frage]
+[Text=Welche Fehler befinden sich in folgenden Codezeilen?]
+[Antwort=nnnjn]
+[Code=
+char *p;
+*p=malloc(10);
+]
+
+[] Es muss heißen: *p = malloc(10 * sizeof char).
+[] Die Pointerzuweisung benötigt einen Cast.
+[] Es muss heißen: *p = malloc((size_t)10).
+[] Die Zuweisung auf *p ist falsch.
+[] Der Code ist völlig korrekt.
+]
+
+[[Frage]
+[Text=Warum ist im folgenden Programm die Variable c als int definiert?]
+[Antwort=jnn]
+[Code=
+#include <stdio.h>
+
+int main() { 
+  int c=getchar();
+  while(c!=EOF) {
+    putchar(c);
+    c=getchar();
+  }
+  return 0;
+}
+]
+[] EOF ist kein Zeichen, deswegen ist int erforderlich.
+[] Aus Geschwindigkeitsgründen. int ist schneller als char.
+[] Es gibt keinen besonderen Grund dafür.
+]
+
+[[Auswertung]]
+
+----
+KategorieCee KategorieQuizz",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CeeQuizz&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CeeQuizz,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,1724e67b87002bd8769ce07ec86d20b4c537056420fb8091dbc91c7257f1fbb7,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CeeQuizz,pre-incident first save + independently documented human account; single-author selected control
+dse:CeeResourcen/SelbstDisqualifikation:1.1,dse,human,2002-06-18T05:36:26+00:00,unknown,second,HelmutLeitner,CeeResourcen/SelbstDisqualifikation,"Jede Programmiersprach-Community hat ihre roten Tücher, d. h. Themen und Formulierungen, die immer wieder vorkommen und ein ewiges Ärgernis für die alteingesessenen ""Regulars"" bilden. Jeder Neuankömmling sollte unbedingt vermeiden, in diese Fettnäpfe zu treten und sich damit selbst als zu disqualifizieren.
+
+Die Hitliste zur C-Selbstdisqualifikation:
+
+# man schreibe ""void main""
+# man argumentiere mit ""Kernigham & Ritschie"" und ""Standart-C""
+# man schreibe ""in C/C++""
+# man empfehle ""Herb Schildt""
+# man caste ""zur Sicherheit"" das malloc()
+# man berechne ""sizeof(char)""
+# man verwende ""Heap"" oder ""Stack"" beim Argumentieren
+
+----
+KategorieCee",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CeeResourcen%2FSelbstDisqualifikation&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CeeResourcen/SelbstDisqualifikation,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,42c55e3edde688a816634ac0484fa22fd7695ec28b8f50bd52394a7a0c5e81a0,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CeeResourcen/SelbstDisqualifikation,pre-incident first save + independently documented human account; single-author selected control
+dse:CeeStandard:1.1,dse,human,2001-11-13T10:02:43+00:00,unknown,second,HelmutLeitner,CeeStandard,"Von SpracheCee
+----
+
+* ANSI/ISO 9899:1999 - Programming Language C (C99), der neue Standard, bei der ANSI für $18 Online als PDF verfügbar (http://webstore.ansi.org/ansidocstore/, NCITS auswählen, ""GO"" klicken).
+
+* ANSI/ISO 9899:1990 - Programming Language C (C90), der ältere Standard nach dem sich aber noch die meisten der derzeit verfügbaren Compiler richten.
+
+* [[Link]Rationale for ... Standard ... C[Url=http://snake.cs.tu-berlin.de:8081/~jutta/c/rat/title.html]] (ein nichtnormatives Dokument mit hilfreichen Erklärungen)
+
+'''Newsgruppe:'''
+* news:comp.std.c
+
+In der obigen Newsgruppe schreiben einige Mitglieder des Kommitees (IIRC Vorsitzender Clive T. W. Feather, Douglas A. Gwyn, Nick Maclaren, Peter Seebach, ...), das für die Formulierung des CeeStandard¦s zuständig ist und helfen bei der korrekten Interpretation. 
+
+Neuerungsvorschläge können jedoch nur durch entsprechende Proposals formal beantragt und eingebracht werden. Das Kommittee und die Newsgruppe haben im wesentlichen abwehrenden Character. Niemand soll dort mit einem Vorschlag hineingehen und glauben, dass ihm dieser aus der Hand gerissen, bejubelt und in den nächsten Standard eingearbeitet wird. 
+
+'''FAQ-Punkte:'''
+* DclcFAQ:5.1 Was ist der ""ANSI-C Standard?"" 
+* DclcFAQ:5.2 Wo kann ich eine Kopie des Standards bekommen? 
+
+----
+KategorieCee",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CeeStandard&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CeeStandard,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,91a6bdc1400526fee4f7afabebdbb70bc115e9bb94b534302bde23109ddbf43a,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CeeStandard,pre-incident first save + independently documented human account; single-author selected control
+dse:CeeÜbersetzungseinheit:1.1,dse,human,2001-10-12T12:11:35+00:00,unknown,second,HelmutLeitner,CeeÜbersetzungseinheit,"
+KurtWatzka antwortet auf eine Frage von Christian Palmes in news:de.comp.lang.c, Donnerstag 11.10.2001, ""Re: h. Dateien typedef-struct"" (mit seinem Einverständnis hier zitiert) -- HelmutLeitner
+
+----
+
+ >> Und die Definition kann in einer anderen Uebersetzungseinheit erfolgen
+ >> als die Verwendung. In der Uebersetzungseinheit, die eine Funktion
+ >> verwendet, steht entweder ein Prototyp-Definition (am besten mit
+ >> interner Bindung) oder eine Prototyp-Deklaration. In diesem zweiten Fall
+ >> kann die Definition in einer anderen Uebersetzungseinheit erfolgen.
+
+Christian Palmes schreibt:
+
+ >Kannst Du das mit der Übersetzungseinheit bitte genauer erklären?
+
+Ein Quelltext, nachdem der Praeprozessor seine Arbeit verrichtet hat.
+
+Ein Quelltext nach Aufloesung aller #include-Praeprozessordirektiven
+ist eine ""preprocessing translation unit"". Wenn der Praeprozessor
+(konzeptionell) seine Arbeit verrichtet hat, heisst das Ergebnis
+""translation unit"" was ich mit ""Uebersetzungeinheit"" ins Deutsche
+zu Uebertragen versucht habe. Nicht alle Uebersetzungseinheiten muessen
+zur gleichen Zeit uebersetzt werden. Bereits uebersetzte Uebersetzungsein-
+heiten koennen entweder einzeln oder in Bibliotheken aufbewahrt werden.
+Ein Programm kann aus mehreren Uebersetzungseinheiten zusammengesetzt
+sein.
+
+ >Verstehe ich das so richtig:
+
+ >help.h  // Datei mit Deklarationen
+ >help.c // Definitionen der Deklarationen
+
+Und, wenn immer moeglich mit help.h als include, damit Deklarationen
+und Definitionen gegeneinander geprueft werden koennen.
+
+ >main.c // Hauptprogramm mit help.h als include
+
+ >main.c --> main.obj (Kompilierung)
+ >help.c --> help.obj (Kompilierung)
+
+ >main.obj, help.obj --> main.exe (Link)
+
+ >Meinst Du das?
+
+Ein bischen abstrakter meine ich das. Deine Uebersetzungseinheiten sind
+die beiden Texte, die aus main.c und help.c entstehen, wenn alle
+Praeprozessor-Direktiven abgearbeitet sind. Bis dahin ist folgedes
+passiert:
+
+* Zeichen des Quelltextes werden auf das ""source character set"" abgebildet. Alle Zeichen im Quelltext, die nicht im ""source character set"" vorkommen, werden durch einen ""universal-character-name"" ersetzt.
+
+* Trigraphen werden durch die entsprechenden Zeichen ersetzt.
+
+* \-zeichen, auf die unmittelbar ein Zeilenende folgt, werden entfernt und damit werden Zeilen verkettet.
+
+* Der Text wird in Praeprozessor-Tokens und ""white-space"" zerlegt. Kommentare zaehlen als ""white-space"" und werden durch ein Leerzeichen ersetzt. Mehrere aufeinander folgende ""white-space"" Zeichen koennen durch ein einzelnes ""white-space""-Zeichen ersetzt werden.
+
+* Praeprozessor-Direktiven werden ausgefuehrt, Macros werden ersetzt. Wenn eine Praeprozessor-Direktive eine #include-Direktive ist, wird rekursiv alles bis einschliesslich der Ausfuehrung der Praeprozessor-Direktiven fuer die mit #include eingeschlossene Datei abgearbeitet.
+
+Das Ergebnis enthaelt keine Praeprozessor-Direktiven mehr. Diese 
+Verarbeitungsschritte muessen nicht einzeln nacheinander ablaufen,
+aber das Ergebnis muss so aussehen, als ob sie einzeln und nacheinander
+abgelaufen waeren.
+
+Kurt (-- KurtWatzka)
+
+----
+KategorieCee",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=Cee%DCbersetzungseinheit&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=Cee%dcbersetzungseinheit,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,d8badd569ca765d6bb6024703560a4cd86884954c2fe99f4b223f7ee3bc31061,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=Cee%dcbersetzungseinheit,pre-incident first save + independently documented human account; single-author selected control
+dse:CgiProgramming101:1.1,dse,human,2002-02-16T20:45:04+00:00,unknown,second,HelmutLeitner,CgiProgramming101,"'''CGI Programming 101''' by Jaqueline D. Hamilton. ISBN 0966942604. 210 Seiten.
+
+Ein schlankes, sehr praxis- und bespielorientiertes Buch, der erstaunlich gut sowohl die SprachePerl als auch die CgiProgrammierung vermittelt. 
+
+----
+KategorieBuch",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CgiProgramming101&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CgiProgramming101,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,cdab4a709dbc88f87f2796111868777c6452abb69a3ace20d65540c17b43bc57,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CgiProgramming101,pre-incident first save + independently documented human account; single-author selected control
+dse:ChaosComputerClub:1.1,dse,human,2001-12-26T17:37:26+00:00,unknown,second,HelmutLeitner,ChaosComputerClub,"Übersicht im Wiki des CCC Köln:
+* http://koeln.ccc.de/~drt/wiki.cgi?ChaosWeb
+
+----
+KategorieWikiWeb",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=ChaosComputerClub&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=ChaosComputerClub,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,20042b3d735e9105958b88d02f79c2e4fa1e2b112cfef1a71535971a1e475708,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=ChaosComputerClub,pre-incident first save + independently documented human account; single-author selected control
+dse:CharlesSimonyi:1.1,dse,human,2002-03-13T19:41:20+00:00,unknown,second,HelmutLeitner,CharlesSimonyi,"Ungarischer SoftwareEntwickler (geb. 1948 in Budapest), bekannt vor allem durch die von ihm entwickelte UngarischeNotation. Member of the National Academy of Engineering (1997).
+
+http://www.edge.org/digerati/simonyi/images/simonyi200.jpg
+
+Studierte in Berkley und an der Stanford University. Weitere Stationen: XeroxParc (dort entwickelt er Bravo, den ersten WYSIWYG-Editor) und ab 1981 Leiter der Anwendungsentwicklung von MicroSoft. Unter seiner Leitung entstanden u.a. Multiplan, Word und Excel. Seit 1991 arbeitet er bei Microsoft Research an seinem Konzept des IntentionalProgramming.
+
+* Interview mit John Brockman, http://www.edge.org/digerati/simonyi/simonyi_p2.html
+* Rede vor der Amerikanischen Handelkammer  [http://www.google.com/search?q=cache:h3KRoxCgIooC:www.amcham.hu/upload/Simonyispeech-2001November(1)+Charles+Simonyi&hl=en]
+
+----
+KategoriePerson KategorieSoftwareGuru",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CharlesSimonyi&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CharlesSimonyi,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,56f8812ba62dd5eb652c4044493153fe6aecbf96685f05910222f254815cf432,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CharlesSimonyi,pre-incident first save + independently documented human account; single-author selected control
+dse:ClcFAQ:1.1,dse,human,2001-09-23T12:18:33+00:00,unknown,second,HelmutLeitner,ClcFAQ,"FAQ von Steve Summit zur SpracheCee. Gleichzeitig die offizielle FAQ von  news:comp.lang.c.
+
+* http://www.eskimo.com/~scs/C-faq/top.html
+
+Siehe auch:
+
+* Deutsche Übersetzung: DclcFAQ
+* OffeneCeeFAQ
+
+Links auf einzelne Punkte der FAQ können so geschrieben werden:
+* ClcFAQ:3.5 (statt http://www.eskimo.com/~scs/C-faq/q3.5.html) 
+
+----
+KategorieCee",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=ClcFAQ&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=ClcFAQ,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,f801cde6111259ef75dcf1545d4852bce40f3bbf309a8d614d1af4db64826b36,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=ClcFAQ,pre-incident first save + independently documented human account; single-author selected control
+dse:CmmiAbweichungen:1.1,dse,human,2002-05-15T06:47:53+00:00,unknown,second,HelmutLeitner,CmmiAbweichungen,"Dies ist eine Seite, die zur Sammlung der Namen von (bzw. Links zu ) Source-Paketen dienen soll, die nicht dem CmmiMuster folgen. Ziel ist eine längerfristige CmmiVereinheitlichung.
+
+...
+
+----
+KategorieLinux",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CmmiAbweichungen&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CmmiAbweichungen,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,d9722d7214d55be97be7cba13bba06b482a3f3c4b4774f298d422fada776e470,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CmmiAbweichungen,pre-incident first save + independently documented human account; single-author selected control
+dse:CmmiMuster:1.1,dse,human,2002-05-15T06:53:47+00:00,unknown,second,HelmutLeitner,CmmiMuster,"Das übliche Muster der Befehle (Originalton {{ff}}: Ritual) bei der Installation von Source-Paketen unter Linux bzw. Unix ist:
+
+    ./configure
+    make
+    make install
+
+----
+Siehe CmmiVereinheitlichung CmmiAbweichungen
+----
+KategorieLinux",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CmmiMuster&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CmmiMuster,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,78c998a0298dc94c41b043a088839d7661e9b3823d9beb5ddcf9e3e61040d67c,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CmmiMuster,pre-incident first save + independently documented human account; single-author selected control
+dse:CmmiVereinheitlichung:1.1,dse,human,2002-05-15T06:52:29+00:00,unknown,second,HelmutLeitner,CmmiVereinheitlichung,"Die Installation eines Source-Paketes unter Linux / Unix folgt meist dem CmmiMuster.
+
+Als LinuxUmsteiger dachte ich längere Zeit, dass dies ohnehin selbstverständlich wäre, bis ich dann doch regelmäßig auf Abweichungen gestossen bin.
+
+Es wäre ganz praktisch, wenn dies in allen Projekten vereinheitlich würde. Wenn dies nicht der Fall ist, könnte so ein Projekt zumindest eine Datei (z. B. NOTCMMI) enthalten, die entweder leer ist, oder die Motivation bzw. die Gründe für die Abweichung enthält. Ein Script könnte dann die Source-Installation weiter automatisieren. Das ist natürlich erst eine grobe Idee, die ausgearbeitet werden müsste. Die Vereinheitlichung sollte sich IMHO auch auf die Dekompression und die verwendeten Verzeichnisnamen erstrecken (auch hier gibt es Abweichungen, wo die erzeugten Verzeichnisse anderes heißen als sich aus dem Dateinamen erwarten ließe).
+
+In jedem Fall braucht man die Information, welche Projekte vom CmmiMuster abweichen. Dazu könnte die Seite CmmiAbweichungen verwendet werden.
+
+===Diskussion=
+
+
+
+----
+KategorieLinux",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CmmiVereinheitlichung&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CmmiVereinheitlichung,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,d8a428dc0a4fcc6b48fea0defb3a9f512a80ea52e25021f7a5c970812413c5fd,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CmmiVereinheitlichung,pre-incident first save + independently documented human account; single-author selected control
+dse:CoForum:1.1,dse,human,2002-01-06T15:56:00+00:00,unknown,second,HelmutLeitner,CoForum,"Das CoForum ist eine Wiki zur Unterstützung alternativer und kooperativer Projekte:
+
+* http://www.co-forum.de/
+
+Gastgeber:
+
+* ThomasKalka
+
+----
+KategorieWikiWeb",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CoForum&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CoForum,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,8e95bdd2170470b0fcca8c4dc8de63af27453a81d43e144b6653fee8fc34604f,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CoForum,pre-incident first save + independently documented human account; single-author selected control
+dse:CodeGoogleCom:1.1,dse,human,2005-03-19T07:18:28+00:00,unknown,second,HelmutLeitner,CodeGoogleCom,"''""Code.google.com is our site for external developers interested in Google-related development. It?s where we?ll publish free source code and lists of our API services.""''
+
+* http://code.google.com
+
+----
+KategorieOpenSource",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CodeGoogleCom&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CodeGoogleCom,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,b25db37ab4f8a3182bc845a26f0d986f71b0c90c29fb336b06fb993e7e411313,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CodeGoogleCom,pre-incident first save + independently documented human account; single-author selected control
+dse:CodesFürLänder:1.1,dse,human,2002-08-23T07:05:21+00:00,unknown,second,HelmutLeitner,CodesFürLänder,"Vor allem auch im Internet für top-level-Domänen verwendete 2-Buchstaben-Länderkürzel:
+
+* http://userpage.chemie.fu-berlin.de/diverse/doc/ISO_3166.html
+
+----
+KategorieAbkürzung",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CodesF%FCrL%E4nder&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CodesF%fcrL%e4nder,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,99835d5b8ebe35edcb885c0497f1dc165912ae270f1a7915a7ec73c085d24b6b,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CodesF%fcrL%e4nder,pre-incident first save + independently documented human account; single-author selected control
+dse:CodesFürSprachen:1.1,dse,human,2002-08-23T07:04:05+00:00,unknown,second,HelmutLeitner,CodesFürSprachen,"ISO 639-1 bzw. ISO 639-2:
+
+* http://lcweb.loc.gov/standards/iso639-2/langcodes.html
+* http://linux.infoterm.org/infoterm-e/i-infoterm.htm?raiso639-1_start.htm~Mitte
+
+Zum Beispiel:
+
+[[Tabelle]
+639-1, Language
+da, Danish
+de, German
+en, English
+es, Spanish
+fi, Finnish
+fr, French
+ja, Japanese
+it, Italian
+...,...
+]
+
+Siehe auch CodesFürLänder
+
+----
+KategorieAbkürzung",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CodesF%FCrSprachen&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CodesF%fcrSprachen,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,8b29a54a0f136ac51e768081f1f539033dbf578a9baa2466a550f7a3016ca6d2,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CodesF%fcrSprachen,pre-incident first save + independently documented human account; single-author selected control
+dse:CommonLisp:1.1,dse,human,2002-01-12T16:30:04+00:00,unknown,second,HelmutLeitner,CommonLisp,"Standardisierte Form der SpracheLisp. 
+
+* Short Introduction, http://www.apl.jhu.edu/~hall/lisp.html
+* ANSI Common Lisp Standard (X3.226-1994), http://www.ncits.org/tc_home/j13.htm
+* Common Lisp Hyper¦Spec , eine HTML-Variante davon, http://www.xanalys.com/software_tools/reference/HyperSpec/FrontMatter/index.html
+
+Bücher:
+* als HTML, Common Lisp The Language, by Guy L. Steele, http://www-2.cs.cmu.edu/afs/cs.cmu.edu/project/ai-repository/ai/html/cltl/cltl2.html
+
+----
+KategorieProgrammierSprache",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CommonLisp&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CommonLisp,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,c1add9bdc6785cfc4b7a2c9c57ca4c6fd17e10b9dd3aa9ec87bd149a02b1de43,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CommonLisp,pre-incident first save + independently documented human account; single-author selected control
+dse:CompilerCompiler:1.1,dse,human,2001-12-05T13:37:44+00:00,unknown,second,HelmutLeitner,CompilerCompiler,"Programme, die aus einer Grammatik (normalerweise BNF) einen Parser erzeugen:
+
+* YACC
+* BISON, http://www.gnu.org/software/bison/bison.html
+* GOLD, http://www.devincook.com/goldparser/
+* ...
+
+----
+KategorieSoftwareTool",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CompilerCompiler&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CompilerCompiler,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,d187d2a674fca5f68e1ed81c9c18832d3e8c826037bd824949117fe8e92a1682,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CompilerCompiler,pre-incident first save + independently documented human account; single-author selected control
+dse:ComputerAidedDesign:1.1,dse,human,2002-05-08T06:09:34+00:00,unknown,second,HelmutLeitner,ComputerAidedDesign,"CAD. Computerunterstützte Konstruktion technischer Systeme (Autos, Flugzeuge, Maschinen, Möbel, Architektur, ...). 
+
+----
+Siehe auch: AutoCad
+----
+KategorieAbkürzung",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=ComputerAidedDesign&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=ComputerAidedDesign,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,2ab328473d3e8dfb73122efb8ef39a8867a56bad077305fc6e74b8028df6e5b2,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=ComputerAidedDesign,pre-incident first save + independently documented human account; single-author selected control
+dse:ComputerLinguistik:1.1,dse,human,2002-01-13T12:59:33+00:00,unknown,second,HelmutLeitner,ComputerLinguistik,"ToDo: Intro
+
+----
+
+In Heidelberg gibt es einen Lehrstuhl und ein Magisterstudium ComputerLinguistik:
+
+* http://janus.cl.uni-heidelberg.de
+* http://janus.cl.uni-heidelberg.de/studium/
+
+Linksammlungen:
+* http://janus.cl.uni-heidelberg.de/info/
+
+Vereingungen 
+* für ""natural language processing"", http://www.ims.uni-stuttgart.de/info/SIGs.html
+
+----
+KategorieArtificialIntelligence",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=ComputerLinguistik&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=ComputerLinguistik,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,86768cc1e217bfb75371db49db6b1fe62470a3d95b621829c6d143d83d2064d0,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=ComputerLinguistik,pre-incident first save + independently documented human account; single-author selected control
+dse:Context:1.1,dse,human,2004-08-17T20:18:29+00:00,unknown,second,HelmutLeitner,Context,"* status.for.edit=User
+* EditByVisitorPage=WillkommenImWiki
+* status.for.edit.word.Context=Admin
+",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=Context&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=Context,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,e9fc0837677de146cc148e8d7bb734fa1c8c585ae878cd6300938135f6c76bd3,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=Context,pre-incident first save + independently documented human account; single-author selected control
+dse:ContinuousIntegration:1.1,dse,human,2003-01-09T11:37:57+00:00,unknown,second,HelmutLeitner,ContinuousIntegration,Siehe FortlaufendeIntegration,unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=ContinuousIntegration&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=ContinuousIntegration,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,b065cf0f74125636a5f75cd57fe6c44a8182b296dc6d47c4105277bf151a9707,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=ContinuousIntegration,pre-incident first save + independently documented human account; single-author selected control
+dse:CopyRight:1.1,dse,human,2002-03-11T16:47:06+00:00,unknown,second,HelmutLeitner,CopyRight,"ToDo: Einführung
+
+Links (USA):
+* Copyright Basics, http://www.loc.gov/copyright/circs/circ1.html
+* Ablauf des Copyright, http://www.unc.edu/~unclng/public-d.htm
+
+Siehe auch:
+* UrheberRecht
+* PublicDomain
+
+----
+KategorieRecht",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CopyRight&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CopyRight,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,b964c20804cc8c2a9f2433c01630dbca26604fc49b52c791e40b2b9bce5af6f5,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CopyRight,pre-incident first save + independently documented human account; single-author selected control
+dse:CrystalSpace:1.1,dse,human,2002-05-08T06:25:00+00:00,unknown,second,HelmutLeitner,CrystalSpace,"OpenSource-Projekt eines portablen 3D-Grafik-APIs für die SpieleProgrammierung.
+
+* http://crystal.sourceforge.net/
+
+----
+KategorieOpenSource",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CrystalSpace&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CrystalSpace,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,491c6b1fd850f6be8590f830122370ca648f96b5ced45b05239a688490b466b4,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CrystalSpace,pre-incident first save + independently documented human account; single-author selected control
+dse:CsharpKritik:1.1,dse,human,2002-06-21T10:51:15+00:00,unknown,second,HelmutLeitner,CsharpKritik,"Eine Seite für kritische Stellungnahmen zu C#. Wahrscheinlich gibt es bald auch ein CsharpLob.
+
+----
+
+Ich stehe C# eigentlich relativ positiv gegenüber, weil es IMO ein gesundes Mix von C, C++ und Java darstellt. Im Herbst 2001 habe ich mir den .NET Runtime mit dem Kommandoozeilen-Compiler  heruntergeladen und war auf einer Entwicklerkonferenz in Wien. Jetzt habe ich mir das Visual Studio .NET gekauft um erste Erfahrungen zu sammeln.
+
+Die ersten Erfahrung war allerdings negativ. Ohne Installation des Visual Studio läuft kein einziges von den 5-6 unter Windows 98 zu EXE-Files kompilierten C#-Programmen (alle stürzen mit Exceptions ab). Offenbar ist das DotNet nicht kompatibel bzw. auch auf den derzeit installierten XP-Versionen nicht vollständig. Beim Installieren des Visual Studio wird noch eine ""Component Upgrade CD"" verlangt, die scheinbar einige Teile des Systems aktualisiert?!
+
+Nach dem Neukompilieren laufen alle Programme. Ich hätte aber kein Vertrauen, dass diese nun ohne Dot-Net-Update auf einem anderen XP-Rechner laufen.
+
+-- HelmutLeitner
+
+----
+KategorieCsharp",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CsharpKritik&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CsharpKritik,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,ab47ae9ed3f7acad7299f7d9f863ee8ee70e249a6da2ffd30f8a71d8599cbbc8,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CsharpKritik,pre-incident first save + independently documented human account; single-author selected control
+dse:CsharpResourcen:1.1,dse,human,2001-12-02T11:21:33+00:00,unknown,second,HelmutLeitner,CsharpResourcen,"Zu SpracheCsharp
+----
+
+'''Newsgroups:'''
+* http://groups.google.com/groups?hl=en&group=microsoft.public.dotnet.languages.csharp
+
+'''Bücher:'''
+* InsideCsharp
+* ...
+
+'''Online Dokumentation:'''
+* ...
+
+'''Code:'''
+* Peter Drayton, http://www.razorsoft.net/
+* Codeproject C#, http://www.codeproject.com/csharp/
+* ...
+
+----
+KategorieCsharp KategorieResourcen",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CsharpResourcen&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CsharpResourcen,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,d674b72e468f3f3b664a53c9b3aa0e571fdd23f50d1b54a38f2109823622b0cc,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CsharpResourcen,pre-incident first save + independently documented human account; single-author selected control
+dse:CvsVsSourceSafe:1.1,dse,human,2002-05-03T09:56:14+00:00,unknown,second,HelmutLeitner,CvsVsSourceSafe,"ConcurrentVersionsSystem versus SourceSafe
+----
+===Diskussion=
+
+""SourceSafe ist ein kommerzieller Windowsklon von CVS.""
+
+''""SourceSafe"" ist der Windowsklon von CVS'' - Ich würde sage, die beiden haben in etwa soviel gemeinsam wie ein Cola-Automat und der Kühlschrank einer WG... ;-) -- IljaPreuß
+
+: Details bitte. Ich habe nur vier Monate mit SourceSafe gearbeitet, kann daher nichts über seine Stabilität sagen, aber von der Funktionalität habe ich (bis auf den graphischen Konfliktmerger (der eh nur in der Hälfte der Fälle ausreicht)) keine groben Unterschiede feststellen können. --ds
+
+::''Mag sein, dass meine Wahrnehmung leicht verfälscht ist durch die eher rudimentäre Anbindung an VisualAgeForJava. Mein Eindruck war jedenfalls, dass das konkurrente Arbeiten an Resourcen von SourceSafe eher stiefmütterlich behandelt wird (jedenfalls ist es nicht die DefaultEinstellung), während in CVS das Locking eher unausgereift zu sein scheint.''
+
+::''Der größere Unterschied besteht aber möglicherweise in der Administration; so ist es z.B. bei CVS recht problemlos möglich, direkt im Repository ""herumzupfuschen"".'' 
+
+:: ''Vielleicht ist ja aber der Unterschied zwischen einem Cola-Automaten und einem Kühlschrank auch gar nicht '' so ''groß...'' ;-) -- {{ip}}
+
+::: '''... konkurrente Arbeiten an Resourcen von SourceSafe eher stiefmütterlich ...''': Kann ich nicht beurteilen. In den beiden Projekten wo ich es einsetzte, konnte ich deswegen (außer dem ""interessanten"" Merger) keine Probleme feststellen. Platform war VisualStudio 6.0 
+
+::: '''... in CVS das Locking eher unausgereift zu sein scheint ...''': da das ""Standardmodell"" in CVS vorsieht, daß alle gleichzeitig alles machen können, ist das kein Schwerpunkt. Ich glaube nicht, daß es Projekte gibt die CVS locking einsetzen.
+
+",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CvsVsSourceSafe&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CvsVsSourceSafe,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,ea665d23e74b73b35fc067214da362fb4d285c1bc28ee7ee7cc36bd89d4c272a,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CvsVsSourceSafe,pre-incident first save + independently documented human account; single-author selected control
+dse:CygWin:1.1,dse,human,2002-03-18T10:23:43+00:00,unknown,second,HelmutLeitner,CygWin,"cygwin. Macht Teile der Unix- bzw. Linux-Funktionalität unter Win32 verfügbar, ohne dass ein separates Betriebssystem installiert werden muss. 
+
+* http://www.cygwin.com
+
+Merkmale:
+* der UNIX-Verzeichnisbaum wird von Windows aus verfügbar und bearbeitbar zur Verfügung gestellt, z. B. unter c:\cygwin (also c:\cygwin\bin, c:\cygwin\usr, c:\cygwin\home\leitner, ...)
+* der cygwin-Programmaufruf aktiviert ein Konsolenfenster mit einer BashShell.
+* Kompilierte Programme (z.B. GNU-Tools, tex) entstehen als EXE-Files (z.B. ls.exe !!!), die sowohl von der cygwin-bash-Konsole, als von DosWindows her verwendbar sind. Das UNIX-API wird dabei von einer cygwin1.dll zur Verfügung gestellt.
+
+----
+KategorieSoftwareTool",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=CygWin&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CygWin,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,ff090c8035e6090ed262e3ad6aeaa64422fabaed83ae86e97034fced03282915,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=CygWin,pre-incident first save + independently documented human account; single-author selected control
+dse:DAU:1.1,dse,human,2002-10-21T09:21:02+00:00,unknown,second,HelmutLeitner,DAU,"DAU. Dümmster anzunehmender User. Offenbar in Anlehnung an GAU (größer anzunehmender Unfall bei technischen Anlagen) entstanden.
+
+* http://141.35.2.84/~dps/dau.html
+
+----
+KategorieAbkürzung KategorieDefinition",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DAU&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DAU,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,62a85759f1e14d7fbb1d03b3aea8aa3990ce92d75b8310680b262ee1782b8675,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DAU,pre-incident first save + independently documented human account; single-author selected control
+dse:DanBricklin:1.1,dse,human,2004-07-19T07:53:00+00:00,unknown,second,HelmutLeitner,DanBricklin,"Gemeinsam mit Bob Frankston Schöpfer des VisiCalc-Programmes. B.S. Electrical Engineering/Computer am MIT, MBA an der Harvard University.
+
+* Dan Bricklin's Website, http://www.bricklin.com/default.htm
+* http://danbricklin.com/log/
+
+----
+KategoriePerson",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DanBricklin&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DanBricklin,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,b3ae2bcb02068363a6550f516a73c675387258cbc4080ad3c701da9ed543acce,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DanBricklin,pre-incident first save + independently documented human account; single-author selected control
+dse:DasInternetMachtDieArbeit:1.1,dse,human,2001-10-22T09:33:03+00:00,unknown,second,HelmutLeitner,DasInternetMachtDieArbeit,"Ein verbreiteter DenkFehler. Viele Menschen glauben, dass das Internet alles möglich macht. Ein Wunderhorn schüttet Erfolg, Geld und Prestige über alle aus, die es einsetzen. Das Internet ist aber kein System, das selbst Energie erzeugt oder Arbeit leistet. Das Internet ist nur ein Kommunikationsmedium zwischen Menschen. Wenn also Energie oder Arbeit oder Geld aus dem Internet bezogen werden sollen, dann kann dies nur von konkerten anderen Menschen kommen. Diesen Menschen muss aber ein konkreter Nutzen, ein ehrlicher Gegenwert bzw. ein gutes Produkt angeboten werden. DasInternetMachtDieArbeit nicht.
+
+Gründe für den DenkFehler:
+* der Hype für das Internet und InternetDienstleistungen
+* der übliche Optimismus bei der Beratung und der Planung
+* die generelle Technologie- und Fortschrittsgläubigkeit
+* ...
+
+Fakten, die dagegen sprechen:
+* Nur ein Bruchteile der Firmen verdient an ihrem Internet-Auftritt (sicherlich <10%).
+* Die Erfahrung zeigt, dass für einen Erfolg besonders viel Know-How, Geld, Kreativität oder Glück nötig sind. 
+* Selbst erfolgreiche Firmen verlieren oft über Jahre hinweg Milliarden (amazon.com) bevor sie - hoffentlich - in die Gewinnzone kommen.
+* ...
+
+Beispiele für spektakuläre Fehlschläge:
+* Die österreiche Buchhandelskette LIBRO hat mit ihrem Internet-Versand LION.CC ca. 30 Mio EURO in den Sand gesetzt und ist dadurch mitverursacht in die Pleite geschlittert. 
+* ...
+
+",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DasInternetMachtDieArbeit&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DasInternetMachtDieArbeit,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,52eb298daab0fec4ed0edf4be1d199f41d09dce1001167691ff1513a33c34e48,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DasInternetMachtDieArbeit,pre-incident first save + independently documented human account; single-author selected control
+dse:DasVerschiebenVonSeiten:1.1,dse,human,2003-09-09T15:23:23+00:00,unknown,second,HelmutLeitner,DasVerschiebenVonSeiten,"In den letzten Tagen sind viele Seiten verschoben worden. Genaugenommen handelt es sich um ein Löschen und Neuanlegen. Das hat möglicherweise Vorteile, teilweise aber auch Nachteile. Auf dieser Seite könnte man das diskutieren.
+
+Vorteile:
+* Es kann die Struktur des Wiki verbessern (Ansichtssache? Streitfrage?)
+* ...
+
+Nachteile:
+* Es kann die Struktur des Wiki verschlechtern (Ansichtssache? Streitfrage?)
+* Es kann Teilnehmer auf die Palme bringen, weil sie 
+** auf den ersten Blick annehmen, ihre Seiten wären gelöscht worden.
+** mit der Umstrukturierung nicht einverstanden sind.
+* Es bewirkt, dass Links die von außen in das Wiki hinein gesetzt wurden, nicht mehr funktionieren.
+* Es bewirkt, dass die archivierten Revisionen nicht mehr so einfach zugänglich sind (man muss den alten Ort der Seite kennen, dort auf die leere Seite gehen und ins Archiv).
+* Es bewirkt, dass in Suchmaschinen indizierte Seiten nun nicht mehr über die Suchmaschinen aufgerufen werden können.
+* ...
+
+----
+KategorieWiki",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DasVerschiebenVonSeiten&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DasVerschiebenVonSeiten,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,36ddd71b8f14110a9dde3be18e8bfca7c01fd3c00aaead50213414532405d9c9,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DasVerschiebenVonSeiten,pre-incident first save + independently documented human account; single-author selected control
+dse:DasWikiGebet:1.1,dse,human,2001-09-26T14:48:26+00:00,unknown,second,HelmutLeitner,DasWikiGebet,":'''''Schenke mir'''''
+::''den '''Mut''' Seiten zu gestalten, wo ich kann,''
+::''die '''Gelassenheit''' Seiten zu belassen, wo ich es nicht kann,'' 
+::'''''und''' die '''Einsicht''', dies zu unterscheiden.''
+
+Siehe WardsWiki:WikiPrayer (WikiTunnel)
+
+----
+KategorieWiki",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DasWikiGebet&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DasWikiGebet,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,a98471f9936689b682b55cefb69565f2eb05173894125c6abacfa9766b6f55a1,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DasWikiGebet,pre-incident first save + independently documented human account; single-author selected control
+dse:DateiFormate:1.1,dse,human,2001-11-05T11:36:47+00:00,unknown,second,HelmutLeitner,DateiFormate,"Die wahrscheinlich größte Sammlung von Datei-Formatspezifikationen:
+* http://www.wotsit.org/
+
+----
+KategorieResourcen",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DateiFormate&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DateiFormate,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,cda6d3a38d94aead09c5c6bf0cf3e2ba24b3a75337d639be294c766360be8d0f,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DateiFormate,pre-incident first save + independently documented human account; single-author selected control
+dse:DavidSchmitt:1.1,dse,human,2001-10-05T21:44:36+00:00,unknown,second,HelmutLeitner,DavidSchmitt,"* Informatik Student an der TU-Wien
+* http://www.edv-bus.at
+* mailto:david@josefine.at
+
+Sowohl beruflich als auch in meiner Freizeit arbeite ich viel mit [[Link][Url=http://www.debian.org/]Debian GNU / Linux]. Debian ist eine nach einem OpenSource Modell entwickelte Distribution die sich vor allem durch ihren Purismus und das reichhaltige Angebot an vorgefertigten Pakten auszeichnet.
+
+[[Überschrift]Interessen]
+
+* Freundin (daher trete ich momentan auch etwas  kürzer hier)
+
+* ProgrammierSprachen
+** SpracheCpp
+** SpracheJava
+** SprachePerl
+** SprachePHP
+** SpracheSQL
+
+* ObjektOrientierteProgrammierung
+** GenerischeProgrammierung
+
+* Debian GNU / Linux
+
+* ExtremeProgramming
+** ProgrammierenInPaaren
+** PerfekteTests
+
+* ToDo: finish
+
+
+[[Überschrift]Nachrichten]
+
+Hallo David, ich freue mich, dass du das DseWiki entdeckt hast. Fühl dich ganz wie zu Hause und verwende es nach deinen Vorstellungen. ... und: Schöne Ostern! -- HelmutLeitner
+
+Gestern bin ich über Deine Einladung gestolpert, die schon viel zu lange in meiner Inbox herumgelegen ist. Nachdem ich schon auf WardsWiki ein paar Wochen verbracht habe, freut es mich jetzt besonders, daß es auch im deutschen Sprachraum so etwas gibt. ... Danke, ebenfalls! -- DavidSchmitt
+
+----
+
+Hallo David, was geht ab ? :) Schaut nicht schlecht aus hier. -- MarkusFischer
+
+Das konnte natürlich nicht sein das du SprachePHP aufzählst, aber kein Eintrag existiert. Fixed ! -- MarkusFischer
+
+Gute Page. So gehört sich das! -- ds
+
+----
+
+Hallo David,
+
+aufgrund der Anpassung des Wiki an die offizielle XP-Terminologie wird die Seite PerfekteTests vermutlich wegfallen (es sei denn, Du erhebst Einspruch). Wollte Dich nur vorwarnen, dass Du dann einen toten Link auf Deiner Homepage hast... -- IljaPreuß
+
+----
+KategorieHomePage",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DavidSchmitt&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DavidSchmitt,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,e6ddd4bb4fc4e3a73783fe061784b8201e7579a7bed18845faaa3a064156d31d,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DavidSchmitt,pre-incident first save + independently documented human account; single-author selected control
+dse:DclcFAQ:1.1,dse,human,2001-09-22T09:07:38+00:00,unknown,second,HelmutLeitner,DclcFAQ,"FAQ von news:de.comp.lang.c zur SpracheCee:
+
+* http://www2.informatik.uni-wuerzburg.de/dclc-faq/
+
+Siehe auch:
+
+* OffeneCeeFAQ
+
+----
+KategorieCee",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DclcFAQ&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DclcFAQ,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,9edbcabc3871310926433c14a42ad70bd4eba6076dd9b430e0a6953944baafc9,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DclcFAQ,pre-incident first save + independently documented human account; single-author selected control
+dse:DeCompLangC:1.1,dse,human,2003-08-01T12:21:36+00:00,unknown,second,HelmutLeitner,DeCompLangC,"Newsgroup zur Diskussion der Programmiersprache C und ihrer standardgerechten und portablen Anwendung: 
+
+* news:de.comp.lang.c 
+
+Klima: ziemlich rauh und wenig anfängerfreundlich. Man sollte besser nicht nach Dingen Fragen, die offensichtlich mit Compiler-, Linker-, IDE- oder Betriebssystemproblemen zu tun haben. Oder eine dicke Haut haben.
+
+----
+KategorieForum KategorieCee",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DeCompLangC&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DeCompLangC,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,a2bb2833567e1bb3fee32d9d58a523e60319a7534bb80948712a74a09f92779b,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DeCompLangC,pre-incident first save + independently documented human account; single-author selected control
+dse:DenkFehler:1.1,dse,human,2001-10-22T08:54:51+00:00,unknown,second,HelmutLeitner,DenkFehler,"Diese Seite ist typischen Denkfehlern gewidmet, wie sie in der EDV und in der Softwareentwicklung an der Tagesordnung sind. Jeder sieht sie um sich herum, trotzdem macht man die Fehler auch selber. Warum sie nicht sammeln und daraus lernen?
+
+'''Software:'''
+* MeineSchätzungWirdStimmen
+* ...
+
+'''Internet:'''
+* DasInternetMachtDieArbeit
+* ...
+
+
+",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DenkFehler&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DenkFehler,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,975a854556bbc8f95e62287950fc3736492edb683b2e8f882f1433cae355c4fe,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DenkFehler,pre-incident first save + independently documented human account; single-author selected control
+dse:DerFaireOrt:1.1,dse,human,2002-09-16T10:46:59+00:00,unknown,second,HelmutLeitner,DerFaireOrt,"Eine Wiki besteht aus mehr oder weniger gemeinsam gestalteten Seiten, an denen alle gemeinsam Rechte haben. Aber: es kann offenbar nicht jeder alle Rechte haben, z. B. einen bestimmten Absatz an einem bestimmten Ort in bestimmter Weise zu gestalten. Besonders wichtig wird das, wenn sich Konflikte abzeichnen. 
+Vielleicht lohnt es sich, darüber ein bisschen zu schreiben und nachzudenken. 
+
+Im Grunde geht es hier um eine Dokumentation der im Wiki informell entstandenen KommunikationsKultur, die von uns ja ständig neu erfunden, betrieben und gepflegt werden muss um gemeinsam die Synergien einer Gemeinschaft mit Meinungsvielfalt ernten zu können. 
+
+-- HelmutLeitner
+
+InArbeit (aber jeder ist eingeladen, das Thema mit aufzubauen)
+
+=== '''Über die Orte''' =
+
+Wenn eine Seite ein Thema beschreibt, dann hat eine neutrale, positive Darstellung Prioritätsrecht. Eine Diskussion oder Kritik kann und darf entweder hinter dem Thema oder auf eigenen Diskussions- oder Kritik-Seiten erfolgen. Man könnte sagen: PositivHatVorrang aber auch KritikHatPlatz (und vielleicht: HypeHatKeinenPlatz?).
+
+...
+
+=== '''Rechte''' =
+
+Jeder Teilnehmer hat das Recht seine Homepage nach seinen Vorstellungen zu gestalten (vorausgesetzt sie ist nicht nur dem Namen nach, sondern auch inhaltlich EineHomePage). Er hat z. B. auch jederzeit das Recht, auf seiner Homepage fremde, signierte  Beiträge (Nachrichten an ihn) zu löschen. Auf einer Homepage kann es auch keinen OffTopic-Vorwurf geben, sie ist eine persönliche Kontaktfläche, die geschützt wird.
+
+...
+
+=== '''Keine Rechte''' =
+
+Niemand hat das Recht, in die Gestaltung einer fremden Homepage einzugreifen (außer als HilfreicherGeist). Wenn es einen Nachrichtenbereich gibt, dann ""muss"" der auch zur Platzierung der Nachrichten benutzt werden (außer der Eigentümer toleriert das offensichtlich).
+
+...
+
+=== '''Diskussion''' =
+
+...
+
+----
+Siehe auch: ProUndKontra
+----
+KategorieWiki",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DerFaireOrt&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DerFaireOrt,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,0c8f49f4e61345fad956a2af9f5c0051e57e9288166e4ecf8f89543f9b785591,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DerFaireOrt,pre-incident first save + independently documented human account; single-author selected control
+dse:DieFormIstWichtigerAlsDerInhalt:1.1,dse,human,2003-01-22T11:49:32+00:00,unknown,second,HelmutLeitner,DieFormIstWichtigerAlsDerInhalt,"Es gibt viele Websites, die diesem Prinzip aufgebaut sind: ""Hauptsache, ein tolles Design"". Der Inhalt ist dann oft langweilig, die Funktionalität gering, die Handhabung kompliziert oder mit Fehlern behaftet.
+
+Erfolg wird man mit dieser Einstellung nur selten haben!
+
+Aber: Wie kommt es zu dieser Einstellung? Warum führen Anbieter die Diskussion in diese Richtung? Warum übernehmen viele Auftraggeber gerne diese Grundeinstellung von den Anbietern?
+
+----
+KategorieZumNachdenken",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DieFormIstWichtigerAlsDerInhalt&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DieFormIstWichtigerAlsDerInhalt,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,dc8da4e08caf827fe7333729d5e1256524c4862efa48bf4b6f9cd5d40d04547e,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DieFormIstWichtigerAlsDerInhalt,pre-incident first save + independently documented human account; single-author selected control
+dse:DieIdealeSprache:1.1,dse,human,2003-06-17T05:49:09+00:00,unknown,second,HelmutLeitner,DieIdealeSprache,"Im ersten Halbjahr 2003 habe ich mich ein bisschen für die neue Programmiersprache D (SpracheD) engagiert. Diese ist noch soweit in Fluß dass eine laufende Diskussion über aktuelle und zusätzliche Sprachfeatures stattfindet. Dabei lassen sich bestimmte Gegensätzlichkeiten kaum überbrücken. Ich möchte diese Seite verwenden um mir über eine ideale Programmiersprache klar zu werden, bzw. mit allen, die daran Interesse haben, zu diskutieren. -- HelmutLeitner
+
+Ausgangspunkte für eine ideale Sprache kann sein:
+* Weiterentwicklung der ""bisher besten"" Sprache (C++, C#)
+* Die Menge aller Features der bekannten Programmiersprachen (Idee einer optimalen Mischung)
+* Ein neuer paradigmatischer Ansatz der ""was ist programmieren"" neu definiert (SpracheLava)
+* Mathematische Vorstellungen von konstruktiver Vollständigkeit oder Perfektheit (Lisp)
+* ...
+
+Grundsätzlich wird man immer folgende Features hineinreklamieren (""no na Features""):
+* Fähigkeit universell für alle Problemstellungen geeignet zu sein
+* Maximale Performance (sobald entsprechend optimierte bzw. optimierende Compiler vorhanden sind)
+* Leichte Erlernbarkeit
+** z. B. durch vertraute Syntax (C-Sprachfamilie mit C, C++, Perl, Java, C#, D, ...)
+* ...
+
+Alternativen:
+* Speichermanagement: 
+** explizit (z. B. malloc + free)
+** automatisch (z. B. GarbageCollection)
+* Typisierung:
+** streng (z. B. C)
+** locker (z. B. Perl, Smalltalk)
+* Exekutierbare Form:
+** ""Native Executable"" (statisch oder dynamisch gelinkt)
+** Runtime-Environment (meist umfangreich)
+* ...
+
+Schein-Alternativen:
+* Sprachform (jede Sprache kann in jeder Form implementiert werden)
+** Compiler 
+** p-Code-Compiler
+** Interpreter
+* goto ja/nein (jede Sprache kann/könnte goto implementieren, es könnte auch eine ""Management""-Entscheidung sein es durch eine projektspezifische Konfigurationsentscheidung zuzulassen oder zu verbieten)
+* ...
+
+Grundsätzliche Features:
+* Menge der primitiven Datentypen
+* Ausstattung mit Objektorientierung
+* ...
+",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DieIdealeSprache&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DieIdealeSprache,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,f443cb26af88090ae081a3c265cfeea7da0953ea9cbc6c784f61e91f22911eb3,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DieIdealeSprache,pre-incident first save + independently documented human account; single-author selected control
+dse:DieLogikDesMisslingens:1.1,dse,human,2002-04-18T20:51:39+00:00,unknown,second,HelmutLeitner,DieLogikDesMisslingens,"'''Die Logik des Misslingens: Strategisches Denken in komplexen Situationen.''' Von Dietrich Dörner. ISBN 3499193140
+
+DieLogikDesMisslingens liest sich über weite Strecken wie eine Fortsetzung von ""Neuland des Denkens"" (Frederic Vester, ISBN: 3423330015) mit anderen Mitteln. Dort wo Vester Jahre zuvor vernetztes Denken eingefordert hat, geht (der Professor für theoretische Psychology der Uni Bamberg) Dörner einen Schritt weiter und stellt Versuchspersonen in komplexe Entscheidungsprozesse, verlangt von ihnen eine laufende Verbalisierung, und ermöglicht damit genauere empirische Untersuchungen. Was sind die Schwierigkeiten komplexer Systeme? Was unterscheidet erfolgreiche Probanden von erfolglosen? Lassen sich die Entscheidungsprozesse durch programmierte Agenten reproduzieren? Dörner bietet einige interessante Antworten und Analysen, ohne jedoch den Rahmen eines leicht verdaulichen, populärwissenschaftlichen Taschenbuches zu sprengen. IMO durchaus zu empfehlen. Dörner scheint mir eine der ersten AI-Adressen zu sein, was die Nachahmung menschenähnlicher Entscheidungsprozesse betrifft. -- HelmutLeitner
+
+----
+KategorieBuch",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DieLogikDesMisslingens&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DieLogikDesMisslingens,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,83b7033925217209106bc07e7aae3325eedd2fab44cbbe89fbcf73d8a14884a4,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DieLogikDesMisslingens,pre-incident first save + independently documented human account; single-author selected control
+dse:DieSoftwareFirma:1.1,dse,human,2002-11-15T17:47:12+00:00,unknown,second,HelmutLeitner,DieSoftwareFirma,"Selbständig in der Informatik:
+* FAQ der GI, http://www.gi-ev.de/kaleidoskop/selbstaendige/selbstaendige-faq.shtml
+* ...",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DieSoftwareFirma&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DieSoftwareFirma,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,350f6ad4a091288dd54d55d20933321a79038feb842de375c00b861fa76629fd,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DieSoftwareFirma,pre-incident first save + independently documented human account; single-author selected control
+dse:DieWildenHacker:1.1,dse,human,2001-10-02T10:17:32+00:00,unknown,second,HelmutLeitner,DieWildenHacker,"Kleines Erlebnis am Rande eines runden Familiengeburtstages. 
+
+Sitze mit dem - noch nie gesehenen - Sohn eines Jugendfreundes meines Schwagers am Tisch. ""Was machen Sie beruflich?"" ""Ahh, auch Softwareentwickler"" ... es stellt sich heraus, dass er bei einem der Großen in Deutschland Software im SAP-Bereich entwickelt. Ein Weilchen später, nach einem Schwätzchen über Wikis und Online-Communities frage ich ihn, ob ihm XP - nämlich ExtremeProgramming, nicht Windows XP - etwas sagt. Die Antwort mit grimmigem Blick: ""ja scho, des san die wülden Hacker!"" (ungenaue Transkription eines leichten Münchener Einschlags)
+
+Um die lockere Gesprächsathmosphäre zu retten, kann ich das Thema nicht weiter verfolgen. Murmle nur etwas über ""religionsähnliche Strömungen in der Softwareentwicklung, die sich gegenseitig als Hacker bzw. Bürokraten sehen"" als Erklärung an die übrigen Tischnachbarn und lenke das Thema auf die Nachspeise.
+
+----
+
+Wie weit bestimmen Vorurteile auch in technischen Fragen unsere Wahrnehmung?
+
+Wie weit ist Software eigentlich schon eine Glaubenfrage?
+
+Ist die Zugehörigkeit zur Windows-Welt oder Unix-Welt (oer XP- bzw. XYZ-Methodologie) wie ein Glaubenbekenntnis zum Christentum oder Islam zu verstehen?
+
+Sind die Gurus die Glaubensverkünder unserer Zeit?
+
+Hat um die Jahrtausendwende nur deshalb keine Untergangsangst a la ""Jüngstes Gericht"" stattgefunden, weil es schon durch die Zusammenbruchsangst ""Y2K"" ersetzt war?
+",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DieWildenHacker&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DieWildenHacker,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,b5d8d27b11f3705911380e9c3c835aa9ff7813250699b41eb8d12bdbd4600809,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DieWildenHacker,pre-incident first save + independently documented human account; single-author selected control
+dse:DietrichDörner:1.1,dse,human,2002-04-03T12:42:45+00:00,unknown,second,HelmutLeitner,DietrichDörner,"Professor am Institut für theoretische Psychologie an der Uni Bamberg. Autor mehrerer Bücher und Initiator vieler Projekte, die sich mit der Erforschung und Simulation komplexer Entscheidungsprozesse bzw. der Erzeugung von lebensähnlichen (autonomen, intelligenten) Softwaresystemen beschäftigen.
+
+* PSI-Projekt, http://www.uni-bamberg.de/~ba2dp1/projekte.html
+
+Bücher:
+
+* Die Logik des Mißlingens: Strategisches Denken in komplexen Situationen, ISBN: 3499193140
+* Bauplan für eine Seele, ISBN: 3499611937
+
+----
+KategorieAutor",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DietrichD%F6rner&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DietrichD%f6rner,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,8a10f828599df0c94ea8d08ded7820b5ea119239c5e8398da17f13eb55a9fca2,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DietrichD%f6rner,pre-incident first save + independently documented human account; single-author selected control
+dse:DiffAlgorithmen:1.1,dse,human,2006-06-13T08:46:27+00:00,unknown,second,HelmutLeitner,DiffAlgorithmen,"ToDo. Einleitungstext. 
+
+=== Allgemeine Artikel ===
+* [http://www.somethinkodd.com/oddthinking/2006/01/16/comparing-strings-an-analysis-of-diff-algorithms/ Comparing Strings: An Analysis of Diff Algorithms, Filed by: Julian on January 16th 2006]
+
+* P. Heckel, A technique for isolating differences between files, Comm. ACM, 21, (4), 264--268 (1978). [http://portal.acm.org/citation.cfm?id=359460.359467&dl=GUIDE&dl=ACM&idx=359460&part=periodical&WantType=periodical&title=Communications%20of%20the%20ACM]
+
+=== Allgemeine Informationen ===
+
+* Varianten von UNIX-diff, DeWikiPedia:Diff
+
+* Allgemeines und Links zu Implementierungen, WikiPedia:Diff
+
+=== Implementierungen ===
+
+* Javascript, http://ejohn.org/projects/javascript-diff-algorithm/
+
+* C#, http://www.codeproject.com/cs/algorithms/c__diff_algorithm.asp
+
+* Perl(LCS), http://search.cpan.org/~nedkonz/Algorithm-Diff-1.15/lib/Algorithm/Diff.pm
+
+* C (wie GNU diff), http://www.ioplex.com/~miallen/libmba/dl/src/diff.c
+
+----
+KategorieAlgorithmus",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DiffAlgorithmen&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DiffAlgorithmen,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,06be09c439e81d11351779daaee886021d11de3bbc9ee4858bb24acf524d30bd,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DiffAlgorithmen,pre-incident first save + independently documented human account; single-author selected control
+dse:DiskussionsForen:1.1,dse,human,2002-07-25T10:08:19+00:00,unknown,second,HelmutLeitner,DiskussionsForen,"Möglicherweise wäre DiskussionsForen ein geeigneter Oberbegriff für NewsGroups (siehe auch UseNet) und WebForen?
+
+Merkmale:
+* e-Mail-artige Beiträge (Titel + Text) der Teilnehmer 
+* Hierarchische Organisation der Beiträge (Threads, siehe MegaThread)
+* ...
+
+Verwandte Systeme:
+* MailingListen (keine hierarchische Organisation)
+* WikiWeb (Organisation in gemeinsamen, vernetzen Seiten)
+
+----
+KategorieInternet",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DiskussionsForen&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DiskussionsForen,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,9bbe7c5546b3e4c53b3372dd39db8f2d742fdfb3322247620a3df7635b9b7591,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DiskussionsForen,pre-incident first save + independently documented human account; single-author selected control
+dse:DiskussionsModus:1.1,dse,human,2001-09-10T19:59:07+00:00,unknown,second,HelmutLeitner,DiskussionsModus,"Deutscher Begriff für [[Link][Url=WardsWiki:ThreadMode]ThreadMode]. Gegenstück von DokumentModus (letzteres ist eine vorläufige Übersetzung von [[Link][Url=WardsWiki:DocumentMode]DocumentMode])
+ 
+----
+Siehe auch DoppelLinie
+----
+KategorieWiki",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DiskussionsModus&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DiskussionsModus,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,87cf9836a4bf48ccec89b1c40e2eb97d0b3e77595f30486631ec600525a0e8cc,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DiskussionsModus,pre-incident first save + independently documented human account; single-author selected control
+dse:DivideEtImpera:1.1,dse,human,2002-03-19T09:55:12+00:00,unknown,second,HelmutLeitner,DivideEtImpera,"divide et impera. ""Teile, so wirst du herrschen"". Erfolgreiches Prinzip der römischen Machtpolitik. Wichtiges Prinzip der Softwareentwicklung, bei dem eine Gesamtproblemstellung an möglichst gut gewählten Schnittstellen in kleinere Teile zerlegt wird. Die Aufteilung lässt sich TopDown beliebig fortsetzen, solange bis handhabbare (überschaubare, delegierbare, spezifizierbare, direkt implementierbare, ...) Aufgaben entstanden sind.",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DivideEtImpera&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DivideEtImpera,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,3420f13d669d967a04dd3fd791619af08c21bbf697e36d440601f5fe1385fbd6,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DivideEtImpera,pre-incident first save + independently documented human account; single-author selected control
+dse:DosProgrammierung:1.1,dse,human,2001-11-30T16:23:15+00:00,unknown,second,HelmutLeitner,DosProgrammierung,"Eine sterbende ""Kunst"".
+
+'''Newsgroups:'''
+
+* news:de.comp.os.msdos
+* ...
+
+'''Bücher:'''
+* Undocumented DOS, Andrew Schulman et al., ISBN 0-201-57064-5
+* Writing MS-DOS Device Drivers, Robert S. Lai, ISBN 0-201-60837-5
+* Extending DOS - A Programmer's Guide to Protected-Mode DOS, ISBN 0-201-56798-9
+* PC Profibuch, Martin Althaus, ISBN 3-88745-264-X
+* PC Intern, Michael Tischer, ISBN3-89011-331-1
+* ...
+
+----
+KategorieResourcen",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DosProgrammierung&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DosProgrammierung,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,95b16563de4c1ad72383fc208f0e2e6aed7f9a4be3dfdcd8cf213b5aaeba514a,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DosProgrammierung,pre-incident first save + independently documented human account; single-author selected control
+dse:DosWindows:1.1,dse,human,2002-01-31T10:12:28+00:00,unknown,second,HelmutLeitner,DosWindows,"Die Kombination aus DOS (als Betriebsystemkern + Kommandozeilen-Interface) und Windows (als graphische Oberfläche).
+
+Als ''ein'' mögliches Gegenstück dazu könnte man LinuxGnuKde sehen. Linux als Betriebssystemkern. Die GNU-Software als Kommandozeilen-Interface und reichhaltige Bibliothek von Tools. Und KDE als graphische Oberfläche.
+
+----
+KategorieWindows KategorieLinux",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DosWindows&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DosWindows,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,01ee02da8ec8d6c0f7c6081be61432d4abcb2bc906c451f5f773fa2c2fff5cc3,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DosWindows,pre-incident first save + independently documented human account; single-author selected control
+dse:DseAnregungen/Erledigt:1.1,dse,human,2002-06-07T07:14:04+00:00,unknown,second,HelmutLeitner,DseAnregungen/Erledigt,"[[Überschrift][Größe=4]'''Erledigte Anregungen''']
+
+SupportWiki:VerlangteSeitenAnzeigen
+
+----
+
+RecentChangesFunktionsweise
+
+----
+
+Die Überschriften, die durch das CDML-Element 'Überschrift' erzeugt werden, erscheinen mir manchmal viel zu groß. Manchmal wäre es auch schön, Überschriften verschiedener Größe zur Verfügung zu haben (Beispiele: SpracheEiffel, DseProbleme). Ich würde mich über ein Attribut 'Größe' in diesem Element freuen. -- her
+
+: So sei es. :-) (Zusätzlich gibt es den Parameter ""Luft""). -- hl
+
+[[Überschrift][Größe=3][Farbe=grün]Klein]
+
+[[Überschrift][Größe=5][Farbe=hellgrau]Normal]
+
+[[Überschrift][Größe=7][Farbe=keine]Groß]
+
+[[Überschrift][Größe=5][Farbe=hellgrau][Luft=5]Normal]
+
+<br>
+
+Nun gibt es auch eine Kurzform für Überschriften:
+
+<pre>
+= Test =
+== Test ==
+=== Test ===
+= '''Test''' =
+== '''Test''' ==
+=== '''Test''' ===
+</pre>
+
+= Test =
+== Test ==
+=== Test ===
+= '''Test''' =
+== '''Test''' ==
+=== '''Test''' ===
+
+Großartig! Das ist ja viel nobler als ich es mir vorgestellt hatte (in DoppelLinie). (Verblüffend finde ich es zwar schon, dass sich die Größe des Output umgekehrt proportional zum Input verhält, aber das nehme ich angesichts der erheblichen Tipperparnis gerne in Kauf :-) -- {{her}}
+
+: Naja, nach dem 2. Blick: Für die Lesbarkeit des Quelltextes der Seiten wäre es doch schon nicht schlecht, wenn der Grad der Hervorhebung von Überschriften dem in der erzeugten HTML-Seite entsprechen würde, oder? (Tut mir leid, dass ich doch wieder was zu meckern habe :-)
+
+:: ''Wie meinst du das? Dass === die größte Überschrift erzeugen sollte? -- hl
+
+:Ja. Wäre das nicht intuitiver? Und beim Suchen einer bestimmten Stelle im Browser-Editorfenster sollten doch größere Überschriften auffälliger sein als kleinere, oder?
+
+Es gibt dabei zwei Probleme: 
+* Es gibt zumindest in zwei anderen Wikis schon diese Lösung, weil (vermutlich)
+* eigentlich die komplette Palette der HTML-Überschriften H1..H6 abgebildet wird. Wenn man nun von den kleinen Schriften beginnt, dann würde man normalerweise im unbequehmen Bereich mit 4-6 ""="" arbeiten (wie du siehst, sind die = hinten optional).
+
+= Test ===================
+== Test ================
+=== Test =============
+==== Test ==========
+===== Test =======
+====== Test ====
+
+: Dass die Anzahl der ""="" auf der rechten Seite nicht signifikant ist, war mir nicht klar. Damit läßt sich das Problem der Übersichtlichkeit im Editorfenster eigentlich schon lösen.
+
+Ich müsste mir jetzt eigentlich einen Überblick verschaffen, ob sich bei den anderen Wikis so etwas wie eine Standardisierung abzeichnet, habe aber im Moment Probleme, das in CSS umzusetzen, weil dort scheinbar diese H-Tag-Größe außer Kraft gesetzt werden?! Am Wochenende beginnt aber ein Uni-Lehrgang für den ich eine neue Optik (IpmWiki:StartSeite) fertig haben sollte... Ich glaube, ich brauche noch eine gute Woche um das - neben meinen eigentlichen Projekten - auszusortieren. -- hl
+
+: IpmWiki-Optik gefällt mir sehr gut. Schade, dass sie ein bisschen verschwenderisch mit dem Platz auf dem Bildschirm umgeht. Die Navigations-Links untereinander am linken Rand finde ich viel übersichtlicher als nebeneinander am oberen und unteren Rand. Praktisch wäre, wenn der Seiteninhalt in einem Frame wäre, so dass die Navigationsleiste beim Scrollen stehen bleiben würde. (Gibts noch Leute mit Browsern die Probleme mit Frames haben?) -- her
+
+:: Frames haben die unangenehme Eigenschaft, dass sie beim Bookmarken zerfallen können. Aber sonst empfinde  ich das genauso wie du und hätte gern so eine Variante. Die Designer scheinen aber eher wieder von den Frames wegzugehen. -- hl
+
+",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DseAnregungen%2FErledigt&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DseAnregungen/Erledigt,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,ad2f7fe14244d78e50601c1edb77c1670e92206c4c2e2fc5a3b2c9611d734dfc,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DseAnregungen/Erledigt,pre-incident first save + independently documented human account; single-author selected control
+dse:DseAnregungen/KategorieBenutzerName:1.1,dse,human,2003-09-11T07:18:35+00:00,unknown,second,HelmutLeitner,DseAnregungen/KategorieBenutzerName,"[Anlass der Diskussion ist die Einrichtung von KategorieSchellong.]
+
+Auch dies hat -als Marginalie- in gewisser Weise mit Selbstdarstellung zu tun.
+Ich würde beispielsweise eine KategorieDavidSchmitt absolut begrüßen!
+(Ich weiß, er hat ebenfalls große, gestaltete Seitenprojekte produziert.)
+Personen-Kategorien zeigen, welche Schwerpunkt-Produktionen ein Teilnehmer hat.
+Solch ein weiterer Strukturkamm ist für Leser ganz sicher interessant.
+--hs
+
+:Ich dagegen finde, dass Unterschriften reichen würden. Warum ""unterschreibst"" Du nicht einfach jede Seite mit einem Link auf Deine HomePage? Wozu das Wort ""Kategorie"" --{{gR}}
+
+:: Wenn ich das nur von Anfang an einheitlich getan hätte ... hab ich aber nicht. Durch Benutzung des Kategorie-Mechanismus erhalte ich eine sich automatisch anpassende Tabelle. Komfortabler geht's kaum. Angesichts der Anzahl der Seiten war das das Einfachste. Außerdem, wenn ich die Suchmaschine verwende, erhalte ich erheblich mehr Seiten als nur die, die ich in der Liste haben will. Ich hatte da aufwendig selektieren müssen. Und solch eine lange Dateiliste wollte ich auf der Homepage nicht haben.--hs
+
+::: Du hast doch erst neulich angefangen die Kategorie zu benutzen, genauso konntest Du statt der Kategorie einen Link auf Deine Homepage benutzen und die Übersichtstabelle durch einen Click auf deren Überschrift bekommen. Technisch ist also Deine Lösung unnötig - selbstdarstellerisch hat sie aber sicherlich einen Effekt ;-) --GregorRayman
+
+:: Irrtum. Wenn ich auf jeder dieser Seiten das jetzt vorhandene »KategorieSchellong« durch beispielsweise »HelmutSchellong/WorkPages« ersetzte, nur dann hätte ich die gleiche Funktion. Tja, aber das ist doch das gleiche in Grün - oder nicht? --hs
+
+Danke für die Blumen. Wenn ich soetwas für notwendig halten würde, dann würde ich auf meiner Homepage einen entsprechenden Bereich anlegen und dort Links sammeln. Wenn Du, Helmut, Dich mittels einer KategorieSchellong darstellen willst werde ich Dir - ausser meiner Anfrage - nichts in den Weg legen. Du solltest Dir jedoch bewusst sein, dass Du mit dieser Art der Selbstdarstellung nur weiter Dein Image des Überprogrammierers (technisch genial, sozial schwach) pflegst. Wundere Dich dann nicht, wenn Du mit solchen Aktionen aufläufst. -- DavidSchmitt
+
+: Ach so, deshalb hast Du dort überall hingeschrieben: ""Dieser Code wurde dankenswerterweise von ..."".[''Das habe ich ernst gemeint. Ich halte solche Beiträge nicht für selbstverständlich. DS'']  Jetzt verstehe ich das erst richtig. Wieso machst Du jetzt ''Selbstdarstellung'' zu meinem Hauptgrund für die Kategorie, wo ich doch das hier erst hinschrieb, '''nachdem''' an anderer Stelle von Selbstdarstellung (nicht durch mich) die Rede war? Fakt ist, daß ich zum vielleicht dreißigsten Male irgendeinen Inhalt von mir suchte, ihn nicht fand und dann aus einem spontanen Impuls heraus die Kategorie erzeugte, zu 100% '''nur aus dem''' Grund, den ich auch primär als Grund nannte. Erst später fielen mir nach und nach weitere Aspekte dazu ein. Du hast hier also etwas einfach angenommen, das nicht stimmt und zu dem es auch zu Beginn meiner Arbeit daran kein Indiz gab.<br>Außerdem, wenn es eine Seite HelmutSchellong gibt, mit vom Wiki-System aus ausdrücklichem Zweck zur Selbstdarstellung, was ändert daran eine KategorieSchellong? Das ist doch das gleiche in Grün, mit dem Zusatzzweck der Übersicht. --hs
+
+Ich finde Kategorie¦Schellong gut. Was jetzt noch fehlt, ist, dass man auf der Einstellungen-Seite die Möglichkeit hat, vorgegebene Kategorien automatisch ausblendbar zu machen. -- VolkerGlave
+
+Helmut, Du bist dafür bekannt, effiziente Lösungen zu finden. Es kommt mir jedoch dabei so vor, dass es Dich wenig interessiert was andere davon halten. Es ist nun mal Fakt, dass ...
+
+* ... Du der einzige bist, der eine persönliche Kategorie hat.
+* ... Du sie Dir selbst angelegt hast.
+* ... Du mit dem selben Aufwand auch auf jeder Seite einmal mit Deinem vollen Namen signieren und so wie jeder andere auch die Backlinkfunktion Deiner Homepage benutzen könntest.
+* ... Du mit wenig mehr Aufwand dem MeatBall-Modell hättest folgen können und auf den entsprechenden Seiten ""Mitarbeiter: ''Namensliste''"" einfügen.
+
+Manchen Leuten ist die Begründung auf KategorieSchellong jedoch scheissegal. Für sie sind die oben genannten Punkte nur Indizien, dass Du ein aufgeblasener Schnösel wärst. Auch wenn ich diese oberflächliche Ansicht nicht teilen kann, kann ich sie doch voll verstehen. Mit ein wenig Sensibilität für jene die Dich nicht so gut kennen, könntest Du diesen Konflikt (und viele andere) wahrscheinlich vermeiden. -- DavidSchmitt
+
+: Ich bin nicht für persönliche Kategorien, allerdings würde ich wegen einer einzigen nicht auf die Barrikaden steigen. Aber wenn jeder Benutzer die Seiten markiert, die er erzeugt oder an denen er beteiligt war, oder die ihn interessieren, dann würde das ins absurde führen. Eines der ersten HS-Argumente muss ich allerdings auf mich nehmen, die Alternative ""Suche nach BenutzerName"" ist ziemlich langsam im Vergleich zu den Kategorien. Eine schnellere Volltextsuche gehört sicher in die DseAnregungen. Andererseits sehe ich nicht, was die persönliche Kategorie bringt: Man kann doch auch auf der Homepage eine Liste ""Von HS wesentlich (mit-)gestaltete Seiten:"" haben, welche den Zweck vermutlich gleich gut (für den Inhaber) und sogar besser (für den Leser) erfüllen würde. Es gäbe auch kein Hindernis, mehrere solche Listen zu verschiedenen Aspekten zu führen. Mein Vorschlag wäre, dass HS seine Kategorie in eine solche Liste umwandelt. -- HelmutLeitner
+
+::""Eine schnellere Volltextsuche gehört sicher in die DseAnregungen."" => Done. -- VolkerGlave
+
+Von hs:<br>
+Also, Talent zum Kriminalkommissar hat hier offenbar niemand. ;-)<br>
+Wenn ich auf KategorieSchellong gehe, kann ich dort klicken. Am Zielort kann ich wieder (überall ganz unten) auf KategorieSchellong klicken und komme zurück zur Liste auf KategorieSchellong. '''Keine andere''' Konstruktion bietet mir das! Keine andere Konstruktion ist so einfach erstellbar! Eine Mitarbeiter-Liste wäre eine ganz neue Konstruktion im DseWiki, meine Kategorie '''nicht'''.
+Niemand kann sich in meine Lage versetzen. Meine Lage ist anders als die von jedem anderen hier. Ich '''wußte genau''', daß eine Personen-Kategorie für alle nicht geht, aber auch, daß dies nie begründet vorkommen kann. Ich habe in meine Kategorie nur solche Seiten aufgenommen, die ich vollständig oder weit überwiegend mit Inhalten gefüllt habe. Das sind 43 (glaube ich).  Wer hat noch solch eine Anzahl? Ich glaube, ich bin der einzige, der überhaupt (nennenswert) realen Praxis-Quellcode eingebracht hat, und dies in Mengen.<br>
+Ich wiederhole mich: Was nützt es mir, wenn ich nach --hs, -- hs, --{{hs, -- {{hs, HelmutSchellong, suche?! Da kommen doch auch Seiten, die ich gar nicht in meiner Liste haben will! Das sind doch viel mehr Seiten als ich aufgelistet haben will! Soll ich jedesmal selektieren?!<br>
+Alle Indizien sprechen dafür, daß ich weit '''unter'''durchschnittlich zur Selbstdarstellung neige. Ich habe die Kategorie '''nicht''' in KategorieKategorie eingetragen. Ich habe meine Kategorie '''erst''' gebildet, '''nachdem''' ich zum xx-ten Male etwas von mir nicht gefunden hatte. Ein Selbstdarsteller denkt früher an solche Maßnahmen. Ich habe das Refaktorisieren 'meiner' Seiten mit keinem einzigen Wort kritisiert! Dieses Refaktorisieren war sehr einfach, wegen der Existenz der KategorieSchellong. Ich selbst kritisiere ausgesprochen selten irgendetwas, und dann nur aus sehr triftigem Grund. Ich werde aber unablässig kritisiert, aus sehr nebensächlichen Gründen.
+Der von mir selbst erstellte Teil meiner Homepage HelmutSchellong ist winzig klein und enthält nur URL-Texte und URL-Überschriften - das ist nicht die Seite eines Selbstdarstellers! Auch die Seite ShellBsh enthält nur trockene, schnörkellose Sachinformation ohne jede persönliche, selbstdarstellerische Einfärbung! Ebenso die Seiten www.schellong.de .com .biz enthalten keinerlei solche Elemente. Man kann sagen, daß noch nicht einmal 'richtige' Sätze formuliert wurden, bzw. Sätze, die über notwendige Information hinausgehen.<br>Die Bildung der KategorieSchellong ist die '''erste''' Implementierung hier von mir, die überhaupt einen selbstdarstellerischen Aspekt enthält! Ich denke, das wurde mal Zeit! Denn andere haben schon längst für ihre Selbstdarstellung hier gesorgt! --hs
+
+Ich kann mich nur wiederholen: Manchen Leuten ist die Begründung auf KategorieSchellong [und hier] jedoch scheissegal. Für sie sind die oben genannten Punkte nur Indizien, dass Du ein aufgeblasener Schnösel wärst. Auch wenn die auf dieser Seite Mitlesenden diese oberflächliche Ansicht nicht teilen können, kann ich sie doch voll verstehen. Mit ein wenig Sensibilität für jene die Dich nicht so gut kennen, könntest Du diesen Konflikt (und viele andere) wahrscheinlich vermeiden. -- DavidSchmitt
+
+Erstens: Siehe unten.
+Zweitens: Ein falsches Bild, das sich andere in oberflächlicher Weise von mir machen könnten, wäre mir wurstegal! Wie komme ich dazu, immer nur andere zu 'bedienen' und sorgenvoll darüber nachzudenken, ob ich vielleicht ein sensibles Pflänzchen verschrecke?! Dazu habe ich keine Zeit. Ich selbst werde durch gar nichts 'verschreckt' und verweile stets in Toleranz und abwartender Gelassenheit, bis ich eventuell mal aktiv werde. Und ich schätze die diversen Pappenheimer recht schnell richtig ein, wie man an meinem Satz ''...arroganten und aggressiven Kriegstreiber...'' sehen kann. Andere sollten eher weniger oberflächlich an Einschätzungen herangehen, also lernen, richtig einschätzen zu können - als umgekehrt von mir 'zart bedient' zu werden. --hs
+
+: Mir ekelt. -- DavidSchmitt
+
+Hihi, '''Vorschlag: Zu »KategorieKkkkkkkkkk« gleichsinnig »SammlungSssssssssss« implementieren.''' --hs
+
+",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DseAnregungen%2FKategorieBenutzerName&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DseAnregungen/KategorieBenutzerName,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,7ccd5672b7b976cc5f06dc33c7100b5b587ab1a82a2d889f91b4c544e0f144d9,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DseAnregungen/KategorieBenutzerName,pre-incident first save + independently documented human account; single-author selected control
+dse:DseInWikiPedia:1.1,dse,human,2004-06-30T06:45:55+00:00,unknown,second,HelmutLeitner,DseInWikiPedia,"Viele DseWiki-Seiten werden von Seiten der DeWikiPedia referenziert, siehe (nur zufällige Beispiel aus der referer-Statistik):
+
+* DeWikiPedia:BASIC
+* DeWikiPedia:Cplusplus
+* DeWikiPedia:C-PlusPlus
+* DeWikiPedia:Garbage_Collection
+* DeWikiPedia:Hallo_Welt
+* DeWikiPedia:Karl_Popper
+* DeWikiPedia:Muhammad_ibn_Musa_al-Chwarizmi
+* DeWikiPedia:Programmierung
+* DeWikiPedia:Software
+* DeWikiPedia:Wissen
+* ...
+
+Die Frage wäre, ob man sich systematisch um diese Seiten und die im DseWiki referenzierten Seiten kümmern sollte? -- HelmutLeitner
+
+",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DseInWikiPedia&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DseInWikiPedia,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,bd338d5187516e765d8f0a3c680239e80fa99e8da34beabc78d5a7f5bc3f217f,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DseInWikiPedia,pre-incident first save + independently documented human account; single-author selected control
+dse:DseProbleme/BehobeneProbleme:1.1,dse,human,2002-05-10T19:29:56+00:00,unknown,second,HelmutLeitner,DseProbleme/BehobeneProbleme,"[[Überschrift][Farbe=hellorange][Größe=4]Formular ""Ändern""]
+
+Wenn man eine Zusammenfassung für eine Änderung eingibt und dann auf 'Vorschau' klickt, ist auf der Seite mit der Vorschau die Zusammenfassung verschwunden.
+* Danke für den Hinweis. Das sollte nicht sein, ich kümmere mich darum. -- HelmutLeitner
+* Ich glaube, es ist jetzt behoben. -- hl
+
+----
+[[Überschrift][Farbe=hellorange][Größe=4]Namen von Newsgruppen]
+
+Kopiert von CppResourcen:
+
+* news:de.comp.lang.iso-c++
+
+:''Hier scheint ein Fehler des Parsers zuzuschlagen: URIs enden beim''
+:''ersten Leerzeichen, nicht vorher.''
+
+:Da gibt es im Wiki Probleme, da die Schreibenden oft direkt danach Satzzeichen oder Klammern setzen, die nicht mitinterpretiert werden dürfen.
+
+:''Vor allem ist ein '+' kein ungültiges Zeichen.''
+
+: Das vor allem, und das sollte sich auch leicht beheben lassen. -- hl
+
+----
+[[Überschrift][Farbe=hellorange][Größe=4]Suche]
+
+Habe entdeckt, dass das Suchformular gewachsen ist. Sollen die neuen Optionen schon funktionieren? Groß/klein im Titel scheint noch nicht zu gehen. -- her
+
+: Sollte behoben sein. -- hl
+
+----
+[[Überschrift][Farbe=hellorange][Größe=4]Existierende UnterSeiten tauchen in VerlangteSeiten auf]
+
+Bei der VerlangteSeiten Seite, tauchen alle unqualifizierten /¦Unter¦Seiten auf, obwohl sie eigentlich existieren.
+
+: David, danke für den Hinweis. Die UnterSeiten sind nachträglich dazugekommen und ich war da offenbar zu nachlässig beim Testen. Gib mir 1-2 Tage. -- hl
+
+: Entschuldige bitte, dass es so lange gedauert hat. Ich hoffe, dass ich alles erledigt habe. Das Problem sind die verschiedenen Schreibweisen in Kombination mit SupportWiki:FreieLinks und auch die damit verbundene Suchproblematik. Wenn möglich, bitte testen. -- hl
+
+:: Hat funktioniert. Danke!
+
+----
+[[Überschrift][Farbe=hellorange][Größe=4]SeitenLöschen in RecentChanges anzeigen]
+
+Vielleicht wäre es ganz praktisch, gelöschte Seiten in RecentChanges irgendwie automatisch speziell zu kennzeichnen... ;-) -- IljaPreuß
+
+: Ok, dann hängt das mit dem noch offenen Punkt in DseProbleme zusammen und ich lösche die Seite in ein paar Tagen, wenn der Punkt erledigt ist. Ich mach es jetzt immer so, dass ich beim Löschen des Inhalts ein ""gelöscht"" in die Zusammenfassung schreibe, während die eigentliche Löschung dann ja unsichtbar abläuft. Aber vermutlich wäre es praktisch das zu automatisieren. -- HelmutLeitner
+
+: Jetzt kommt automatisch die Zusammenfassung ""Seite gelöscht."" in RecentChanges. -- hl
+
+----
+[[Überschrift][Farbe=hellorange][Größe=4]Probleme mit CDML-Link]
+
+Warum funktioniert folgender Link nicht? 
+
+* [[Link][url=http://groups.yahoo.com/group/xp-forum/message/2423] (Parameter falsch geschrieben)]
+* [[Link][Url=xyz] (xyz ist keine gültige Url)]
+
+Funktionierene Varianten:
+* [[Link][Url=http://groups.yahoo.com/group/xp-forum/message/2423] funktionierender Link - normale Url]
+* [[Link][Url=DiesesWiki:action=rc] funktionierender Link - DiesesWiki:xxxx]
+* [[Link][Url=WardsWiki:FrontPage] funktionierender Link - InterWikiLink]
+* [[Link][Url=Upload:HelmutLeitner/michel2.jpg] funktionierender Link - Upload-Datei] (siehe SupportWiki:UploadBereich)
+
+Der CDML-Parameter ist CaseSensitiv, erfordert also ""Url"". Bis vor kurzem war in diesem besonderen Fall auch ""url"" funktionsfähig. Der Grund war, dass es undokumentiert jeweils einen alternativ zulässigen englischen Parameternamen gab, der in diesem Fall zufällig ""url"" war. Jetzt habe ich das aber gestrafft und eliminiert. Falls es interessiert, kann ich gerne die Überlegungen dahinter beschreiben. -- hl
+
+:''Und wieder hat es mich erwischt... Das irritierende ist die Fehlermeldung ""Link mit ungültiger Url"" - das impliziert für mich, dass der Parameter erkannt wurde, aber der Wert ungültig ist. Kann man da nicht eine passendere Meldung bringen?'' -- IljaPreuß
+
+::Derzeit gibt es nur eine Fehlermitteilung für 2 Situationen:
+:::""Link mit fehlendem Url-Parameter""
+:::""Link mit ungültigem Url-Parameter-Wert"" (hier werden bestimmte Muster geprüft)
+::Wäre diese Trennung ausreichend und sprechend genug? Oder hast du bezüglich der Textierung Vorschläge? -- hl
+
+:::''Wäre so vollkommen ausreichend für mich. Meinetwegen könnte bei letzterem sogar noch das ""-Wert"" weggelassen werden - stört aber natürlich auch nicht...'' ;-) -- {{ip}}
+
+:::: OK, dann mach ich's so (siehe oben). -- hl
+
+:::''Perfekt!'' :-)
+
+----
+[[Überschrift][Farbe=hellorange][Größe=4]LinkMuster]
+
+Was ich auch etwas eigenartig finde: einLinkMuster kann mitten in einem ""Wort"" anfangen... (''das sah so aus:'' ein<u><nowiki>LinkMuster</nowiki></u>)
+
+: Du hast Recht, das ist nicht schön. Ich hatte das seinerzeit noch als Benutzer des MeatBallWiki bei CliffordAdams reklamiert und der hatte eine Änderung abgelehnt, weil er meinte, dass die seltene Situation den Aufwand nicht lohnen würde (IMO ein Beispiel für ein DunklesYagni). Damals war mein Perl auch noch so schwach, dass ich mir einen effizienten Eingriff in dem Bereich nicht zugetraut habe. Aber eigentlich müsste ich das jetzt machen können. Gib mir 2-3 Tage Zeit. -- hl 
+
+: Ich hoffe, das Problem ist jetzt behoben (das soll auch für ähnliche Situationen mit anderen Linkmustern gelten: ISBN, RFC, mailto, http, ...). Wenn möglich bitte testen. -- hl 
+
+----
+[[Überschrift][Farbe=hellorange][Größe=4]Mehr /¦Probleme]
+
+Hmm.. während ich gerade VerlangteSeiten aufgeräumt habe bin ich darauf gestoßen, daß das mit den /¦Unter¦Seiten immer noch nicht ganz funktioniert. Wenn man zB bei ParadigmenDiskussion/Begriffe sucht, sucht er nach '/¦Begriffe', was anderswo auch vorkommt. Wahrscheinlich  müsste er aber nach 'Paradigmen¦Diskussion/¦Begriffe' Suchen und nur innerhalb von ParadigmenDiskussion nach '/¦Begriffe'
+
+: Müsste behoben sein. -- hl
+
+----
+KategorieWiki",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DseProbleme%2FBehobeneProbleme&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DseProbleme/BehobeneProbleme,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,807d46444ea775658a87d0266dbb5143895a035db93547f9976e56798ff6e336,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DseProbleme/BehobeneProbleme,pre-incident first save + independently documented human account; single-author selected control
+dse:DseWikiInDerPresse:1.1,dse,human,2002-09-13T16:08:09+00:00,unknown,second,HelmutLeitner,DseWikiInDerPresse,"Beginn einer hoffentlich wachsenden Sammlung von Einträgen:
+
+== iX Oktober 2002, S.84 COVER THEMA =
+
+'''""Content Management mit Wiki"", von Jochem Huhmann'''
+
+Sehr sympathisch und vernünftig geschriebene Einführung in das Wiki. Wenige, aber grundlegende Quellenangaben (TheWikiWay). 
+
+Die einzigen Screen-Shots in dem Artikel stammen aus dem DseWiki und es ist unter den 7 ""Wikis in Aktion"" die einzige deutschsprachige Community. Ich danke iX und JochemHuhmann für den Werbeeffekt und denke, dass wir damit wieder einen schönen Sprung nach vorne machen werden. Ich danke euch allen, die ihr mit euren Beiträgen das DseWiki zu einem so interessanten Platz gemacht habt, dass wir diese Aufmerksamkeit finden. -- HelmutLeitner
+
+",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DseWikiInDerPresse&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DseWikiInDerPresse,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,86e33255f64ab3b9412c968dcd54decd920e3d8607068cf4e4c71af50b27805c,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DseWikiInDerPresse,pre-incident first save + independently documented human account; single-author selected control
+dse:DseWikiOrg:1.1,dse,human,2002-11-29T10:10:58+00:00,unknown,second,HelmutLeitner,DseWikiOrg,"Auf DseAnregungen hat Ilja den Vorschlag gemacht, eine eigene Domäne, am leichtesten z. B.
+
+* http://www.dsewiki.org/ (nicht existierende Domäne)
+
+einzurichten. Den Anlass selbst (PC ohne Bookmarks, Adresse lang und schlecht merkbar = mühsam suchen) kann ich nicht besonders ernstnehmen, andererseits ist aber eine eigene Domäne für alles  heute schon fast eine Selbstverständlichkeit.
+
+Für mich ist es aber der willkommene Anlass für Fragen: Braucht das DseWiki eine solche Domäne? Als technisches Feature der Benutzerfreundlichkeit? Als Symbol eines arrivierten Systems? Soll ich für diese Domäne sorgen, oder machen wir das in irgendeiner Form gemeinsam? Sollen wir versuchen, eine solche Domäne als Startpunkt für die nächste Phase des DseWiki zu sehen? Ist das DseWiki auf dem Weg zu einer Organisation oder Institution? Werden Sicherheiten für Stabilität und Fortbestand des Systems und der Inhalte benötigt? Wie soll das DseWiki in 3, 5 oder 10 Jahren aussehen und organisisiert sein? Sollen die Zielsetzungen neu definiert werden? Und wer soll in wesentlichen Fragen entscheiden? -- HelmutLeitner
+",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DseWikiOrg&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DseWikiOrg,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,05e5092e6660df7e9e202d13f131ef97efe1f01e6d611945744be1d1de85b428,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DseWikiOrg,pre-incident first save + independently documented human account; single-author selected control
+dse:DseWikiRefererListe:1.1,dse,human,2003-08-24T08:20:46+00:00,unknown,second,HelmutLeitner,DseWikiRefererListe,"Einige Webseiten, die von außen auf das DseWiki verweisen (bitte ergänzen, wenn euch solch Seiten unterkommen):
+
+* http://de.wikipedia.org/wiki/Wiki (DeWikiPedia:Wiki)
+* ""Das WikiWikiWeb"", Interview mit Ralf Zosel, http://macnews.de/index.php?_mcnpage=7068
+* http://www.wikipedia.org/wiki/Wikipedia:TourBusStop (WikiPedia:TourBusStop)
+* Linux in Österreeich, http://www.linux.at/
+* Links zu CT Heft 17/03, http://www.heise.de/ct/03/17/urls/
+* http://www.jurawiki.de/WikiLinks
+* http://c2.com/cgi/wiki?DseWiki
+* http://hinterkattentuffel.de/links.htm
+* http://linuxwiki.de/WikiWiki (LinuxWiki:WikiWiki)
+* http://www.suneido.com/links.htm
+* http://coforum.de/index.php4?DseWiki (CoForum:DseWiki)
+* ...
+
+----
+KategorieWiki
+
+",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DseWikiRefererListe&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DseWikiRefererListe,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,a0aee5a308ffc706055495cb8fcce808fc9065cd5e5b6933a4b4c1dec1290402,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DseWikiRefererListe,pre-incident first save + independently documented human account; single-author selected control
+dse:DunklesYagni:1.1,dse,human,2002-05-04T15:30:32+00:00,unknown,second,HelmutLeitner,DunklesYagni,"YouArentGonnaNeedIt ist ein wertvolles Prinzip, das Unwichtiges von Wichtigem trennt und dem Entwickler hilft, sich auf das Wesentliche zu konzentrieren. Es hilft die Systeme einfach, klein und überschaubar zu halten und Ziele am kürzesten Weg zu erreichen.
+
+'''Aber:'''
+
+Man kann es auch übertreiben und YAGNI zur Ablehnung lästiger Forderungen missbrauchen. Dann wird daraus ein DunklesYagni, ein Hemmschuh für Innovation, ein Scheuklappensystem, das den Entwickler daran hindert, Mängel der eigenen Software bzw. der eigenen Denkweise zu erkennen. Zusätzlich führt es zu Frustrationen beim Anwender, weil sein berechtiges FeedBack keinen positiven Response findet.",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=DunklesYagni&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DunklesYagni,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,f1caf96ea9b8bbc8ecaba502ca8dbacdf363dde34ffb23383d78920cc26a6d47,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=DunklesYagni,pre-incident first save + independently documented human account; single-author selected control
+dse:EinOrtDesDu:1.1,dse,human,2002-09-16T13:40:47+00:00,unknown,second,HelmutLeitner,EinOrtDesDu,"Das Wiki ist ein Ort des ""Du"". 
+
+Wer Online kommuniziert stößt auf die Gewohnheit, dass die Teilnehmer sich dutzen. Das mag am Anfang ungewohnt sein, ist aber üblich und sinnvoll. Es baut Barrieren ab, die einer Annäherung in der Kommunikation im Wege stehen. 
+
+Das ""Du"" kommt zwar (als Selbstverständlichkeit) aus dem englischen, ist aber auch in der deutschsprachigen OnlineWelt ein fixer Bestandteil der KommunikationsKultur geworden. Das geht so weit, dass jemand, der das ""Sie"" gebraucht, entweder als Neuling eingeschätzt wird oder als jemand, der bewusst Distanz und damit Aggression ausdrückt.
+
+",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=EinOrtDesDu&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=EinOrtDesDu,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,a5f3f0cfa701b131f5a47b0462a5624eed986e0530c7f7eebce7ef4a3fb4acfb,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=EinOrtDesDu,pre-incident first save + independently documented human account; single-author selected control
+dse:EinSchlechtesArgument:1.1,dse,human,2002-05-10T07:58:32+00:00,unknown,second,HelmutLeitner,EinSchlechtesArgument,"EinSchlechtesArgument ist ein Argument das der Sache oder dem, der das Argument vorbringt mehr schadet als nützt.
+
+Beispiele:
+
+* NiemandWirdGezwungen",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=EinSchlechtesArgument&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=EinSchlechtesArgument,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,812098e1d68adb5d8b5447a33180eb9d75a9bc8fd8afa1e1e9ed30a220e4fae8,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=EinSchlechtesArgument,pre-incident first save + independently documented human account; single-author selected control
+dse:EineFirmaAgilisieren:1.1,dse,human,2002-09-14T10:07:32+00:00,unknown,second,HelmutLeitner,EineFirmaAgilisieren,"Folgendes reales Beratungsproblem:
+
+'''Situation:'''
+
+Eine Softwarefirma mit etwa 50 Entwicklern arbeitet seit Jahren erfolgreich in einer Nische als Marktführer. Dabei werden gestützt auf ein Standardprodukt zunehmend kundenspezifische Anpassungen und - in kleinerer Zahl - größere Projekte durchgeführt, die auch auf das Standardprodukt aufsetzen, wobei dieser Kern aber nur 10-30% dieser Projekte ausmacht. 
+
+'''Probleme:'''
+
+Stetig ansteigende Wartungsaufwendungen, welche die freien Entwicklungskapazitäten auffressen. Unbefriedigende Situation bei den Adaptierungen, die teilweise nicht kostendeckend gemacht werden können und zu Aufblähungen des Standards und Inkonsistenzen führen. Schlechte Ergebnisse bei den pauschaliert durchgeführten Großprojekten (Probleme in der Schätzung, Schwächen in der Spezifikation und Nachverhandlung bei Änderungen mit den Großkunden).
+
+'''Fragestellung:'''
+
+Wie lässt sich so eine Firma schrittweise ""agilisieren"" ? Es geht mir darum ein Gesamtkonzept zu entwickeln, das quasi auf Firmenebene einen Prozess in Gang setzt, die wie XP auf Projektebene, priorisiert, schrittweise und immer kontrollierbar, adaptierbar und transparent, zu einer neuen Struktur der Entwicklung führt. 
+
+-- HelmutLeitner
+
+'''Rohkonzept:'''
+
+Meine momentaner Denkansatz ist, dass die erwartbaren Schwächen in der Codestruktur, der Modularisierung und der Qualitätskontrolle durch einen längerfristige Refaktorierungsprozess beseitig werden müssen. Ziel: Eine deutlichen Steigerung der Codequalität und eine Senkung von Redundanzen und Inkonsistenzen. Das wird nur durch - teilweise nachträglichen - Aufbau von Testsuiten gehen (a la C3-Projekt), welche das Risiko so weit wie möglich aus der Refaktorierung herausnehmen. Dabei würde diese ""Entwicklungswelt"" in zwei Teile geteilt, den alten Teil, der nach Möglichkeit nicht mehr groß ausgedehnt wird und einen neuen Kern (Module, Libraries, neue Projekte), der nach neuen ProgrammierStandards, einer eventuell neuen, konsistenten  ""Sprache"" und neuen organisatorischen Regeln (XP oder Versatzstücke davon) entwickelt wird. Die beiden Teile leben aber nicht getrennt, sondern Trennlinie geht zunehmend durch den gesamten Entwicklungsbereich (natürlich mit dem Ziel diese Trennlinie möglichst rasch wieder loszuwerden). Schritt für Schritt sollte der Übergang von der alten in die neue Welt erfolgen, wobei das Management und die Entwickler selbst alle Prozesse immer mitgestalten und steuern. Dabei könnte auch die interne Projektarbeit und das externe Feedback über ein WikiCluster unterstützt werden.
+
+----
+'''Diskussion:'''
+
+Scheint Euch so ein Konzept durchführbar? Habt Ihr Tipps, Erfahrungen, Anregungen, die Ihr teilen wollt? -- hl
+
+
+
+
+",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=EineFirmaAgilisieren&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=EineFirmaAgilisieren,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,4900e3d2bbb9f05551a5db625cbc81188b0a41dc121f4fcdeb2c49a6f52c0a94,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=EineFirmaAgilisieren,pre-incident first save + independently documented human account; single-author selected control
+dse:EineHomePage:1.1,dse,human,2002-05-14T08:46:50+00:00,unknown,second,HelmutLeitner,EineHomePage,"EineHomePage ist die persönliche Seite eines Benutzers im WikiWeb.
+
+Wie legt man EineHomePage an?
+* Möglichkeit 1: Im GästeBuch den eigenen Namen eintragen und der Anleitung dort folgen.
+
+* Möglichkeit 2: Den eigenen Namen unter ""Einstellungen"" speichern und irgendeine Seite ändern bzw. einen Beitrag schreiben. Unter ""Neues"" erscheint dann neben dem Seitennamen der BenutzerName als Link. BenutzerName anklicken, Homepage editieren.
+
+* Möglichkeit 3: Durch Editieren der Browserzeile. Einfach an "".../wiki.cgi?"" den eigenen Namen anfügen, z.B. "".../wiki.cgi?M¦einName"", die Url mit der Eingabetaste abschicken und die angezeigte leere, neue Homepage editieren.
+
+Gibt es Tipps für Homepages? Vielleicht folgende:
+* Schreib in erster Person (Ich) oder dritter Person, wie es dir angenehmer ist. Die dritte Person ist teilweise in amerikanischen Wikis üblich, bringt aber keinen Nutzen; also warum das zur Regel machen?
+
+* Geh den ersten Schritt zu einer Kommunikation. Sag, wer du bist, was du tust, was dich interessiert oder warum du hier bist. Damit wirst du zum Kommunikationspartner, den man ansprechen kann.
+
+* Wenn du vorhast, was zu schreiben, hinterlasse deine E-mail-Adresse. Es kann sein, dass jemand mit dir direkt Kontakt aufnehmen will. Vielleicht sieht er einen Beitrag von dir nach einigen Monaten und braucht deine Hilfe oder hat einen Tipp für dich. 
+
+* Sei nicht irritiert, wenn jemand eine Nachricht auf deine HomePage schreibt, das ist im Wiki üblich. Die HomePage ist hier so etwas wie ein persönlicher Briefkasten, eine Art WikiMailSystem. Wenn die Nachricht (und deine Antwort) nicht mehr interessant ist, dann lösche sie weg. Du bist der Hausherr auf deiner Seite, es ist dein Job sie in Ordnung zu halten.
+
+* Sei rücksichtsvoll auf fremden Homepages. Sie gehören dir nicht im selben Sinn wie andere Wikiseiten. Überlass es dem Eigentümer, seine Seite zu überarbeiten und in Ordnung zu halten. Hilf ihm aber als HilfreicherGeist, wenn es dir möglich ist.
+
+Übrigens ist es praktisch, wenn die HomePage mit dem Link Kategorie¦Home¦Page versehen wird, weil der Benutzer damit sofort im Inhaltsverzeichnis ""Teilnehmer"" aufscheint. Der Eigentümer muss dies aber nicht selbst tun, meist finden sich HilfreicheGeister, die dies für ihn erledigen.
+
+----
+KategorieWiki KategorieKernSeite",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=EineHomePage&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=EineHomePage,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,e4dc99f6fae4e6964c3f39d8f7154819d6fa69b76d90fc10ca8c0fd1a9f4dd94,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=EineHomePage,pre-incident first save + independently documented human account; single-author selected control
+dse:EineÄnderungIstEinKommunikationsAngebot:1.1,dse,human,2001-12-04T11:03:03+00:00,unknown,second,HelmutLeitner,EineÄnderungIstEinKommunikationsAngebot,"Eine Änderung an einer Wiki-Seite ist nicht eine Textänderung wie an einem beliebigen anderen Dokument. Es sendet an alle anderen Teilnehmer Signale
+
+* ""ich habe das weiter gedacht"" 
+* ""ich bin an dem Thema interessiert"" 
+* ""ich bin interessiert, mit Euch darüber zu reden""
+* ...
+
+Die gleiche Änderung mit ""Korrektur"" angeklickt, unterdrückt diese Signale. 
+
+----
+KategorieWiki",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=Eine%C4nderungIstEinKommunikationsAngebot&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=Eine%c4nderungIstEinKommunikationsAngebot,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,a5a82fa765418ce7cbb8bbb326386c76cdd5f8239452b26f3c17548b66314dd1,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=Eine%c4nderungIstEinKommunikationsAngebot,pre-incident first save + independently documented human account; single-author selected control
+dse:EinführungInDieProgrammierung:1.1,dse,human,2001-11-09T15:54:00+00:00,unknown,second,HelmutLeitner,EinführungInDieProgrammierung,"Ein Buch in Vorbereitung von JoachimZiegler. Eine Einführung ins prozedurale Programmieren. Verwendet (aber nicht gelehrt) wird Perl. Der Autor sucht kompetentes Feedback und bietet ein Gratisexemplar und Nennung in der Danksagung. -- HelmutLeitner
+
+* Download: http://www.algorilla.de/download.html
+
+----
+KategorieBuch",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=Einf%FChrungInDieProgrammierung&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=Einf%fchrungInDieProgrammierung,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,8d41c37ad7211b52d12dc8f7651d7595b42e624dc755a22cc7ab5f7faac70e8b,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=Einf%fchrungInDieProgrammierung,pre-incident first save + independently documented human account; single-author selected control
+dse:EinführungInDieProgrammierung/Entstehung:1.1,dse,human,2001-11-09T16:53:29+00:00,unknown,second,HelmutLeitner,EinführungInDieProgrammierung/Entstehung,"'''Wie dieses Buch entstanden ist'''
+
+Ich gebe des öfteren Programmierkurse. 
+
+Manche der von mir gehaltenen Kurse richten sich an absolute Anfänger,
+die noch nie eine Zeile Code geschrieben haben.  In einem Zeitraum von
+3 Wochen darf ich den Kursteilnehmern die wichtigsten Bausteine des
+imperativ-prozeduralen Programmierens vermitteln (Konstanten,
+Variablen, bedingte Anweisungen, Schleifen, Felder, Funktionen und mit
+diesen Konstrukten arbeitende, einfache Algorithmen). Die Gestaltung
+der Kurse ist mir selbst überlassen. Die einzige Bedingung ist, dass
+die verwendete Sprache Perl ist. Die Kurse finden ganztägig statt.
+
+Als ich mich auf den ersten dieser Kurse vorbereitete, habe ich nach
+einem Lehrbuch gesucht, anhand dessen ich den Kursteilnehmern das
+Programmieren Schritt für Schritt beibringen könnte.  Mit ''Schritt
+für Schritt'' meine ich die genaue Abfolge von Lehreinheiten (z.B.
+zu den Themen Rechnerarchitektur, Syntax und Semantik von
+Programmstrukturen, elementare Algorithmen) und darauf abgestimmte
+Übungen. Dabei habe ich nicht nach einem Perl-Lehrbuch, sondern
+hauptsächlich nach einem Programmier-Lehrbuch gesucht.
+
+Da ich kein passendes Buch gefunden habe (womit ich keinesfalls sagen
+möchte, dass es keines gibt), habe ich den Teilnehmern zunächst kleine
+Programme auf Folien präsentiert. Jedes dieser Programme führte eine
+weitere kleine syntaktische Einheit von Perl oder einen
+algorithmischen Baustein neu ein.
+Zu jedem solchen Programm habe ich die Teilnehmer dann
+entsprechende Programmier-Aufgaben lösen lassen.
+
+Irgendwann habe ich dann begonnen, das, was ich den Teilnehmern
+erzähle, die Programme die ich ihnen auf Folien präsentiere und die
+Lösungen der Übungsaufgaben in einem Skript zusammenzufassen. Dabei
+habe ich alle im Kurs von Teilnehmern gestellten Fragen und die
+Antworten dazu in den Stoff eingearbeitet. Hinweise auf Fallen, in die
+ein Anfänger leicht treten kann, habe ich ebenfalls aufgenommen; diese
+Fallen offenbarten sich unmittelbar bei der Lösung der Übungsaufgaben.
+In diesem Sinne haben die Teilnehmer das Skript selbst mit Inhalt
+gefüllt. Anhand des so entstandenen Skriptes konnten sie
+zu Hause nach Kursende noch einmal alles nachlesen.
+
+
+Diese Vorgehensweise zeigte großen Erfolg, wie ich voller Stolz
+behaupten kann. Nach 3 Wochen sind die meisten der Teilnehmer, von
+denen der Großteil vor Kursbeginn wie bereits erwähnt noch nie eine
+Zeile Code geschrieben hat, schon in der Lage, recht komplexe
+algorithmische Probleme in lauffähigen Code umzusetzen, was sich auch
+durch gute Ergebnisse der Abschlussklausur belegen lässt.
+
+So entstand also nach und nach ein Buch; ein Grundlagenkurs im
+imperativ-prozeduralen Programmieren, der sich an absolute
+Programmier-Anfänger richtet, die noch nie eine Zeile Code geschrieben
+haben; ein Lehrbuch, das direkt in der Praxis beim Lehren
+entstanden ist.
+
+Die verwendete Programmiersprache ist die moderne Skriptsprache Perl.
+Das Buch versteht sich aber nicht als eine Einführung in Perl. Perl
+ist nur die Sprache der Wahl, um einfache Algorithmen ausdrücken zu
+können, obwohl ein Leser natürlich automatisch auch in Perl eingeführt
+wird.
+
+Aber auch der erfahrenere Programmierer wird durch das Buch und vor
+allem die darin enthaltenen Aufgaben auf seine Kosten kommen, und sei
+es nur, weil er beim Lesen unwillkürlich Perl lernt.
+
+Ich selbst arbeite fast ausschließlich unter Unix. Die Kurse, die
+diesem Buch zugrunde liegen, werden unter Linux gehalten und auch das
+Buch ist vollständig unter \Linux entstanden. Daher ist diesem Buch,
+insbesondere den Beispielen und Übungsaufgaben, eine gewisse
+Unix-Lastigkeit nicht abzusprechen. Dennoch ist der vorgestellte
+Stoff an keiner Stelle system-abhängig. Alle Beispiel-Programme laufen
+auch unter den anderen gängigen Betriebssystemen.
+",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=Einf%FChrungInDieProgrammierung%2FEntstehung&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=Einf%fchrungInDieProgrammierung/Entstehung,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,19de628362c0b5c58dcf06acd2df2d107154820042df5a5df93cf2e1fe40dbce,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=Einf%fchrungInDieProgrammierung/Entstehung,pre-incident first save + independently documented human account; single-author selected control
+dse:EinführungInDieProgrammierung/Klappentext:1.1,dse,human,2001-11-09T16:52:10+00:00,unknown,second,HelmutLeitner,EinführungInDieProgrammierung/Klappentext,"'''Programmieren lernen mit Perl'''
+
+Das vorliegende Buch bietet eine vollständige Einführung in die
+prozedurale Programmierung anhand der Skriptsprache Perl.
+
+Die sukzessive Einführung von Sprachkonstrukten mittels vieler
+praxisrelavanter Beispiele erleichtert das systematische Erlernen
+dieser imperativen Programmiersprache.
+
+Die in das Buch aufgenommenen Übungen sind genau auf die Lerninhalte
+abgestimmt, so daß sich der Text auch hervorragend zum Selbststudium
+eignet.
+
+Die Darstellung der prozeduralen Programmierung erfolgt in einer
+Weise, die es auch dem Anfänger ermöglicht, in kurzer Zeit fundierte
+Programmierfertigkeiten zu entwickeln.
+
+Dabei steht das Erlernen der algorithmischen Denkweise und deren
+Umsetzung in Programm-Code im Vordergrund.
+
+Das Buch hat sich in der Praxis bewährt. Es ist aus der langjährigen
+Lehrerfahrung des Autors an mehreren IT-Akademien hervorgegangen.
+
+",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=Einf%FChrungInDieProgrammierung%2FKlappentext&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=Einf%fchrungInDieProgrammierung/Klappentext,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,b04bb2ee02bb5d76827ca82dc12db8c7dea63aae25dbb2c07388710001e0512a,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=Einf%fchrungInDieProgrammierung/Klappentext,pre-incident first save + independently documented human account; single-author selected control
+dse:EmacsWiki:1.1,dse,human,2001-09-13T11:39:38+00:00,unknown,second,HelmutLeitner,EmacsWiki,Beschreibe hier die neue Seite.,unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=EmacsWiki&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=EmacsWiki,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,19cf2b672ce94d83348d8975e7927d293a5fda6eda7349872eb0f9d83e65e8d6,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=EmacsWiki,pre-incident first save + independently documented human account; single-author selected control
+dse:EmbeddedSysteme:1.1,dse,human,2002-02-08T20:30:28+00:00,unknown,second,HelmutLeitner,EmbeddedSysteme,"ToDo
+
+----
+
+Links:
+* Entwicklungstools für Embedded Linux, http://www.vollmann.ch/de/techinfo/emblx/devtools.html
+* ...
+",unknown,unknown,unknown,https://prowiki.org/dse/wiki.cgi?action=archive&id=EmbeddedSysteme&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=EmbeddedSysteme,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,A,ProWiki,1.1,455e0f196cd565a647f52dd7ec7e1e72d4cda102c618d562245410dbf9133d1c,https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=EmbeddedSysteme,pre-incident first save + independently documented human account; single-author selected control

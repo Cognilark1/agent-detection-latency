@@ -1,0 +1,88 @@
+{
+  "version": 3,
+  "script": "analysis/fp_corpus.py",
+  "recorded_utc": "2026-12-18T02:46:05.568896+00:00",
+  "methods": [
+    {
+      "method": "browse revision=1",
+      "set": "A",
+      "source_url": "https://prowiki.org/dse/wiki.cgi?action=browse&id=HelmutLeitner&revision=1",
+      "n": 0,
+      "why": "identical bytes to current body, including post-incident additions; parameter ignored"
+    },
+    {
+      "method": "browse oldid=1",
+      "set": "A",
+      "source_url": "https://prowiki.org/dse/wiki.cgi?action=browse&id=HelmutLeitner&oldid=1",
+      "n": 0,
+      "why": "returns current content; no historical revision evidence"
+    },
+    {
+      "method": "RCS documented archive fallback",
+      "set": "A",
+      "source_url": "https://www.prowiki.org/prowiki/wiki.cgi?Command/ActionArchive",
+      "why": "retrieve version 1.1 only if history lists it and nonempty saved body is recovered; HelmutLeitner page's missing 1.1 excluded"
+    }
+  ],
+  "sets": {
+    "A": {
+      "set": "A",
+      "target": "v3_dse",
+      "source_url": "https://prowiki.org/dse/wiki.cgi?action=index",
+      "candidate_n": 307,
+      "n": 100,
+      "rejections": {},
+      "why_small": "target reached"
+    },
+    "B1": {
+      "n": 1,
+      "targets": [
+        {
+          "set": "B1",
+          "target": "v3_dict_de",
+          "source_url": "https://wikiservice.at/dict/de/wiki.cgi?action=index",
+          "candidate_n": 1,
+          "n": 1,
+          "rejections": {},
+          "why_small": "exhausted independently attributed first-save candidates; unknown authors excluded",
+          "metadata_method": "frozen independently attributed archive metadata"
+        },
+        {
+          "set": "B1",
+          "target": "v3_dict_en",
+          "source_url": "https://wikiservice.at/dict/en/wiki.cgi?action=index",
+          "candidate_n": 0,
+          "n": 0,
+          "rejections": {},
+          "why_small": "exhausted independently attributed first-save candidates; unknown authors excluded",
+          "metadata_method": "frozen independently attributed archive metadata"
+        },
+        {
+          "set": "B1",
+          "target": "v3_dict_es",
+          "source_url": "https://wikiservice.at/dict/es/wiki.cgi?action=index",
+          "candidate_n": 11,
+          "n": 0,
+          "rejections": {
+            "failed_or_unavailable_saved_body": 1,
+            "target_stopped_on_access_limit": 1
+          },
+          "why_small": "access limit prevents exhaustion",
+          "metadata_method": "archive access failed; remaining index not examined"
+        }
+      ],
+      "why_small": "see ordered target logs; no pooling with MediaWiki"
+    },
+    "B2": {
+      "set": "B2",
+      "source_url": "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=allpages&aplimit=100",
+      "candidate_pages": 100,
+      "n": 0,
+      "rejections": {},
+      "why_small": "first index batch exhausted; anonymous/bot/unavailable/new pages excluded",
+      "label_caveat": "Non-bot membership is a proxy, not proof of human authorship. First available revision need not be page creation."
+    }
+  },
+  "label_caveat": "A/B1 use independently documented human accounts. B2 uses weaker registered non-bot proxies. No date alone proves manual human authorship.",
+  "s3_caveat": "Isolated first saves lack complete site chronology; do not infer a zero cadence FP rate."
+}

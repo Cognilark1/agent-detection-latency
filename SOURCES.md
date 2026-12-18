@@ -13972,3 +13972,5338 @@ Failed responses are saved for audit, not used as evidence.
   UTC fetch: 2026-12-18T02:04:09.067568+00:00
   Status: fetched; content requires verification; HTTP 200; attempts 1.
   Raw: `raw/audit_snowflake.html`; SHA256: `c8773af3e74fccad15789cb1307d638d339397c6ac1303f00ab0a5d45b78b380`.
+- URL: https://hacker-news.firebaseio.com/v0/item/49563657.json
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:36:02.076146+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_hn_49563657.html`; SHA256: `1dbf83bdd73498b62251ab686692f2d2de01bcfdf4f5e92dda160f0c08c89cfa`.
+- URL: https://hacker-news.firebaseio.com/v0/item/49564286.json
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:36:02.691140+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_hn_49564286.html`; SHA256: `818963dd386277fe692668e4e07d66a3b5a19fd7fc1a805267ac7386541f57bf`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=index
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:36:03.249441+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_dse_index.html`; SHA256: `9173380f9bc6cba2ca687bd6dd983bb8f98e29c4d615400bcd881d6824eec27c`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=browse&id=HelmutLeitner&revision=1
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:36:24.993312+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_dse_probe_rev1.html`; SHA256: `7d97a7ef290b256183adfd0ccb33e66c28a4074ee1057f376fa738ef283fc948`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=browse&id=HelmutLeitner
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:36:25.633395+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_dse_probe_current.html`; SHA256: `7d97a7ef290b256183adfd0ccb33e66c28a4074ee1057f376fa738ef283fc948`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=browse&id=HelmutLeitner&oldid=1
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:36:39.406703+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_dse_probe_oldid.html`; SHA256: `e2d4c00a5acac929683ea6d07574fbf43a6b6a3153271705728987b6d87cb74d`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&cmd=full&id=HelmutLeitner
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:36:40.038362+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_dse_probe_archive.html`; SHA256: `38b7026bf2e76f1683ab70d9757f5bb9b95c5a433c3cc8635acc4de2512b436f`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=index
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:36:40.485145+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_dict_es_index.html`; SHA256: `5d5f32c5ada4b088ed903e263a45c42157bd3add883029cd39b7923e38d3430f`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&cmd=full&id=HelmutLeitner
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:37:02.870934+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_dse_named_archive.html`; SHA256: `815d4bdab5814717eb9fc2a31d718d54d8f5a920ef6aaa03a08ab26f779993d7`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=HelmutLeitner&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:37:22.392143+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_dse_first_saved_body.html`; SHA256: `629f340ba0fc82f490bbbbcc04e468556f088247cf09dbbbd4806cc9191e3e0e`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=HelmutLeitner&cmd=page&version=1.2&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:37:58.959717+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_dse_saved_body_12.html`; SHA256: `f9b3ba902ca6433497474ceb72fb4118db736d843425eaa8bb1bf492633c04ea`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=allpages&aplimit=100
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:37:59.514537+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_api.html`; SHA256: `70668b53b7acac75ec77460421f216325445d74a24370d59ca98a1a2273d598d`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=browse&id=Haus&revision=1
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:38:00.082848+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b1_de_probe.html`; SHA256: `006dca1f9423916be4dbb5a18b4998614b151a8c5c3d9aa6b874805a1c095d2f`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=AI&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:31.385560+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_b3a9f639843d3fc9.html`; SHA256: `15c5bb179adb0eaf14146666760f547bc16fea730ad5698697e6a2e49287d7b4`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=AchtDamenProblem&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:32.036036+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_b02bfb19f83647d7.html`; SHA256: `3d26e6d64ec822166e95b75700da0b5b5556b5eb36083fc984d22ca939addbc5`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=AgileSoftwareDevelopment&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:32.509882+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_89912d2d2570cac5.html`; SHA256: `a2d56a033659a1490f67e955bbbe5c62e0a43e256bee074e3bdf339af088ae21`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=AgileSoftwareEntwicklung&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:32.989730+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_4731ab32aec9cc5f.html`; SHA256: `2444c2bca44108e29f778af11fbd0d7efcddd5ba7db931ca3aa344b15f3f7939`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=AlChorezmi&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:33.472541+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_775171d57972245e.html`; SHA256: `92c82c1f273db19f4a7b83a498385d8d186255f77bb67f46bb570d0b203b1e9e`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=AlanTuring&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:33.961723+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_b6bf12ab7c2d73d5.html`; SHA256: `680048de5a3d51038eca9cfa3552b87951c5a5de95991f897074c3b75537451f`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=AlgorithmenSammlungen&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:34.465376+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_4e20cd7a6d1720ad.html`; SHA256: `d3b3430cc88cb382d476b95f838dac451cc3b9957e109c51aac4f201d4339fcc`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=AlleAlternativenPr%FCfen&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:34.931924+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_093f2f9b0525ee99.html`; SHA256: `8359ac15b8bd71e4853e38f84ec33612afb06b03f25b4359f1e472edc43bda7f`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=AllgemeineInformationen&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:35.402764+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_cfa0751ad5f2ef2e.html`; SHA256: `db0740b107c57cc96ea1752c1186f53d9d0238182f806d13669626cc3f3e3713`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=AltSprachlicheProgrammierung&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:35.886598+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_083d8effb334ad74.html`; SHA256: `40c7d6166c76d2ebd5a2d1a477cd5a8d1b3ad3c2b2cee8b0ac4bfe0ca44ddee5`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=Anekdoten&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:36.380174+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_42ba57bfc2f507b1.html`; SHA256: `8261d35f1c41148b0caa07be22485e2babd725ccca976d849370c8f8726cc776`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=AngriffAufDasWorldTradeCenter&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:36.877036+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_e7997cb1a14b27c4.html`; SHA256: `993477b35d87733dc407b01967b8764012ec13629dcc6cd18da8ca31ef1ef9b8`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=ArtificialIntelligence&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:37.354887+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_efe387b8082e905e.html`; SHA256: `0159a023ac45be236f22ce7b6fb34a236ffac055ce9856fa2c99922703429a03`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=AtLast&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:37.830178+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_423cdc3adac944cd.html`; SHA256: `f822f140c900ad5e4e342b929114e533ba369cb0d0d7dc23e8dff3d10f5b5158`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=AufwandsSch%E4tzung&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:38.299587+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_58a97880b1b1d916.html`; SHA256: `3661b24ac89e365c249e1addc873b505e0a350b6a21a174acc976862dfca8c16`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=AutoCad&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:38.793950+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_b8327a7418ca4bf2.html`; SHA256: `9e821022eb578bb890c62870ba4defcbf41ba579834184df1299dfd3723db5e7`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=B2C&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:39.288045+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_e3987be674cea95a.html`; SHA256: `44263b244451083a4a71e9e2e9095918ab4bc66ad1d3f396f9ae79451c6b7022`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=BBS&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:39.772246+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_b66106b5d773e907.html`; SHA256: `e5b4ed278b2dc7355434ca5c5f5d8194b39dfa5a5125df65a939714a1a82e696`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=BashProgrammierung&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:40.240569+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_81ced44a434b3d7a.html`; SHA256: `f1800fca6150e4bce784fed06d065a0a41974ddc269afe4331642909bc615cb1`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=BauplanF%FCrEineSeele&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:40.724891+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_7d27668aaa3af344.html`; SHA256: `b063b47165ea88afdbbb03ce91b42868ef93901858addb58712b49a5e5a2dfff`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=BerlinProjekt&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:41.197861+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_cbfbaca96189e616.html`; SHA256: `486800eb9e7fb4b631528ae67559f42f9ddea1a9c31bd261640d41fab165f7f5`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=BetriebsSystemProgrammierung&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:41.685457+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_4714eec891e613f9.html`; SHA256: `4cfde4ee1d7e27161f804e6bd68397a99cf91d5382b7ef09cb9c066e7c4db118`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=BillGates&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:42.145148+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_9f3cd88dad634946.html`; SHA256: `37abf4c83826975b83465d5ebccc6f0f8512444f2e923bd13d2dd595220a037d`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=BulletinBoardSystem&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:42.633131+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_4f47497d25f3dc61.html`; SHA256: `a9c6c1a36f378f9cb7caabdf13c6fac3c4f01970b2437ebe18a0b4dd02688920`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=BusManagement&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:43.122278+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_700c77ac8f6cbddf.html`; SHA256: `5db97f7db0a0e31c84be82298ed913a764a2d2d3791ec4842c93d71d66766d19`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=ByReference&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:43.587083+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_bc250d58127725b3.html`; SHA256: `154ff42fa31b6f9d40387e91ee58b884e785636da363fb5860168d99f395b251`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=B%FCcherWiki&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:44.096099+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_10f38d43ddb18ccd.html`; SHA256: `a9051385b14846859f131edd2e4601cc00467f36487a48c79f4594e7bcca0d49`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CMake&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:44.560239+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_802734313fee12dc.html`; SHA256: `5f25ed1a560deb398a46a0bfd60a2be2cdadc1960b88ac655b76b3d2031272a3`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CVS%2FTipps&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:45.050368+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_dbca5566f769da1f.html`; SHA256: `d2860b2bd89d856af8c38b0673ce605bafb7f4ef48ec5e9bdcf0a543c4250a5f`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CascadingStyleSheets%2FPortabilit%E4tsProbleme&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:45.528822+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_24747b106205f59d.html`; SHA256: `e98c2e87a6d8f0b56fa5248c41f9fc346320a0aec44977bf4913e89e21b42a0a`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CdmlInhaltsVerzeichnis&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:46.009390+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_067d2283eb1a5895.html`; SHA256: `afbced73b050b1e5cd67a6dbac405c3f3def2da34c0943c2e1067e4b1bbdda55`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CeeCppUsersJournal&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:46.510698+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_492e9bd63f5a4810.html`; SHA256: `d6bb11f74b2a4a37a611931c7ec96036210a20d2e57cbc8f2fe3b6efbbad0c2e`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CeeQuizz&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:46.986719+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_53fe74144253ace2.html`; SHA256: `803d01e546dd14fd0e7aeee5cefaa2c95d388c6d492b777ea473da3ab1f58d44`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CeeResourcen%2FSelbstDisqualifikation&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:47.478578+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_6f1a83398a52cb4c.html`; SHA256: `a1308cc022b7beb56b01fafce656863132a7e9dd008749c293fc21e9cda40b9e`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CeeStandard&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:47.980109+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_3ed254226967d094.html`; SHA256: `8c10b969a3e4e88ed273d7c9d1e243b38c8fc133546ae4d4b6bcf60e646c0f8d`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=Cee%DCbersetzungseinheit&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:48.449176+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_b261b77b294d0d2d.html`; SHA256: `6ef547c4313867a4a08241da4ab739496b0777238cf5bb258b8b354231be67a2`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CgiProgramming101&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:48.929826+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_ee91ecda3589c202.html`; SHA256: `0ee5565e1278b5b706d332408b89272aaafb2ac586eed687070a8ff350af8278`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=ChaosComputerClub&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:49.436892+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_47cd94c2b9638f86.html`; SHA256: `1cce2fa198ce7ac059c22038f7b2cb0cc02506012012863272759d5c8f8855b1`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CharlesSimonyi&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:49.923139+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_3d0d07668c39a692.html`; SHA256: `bf6d03f703ed35933eabddbac772c21da3eaa242b513b73bb370c27bab093e1d`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=ClcFAQ&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:50.407162+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_d9bbb1c025d4cb21.html`; SHA256: `90125b19c1e884114a750ce0f1b6e5fb11485a5c64cff72f290ad61119bf0510`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CmmiAbweichungen&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:50.883290+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_5b78a5c32df8eb53.html`; SHA256: `474117fa702550c1fc25db695505e014ceb1d4dfe2f9b6717067bfed15772746`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CmmiMuster&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:51.356572+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_0163935b7821a762.html`; SHA256: `a09db7ef8998ee6c6c9be6ce6ce48ee1e51184c6890727ca8b0a5865dcc766cf`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CmmiVereinheitlichung&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:51.841767+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_9cfe4c8babff28b8.html`; SHA256: `67261b9351b223e8811372f2295b8a909a7851a21a59a62e69d0be0271c2bd26`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CoForum&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:52.330403+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_f26882f4b4937612.html`; SHA256: `9abe0bee4999f515acddd5b603e31c4e1d52109e42ff95427e400d378e7a570c`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CodeGoogleCom&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:52.806122+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_4a8dd9cfbe15982c.html`; SHA256: `e6bfcde353d431dc10970890968ac6703ad273db4188f624b5d518722be6e344`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CodesF%FCrL%E4nder&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:53.303114+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_637e3c74b5abca50.html`; SHA256: `3f34152be5e61e0202965c7d0cbbc7ad4208336fc04cf171709c9f1339b84aa3`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CodesF%FCrSprachen&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:53.778583+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_23f1f13fefa73f44.html`; SHA256: `19f3c67427071dcdd438f40edda0d8a36a58aaa78d79ec9129a44ec5e410f1f9`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CommonLisp&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:54.264897+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_edab8d6df78b62bd.html`; SHA256: `3c840743cfe0433eb01de668eeb4fae8fbcdc1b1adb604a20341b1d882600f68`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CompilerCompiler&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:54.741761+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_83b5c50cea3527f1.html`; SHA256: `89a861a49479f137ce2b315014922772d3c714378426e081c88738e8bab1b09e`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=ComputerAidedDesign&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:55.223911+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_daf6c5ca186f64c1.html`; SHA256: `f4260a672bdb46dd271dd53f5b873ad7d489b5b0e2459e1de2823a5e48eb7e62`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=ComputerLinguistik&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:55.705151+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_89bb89395bf899ae.html`; SHA256: `54deb64c07b221397165399fd99fad742061ec83b67ac54f011a70e8fabd4f88`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=Context&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:56.208386+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_3a99ea60b3d9aa0d.html`; SHA256: `d9bbfcb07798d4151085e45c7ad0d2362299733f92cface109371b740f7a2418`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=ContinuousIntegration&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:56.695094+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_4c9776257d8345a5.html`; SHA256: `0fa9d760640f3ad9ca2c40a09117dc89ebec64ecb835e29f0c583ede61b6cd1c`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CopyRight&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:57.214571+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_fe134cfe7a498bc8.html`; SHA256: `423bda45bad400adffb02bf9883255572d6d73580cbb4d00fc63b13b231d3a04`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CrystalSpace&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:57.677274+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_db828d3f9de48775.html`; SHA256: `baf142cded8e14ac6436d484a53adc205a28d6b42f4182eee37cc8f220152f97`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CsharpKritik&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:58.149675+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_f5cdff585688398f.html`; SHA256: `c607a80f49f6d5d8b5ed5451e156cd9613b6f8f211b68ce8a573020764de7d7c`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CsharpResourcen&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:58.639946+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_74c8b917258d10e8.html`; SHA256: `d16195912cede3a010ecdd518921870a886692cf6edbc95a161d684ed2f6a0aa`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CvsVsSourceSafe&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:59.124532+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_c019a6ba82168ba1.html`; SHA256: `afc42c9fc0fad5677e133ce0924c71b001bd950c2aff11f6f5a85ce8268f0cc8`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=CygWin&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:40:59.606934+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_994f970c798b3475.html`; SHA256: `9455bc840de009528d38fba1bd92e529b944b116a2ea27f8a7322683ee3aa9e0`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DAU&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:00.111298+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_734ef6fe9b853572.html`; SHA256: `1d1e3f8794daa857fde08e6abe8dcdda95c3b9bee6277caaf8f7a28e85cc4fd2`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DanBricklin&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:00.586600+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_3852533ccd5de29d.html`; SHA256: `8a6c7a19f9871e9cee7cf82fd9aea30d5d01f7b1d66dcfdae231f3d00efdf071`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DasInternetMachtDieArbeit&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:01.070161+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_9f0aa8ea379549bb.html`; SHA256: `88ae99a9f7372c1722c7fcced4e24decc2a23db12897d7980c0cdf736538b257`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DasVerschiebenVonSeiten&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:01.574434+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_a792dd385da7da20.html`; SHA256: `49d92fbc1eb3870484e47a45bcf83e4fa2482a9dba5a38a7e55ea349cd619b3d`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DasWikiGebet&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:02.051658+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_949dadac5153e499.html`; SHA256: `2b0507d4ba0dba1c250f5bfb8562f6d5a9c8dd76c2a498e19c6d7fa570051b86`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DateiFormate&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:02.546061+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_38b32a6872747356.html`; SHA256: `b11391dcc246aa6d0a64d96e9f2c4831fa959e7f35531fca3b133891ca2a9b41`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DavidSchmitt&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:03.008581+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_8ccd6964ca667efd.html`; SHA256: `f63f99e39185c308a2b7792820d6e85297b3ea1cb9f51eaadceaa2f738bf502f`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DclcFAQ&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:03.488247+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_8f9891ec705ba461.html`; SHA256: `25822a2aa13e81cd5553665633fe1d9b143e99b83af47da1eaca7157a04d76ba`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DeCompLangC&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:03.983916+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_303819b95e816d9b.html`; SHA256: `d3a4cc63a4923e8bfb4924418aefaab8800cfbfb49a0c5810fcb7a5d9df9162f`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DenkFehler&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:04.457184+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_78e5c99b518aa6c2.html`; SHA256: `ce90eb08dd7036de7611eba4e54a169f9f4d75660e1d315d6cc13f8022c185a6`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DerFaireOrt&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:04.926036+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_9d66635a36dc5871.html`; SHA256: `d2c839b0445a792bd42f81e779dce0c06e0886b069c7439923cccc4ccc91ba67`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DieFormIstWichtigerAlsDerInhalt&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:05.407143+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_e63a43cc8bef112e.html`; SHA256: `b9d67e6388fbac11fb6df5357f86eb0328b1cc52e6b3dcaf9d7ea2037e5ed8d2`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DieIdealeSprache&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:05.922876+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_6ebfa679fb99356f.html`; SHA256: `8a4bea52b1ca5d82be1299cb3b1c18d35a085c8ddabdd767dfda237ac74578a3`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DieLogikDesMisslingens&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:06.437674+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_b29d24ec55a98d35.html`; SHA256: `4b20d649a1bfecc51364c5063d5b9ed2ce5ac77572e6985d40bc72ccc2203132`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DieSoftwareFirma&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:06.925535+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_80f0785440ecf78a.html`; SHA256: `942b3672c85c3bb5bfa49fe5808a1c40359eb33ded5995e879b92f7c5d8ab214`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DieWildenHacker&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:07.403401+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_23a7e7e0442eaf3b.html`; SHA256: `9954919d72a04dbad5cda375de7e0592a0772e61ff354ba06865230a8915fb70`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DietrichD%F6rner&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:07.886900+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_779166e2ad577c91.html`; SHA256: `49ba6ea07be692888b6ef30fc2f4895f5d05f8c01427be4b02eba852b993d943`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DiffAlgorithmen&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:08.358889+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_857475a405ce29a3.html`; SHA256: `bb09f7f8ca68876b4dafa360b2773b608ac7fb8421f34eab5f5accdeef3de3e8`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DiskussionsForen&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:08.855313+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_87d77d025a7a357e.html`; SHA256: `3780bb66404aee20332f8dcc05b393364679a4c6e1139f7d0e50deed7f891077`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DiskussionsModus&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:09.354091+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_a1d331d961ff3d96.html`; SHA256: `7af80d10c93f570e1e15c7962f4a43ce23c720caf99a9d3f95d851692f224032`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DivideEtImpera&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:09.856750+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_be654296ed589637.html`; SHA256: `b15cc1861abe43783c054a821cf4491d50f386521532d89725d848e049cfdfa3`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DosProgrammierung&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:10.358549+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_72b4cce5d1cca906.html`; SHA256: `0521831df87b304550fc44ca8d38e508a2d96222ecb484517a090d764427452a`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DosWindows&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:10.837070+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_904628bc36b736a4.html`; SHA256: `99d602d0424cd69528a1ed2733037af62fd95334058b3c52cf7886cb77cfa428`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DseAnregungen%2FErledigt&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:11.332044+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_6995921fa24795f7.html`; SHA256: `904266ea31ee78cf966dc0d20850c34e272c08cbadb016212ff28764c45ca67c`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DseAnregungen%2FKategorieBenutzerName&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:11.807737+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_167b171da0b74ab4.html`; SHA256: `1ae0305c20d4bf80660102573a2ce092e20d4ae982c288954571e8cdb6916989`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DseInWikiPedia&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:12.361399+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_12fca18fe834e3a1.html`; SHA256: `e95de9d966762856c28ad2d64378a547fdf7077a6d69238e22cd0524ec2d12e3`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DseProbleme%2FBehobeneProbleme&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:12.829916+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_047cc26511ee67f3.html`; SHA256: `0c6bd8509a9999c0f489cda2f170b9d1b15d5c00869c7b6c4e5ed816aeb6a594`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DseWikiInDerPresse&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:13.305125+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_32d8b5c1ff17ead5.html`; SHA256: `eef99603e342a1cf33bfdfdb1acbae92f9684e3120b0ce2f77103be2ee567c0a`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DseWikiOrg&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:13.775309+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_244c99ee547e9cf1.html`; SHA256: `cbe3d0faac283ef585236ec0a8c9fe31f6986170286ff2fe7152ad57a0eab7cc`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DseWikiRefererListe&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:14.256026+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_f4e43e332ac67777.html`; SHA256: `6b90c4c05f53ac526907e9383fe536e5904d12f0d50e7fa73b99d45b2d2f8f29`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=DunklesYagni&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:14.736572+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_8784c32b80cd1051.html`; SHA256: `44534f476942b7845e6de806e132dfaf75c916355a1d0fd1a1a58ce344d85b06`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=EinOrtDesDu&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:15.207462+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_fb201c3e3d256e94.html`; SHA256: `ee8008a431725802ef7dbd49e1aa6605b2cd4e0632aafbc68600a9a7c4d426d1`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=EinSchlechtesArgument&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:15.689132+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_c24556bb5c4da6cf.html`; SHA256: `1d81b0927fffc8bc52350a63df4842bb44f9998ce7d5e1e15149809a74dcb168`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=EineFirmaAgilisieren&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:16.163429+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_01dce89dd0387759.html`; SHA256: `910803d317500ab71754661f944888a1d5eeb46a7bd0c86b383fb5b79285cb3b`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=EineHomePage&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:16.650797+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_a8c13e8f865fddf2.html`; SHA256: `a32a9de86b38f076d6111045b7274b1c28bc44fb72d94efba38ac0ab3f5a0881`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=Eine%C4nderungIstEinKommunikationsAngebot&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:17.128400+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_12d6d578a7e7615d.html`; SHA256: `1879d0c1c48d653afe6b83d93c5946b7a49b820a2fafb8b7ab6879475d502866`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=Einf%FChrungInDieProgrammierung&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:17.609295+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_f072e2cc72d136ae.html`; SHA256: `ecaec7fa55b9d2e9545835235ceadd422cf361a94659e0d52ee18e0dc412088f`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=Einf%FChrungInDieProgrammierung%2FEntstehung&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:18.102041+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_855b28a28d26d3f0.html`; SHA256: `0b99b71e69896d7a1663a648dfe98fe8bfef8713e179a38b925a4e1312588628`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=Einf%FChrungInDieProgrammierung%2FKlappentext&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:18.584726+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_68b0305c08404c12.html`; SHA256: `321731ae1f7c453c8bdec3e4ff0f8feef59d79a4f257c83463031e254a0c1998`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=EmacsWiki&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:19.041027+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_30526c105c5f6c6f.html`; SHA256: `4c903cc7bda6f4c6f9dab2ca8c19878f1e06f92751d1936b96cc698ee5f69668`.
+- URL: https://prowiki.org/dse/wiki.cgi?action=archive&id=EmbeddedSysteme&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:19.532483+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_aaf8341eb8c87e5a.html`; SHA256: `bf2815a3c7f783c1f0ba193648ccb4fdf40212cf58fd69c6e3d707c44eceda6c`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=Haus&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:20.822695+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_body_4b1e479f0d12556a.html`; SHA256: `6e992e87dfc3f6a7f56c85c926ffa099a5628e4796096074add5d9105c5a94fe`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=%c1cido
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:22.987200+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_56826a211400e521.html`; SHA256: `2ee5ff2b47023349d029371ee93d4ba76099e08129619218126dd5f499a37073`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=%c1ngulo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:23.477196+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_982dacc65a58db79.html`; SHA256: `e5a4955f7925e824a2b792a48bb6fac0a2ce40ed8356ece2e192982174a45da6`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=%c1rbol
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:23.946815+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_60d9a81497c42065.html`; SHA256: `883ea0596fa2549e241e3d6dd3b72c5f690abd8911da2a43d71447352c5ebb77`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=%c1rea
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:24.430572+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_8dd6816527535b59.html`; SHA256: `e3bc01e997c8572e476b53b5abd9102fe8a6e91a63cf293b40900ae02df5b789`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=%c9l
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:24.914043+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_8b00cb749c9aaef7.html`; SHA256: `d3985598d767953732f94d88d63110607b250c1c98188f1f4562aa277069579e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=%daltimo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:25.387253+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_8d4a94bd5332735b.html`; SHA256: `a344671b97273e1e8993e5df6af55f2e8f651aea1ec21e71c4e6c06f4586aea1`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=%danico
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:25.858812+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_6204eb33a8d1028e.html`; SHA256: `146f62e2e15d66291b4c44b520c2ae23444ab50f22cede6ee27bfddc508bf1f9`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=A%f1o
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:26.331281+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_340dc383311273a3.html`; SHA256: `8594af679fc1e567a1cc097ef59cd28789278901543d5e15e5eb57396aea1c5e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=A%fan
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:26.807278+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_67b420b65b652ee6.html`; SHA256: `33551f30f604bd6128d06926dac7711aef55a984bd0af2ea5731a2e6439502cf`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Abajo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:27.268437+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_cad6a98d8c4dff6b.html`; SHA256: `96b7bf6f568eac15e79c6ae3e90dc6195bd0fb803cf103086c6b037918e16c99`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Abeja
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:27.755850+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_abefdef6073b73b0.html`; SHA256: `184d38f3b6376e6f5280614e7d8f6838d2e31005d9bbc788ea1f8753b4def64a`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Abierto
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:28.240995+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_c647c399487f2fae.html`; SHA256: `028cbd22d3e456cee0ed1305f09734491dbc60ce900c62a49b2f1f898bb4de7f`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Abrigo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:28.710333+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_d57ad0e615080ab8.html`; SHA256: `72a0497b617f7bb425b0ba3f6b20f357ece810c5830e2c79d216d2c18e1919fb`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Acci%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:29.204893+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_207fe32313503fb9.html`; SHA256: `232704b51d73932de31a39e46d30ade9b82006e62a8c113997063546f9a367be`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Aceite
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:29.683872+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_d784befd4279de74.html`; SHA256: `e0e9803492f2bd2521efa0f9a4985422f239add302cb3e382e817137618a7214`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Acero
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:30.183256+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_3b8ed3c1addb9d82.html`; SHA256: `cd08693cefddf392b323df8ee08621179015be55626cda8b426d20ae3a78880c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Acuerdo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:30.655414+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_25bd1a2ac24e4a77.html`; SHA256: `dce22f69518dc6e9eaf656ff4154ad9a9c91e2eb2e36ae6c663b315f986a546d`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Adaptaci%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:31.152716+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_475695f4e58c3b54.html`; SHA256: `3e83dcebb485ccdf4a93bd98804983afa9ec25af61087025eadb104f329b6bf6`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Adelante
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:31.630431+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_a7331f7bf40147a3.html`; SHA256: `119587e0ebdfac59dfa5f6b3d1a70c930b6a643190413ee30fcf0b6a2a1cf6b2`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Adentro
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:32.093377+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_f8c65d81de360433.html`; SHA256: `409808d8e0aae8be3954e77841845e9864a43eccb6140fd7561f418443a5f490`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Afuera
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:32.577598+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_658bd4535783ad7c.html`; SHA256: `aa07c56ded70e8f4e171a2aed2f24009fd45895e2d11b5e685f1f65a3147f34d`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Agua
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:33.035657+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_497a5172cc13599b.html`; SHA256: `00801e1ea9cc12b91eb65313870d41122855eb1808090d36a83ddf7e9daca8df`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Aguja
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:33.527370+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_49972af8fc2ef643.html`; SHA256: `850d71813b66b07b7f59d8c69e8002bd783c2364d82ac6a109bd1579bfbb5361`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Agujero
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:34.005140+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_c57a13cae06c4623.html`; SHA256: `9bf9d33cdc76fddcb55849360a7d922e9b7da5f2806523a6e8c4198c5f07b33c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Ahora
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:34.505456+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_bff8a1c237a2cc24.html`; SHA256: `70aeb431fdd36a43070c987ad9eb1d94bcdbb0c40c1f145826c08cca7989be30`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Aire
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:34.972180+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_3d7972f630d2d9f6.html`; SHA256: `d3926d6067797ee4f70c5153f6ff70f39ea327d4ed3130ca59e07e5946be6161`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Ala
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:35.431910+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_ce878c90a7d5ccac.html`; SHA256: `d6876fe93984a76a48cbda472a9ff90d982b7f1f88076bbb934cd80feae59887`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Alambre
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:35.922361+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_d16987c7ca132390.html`; SHA256: `b4a39f8387b8cfac6d6194554877c7cc710938c7a1783aade563562e998b08a2`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Alg%fan
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:36.421866+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_033c6345b6f03ca4.html`; SHA256: `e852a569ced9bc446bfcb4a2e1ff08e74232bb8e7f948df12cd7e471e3df3953`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Algod%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:36.890074+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_ed6e6c4eb03d5cc6.html`; SHA256: `5767b85b7c3072d94012dceafb33ae93d433f6399af5bd13a02b3e801b5b7de7`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Alguno
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:37.365992+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_e032eca1b55d1ddf.html`; SHA256: `aaee422c53a6069bc3c09be4fd85733d96c021ac866d207886d086681fac871e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Alimento
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:37.859029+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_9275cf8407769281.html`; SHA256: `0a982a7405d8ca476edd941d5999027fcffdab058dd2b95d4958f7a118af4ef1`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Alli
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:38.352678+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_e11531f87f12751f.html`; SHA256: `b409cfae7fc8782c491fde96aa0ec9dc8192abcec569697de4c4efcf8d0674db`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Alternativa
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:38.829342+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_3e8bd9ec84fc2a51.html`; SHA256: `4f7010b5221c4ac4b07e09e0be3ded84d3a9c5a3a138d1f63a6153d8acbf5b2c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Alto
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:39.326493+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_1e4ff9a4d7b33eda.html`; SHA256: `eb02e6c294252b87aec6ed7f6cde00ef2890a93c47d09d2d28d669678fb25411`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Amargo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:39.806394+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_fe93df713dfef745.html`; SHA256: `16f5c0cb307cd958519a1ae1697eae2099f2c54c3fd69491b145bfd9bac7cdfb`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Amarillo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:40.262586+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_c3467d248291f00d.html`; SHA256: `98766d0f69f1aa41184ec4a1d1409e7bba21d5272f08b49de55f67b54b47b8f5`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Ambivalente
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:40.760466+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_2eaef411f4d369ca.html`; SHA256: `3aa5d94df14eb3af9c664f8f19c8be32df61cad4325f1c5d32fdd3d4bd1fb552`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Amigo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:41.235966+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_185f9c86284ed8a1.html`; SHA256: `be95d35caa74a4d08b736d4aacd331d538e03371a299139982e0b823a6f615c5`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Amor
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:41.709430+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_1fe4d4f52acaca9b.html`; SHA256: `2b10b4915a13e17b364b380f439df71b1c6ce2327f5f1bd16b09775f4106ca3f`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Anaranjado
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:42.181872+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_439d0ea452d08e03.html`; SHA256: `ea79eeff713ed0fe62b868e95f98465ce86ec1e2468db05a0073149d5e51b74a`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Ancho
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:42.669093+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_ff76084e31b75876.html`; SHA256: `ac7fccb37fefb40b85622e81520710f30f1e1a3e2a1ae96139d8041b046af8b7`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Anillo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:43.156106+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_84fffb3e75d5ed1d.html`; SHA256: `09a2bb635d97d9ce551f63e78d3725eef3204a122b074990d1c8491ae4ed22bb`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Animal
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:43.664278+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_08ea1ba5afb08b02.html`; SHA256: `cec79bf7b5360db9b5d848fed9b9160d328fb93406322b98f4afb4db18fc00f8`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Antes
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:44.154976+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_c2f3e31782413368.html`; SHA256: `1caa02d541ebe0d9f67c37f94e793d76c632502055d748d5c6bed50c1ab9abb2`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Apagar
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:44.635342+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_57a15f43d5f52310.html`; SHA256: `19482da5a1c214c3c208d206f9badec9b16628d443ff83d91f9da58b6ba1a3a1`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Aparato
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:45.113758+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_eed6d93831ee2cd7.html`; SHA256: `3b59d689960b50c4434e2044d689bae205dea282d25f70b8b09649fd05b0d6e2`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Apariencia
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:45.606607+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_4dbf596562826598.html`; SHA256: `d7fc3b349570b5efb02dbd274bfa6bc806bee4adf80419d45fff6feb6be2f49c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Aprobaci%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:46.086929+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_fad7d4ded804b973.html`; SHA256: `408307f92ec7e784cebdb691e11c16a60e09897e2db12c236f40fd518a3e2840`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Apto
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:46.588593+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_7b5467b5d7847d76.html`; SHA256: `2a2bb0cb08f1518a80e3b47219edc2e0973268d93a5ee903fe1a9968b2781669`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Aqu%ed
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:47.065233+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_2482f20a9556820c.html`; SHA256: `e8ada1b1d0f6fd5d5cdf8a584b24c8f3976c0d196f769e7c74fc8f1a56c46076`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Arado
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:47.538764+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_9dd27aadc816a7dc.html`; SHA256: `e2b4619ef08ecc79024a3bd3bcf0c8d4b4503df48003b7a63534068aeb34fb49`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Arco
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:48.006239+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_f02b78c492f6c855.html`; SHA256: `ae58e96a10abc3450e06b01193512ce164638850c89e4a398171da42d8230b6a`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Arena
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:48.468911+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_1a2d5a6eba1f7a06.html`; SHA256: `97300b206bedf566f48071a71ccb020cb21a98b28ee3eb69e1729d1dfc2393a4`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Argumento
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:48.933312+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_2f85cee3ca4abdc4.html`; SHA256: `de9f0bf0cbcaea3521c5c4dc5e7b3a8998de37aec86b43088059770cf272be47`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Arma
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:49.439174+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_4504b86d666418af.html`; SHA256: `83940dfcb1a6c6e0b2c4bd1093f8b966c834dae5394d3c8c3784d9a307c4e87a`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Armon%eda
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:49.923304+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_a009a7a6db4c5f69.html`; SHA256: `180935031e78c3ec72d71e506660d163bfd69150c65a8233cc5179a33086c1f8`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Arriba
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:50.389569+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_ebc04fdd909586c6.html`; SHA256: `b8d5aef542dec75a1b3bc346712ab7815ff2de6abb0dec890d42c88c856169fd`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Arroz
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:50.866672+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_db34185177d47600.html`; SHA256: `35a8b73f5ae40e7bfcd0a0eb7326153db5b259be7564ab96e620e20a493fac69`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Arte
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:51.346092+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_4bf3f4783c2f84ba.html`; SHA256: `8a0f288544a03e62093b69a4c0cee484ef81663e652059f8bea59aa0023ccc4e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Artificial
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:51.816073+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_3dade8122c2bfbff.html`; SHA256: `3e119f176e5ee3fb5561edb291c71c0447f4b4c7ce7d0725f3a9351555c7834e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=As%ed
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:52.273378+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_e93ffda83fc9f552.html`; SHA256: `1f5278457054b5967212cbb3ece266e3def3d3196994d344fff4a5b09b815aac`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Ascensor
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:52.745296+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_ac43c37db458cdc6.html`; SHA256: `c4d5350f35733c9ea1bd7d9eb16c52640a61994eb7527d9a0f2fa51c98317c4f`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Asiento
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:53.245580+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_c101b9b70ab7588d.html`; SHA256: `6399ce6c647e2d4d07a8642591c73a49390c46e30e1d7b378a7cbbc28a4cf6a8`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Ataque
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:53.718708+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_562cccc3e0e2d0de.html`; SHA256: `6f1722210346c942ab53d7ec05d4fc0e50fde3cd958dc330df783b8c7543307c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Atenci%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:54.199453+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_765e1fde998fbfa8.html`; SHA256: `1ac4aa0bb640692dab1a9480f1a8483946cf533105a378bb0e44609cecedafca`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Atracci%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:54.683371+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_33b4d06226aef311.html`; SHA256: `56bbfd72d0688a515425c10e79ee25db68d7d6a4932b2740a63106989eac02cd`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Aunque
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:55.166923+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_ab7b2b75e4148e63.html`; SHA256: `d936f4fc49d97c442fdcf06b9f76b46284b6571138e2677132b14844a62976e7`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Autom%e1tico
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:55.625271+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_3d12314ef9715cb7.html`; SHA256: `b1466fc18d1820d726d6332fd63d026555e41aeece0573b4281fb1532b5e4b6c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Autoridad
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:56.088707+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_312b8cb77726d3f6.html`; SHA256: `22dcfb9bce46947ed32db9f0a5a79a275150d95a8c65fa3d0ad8b7219eda2fa7`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Avi%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:56.577655+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_4a64a9d1fb17bcb8.html`; SHA256: `4f0d533bd793dbc81be7ba483da9adc2c9a2d3fc4311841f6a9133f4c141cf0f`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Ayer
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:57.192955+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_670bd074bdac8127.html`; SHA256: `c2bc0d222b08bf441c797e1d33a0c6218001386754cea284ab2f4865314dd1ad`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Ayuda
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:57.734927+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_1766cc0804384015.html`; SHA256: `a2336a52528cff6f0b157b7e356c1ad94cd63da041822d200358f6f81f7bf798`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Az%facar
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:59.223866+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_ad4528ba9bf6f335.html`; SHA256: `e57773cf59d75ff389d5e56323ca52c3f858a01be3895e50e26311bacbffc7b1`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Azul
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:41:59.712327+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_2fbb01d6ba5bfd52.html`; SHA256: `a10972e41a4df11b402f9729dac859bb7f2b557c3a44091479ad26cacecc34f0`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=BUENO
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:00.186645+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_dd187ed9a074c981.html`; SHA256: `ae2c23598c87bea131bd15af23a88c320d10af083c3ac36a36ec6ef07101f5d3`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Ba%f1o
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:00.667382+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_2d9c8b0c04d2e85d.html`; SHA256: `1b99588a8559ea7ecdd53dea3da07469ef6d878ea545efdcc9ad41513f9e27bf`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Bajo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:01.141938+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_85b6b1ba2ed96de2.html`; SHA256: `770fee84ce73ec601b98849d46d3dd6575b2b21ff05b70d1c9432b8d93d69cec`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Bandeja
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:01.629495+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_42352a4dff20dfac.html`; SHA256: `1f251cb3f4f4998877cf8750745bc3b058fd117dd0c92940605c35204f1eee55`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Bandera
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:02.087452+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_3a8c5c503ce13118.html`; SHA256: `9c4ab0df51edabd669f1aa55723eb14b5e61ecbc63d1fde510cb32c057a69722`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Barato
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:02.560224+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_76563ee1fd7b6fa8.html`; SHA256: `3e518648faaa1cf6273e3b05391284c2a5f54096a47afafdb0b40e1c2eaf96ba`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Barco
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:03.058235+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_7168c5c53b4bbe1d.html`; SHA256: `52a0992fbe850cbb08cb1a3421251778ea25226b142d5de3921bf6fb627fc8cf`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Base
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:03.526697+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_a8fca85cbbb7548a.html`; SHA256: `a508d348f21cfe43fc3f0aab2e41afc0f73cc6637d19150af84596efcae99cd3`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Bast%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:03.999361+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_01ae44a009f17fe1.html`; SHA256: `60fc470f0edd66775a362e47bd90a3a3e072578cbf9eeea60b77fd524d6b03ba`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Basura
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:04.467430+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_0665dd9f0687eeaa.html`; SHA256: `9384fd241a1528bb098bd9a654d61082104ec68dfd65ada27b9da58eae7d27b1`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Baya
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:04.938442+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_1b8fbb46d9ab1035.html`; SHA256: `c3ec5a46ea596ef74c5c6315ba73fa0a613d5a7071e16ff8cae6b6e7a9d044dc`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Beb%e9
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:05.418895+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_ab93db5b16e820a1.html`; SHA256: `abadac46b26f9ab2bd38e03373a434b332b029a78599b1d0ec2a7c9d54331850`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Bebida
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:05.893239+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_962c502f5a31005b.html`; SHA256: `94271a0b0f500453c4e7f429bd6bc151315876cfc9b140026ee171277ec78df9`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Beso
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:06.375332+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_fdd741684ef6ab8c.html`; SHA256: `5a8861dcf5169ef435bd7f48e97150380c51d5feb9c0ffd3b43d964e97c152f9`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Biblioteca
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:06.829689+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_672404559020a3ea.html`; SHA256: `bdaa27eb2ab88f79aaabeabc3f0c858d50bf4477951903f9b9ad3979d6559345`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Billete
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:07.337350+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_a3c31f7a7036b032.html`; SHA256: `2b4eb65e2bb0c80cd1d47801477e23b77fde8fd6074b2e249a6f58d64a7beb58`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Bit
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:07.811230+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_155aa3237c6875ad.html`; SHA256: `c9ebdb8a8ed4a36f9f0c0b43c2e7de6c7715180b2aee080a43fcf811607257c6`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Blanco
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:08.285803+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_de1efd7b53194f96.html`; SHA256: `1431e5d39e6b47ed19bf5888b4d528b150bd179702dae421237802123ad16010`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Blando
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:08.748108+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_9ad914e75c7630ec.html`; SHA256: `58f67e6cdec846db75bc2e2b50d110421c6e6ce26a048b204174695d926bd871`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Boca
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:09.224666+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_1325bca36166b35c.html`; SHA256: `55b73521bb983d728a88433319938fc4fb4f7af8c64347a0854cf7f72bbf9f12`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Bolsa
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:09.703970+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_2b7e7b3d9665d3c9.html`; SHA256: `3ad332744325054fabd6792f9c82df25b7bd4f1abc43ca0c74d61c41877eb707`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Bolsillo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:10.162679+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_6e09f53115404a48.html`; SHA256: `1dcc7026bd159d60d25cdbc62bc9eea90356b0a8b743066dc14a702744ccfe10`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Bomba
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:10.661525+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_34a654e3a09459c2.html`; SHA256: `82e6923e50182ed8392eed0c87fe351111f79d2aa3d9421d0c7f7287cfcc43c2`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Bombilla
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:11.133205+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_df912b982507fe2c.html`; SHA256: `4e688c2385b77518bfaa59f431d74081d2ed3133295245c3c289cb5dde660099`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Bot%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:11.605292+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_76ea808f66cb6b18.html`; SHA256: `42d9fca6f8a500badd609f515805f2f2c06ad1d1599ccefbe8c0651127be5631`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Bota
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:12.081145+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_444ee9b12ae67b81.html`; SHA256: `1913fc25d1e69fa09622dc98c75de34174a4adf5877fc323889dd03115005281`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Botella
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:12.574165+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_9f64b9607e00d38e.html`; SHA256: `b13ac1780abdb210bc5a57ac4ba86a049ff8cde4a6f1ee234709ef5999605c4a`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Brazo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:13.065561+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_28c8effb45aaef6e.html`; SHA256: `6f9337fd72f2fda470d974e39f1d220383f3f6ac4ef1390c6818c541bbadd3d0`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Broma
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:13.516686+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_93c76c9bf96ee732.html`; SHA256: `ad571fa9df85fe552e8b2952765c10522248e6eeac6920901b9ab79b1e33b80a`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Buscar
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:13.981904+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_6473a65c0942fa8b.html`; SHA256: `f2043f0b3ec4fe81b8ae26eae919c27f87866c49c70044210210f80958af35b9`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Byte
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:14.456636+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_af671b502d115798.html`; SHA256: `c999deb20fc1ecb085108f4c455f22f806a4c0e71b998b59acd4b56d2a881b92`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=C%e1mera
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:14.931877+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_59df4f4b2aef5b02.html`; SHA256: `38b47ce87588a211b77db4465822e9e42ccec86644b35483b00475af57f1c952`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=C%edrculo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:15.408998+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_7e756756bc0bd506.html`; SHA256: `b61c8641ce52bec0917eceb5b5a1bc0b0436b070cc6a9d1f82a66383a0bbe325`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=C%f3mo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:15.877750+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_df1822233a0babe6.html`; SHA256: `b99c637e77c143e21e31429bf54a0c1c65e4377488f73921fa63dd9af26ff261`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=CON
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:16.350393+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_72642724d2601bfd.html`; SHA256: `9986c8e2b0790300f78cc3b9926ee299c8a5ae25127f8c3d674a465930b015b4`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Caballo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:16.821047+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_fed6d4d85e97bbe7.html`; SHA256: `4ebbdb8bf742d339e405ad2e481a9dcae28dec93dca43a94ee0ac8f0e8ae8f56`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cabello
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:17.322393+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_91ddc7a1a6ac2a13.html`; SHA256: `d221cf53e50abace6a7adebe576ac7126fe4dade2b8e848d429aa2451c8bed55`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cabeza
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:17.794412+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_6f1c088c10908ee6.html`; SHA256: `ce60e1509b64229bede85913dfe62e0bc048e2d9e5935b8b1987b8ba30c5c4bf`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cabra
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:18.283132+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_c026b39670f7fb52.html`; SHA256: `e524ef8d4018cf4d633654f6891fccec46ad0a2b5a56828e2c8e39520c2ecf89`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cadena
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:18.739769+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_758ab0df94dc2cfa.html`; SHA256: `be2a57c14693e90b8ce7107a2f3a61f44b6e26557a7dce5c3eac952676105f6c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Caj%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:19.223441+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_44de05159b9e15da.html`; SHA256: `628dee0322b8eed625ec3c09c8f1051cf6b76750e98fc430915b9b0417a67c60`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Caja
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:19.707094+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_3bb2044764f45565.html`; SHA256: `6ce95e5b0333d4941a8af8a72296e38933e17a7c41321d40620e0dbd7e0e6fa8`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Calcet%edn
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:20.169961+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_d3a63f6b79e7a3e5.html`; SHA256: `e287966969e4b38cebdfb6ed8bc37823b946d7b2fc1aa9182b5199f73ce3f225`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Caliente
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:20.657477+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_e1f1938cd0cd1f2d.html`; SHA256: `384a3e276b4b5f5d2a442779e5d3d0589d5619f0ecebc4e49c6c211addba3d9d`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Calle
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:21.135013+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_4748517840f79e13.html`; SHA256: `ddcc7753d4374fabb35ff2618549654136cc4ca3d2663584b9cad718fcf7b2bf`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Calor
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:21.606561+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_b54c9c0fbdebb1b7.html`; SHA256: `38d1a90c0cfc9e0ec7810bb6876b4b7be9b76f33bd2ebb7d5b134b23d0a07115`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cama
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:22.085445+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_96102510ced6a612.html`; SHA256: `5b001469f26b209487d125a22001bf6c5df09f773f9471c00bafebe421c844ce`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Camino
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:22.563250+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_e517c24085adb0b8.html`; SHA256: `02e71bc5ecf7f7cba8006d1d01ac7ad7e18e72dcfd7c043201e8d923333a5762`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Camisa
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:23.024990+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_83467d467727699a.html`; SHA256: `166881203835414a5aa5afdabb83453fac15758c88a073411578a4ae2092f0c1`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Campana
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:23.487881+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_43c7f3ae3185128e.html`; SHA256: `408673befeaf9beb7abeddd1f85ace6cf1ec31a705b7732f19854e9c6a358da5`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Campo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:23.956774+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_db95edab7e1683d4.html`; SHA256: `d924d6506f2c735f13f00c1924de3e7dca9149cb8d5a3853e2248337b04d92a7`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cancelar
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:24.442988+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_960ab950d4fe3710.html`; SHA256: `cb8ac6efaba0d3c3fc666dc1deb7720ea759d0b2b70e52ea9e3c870c3d9d87d3`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Canci%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:24.929281+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_a2af16f9b4bd5f1e.html`; SHA256: `907ab678638476e26e486a53e1deb3705dd44ee190f14dfe203548f936d0afb8`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cantidad
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:25.403844+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_ec391392051716bf.html`; SHA256: `733459ff507336e2ae42b248caa7e0014b295222759e6ebbd1f831d7e03733b4`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Capacidad
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:25.875681+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_2244786d6869c810.html`; SHA256: `90777f3efb0b17e746dbe1a388fb54e61bec13cb3a19026360a96c73f8d4534b`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Captura
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:26.356742+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_66786e37f015558f.html`; SHA256: `85cc587de54cc61d0dd40926dfba381d422a51c4396951aaeb0d7e558b261d01`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cara
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:26.832607+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_deb31d2a3d2fc367.html`; SHA256: `854310f0998651e9787c1d831c227885c091404bccf6d2e6ffa56a0c054a5cf5`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Carb%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:27.329288+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_171b7773ba929153.html`; SHA256: `c87b7ae8c2ca5a046bb41f661fa65256fce9b0390faadf15940158d66288ecce`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Carga
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:27.821138+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_37b2937809be7a6e.html`; SHA256: `99dbf52013b898e2784ccc80d6fd38acc9ea21c2d3f15a69facb22c3b853dd5f`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Carne
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:28.310304+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_1419478f7922c588.html`; SHA256: `54500e5fcfe0a03bba97bcfcda1f44f0c61ecde1499cb84a3ed43528e9538aeb`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Carretera
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:28.792496+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_8d70afed6cb51ffc.html`; SHA256: `73a853826f6c9ae3a82d21538831dffe17fadd6221ec7f084db111024be3cbc2`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Carro
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:29.261595+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_850b91e0166c62ed.html`; SHA256: `0fc11c1b51acc3cb5382c78a351714b353edaa98ea15e01e02f38013b9c7e337`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Casa
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:29.733457+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_d8e5b0e0a4e78322.html`; SHA256: `959811afb323ccd916a956dfc61e1450d2aa9b99ff3a9a8aefadf72c72a1fdc4`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Casa_de
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:30.195326+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_6426490af1804025.html`; SHA256: `faf4191c74bf7e4eca67a5c0c7aef39a6ad832d3c73c3800ed9c7b127c31af5c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Casado
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:30.689164+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_9e408f275d58fb53.html`; SHA256: `827d2b51157b09f30029ff51df2f058bb5f32fa0ec4b56f9b72952087eedcf74`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Casi
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:31.165635+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_714cf22c171d1a2c.html`; SHA256: `283b3bd066308d52978bd65ad7e83fa36c4e4ace6bff8b385eb00433f07622ee`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Causa
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:31.668381+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_d3fdc25d0c0302c1.html`; SHA256: `fa266d7101fbb8fafcf25b8356904811d41f2d85a84d078a82f0e192729358b8`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cebillo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:32.137738+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_7e2ecc1ff08eb932.html`; SHA256: `343c0188b2adcb9b97647e379792adb6e2f20ff0ac7b6530465fb1eaedf9b6e1`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cera
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:32.606584+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_7c20682310bebc70.html`; SHA256: `94d2a086f10f636b51fe6d0eb2a89b0a114712d86f44c223b9cc86a4a4163a3a`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cerca
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:33.110157+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_20f6ce4694cd4b70.html`; SHA256: `7fd2623721575f254e49f24d78465d4d168e7d11fd77af88453596cce165bbf4`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cerdo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:33.610509+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_1e79e4183dac0e00.html`; SHA256: `3d3fd93e76cb6ddcf3014bf6cdcc81b8ac3e00ffa694cbd8cd9b23d39ba7d199`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cerebro
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:34.079376+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_74b69c4e6e2bbfdb.html`; SHA256: `a2783562b4cdee0357620fa6b323e7d013d687f768a59a852002b7ea148571b3`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cero
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:34.577122+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_a9ec3d64d40f43a6.html`; SHA256: `83f2990864529727ca4da480d2e4b3c63488bf55307150fce28d6353b3d6a78c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cerrado
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:35.031910+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_733e39eed43215f0.html`; SHA256: `336f78d011836ec7b3cdfad89ea261dc0245279fa10ddee5f0050916f987b1b0`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cerradura
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:35.513506+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_a7af74b50baa58fa.html`; SHA256: `47b1a19518937ad56748cbe507410d1e9c83813f9e0b371ea014d04a8fb76dfc`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cerrar
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:35.979692+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_98ceaccfa1752c9e.html`; SHA256: `bca15b2bb42eaada9afa1e379d39d1ff83c76230246633a3abfd67fd2dca99fc`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cesto
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:36.455420+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_936e1e3b02862ad3.html`; SHA256: `4338612e45e0f528fd1340300427eba352e332d9dc1a4e66dd578f6084d6a185`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cielo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:36.939547+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_920652e559f04167.html`; SHA256: `835f50000fa55a9b3e8b5a56234b6d5402a1a51a627b24ab57f36ff85daf7abf`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Ciencia
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:37.422603+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_b1653329d4fb714c.html`; SHA256: `b718ce63299544011b106eedf27f04372092dfe1b86ba7a65d5915ad1e409aa8`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Ciento
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:37.898341+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_b96a86ffd77faf83.html`; SHA256: `bdeeece598d26c60a248d9091bad531afefb9087526836e100adf7fe9fc2006c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cierto
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:38.378992+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_5a3ac01ee7f09d0b.html`; SHA256: `995aeb6736bd4603c5e7919e3196d767a575a4763cb3eade438597a3f0483aaa`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cinco
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:39.893627+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_f0123b21ded9f8de.html`; SHA256: `b17c2c829e81d83be5a5982778cc2fc3b0117aa70391d855363cf33991a488b3`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cinta
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:40.377702+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_b54e7b917326f2a8.html`; SHA256: `7281028e8c424565c84e5233fe6d048f48567e878e958bfdc0ed9214bd0c6baf`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Claro
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:40.845461+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_0deb3a955f0b8557.html`; SHA256: `f84e9fd06d67588743f3d867efd189865888af87099f710eb439ebc6949dd815`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Clavo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:41.319822+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_757457fd105851ee.html`; SHA256: `42125cbf2859ac4906ca724ccfb5cc93b97cccfc54ad074cd8c19f1d515190d3`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cobre
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:41.800713+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_8d8f99840da430d1.html`; SHA256: `f988ec83ef20c60c9c61f70c3362a0b0349d740ebe8186ff751f473200d87b85`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Coche
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:42.275587+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_0fa4940442d6c877.html`; SHA256: `9ed8673fc8fca881762679bd6dc3ae3e7c2276e6dc5fd7d343d9b25afc4e8763`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cochilla
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:42.771866+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_730ea11a95b78c7a.html`; SHA256: `005cbbd4fae86b14f6e97a85eae8621437696add62a549d73bc10fdf3b09a0ac`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cocinero
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:43.264691+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_90c60aec9df4f8ae.html`; SHA256: `453ebd9b1b94b39a8108d20152b3c036a9c768990a30afac8af3e4422e386577`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Coj%edn
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:43.760579+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_9bbfd6fe8675ae31.html`; SHA256: `43541184032015805531641f3e997b8752390eeaa6bc53376755e87700b73a3b`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cola
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:44.244780+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_a7178077ac0ae4fa.html`; SHA256: `d3fcd6173b3a8f65a0b41d5b0eacc85ebbb479447f00f927f28990cd661b97c3`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Colgante
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:44.733500+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_d14df4648de0ef33.html`; SHA256: `e3a50d461fdf3fed1bc68d92318d50ea23ee451cfd9b8609dcbc4c229f34ee7d`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Colisi%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:45.216576+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_2ee0d1cfac056f71.html`; SHA256: `612bc97e9ad8fb23d06bc07e9b3667fe471feefe0a1a367542c54f0e806b06a5`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Color
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:45.699530+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_6ec7d46b2c4ca3d2.html`; SHA256: `977693fd667e2ecf348aaaf45c853dfb54104102b901f99dbd333016fe6cd72b`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Com%fan
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:46.167681+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_8684987f09357b63.html`; SHA256: `9fb04b6fe959745170b8548d73708ed418bd49da54f0ceb84e3a615202a29555`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Comercio
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:46.691738+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_3d3b77a41fcdefd8.html`; SHA256: `5a3c80342c2a69ef094c193e5a941f0031b9e30dca4aa3e070644e95e0a3f61b`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Comida
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:47.186024+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_349ccf30621ff603.html`; SHA256: `5bbceb6c5b0ebe0d7e15a918b64a3641a00fd2865c8b570728baba70cb80b62f`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Comit%e9
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:47.657251+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_35f5b32ab3988971.html`; SHA256: `c520ca79dfc8431b4fd376130034bb87df2e04ac65ca284e376b449acc06ed9d`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Como
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:48.150648+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_d36d283068af4831.html`; SHA256: `6eefacafe504753a6dc4252a4ab9f6f5b17b39610b14a2c86ece9736718ec02f`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Comodidad
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:48.630851+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_f12ad64e4eca2517.html`; SHA256: `28e0c63d2be4a99f59f5055f882c513578498854f68e3693074b5f985b59ee80`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Comparaci%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:49.106402+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_e1237fe10377c222.html`; SHA256: `a62ef842eb77f8638f5f87c314abe183a8da8190f38867892b2ca73c85c7c65b`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Competencia
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:49.593038+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_7f94abb2acf98f03.html`; SHA256: `2901af9be1dd45a748de46b18f39f078f4ae577f2ea3983764a8002a274e0a4f`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Complejo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:50.071674+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_594c56e3760625bb.html`; SHA256: `21c8e302072537746ec2010d3fe2a305eff21272ed9e0a3b205c79146563132f`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Completo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:50.544222+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_edcfbd613eb84be9.html`; SHA256: `5e6a1beedb423af4d0e25ef1ca69dab33171245e094ff515833f4c85fad6de86`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Compra
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:51.016623+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_1205085bde90f789.html`; SHA256: `7eead5bce94856bc97166470804ca59a107081916991cf8ea5f317b5e5ba2f55`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Comunidad
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:51.493850+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_331e3c500ca901be.html`; SHA256: `b499e2b16dee55bec6605774f78d79243676867adc999f4fea35dc38772601ab`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Condici%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:51.973381+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_3bbd86bd8472116c.html`; SHA256: `25fbbd1b8b07882ad6fae2bdf07d6ebd863166d0bb35d8948723cb70eb98899e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Conducta
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:52.473438+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_4b3ed2ab5ece7a25.html`; SHA256: `65d943b1c3b08eda856b43a27fea9617eed1cead1649dcda7b3725865c688be0`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Conexi%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:52.964380+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_7ff9c968c04b8c80.html`; SHA256: `163e84ba8eb21c1c5d8e21780ce96ad12721b464f974ea547d6152fd24e56aff`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Conformidad
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:53.435994+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_9904afc45b15d238.html`; SHA256: `32bebc5940d8009d8de70e6100d181257750fd631ef0f0c764a0a37495e08eb7`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Conocimiento
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:53.916487+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_c4add36b9f2c08da.html`; SHA256: `ab3976150654022a5d9fc8558c2f0a03380b2703dce712594578433e4e5e0d25`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Consciente
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:54.383424+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_467813d57743c7ad.html`; SHA256: `a0640a58df65177867039aab002393ebe172bc303b94479e178595c6f9b84677`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Contacto
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:54.861690+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_9a18e6c3a4f7d286.html`; SHA256: `7e776eff40c30e87bc331ede1141aa6644606e37ad28394dc2fc6a710779d540`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Contenido
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:55.356790+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_42706e46afc24ba5.html`; SHA256: `181a97399ed30a31f6c8cb89932a6dc0d8dc0d1b32d1f7865079cc96a3a53cf6`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Context
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:55.844611+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_de37a486995cc184.html`; SHA256: `50d9f1b8f4bcbd1f36f908eeaac4bed043aa0bc46233c2a8606fa27b6d9d0156`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Contra
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:56.313432+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_7735216fe5111264.html`; SHA256: `a193dd905e3d58f1f7d6aa35857c54b3ca4c5c11d795531bcfdd3a55ffb35331`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Contrario
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:56.788929+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_e85de7b6fe2a9bdd.html`; SHA256: `1b943af1a258178129cb5148d6116f4342c802a6182d9c42a864afc4a6a43bdc`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Contraste
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:57.265661+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_825a8bc2d432a29b.html`; SHA256: `4a1130ecb3a77f69faa903546a252ab06dc567cb244185405af463392cdab128`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Control
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:57.743023+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_ff1c5c862608a5ef.html`; SHA256: `c6fa191389518666a4832e3c3b96a5f2e3131fe0ea6b8885e734fb5cdfa6d327`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Convertir
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:58.204686+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_b11f1edc697af0b1.html`; SHA256: `77b490b7fbfecb85ffb76bd68e95afa06914514d5ef2c6b76d5e596f0e79e51b`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Copia
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:58.693888+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_b798ce93111e9a04.html`; SHA256: `28df46020c1b7c6298651040f70ec433991e59d1b8a86b508331c988723aeb8d`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Coraz%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:59.168696+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_d6616a5959249ac6.html`; SHA256: `5fdbb0dbd45be0a0eb014623199a9aa2df34517636dc37baa8a22eb054a20ab3`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Corcho
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:42:59.660026+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_0e0d1edb8522d8ee.html`; SHA256: `425c2a949dbb42f594a9dfae1d1ca73002aaa5dfdfd2e5da1f0c99960d58342c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Correo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:00.142731+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_564586a900e238a2.html`; SHA256: `2929bd8151dcb05287dc67cc991a2b67f43907ae3d9fdfa1ff18c368a3bad98f`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Correr
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:00.611671+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_9cccbad19f3a81ae.html`; SHA256: `9e313c7d8b01c885a0d95f07c5905345b83c2f453815e7f61287fdb3b14c2f71`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Corriente
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:01.100629+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_44a6c2e9b1895bf5.html`; SHA256: `06a816fcc0c35aefd8480e81f07364a2dae0902a05cc63ddfec5e6e2ebecaf6e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cortante
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:01.570412+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_b480b0c00d1a1639.html`; SHA256: `6be5ca9c4876b53b0988bc7de23ff4628c8f9ad9940bca9e3325621ef407d3c4`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cortar
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:02.060010+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_6d563c08cce96b7f.html`; SHA256: `040a9543048f821d1fe9ebd2481350a8b82e27c9656d02e4905eea3ed5377a5b`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cortina
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:02.544312+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_6c5abb925dcf9450.html`; SHA256: `5a86cc0fbe5a3dbfa7ce6bf6ee7b03e50b32d28fde5c2303449edc21df0f378e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Corto
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:03.017708+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_04bc6fd83394aac6.html`; SHA256: `0938aeb8ccf7d91673b182703e117ce702bc13a2c66f890f99726c86dffc4c06`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Costura
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:03.501042+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_eab6f964697c6d12.html`; SHA256: `fb24a14e3b12d59b9db5959f47855105c11d715a1e2c2146736fbc8dfaf00116`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cr%e9dito
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:03.993972+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_af9d2497854c3660.html`; SHA256: `b16b50c3d2496cdc48c8c449aeb69276d9c163d4c35ffe849049c54deda49d2c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Crecimiento
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:04.480151+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_f07cd6d1baf1828d.html`; SHA256: `656a45943087ad97b6e2cb70deb9f9a26a828643b373e0bed34b7aa4a3aba707`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Creencia
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:04.959064+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_3b7d0eca25bbc8d8.html`; SHA256: `d58f00038f221125d4a302c0f00aad913e02936b0100566939a334929887f78e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Crimen
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:05.446446+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_ef5aad6f011b659f.html`; SHA256: `f91ad9d1f953fc599e8a12e2191d59df17fa879537cd56feb79dd0f5c03bff96`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cruel
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:05.940965+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_6c83526ba0988f4f.html`; SHA256: `9cf6895ca18d29ce2ec7f338a402af9268403e81ac475c613189c9a7a9832099`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cuadrado
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:06.431157+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_4d01d931d6a6e0f3.html`; SHA256: `d79eea41da8fe90f5246cec709b6e693a50b9fbdfb77b5af8a78df266ff38ce6`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cuadro
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:06.909196+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_f4d898dbc0dfc47e.html`; SHA256: `47477ed9eb776f5081a50d80a408350b44d674abff2dcb64591356ab5dfe9128`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cualidad
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:07.396706+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_29d6ff6f2f57b465.html`; SHA256: `649e5004bd145565d6beb9de6a27694f1dbe89ef2fbc1e1e2dd596d4a02a4a6e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cuatro
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:07.940491+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_06e0161b39f42303.html`; SHA256: `9a8e29ee3b2c12f93bead7f56e08c25494ae0786274eb81330202f5763da2a30`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cubo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:08.418916+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_73b61d40030b8b57.html`; SHA256: `9136ca00109595f5c9b34091e5e91bc8619489a77e69c22caced0239002668bb`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cuchara
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:08.902210+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_898b6abd03845454.html`; SHA256: `d1a6669491d102549ed18402274a277944b6e32073d0b79dff6fe57da3bc8674`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cuchillo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:09.371571+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_4ae2d2ae5a664773.html`; SHA256: `dc6e48048c72f7418b3a6d2275ba1d6f1861798ec104fc92f4e8b8e2fdb5e515`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cuello
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:09.877948+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_46654c474948068d.html`; SHA256: `389f1515fd3ced0c35d1f715515a8d26d45eaca8aa23ba9c79841eeedca3867c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cuenta
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:10.345043+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_b68f213ab5a62993.html`; SHA256: `98e1fd22887dfe00e466b1795eea7a54ccd190d895fe77a8306dbccb3d2c43bf`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cuento
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:10.833508+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_c523c7096999d373.html`; SHA256: `27cac0e1e4401018027fd11182ca0ba9ae9939b3948fc968ce940c2437275bff`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cuerda
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:11.314510+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_1db57251346a1d93.html`; SHA256: `a6201bf38bf7755a689f9804a3774b08927788beeeabe8e84c1ed5a5ae4be54f`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cuerno
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:11.791831+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_50e2289f27568f7b.html`; SHA256: `29ea4731e6dba0ffa6e534958fe605ca34bc8bc43e242a8c4fa19b9a817e9089`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cuero
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:12.252646+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_6c340fc25937988d.html`; SHA256: `289897e898bc790a6737378f5083368efb14f8f16be4df0451f19f768c2a009a`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cuerpo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:12.745645+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_a970afb832dd192c.html`; SHA256: `9bb527cd88d16a077178b3b726e36870b954e278f20c223d7b68d0535d464309`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Cuesta
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:13.238226+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_7afe88291ef99e06.html`; SHA256: `fd103b8244cab321955ae1346a37cfb9af358eca7792b4ca7e5ea150228e72b6`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Curva
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:13.717968+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_218228fdcdb4e50d.html`; SHA256: `f7beedc095adc45e3693824e62adcd6eb2c581238e0ef16b6f033672f2c99e09`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Curvo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:14.200322+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_34ff355fa060e602.html`; SHA256: `36d16aac29e2cb8abc2b94c41d2940778a8bf840643e104ac926b55b474a6e01`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=D%e9bil
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:14.675292+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_09beba853cd5f973.html`; SHA256: `91b5902a024298a63f8347f66c9ec5b13844f0bd7d279e1e67da78b025cb97f9`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=D%eda
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:15.170508+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_46a5eb47027390cd.html`; SHA256: `85247ae21d92fce3f7a3f1791089b809083ec5d6aeb968048ef368061454eb68`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=D%f3nde
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:15.650341+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_4faf91d7a648b0ce.html`; SHA256: `cbb6971056376b2d0b7ea2d44c610b95c16eebab91cfc1e6135395e7084aa230`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Da%f1o
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:16.157263+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_8adcec38a12fbf49.html`; SHA256: `5c06b70d4df8c4d7278ab36fb423d83ba646e1abe3424db217197345ab4c0b54`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Dar
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:16.636185+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_aecff3c5102905d4.html`; SHA256: `96b87534d07cbf808050846a18de0d822aab52775f85125bc5d77cac6dabbf47`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=De
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:17.112854+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_24cb528093058057.html`; SHA256: `299202aabd26e79192a5e16598add86082c5d294e17153b8ee60d15780c83627`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Debajo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:17.612729+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_b311c25520a1ba8f.html`; SHA256: `8dd32933da6fae1f39ee30c199bb11bc82e81500a28480d054e35dbbc8721546`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Decir
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:18.082524+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_47929d12bf296e6a.html`; SHA256: `ee1d789e3e7cf285ccce2896c434fc169af81aca8b87b9821cebe858abd28602`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Decisi%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:18.555168+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_e671d86d35a08ee5.html`; SHA256: `9e95dbbe86e3338019b73bef1c0484c699468d61724b96acda1e501e4bbc3d4a`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Declaraci%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:19.049745+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_19999cadda7ae6cc.html`; SHA256: `1c762a2a4f42b4a0eaecf113d6a4cec952f13b627e02678c15e8440534873c90`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Decoraci%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:19.510843+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_bfb4be9467a45426.html`; SHA256: `382630ae07233aa995094e35e9cab911f793dec38c60a94c8a448dafe4cf7a6c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Dede_peque%f1o
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:19.994824+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_c9f68bf42c66f0de.html`; SHA256: `ec5c9dfe5c5c731b1dd84b24b646050da8fb2f24a1098debca369aca02c24ec6`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Dedo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:20.479975+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_89f2f9e0d7dd5a39.html`; SHA256: `f713d037d2e08cb1607a2880bbf0331bff8ad099fdd541ea2f06e9c7260a01b1`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Dejar
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:20.969249+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_7e9e589c41d207d5.html`; SHA256: `afea3e91f49201c467107c9c56f3e16899e46f4a0bf809b036f2bf2914ef8c79`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Delgado
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:21.447829+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_13a5842c1d26a11f.html`; SHA256: `21cb718b1bcd3705f80de7d6fe5792344e8ba69ad5a1813731116404f7a366e5`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Demanda
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:21.949287+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_7f2c042e13106d45.html`; SHA256: `1d478ee0b5e0eae14fcc2705d71fdf8e5822cc60bf4f22d7801b28da18671874`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Dependiente
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:22.424375+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_fa114b267e0c835b.html`; SHA256: `c31d970b29da51e7855a48e18a9846cfbbf08e374c95eb9b7a2fea3ba24ba42a`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Derecho
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:22.902809+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_ca7879584fe2b195.html`; SHA256: `445a5313d489aa750b8bc65057155b7ef1fb968df0d626d89f04f0e35286bdad`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Descubrimiento
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:23.374615+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_330e1148f6b6ef40.html`; SHA256: `ecfb46d8a4091e9df18d34a53367f8b5b45c89b81e83edfb93b4130769619d96`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Deseo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:23.856505+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_755e3e3f82a88aa9.html`; SHA256: `814aceb42c169071e69cec9eea0f5c79dead694bffcdb7c3b3f126b42ac5e7b3`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Despierto
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:24.326717+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_87b990b0d3330493.html`; SHA256: `ae7301fef2e029efb1b52faff36328a71bd222abe289bb44a3a29b4ac1cd487e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Destinaci%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:24.812392+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_9b21113c8d6b35fe.html`; SHA256: `fb4da4876513851cc5a6dc32f6f009aa9b8eba3efd8b180b881dfbae54427f4b`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Destrucci%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:25.287182+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_859cc52d54f7a6b1.html`; SHA256: `a1fd95902de8ac04089b6482a608be169b1c91ad7cdecad0ba4c69b22e6d447c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Detalle
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:25.766705+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_2ce321f7f6f25747.html`; SHA256: `d7c6771cde5e7b594943c294344c424abad052c35d72a2acef128af26466d884`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Deuda
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:26.287308+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_e85160e80155b855.html`; SHA256: `ce52d46bd80b1c40999affe69eed8f2e5e382f94f553d6c2942523daaceafd88`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Diente
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:26.769591+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_ff4318e398f8e327.html`; SHA256: `fb29f37fde145ecbcbcf1bf18299221d165ba11b57f3188dbd5cc55c548789c9`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Diez
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:27.240697+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_335c08a822058e94.html`; SHA256: `b2d7b699e0d16ea3619953aa40044df1c98b35825bc8f9a4e2a1ef97563d7afe`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Diferencia
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:27.728672+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_7b6f7b35f865f006.html`; SHA256: `2d189d2f6f0808c4535bdb4a30de53c060b0d9bce7f380d2aa81f16ebea026b3`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Diferente
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:28.218787+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_4d5c3b7246e10329.html`; SHA256: `524c87b08e26aea3682b51ec2bf45d4cc77132f447989bbc65d7471f8e869fd5`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Digesti%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:28.681320+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_0ac4afd48c008df8.html`; SHA256: `6b26b5b5f510598ea959ce804947c93c6f322d1bd2b0a485c3e8393c38edd772`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Dinero
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:29.174069+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_c25356ccc77427d3.html`; SHA256: `1410bcef114de9a2969e06699cc9bdee2f8a613d604daae718fd234b9e0f7e9e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Direcci%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:29.653479+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_13321987cd8bb604.html`; SHA256: `c5c0cf5742dc5563a4a36eb41816977542a326419614228a813e4a8f889e16f6`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Disco
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:30.144168+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_7b0fe15eaf0f772e.html`; SHA256: `09af618be6ac158e41741f00a42138b5d3869211743531b2a3ab3cc4b1ca1c71`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Discusi%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:30.628002+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_d2f7aa104f1451fb.html`; SHA256: `2d92bb2915896897751b1de4ac1b61c3c0e1cdb7a51a908aa97a0626780d10d8`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Distancia
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:31.148058+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_57b7e023ea7e9ae7.html`; SHA256: `76d55050160f7733a119cb8b1418bc468caea8ec6211f2dbe15b5d6af3870072`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Distribuci%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:31.629555+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_6d55000548be73f0.html`; SHA256: `962c2ebdf8802caa83a2bfbf3c6493f0235e535ad2318aa8fec055f4f1b883fc`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Diversi%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:32.116588+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_384ef3799662ab60.html`; SHA256: `ed70660bc17f0ee252da66e837a508a231bac77596f94db92aff7584a45e4f75`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Divisi%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:32.610148+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_756da52d63a42781.html`; SHA256: `c23eeca7d8e68440db4397c9797225dd43bbe7cf41b14bc24eb64c193706ad9c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Dolor
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:33.109475+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_dd4360b9ed9cd5e0.html`; SHA256: `4a441b033856d6e2bb08c59caf41ccb72e7b5a3fda3f7f095cbb6e70cb2c503c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Dormir
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:33.581062+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_ea1048875d3399c7.html`; SHA256: `56fb55b097e408b08ed77132f9bff14b039a375d1aa6e3c98dcc03755068911f`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Dos
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:34.076565+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_e8d2be6bb1736033.html`; SHA256: `76f0a9ab41198a7fbef3e8d80a1eab614fee0584750bcf996dbaede361c9b89b`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Duda
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:34.556669+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_3e48834f77da762d.html`; SHA256: `5edf0f2f85484e3500adf27700cd110f917fb516d92b3b583847574b000e247c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Dulce
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:35.053338+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_ac825240025b61c5.html`; SHA256: `e9c5151d9864430d578f979a0cb07d1adac4e9069563014a9810ae64176d6162`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Durante
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:35.547327+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_ef6e1c5be8d47da1.html`; SHA256: `8c5ea38da5cbf89f6ebafdf576197a6afd2138c3c7d309982a07cd4f03b49447`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Duro
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:36.026904+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_6bb69b65d2975173.html`; SHA256: `0e48a27f5f37456545f759c1b1512f22c47698b7f23ff67f50a9a93b9c0c0c50`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Ebullici%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:36.510089+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_bb3318227db9a7eb.html`; SHA256: `ccbcaf5ac9ecd0df63cc5d2c7c31cfb24027f0309002dcbecd702761c2421651`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Econom%eda
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:36.979845+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_a9ea059cb5017a62.html`; SHA256: `4e9855fd20cce960c17880baecde6b670df42eb7531a164641b2fe25f966989b`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Edad
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:37.465890+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_1e063a6dee4f7146.html`; SHA256: `30738b04d55ce8ad1641e04855a7ea0d84cd209f20ce74c831d21190664fbef3`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Edificio
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:37.943515+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_f5a8f01026b315e7.html`; SHA256: `913ce47dcd5d91d3e69df214ad5647b71fcb913f1b822fffebcf304070228a86`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Educaci%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:38.418688+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_d419633eb1c8ef0d.html`; SHA256: `11ba126c4d803e0f3d26a34c8639207b82f1891a336afe5fb2d75c1f322deae0`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Efecto
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:38.896631+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_640b6d53f7ccd9de.html`; SHA256: `d08185d80e32f673b2cb1764e671df6c16ebd84ef59f1a0e88c82c78ed74b9e3`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Ej%e9rcito
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:39.389165+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_5c22ceb32cae0e58.html`; SHA256: `b53566bfcbec0b334e13da6f2c10b568d6f45047ad76c1c5f98b288bc25bb681`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Ejemplo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:39.866752+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_a5d423ef1fa4d7b7.html`; SHA256: `827d2fcb757678cc3b7066bf981b791120fe00673870f313922ba6cd08854729`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=El%e9ctrico
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:40.332662+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_a524005c3a25867c.html`; SHA256: `a9d387e2ebe80eb2d674afcc40d485cf28632ce5feeb11cbaf32ba88128c0abb`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Elastico
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:40.810873+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_74e3048083d93024.html`; SHA256: `5760f682c9b00c6971c1786d639d35f30df597be2200fbd7ad38ed438814db3c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Ella
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:41.301700+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_85a67e26f889258c.html`; SHA256: `47f46dfa30d4755750aa8bd54b52a006ffef4797e5fc09576eaabc43ed65c7b7`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Embarcaci%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:41.786816+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_7ee26d0ad9e1135c.html`; SHA256: `528b3bd46365c8310aea14154c4814188173bad52f05138424d1555da2698d55`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Empresa
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:42.281815+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_c6aff9d755db23b2.html`; SHA256: `2da6a450ccb37fc6c60523cb8ffaba52daa368fc2898bf500eac95958f759370`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Empuje
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:42.756262+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_efa4dad1652f99d1.html`; SHA256: `798a54829081c75d22663b6108f2f761c680f550a289c75963963d412b05978e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=En
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:43.232229+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_e55b71368a11a489.html`; SHA256: `e9ebe3acf9a90145b88e45fb51c0ee44717c1c173705c885f50947c08a15f19f`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Encontrar
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:43.722634+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_04e4943c3d9c90b3.html`; SHA256: `92e1655f5e8725e997f32be9c7cd3bf9890c433aa988d5f26dc635d2510f164a`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Energ%eda
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:44.206224+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_2c72f51458f2c965.html`; SHA256: `4108a5a1cb753a6d14edbb90bb2e0f6a42a757115e50f0c658e766b56968a41b`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Enfermedad
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:44.683272+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_169f5e941cfb6415.html`; SHA256: `20f0c235ac4eca0039085f0411491a8b3a08e94bfa69251b4fbf7903bb957183`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Enfermo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:45.155711+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_e577ac470f474b05.html`; SHA256: `4a5678b5b2af9e795dcf255c565063e36a725d6e4d37d990a2d1be9943f09444`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Ensayo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:45.634967+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_beb2ddb3ff60932b.html`; SHA256: `21ffbd19357883a640f98d673de8c9dc3c2c5e94ef5077a39dab90a2259c815a`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Entre
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:46.114211+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_d350af53b7631db6.html`; SHA256: `b4bce1acf9751a667baa1495cfc38ce3890f3c256af148be13816a87802e8ef6`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Entrop%eda
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:46.578389+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_b424730b17bfc293.html`; SHA256: `d8fb92a3296e448754ea801d0b8ebc93a73c99c2a8ee896a3817c19dc235b312`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Enviar
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:47.063135+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_73409125208c0c0e.html`; SHA256: `caa920dca4947077f1a78c91922ef88de32cae815079f4988e9a7d4e26101ba3`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Envidia
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:47.529504+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_52750e2292332076.html`; SHA256: `18a1b92505b49f3f4de747aeb369a35c2742f7c58b5822d2970fa5ea158ea21c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Envoltura
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:48.039379+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_946d9711c57e277e.html`; SHA256: `72b8375931cc4240023cceec98167dc64fd01abbcd90d2c3b191baa6beb9bfaa`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Equilibrio
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:48.501090+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_860d42ee3677fe46.html`; SHA256: `88a47d9130681fd06407f252d80a6f52041ad9fac66d7bc09fc8c62374a64240`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Error
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:48.977129+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_7841ba6f37e57d0a.html`; SHA256: `3d694f7288fb742ea304ed6dfdd7de6d09f24ad8a6a0f8b99db446f81dd79ae0`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Escala
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:49.458779+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_077b00c959760b9e.html`; SHA256: `69628fc9a27c785167a38639c627de6f989a3e8068170300fff0ea3dc8a60b9a`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Escenario
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:49.937698+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_f8194e3812b1e5f2.html`; SHA256: `33c41e3cb1edc2b0b6f54f6b7093e8265db835f574a8fda98b93b92d471cd98f`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Escritura
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:50.443525+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_f9d7d82269f329f2.html`; SHA256: `0e07e6429357d1597b8690ffbadc8876c4d0fec3840d9a9236075ce074636f08`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Escuela
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:50.956789+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_863f13e77ca97023.html`; SHA256: `5883c052d31dd2c980a1219668c6559f4f8d42c2638e6a119bc75bc8ae071786`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Espacio
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:51.432256+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_58b3bc8048ea4474.html`; SHA256: `0ab8b02c402e4214094b2aa0d18c1d3cccb3f5de0f922c4a2a0112c8d893aa04`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Especial
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:51.906146+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_0423910a037c64f2.html`; SHA256: `8b66e14ca2782f3261d65682a124299a2af2191116a56393d574a04856d16c72`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Espera
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:52.387126+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_e1c6f2193c78ec7b.html`; SHA256: `0bfa5b51857f4eba5e9fec057e94ab3a13fc61489377626be4b13f610ce77dfa`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Esperanza
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:52.853627+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_bc6170676d00f249.html`; SHA256: `254fa6bd786012abacbf036ea1477569477296aec36f14b3e80323f402aa0226`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Esponja
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:53.339810+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_cf0967883c316dcb.html`; SHA256: `c0a802fafc2e7d2326bcd5433256413fb2854670012452f6810ed39b868293fd`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Esquina
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:53.814746+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_180045c1d5ba8226.html`; SHA256: `13a3b2dbd7ca62a48fe3e99100db0ab7e4978e8fd7aff28b3718243b121d68de`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Est%e1no
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:54.296202+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_1eb0b61bb4c8ba7a.html`; SHA256: `d5db533a98c0a5bf90e49f5863f67814477326164d77586d1f788fbbbc899676`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Est%f3mago
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:54.779659+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_d34c06f9b9b178e6.html`; SHA256: `41e1f327112919edf66a916e11abe6e4fe2f3a255cff78371fb88d578364f23a`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Estado
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:55.244232+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_036222dfc46364fb.html`; SHA256: `4bc4f956a21521b9269b6de041d75fa8a7d5c97304e92f8744aec4db71f686d9`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Estante
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:55.711033+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_8c060a1324171116.html`; SHA256: `0c6a64a3a7cae80fb4a062cb992a01249f7ce60fa5357164b515fe7d598fb899`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Este
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:56.175324+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_ba7b6454a5fce88c.html`; SHA256: `0ca76cbf02264f22730705a80640da20d85f3eafef77f7ec0680682faa160e79`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Esto
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:56.662188+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_ebde9d7fe1b08a17.html`; SHA256: `220e091292cc958b0b8e0bc46a74f43c7eb200fb011798e367b7124fb2602407`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Estornudo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:57.157354+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_786df34a4d7dd56f.html`; SHA256: `43fa314e5e201b8c7c93d54f5bccdb63e369694bb81490e3279884df568d584e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Estrecho
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:57.642289+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_956fdf0a4654e8ae.html`; SHA256: `26ccfd618364452f48c98b75f936c0162883d89decfd0ad1ae0571158a966f20`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Estrella
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:58.109123+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_4c486896c2091185.html`; SHA256: `6900d16b2b5760e406675736b2a9b050521a02a123c2604fd1150826ade9dcee`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Estructura
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:58.582910+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_f91aca923b8c6065.html`; SHA256: `38406f1a6831d14d1ecc303f78168b9df3694e540ef3bcf3c3fdde7d2fd759d8`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Estudio
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:59.053809+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_6f9bd3f31d2a180a.html`; SHA256: `cdeeaecab18b7548b032fd42041e660854f9251615f68d90c62a038cb10c270c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Evento
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:59.516205+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_2c52ac2b11e3cb24.html`; SHA256: `9a016630bab3ba27febf17155363754eb512822d32069323b0929f8ed29125a5`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Evoluci%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:43:59.998657+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_3bda5061c73fd377.html`; SHA256: `d4f508ce67231ff1f767909d15b6398e1cd7793348370abc7de29eaa43288ef7`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Existencia
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:00.495815+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_ac3e4228d5de0cc5.html`; SHA256: `3114c5687c41e8ddbd9535231b3889b3af479cc5513f2044d97c6811be2ae3d2`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Expansi%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:00.974246+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_c1ec595fe7056e93.html`; SHA256: `db2e3d77d528900d0d8ef81db744e7e15d44aa1db5e88f9e50ed6d2824c51657`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Experiencia
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:01.447329+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_089384f90af1d3df.html`; SHA256: `fc27f44b721a0db59b057b69bd125a03377db02106555b21f2704889399e4a1b`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Experto
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:01.933667+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_05ff47819e71c5d5.html`; SHA256: `3187eefc1a59b51c2b58332fbf514b9d0ec4dac5cf318390b491fc3b64394271`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Extender
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:02.401015+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_79bedec8c7373ba6.html`; SHA256: `2da4e922d85dd4c05e4eabdf670c8b34c89a4f01aab0b87dca71fac780cb1661`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=F%e1cil
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:02.885810+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_79aeaa57a6cc7d4c.html`; SHA256: `75ca9512c269c08eec5f689f7b9711d9672fe14e7451f5c31955e4d439641994`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=F%edsico
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:03.364574+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_7382b5f58a7247a1.html`; SHA256: `5f1663fd961793a9e4ca905d3d5edaa9684202f65165af8eefe01298d14731aa`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=FLOR
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:03.847649+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_b04bc2e236a73c0f.html`; SHA256: `a248fd93f39438aabac62dc16c81c5990cfe2403a0d0354663659f3e5b93f6c4`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Falda
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:04.324108+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_0669512001d1c77d.html`; SHA256: `b1bce3c8e89a3f8587949d152be86b2a1b8f3f71dad7a20b74ae9ed0b5bfde51`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Falso
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:04.827053+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_a5b301bd8df72446.html`; SHA256: `ea4cf3812c990b1d7d52fda86d9f70d506cce6ab759cb28b2d37ff1fbeb98455`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Familia
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:05.307712+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_b4d7486de0699a7b.html`; SHA256: `cee725b0d48e5b70e5544266270f2a03ba48d311c12ca339ee57884404804712`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Fatigado
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:05.783138+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_2033704ae58025da.html`; SHA256: `1d8dcd0d0dc5efc06048ea5ecd8a078f51f84727fb06c8e17ea3d195d7cb7d77`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Fecundo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:06.262435+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_c5e0d815aca89d2d.html`; SHA256: `9af5d82826e9f141c288508b94bf8eec3daa47f25258fbb459776ba6a21b543d`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Felicidad
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:06.735673+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_fa21159b1de41f7e.html`; SHA256: `4a023d88647cb544f305c2d11d61f4622b889a4310a31f57901e08a900a70689`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Feliz
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:07.236272+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_9a355a326b45532c.html`; SHA256: `bdd064699a23eef465651483ac0a620a3c10910c59bddee7ed6b9949793fc77c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Ficci%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:07.717542+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_a4f20622389e1e9e.html`; SHA256: `7558fa19d7d4643f9d5c9cad26f951418820354a5632cc7f65badfe4d38a7fe4`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Fin
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:08.436066+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_76608e80dcc4535c.html`; SHA256: `9c9773f8d161cb471e5d7b1f801b85ca552d8e6cbfa7f8aa8dcf313ebac29966`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Finalidad
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:08.916975+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_8eba12848cbd9622.html`; SHA256: `c1d6e7830d07a5c7a1e1ba03e3eef62f5ad8f72e7703d1118da711b155620f40`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Firme
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:09.408174+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_9d61bd0097c74c9c.html`; SHA256: `b666717ebc607fffe81c0e19cc1dd569679065589e6ad1711338d75b4c3d277c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Flexible
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:09.904226+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_f04a25e3e55f53d0.html`; SHA256: `8a66b240c39332680216e6fe77c11ce4457494a26eb3b2cdb2e5bda6a39b9c95`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Flojo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:10.371463+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_f35db44f3c71e4a3.html`; SHA256: `72deeae57ac7afcefc277e00baf85b2d4deaccb4655976287a3c7a78f184b52f`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Flujo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:10.851965+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_a1ea861b4f12d3c4.html`; SHA256: `c6e13b808dcd17d8991a4bfd8327d07c2709c680e425c80f8f9f99fc8a141e9c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Forastero
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:11.332562+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_faec8b8ae6ca3bfa.html`; SHA256: `3049ce327314ebab6f81d106f68b030b04af1cfa8cc29d4a97cbcc17c89f38b5`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Forma
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:11.835377+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_646648b7617ef91e.html`; SHA256: `bf05e05fad63ca84035dd27ef2a214d312a863ec01e3d2d70bf3578c6b95fe18`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Formaci%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:12.304857+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_bcda6ef827f29eb6.html`; SHA256: `553dba5849eef360ba14c2fb88dce6d4f339ae5d6ae8bec695916e57c1ac6ded`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Fr%e1gil
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:12.775710+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_8ff737c39ec659db.html`; SHA256: `e3899e60668485539ada75f14412fcf7b21daf363800d7c5c6e013b2014c31b8`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Fr%edo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:13.271865+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_856c507a81926d12.html`; SHA256: `005cc15c1f957ddb0d1f6c05574990dc618b9304958dc6adbb49d4ed146966ac`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Frase
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:13.762425+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_3273e17a6110df6a.html`; SHA256: `49bb26d20f6639af32dcbe8cb3d274503c6e5ceb79e92025484f269ccbe93d4e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Frecuencia
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:14.246786+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_19f4cc385c7a3beb.html`; SHA256: `2270c7e8e6ef970446c3341317f5922c305db1636021656f23999fb47a9bd5f4`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Frecuento
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:14.722961+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_2404cdb8eb22daf7.html`; SHA256: `2febb880046d66f67e4ea70ef2ed5ff90f8112c11d69d509e05f574562bc5aca`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Freno
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:15.199861+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_a9e5515580b6848b.html`; SHA256: `e40b08403e88b90aa68beacf84676d9d0fef6e18357866ef536bd63dc02abc56`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Frontera
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:15.689548+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_26e3201842def235.html`; SHA256: `c9f75f21ab8366ce7027fa1cfb5d1925a1db7d272f86da398537b5e6744db3ff`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Frotar
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:16.177079+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_5ed668b2566ec7a7.html`; SHA256: `558cacc75de8a5ddc1a772fc52e985347f0afefb1a69888b54a94ceb831cb7f6`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Fruto
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:16.694736+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_dbef441cf2df32e6.html`; SHA256: `38e8196ad6a4fa3a51710a765d59eec91338868a1492d63e855639456980b272`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Fuego
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:17.253099+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_d9b338cadfb00387.html`; SHA256: `dfdc72c14cbbbe2688e84d7b40601cc61bac1661e915acd92387f5a70c29c1b4`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Fuente
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:17.792894+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_f134d0a97203c5e2.html`; SHA256: `7b4590156761fa7d06e8bb4d7f133855811c493aca3c58037511d4b08031dc53`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Fuera
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:18.280438+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_4475efaf6517a88d.html`; SHA256: `c8f9aaa84f3a76c9186b4c93503cfa4bce23208cba3faa5f8ec6d88a9f4597c2`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Fuerte
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:18.766328+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_d0905f8d6b04ef26.html`; SHA256: `c5ae27bc1f4400fb66b44d98655fcd863e7b0aed2abf347a7d8e8479d6fa1d64`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Fuerza
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:19.243812+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_113c46acbd63e6cf.html`; SHA256: `394ee75e334f25119a54d0277888a16b0213a2be58763b02e0d9e7d9723104ce`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Funci%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:19.738860+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_134f79c6d357e5ad.html`; SHA256: `02c291273712cc31f700fc26aebf2c9ac878496cb9180134ddd7a8fb2b3e9bf3`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Furioso
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:20.215331+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_b9caf0783f564067.html`; SHA256: `a55a5a0d4be422fa8e8e327c4fce5894a939eb1fd90887198a53ccd329ac3663`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Ganancia
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:20.717367+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_6fbf712bd48ed4e4.html`; SHA256: `bb3f566f5b4e9641c066595b362ccad5e24214ef3e570891097a16ca5a808692`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Gancho
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:21.193654+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_07e6040a841c4fbb.html`; SHA256: `be7d2f0e06fdf1eac68a4828b57e14e033a68fe98e326f1c785edca2ff00607e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Garganta
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:21.678370+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_d1a31e5d58155e60.html`; SHA256: `9b05678309d8e27b945b229267908d09a80f7682ec70afdade3defd6472cb3ca`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Gas
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:22.167003+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_11410cf9e06a8f41.html`; SHA256: `8a60c5b882ff67f788b1ac7ea7da4c319f1d71a86a204e93e5929aa09d1c0535`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Gato
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:22.652979+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_715c5a486dad8f38.html`; SHA256: `1200b389b059925df742ca98bb72ccd4d570d8d77d20bf07464cbed19f1a897f`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Gema
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:23.149865+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_750b1a3950d11eb3.html`; SHA256: `2739f150a15074e2f3ff70072b261962b85750baac0355f7647bcf76f1242aab`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=General
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:23.621299+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_34f28a3012693c24.html`; SHA256: `3c887016f66ba90075231ef49e17dc1c52a7226c8bcd1990e0037740854cc5dd`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Girar
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:24.107756+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_5f6d95a255e796cf.html`; SHA256: `bd5b8353a86b0c57e0610f55e4245d245f8bc141d3537f93bcaca79a451dcc30`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Gobierno
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:24.591156+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_d4ccdf79e543baaa.html`; SHA256: `d421f6aad9a774aeec7bbb894162a92b6cb41dc92a84a4eff6ef8cd77ab25c01`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Golpe
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:25.090373+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_6d7ed92da6952b85.html`; SHA256: `a12391f9ca7d9621c77d0d712f9e593adbf2fcbb2fb2cb6efc3e75c42d5d5c5e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Gota
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:25.563027+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_99aa036e936f11b4.html`; SHA256: `0fce340bd1723108fd927b063ecbe96c843d973e15628605d31ff781d00f3287`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Grado
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:26.042792+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_b0972d0756e0199d.html`; SHA256: `0117527d6f63cea0b479a45ead5da345de585fc5157980cffef9ddba5c81e9cd`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Gramo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:26.511204+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_3feae11ef1469229.html`; SHA256: `ebfea38b622f45f4acd2cb06a4601058aef790f6d9159125506c1867060064a4`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Grande
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:26.995751+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_6fe3f35ebd98210c.html`; SHA256: `701d072148f13411281e9eaf1f7d55b00ee828c7ca98c3c6ce3fdb8325b8df83`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Granja
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:27.484856+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_c0ccfe2555909097.html`; SHA256: `7a664d32538529174e1fa00553716e35c26294e9ab3d8474eb61846baecb3518`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Grano
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:27.961467+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_4cb50a006d059625.html`; SHA256: `c8d1cba0f62a6fed3a872f0541761a42e36b34ff693a16bb7fbdd07d30f029d9`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Graso
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:28.481595+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_522e02267117f28a.html`; SHA256: `e2a16d7df1a6dea1508a27ed483d414f5a8b12063244ef1d56e7306abeada395`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Gris
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:28.966999+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_a8e1b7bfd0c55846.html`; SHA256: `4bfeba9f191f162b147c2e85dc25651a3d8ab81b0626a23a4fd7c8fd14b6292c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Grito
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:29.452660+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_40b941bd4c28063b.html`; SHA256: `8ba570b791ee79d0b42f7fec05a9e08f60eeb930b7c71075677035d47f57ff7e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Grueso
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:29.923032+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_4d95447c9b2d6837.html`; SHA256: `bcd422f3d4eeb6c9647d1bcc2ecaff830fb1d419a9dbac1407898387d0af407f`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Grupo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:30.412877+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_956acf10c324c71d.html`; SHA256: `fce32a3783a4209d0d80b693cda9fd7213383aba4407dc713b611932ea270533`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Gu%eda
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:30.909842+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_8577ce08800e7d69.html`; SHA256: `9ed8a8af128b504ad07d5479c0f9ae3be5e5a3769af7e60ef09d19cad4bce5a2`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Guante
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:31.401988+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_4aaa8a54e1a1482c.html`; SHA256: `3888b4f1660ce66568369b9fc6d3bb62e443cf455c61e1644e3162379600fe33`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Guerra
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:31.896262+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_17541201e7ae086f.html`; SHA256: `51d2a4995b67de98a8035c549bd50354180ed84bcce25a53c2a7dd5cd86a3afb`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Gusano
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:32.405287+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_caad081494b88e2e.html`; SHA256: `7856ec4585e8874707f682fbd2fc514f6e41e1732b6092b607b6b01f84ad9e8e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Gusto
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:32.879230+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_238eb6b7c78b728a.html`; SHA256: `64817eab6b1afde463dbafa3705cb5034338c16ed8e10a115a1c2c367ce8989f`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=H%famedo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:33.366508+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_eca0f94450e5d4be.html`; SHA256: `69abf5e74ed890c6fa3163a44d1dd227abc886d1bf39606d879d5f525c9fcde1`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Habitaci%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:33.879912+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_fca973e9d264629b.html`; SHA256: `17cfb43990268dd078f3ad489438c4f3d3adb052e5c84fadae8d09302d147fe3`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hablar
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:34.344875+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_b3f7b0ca11dfd997.html`; SHA256: `cffd6801ddd0e6917deb3abf9c843b92ec1fff8502ee5aec430776d1480c8998`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hacer
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:34.827904+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_b78efef303aa34b7.html`; SHA256: `83c4a9035ae30a3b81e430938741ff3d61ad0ce1c99cf58b6e0199d8c62eca64`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hacia
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:35.310463+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_956f40e038a0930e.html`; SHA256: `10466a07bad2901602dafc3721a365946d9dbd440adad90c44df75e18df3eef0`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hambre
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:35.813307+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_e1faafef82448dde.html`; SHA256: `566b74954db99ee5d55ca178129054740acebd15436541c42f9507324b801939`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hasta
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:36.282644+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_dbaa5f1c086fad1e.html`; SHA256: `0be8a4c0375a6426102048901156d3ad1c2b63380994f2adda8d6148d7767e2f`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hecho
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:36.758507+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_6fb48baee8b4db8d.html`; SHA256: `bc7e8e309f043a89771c9ef52021babd3bb570606ed3c8f71962c21256462b5a`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hembra
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:37.250779+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_7f169fc67a8c6970.html`; SHA256: `53fa73065831f4926f9281dfc478ee1d0903251a6847657e693d59d1e9da984e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Herencia
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:37.717636+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_4df087c93a6a8f28.html`; SHA256: `2ec804933f0320daf3fa66084078a360ed85b85b2adb3f7224ccc774a9d68e60`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Herida
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:38.192696+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_211c2f2bd74187fd.html`; SHA256: `b7b1c3d5be95fb7db72cf207580fb168b83a90d66e961e5dd4bc827f4744a9cb`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hermana
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:38.682163+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_4c444169bfe19e33.html`; SHA256: `ccba719263a7eb400574ea5e2b1c7b429115a648b1cfca7c5b9ac6279088196d`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hermano
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:39.169476+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_7b47288f8d370aa4.html`; SHA256: `c09f31085d114c2fc63a1b5b3ee1ad4fe4653d1292aac156dd6864e9604f429d`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hermoso
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:39.627417+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_1f5cad3e04d198d1.html`; SHA256: `6f59f1363a90a779aba1974ad2ed8abce1ea03e4177aa562bfe6dc14d6905dfc`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Herramienta
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:40.114258+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_cff5fd9c56bb675f.html`; SHA256: `b4fbac3cc28f4930a812f22854da62973ba1182f720a880719998295833f0849`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hierba
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:40.595657+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_325b5dbf4e4038cc.html`; SHA256: `d9d8768c934f03a344e287844f456f84c5704b9693b50e649403dab4f86c4478`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hierro
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:41.080767+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_3a5eefed7d17439b.html`; SHA256: `b770f5a911a247effaf2a721d1ab9ffafdc0eda0a9624d4d6e9ecd9653fdca97`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hija
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:41.564819+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_6d1a4ea0ad3a9c26.html`; SHA256: `264e9a095b1e3fb5991f14c29cf8222d9db605cdc166b049e32a40835b652698`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hijo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:42.022569+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_8d21322f0df6a587.html`; SHA256: `7cdd1ba91dc86b5eb85a2fe1cd98cca6c43ac9a87dad80d618d90bf820626160`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hilo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:42.522210+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_8a934119d6356059.html`; SHA256: `708bc36e26c57242472729de37a81dc390453b9e15f369c24cc883586a0226f3`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Historia
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:42.997397+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_a482042ecef936a5.html`; SHA256: `4cfc3ee2b1bbfc5e4cbc6dd22eab690de25321c9f6ee000fd92fe40437a1be78`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hoja
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:43.484062+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_eb104988882ab10a.html`; SHA256: `958a1f9742c234c2139c5f9c6df6407a36a660bc060812b48e621fe6109ee03c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hombre
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:43.960361+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_4cb9f98dc4d17404.html`; SHA256: `bcf90e9f465f9c90cbc367fc8dbc6e8a79a73fd8cc7c0f516c8bee7497b825e9`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hora
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:44.454052+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_1cdc63b7ec690c58.html`; SHA256: `9f29166236602c36d364dbd25879f3d7ada3470fbae3a6fb402244b2d4910aac`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hormiga
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:44.928836+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_3964ccfe6a5b17bf.html`; SHA256: `f6bcaaef57baaef834ae50ad31e1e64cc56d04bd723e0cd74ef62feb013b0491`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Horno
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:45.419521+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_433540443246c792.html`; SHA256: `6b07568f5e6fd60a7c7543bf2be842fdf75373ba963d5bc5e7ac91442198a860`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hospital
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:45.894613+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_248030c1c80758c1.html`; SHA256: `ffc655d6a0012cdbec9a3a0332b54cea63883710eb7526762f3e45d31a5c797c`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hoy
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:46.389433+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_fc5d433804ea1064.html`; SHA256: `f8d06f009153e2c9c96846bba1757ebaccf144ae7fc9fe614e2be14573104772`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hueco
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:46.865449+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_5b3994375a6e6947.html`; SHA256: `8157afb06cc3f3fff14b1768ae0fa81a3831d7c790b03b3f8c4b4739c7b66630`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Hueso
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:47.365528+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_c8d2f183d59ad5c4.html`; SHA256: `4f5d86054c4bb5a73a12e232da8016324037c5d377d51cbb9f4850d3923fa7c1`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Huevo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:47.848808+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_86b70f02c8826e2e.html`; SHA256: `069a228243a5384752abba68a923ab9bfd18f51a2e79722339e955421fc5ddd0`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Humo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:48.323440+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_61c3ca1da593b4f1.html`; SHA256: `d1bf9f45074f4a14e554d67b407a0d9b8d83a0bc557a7830106e480de551112d`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Humor
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:48.805909+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_3bd946738b67b1e8.html`; SHA256: `55e848b06cc15378f3549cc69d9a35ad675bdbd543ebf8a5af84ccc0e28e6560`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Idea
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:49.280661+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_02c00e56f2e086fb.html`; SHA256: `2c5cbee410b4cf27c64eaa1c35fd6755f4d849c9be6ad678954a3c1ce8cf2abc`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Ielo
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:49.769732+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_508947941dd347df.html`; SHA256: `a374932a243b769301bc43badff25fff559c27efd2533821ddb325fa2e88ee33`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Iglesia
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:50.263734+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_a3585d9cab3fb1a0.html`; SHA256: `fda7ceb039d140167a8cf8d9e605c1f17a27a5f6e9dc4746f2ba51abf974afdd`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Igual
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:50.764833+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_178dc29a73e32963.html`; SHA256: `79a347dd1645882a946fc36c329901dfadb192fbbabb68f4327ab5b04982d6f3`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Importante
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:51.251092+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_237995473ae9d217.html`; SHA256: `8d274e9e93ac25f1eef05020b77e8b638f0c4b0d451237a07632385dd8594cbb`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Impresi%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:51.727936+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_df59e6d01ea13679.html`; SHA256: `d461b3bd31bce94d5b2b858a3221afcf59e4f29f3510a8845c1e460c14187830`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Impuesto
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:52.206687+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_67653d826ecfb8c9.html`; SHA256: `98fadf9149de20822bc3f71d35b23160c8203f5ef8c17f0dfe5b6758ad17d819`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Impulso
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:52.684437+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_062dec9273a82e27.html`; SHA256: `bbff5793157e0a94984e1d747e3e0f551d86509f4f9e74448e006d587d26e26e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Incendio
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:53.188433+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_18487ffba789ff3b.html`; SHA256: `3b937a4f5e51c9696723254fda98c3e68f83db7c6104aece5eba71f84f8001b0`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Incorrecto
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:53.658781+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_34796cfa3bf0ee5e.html`; SHA256: `bed819856c2960cb80d1b7aff7afccbb6ae439a5114b1792fa341d1c954f200e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Incremento
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:54.152223+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_d53960670a00f4b2.html`; SHA256: `ec4476d2547405e41592732dc212220943387851e123f754896f95b0dcba837a`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Industria
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:54.631823+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_94e07a346d6a9f47.html`; SHA256: `2f84e3f196f88e31aad3a18963481f3e4814e673746cdbb771452639396bcaba`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Informati%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:55.117141+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_7e826fd373a4d5cd.html`; SHA256: `c9c98c6563ee8fe6f53286e0987ce5dd295799528432d8f100bafbda8488a4c3`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Informe
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:55.616661+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_492570ed7d9e577e.html`; SHA256: `908056bfe091fe84fcc59360a016c2b2ed684649a0e0624e0c770eca4dcbd279`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Initio
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:56.101936+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_84bcb4dbdd420657.html`; SHA256: `8cc66a659eadd47ff1b73e36cbfafd5a2029d2f42fcd9f20837b74753e0625c0`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Insecto
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:56.602608+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_ac712cb2596dff39.html`; SHA256: `b83cc77e193616f34f38e1ae61a94b027598536073099cf91f058856c66b3b95`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Insertar
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:57.076541+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_957183527ba0dd90.html`; SHA256: `0956f249ed1ac41b8ce2a78ad8b5902aa60e9c2126fa3d0f2f6b8b34ffe860e9`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Instituti%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:57.562788+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_3c4ba1a64db5e32c.html`; SHA256: `233728c7989033b4750cbc015eef94f12b798ea86e0c7d9f93faf56517a16378`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Instrucci%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:58.072664+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_bfb5afca4a5824b4.html`; SHA256: `9d22d40916b1f44c6fd5579dda54575af797723c4862640eb4b92204b3a45e28`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Instrumento
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:58.808578+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_0cb9e8432bd09de3.html`; SHA256: `151f0f3290dcf107cafedde1e6ac5eab11c81ce3a69163ec6a9f0bdfa44c54b2`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Inter%e9s
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:59.285689+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_928ffbc0542b8773.html`; SHA256: `7a63ab83d80012acc217c33e8310ecf34c3a99e77bd8fe07a7940a44e8dc6556`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Intercambio
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:44:59.768041+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_2422f23ab52ef05a.html`; SHA256: `f2476d29a08687d36cf305b975da85ec6a876fb9c87f3ab8ad0874577c8d8282`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Interior
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:45:00.276599+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_222f1e22b0397b4f.html`; SHA256: `f898d2d83902a5d4d34521d58208094e5c988e8ca71f73b703f261cb975ca83e`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Invenci%f3n
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:45:00.775281+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_fe2cf80e4d9917f8.html`; SHA256: `8931706b77d23d71d7484ba15634abc62dc4b68de7c3a2f5978753f627c3c754`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Invierno
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:45:01.257302+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_0048e84a55c342a0.html`; SHA256: `644e8b390321519bf07e66e557b1a09e102a639a19c77f87bf666a01ed3690c2`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Ir
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:45:01.746653+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_es_history_333587e63579f6c9.html`; SHA256: `4032b4d2c3612f72bc1b28be1e311a4bcce97246531d3a70c231bed3aec9e19b`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&cmd=full&id=Isla
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:45:32.609244+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw/v3_es_history_1ba6997df2710d84.html`; SHA256: `7371e0b092767e364a29789cf98b39244f448592389fda59aa4ee41df1236699`.
+- URL: https://wikiservice.at/dict/es/wiki.cgi?action=archive&id=Acci%F3n&cmd=page&version=1.1&edit=1&html=0
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:46:03.477488+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw/v3_body_c9aa21f35bf59cea.html`; SHA256: `7371e0b092767e364a29789cf98b39244f448592389fda59aa4ee41df1236699`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=16036%7C786713%7C794775%7C807252%7C236415%7C658252%7C658249%7C141478%7C565598%7C159571%7C332735%7C190268%7C727457%7C714469%7C196214%7C295450%7C342125%7C778872%7C323905%7C9796%7C754163%7C718955%7C733369%7C750950%7C744411&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:46:03.977375+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_revisions_0.html`; SHA256: `c1f7b465a6556225fe5e9947967163cc5f686d0c1f0b4456b7556e20a4d06a8b`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=750678%7C787562%7C788489%7C788490%7C756060%7C164903%7C360995%7C788491%7C788492%7C447849%7C787560%7C788513%7C788515%7C696126%7C762363%7C779102%7C652448%7C101324%7C217560%7C569491%7C35525%7C248509%7C656299%7C808306%7C797564&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:46:04.416048+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_revisions_25.html`; SHA256: `c1f7b465a6556225fe5e9947967163cc5f686d0c1f0b4456b7556e20a4d06a8b`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=797648%7C327215%7C206102%7C206103%7C714462%7C327216%7C30349%7C13163%7C563352%7C702697%7C763714%7C773437%7C13832%7C541499%7C546516%7C12819%7C755737%7C744795%7C596669%7C359479%7C774389%7C567119%7C593824%7C705040%7C392502&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:46:04.813573+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_revisions_50.html`; SHA256: `c1f7b465a6556225fe5e9947967163cc5f686d0c1f0b4456b7556e20a4d06a8b`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=354767%7C354770%7C39422%7C758894%7C749414%7C7882%7C197408%7C237658%7C247304%7C763705%7C726759%7C788661%7C763706%7C654116%7C741986%7C679649%7C679648%7C178236%7C178163%7C760635%7C159548%7C13069%7C525746%7C554971%7C201510&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:46:05.204106+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_revisions_75.html`; SHA256: `c1f7b465a6556225fe5e9947967163cc5f686d0c1f0b4456b7556e20a4d06a8b`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=16036&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:34.337758+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_16036.html`; SHA256: `f68a090756b7c6bbed6ebefd8fa5cd0c2298fa755a9320f57450a77c662b4b9a`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=786713&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:34.791857+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_786713.html`; SHA256: `70e6a9f596fbf195dab213bda0c6f61ccc35f97b23fa694270046634ae79ec39`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=794775&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:35.208140+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_794775.html`; SHA256: `83b58c013ec4bb333418d7468cd5919329dac4338ff2cf5c88c18874b3fc13b9`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=807252&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:35.600984+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_807252.html`; SHA256: `ab1a0fbb3a20d9a115e371e1bfb278b9505433d2eaf23c7ba6d94b551ee4df93`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=236415&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:35.979233+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_236415.html`; SHA256: `0db5b2560563e5729848f89b0158cd735e415b389b747a452ef01dee30de71f1`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=658252&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:36.449912+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_658252.html`; SHA256: `b4812ae91a5b9afb4f93d93a3b07dc202866434ffafbca00123a8db3a2d11f29`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=658249&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:36.882463+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_658249.html`; SHA256: `f662e3cae368923c5015d25df0774539069d33cd7e7e49b12873da14180d6b89`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=141478&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:37.249610+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_141478.html`; SHA256: `9174a8f54dc5061d60111dd8b3eab7efdfccf6703f473f75576f2e35996fb39a`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=565598&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:37.651463+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_565598.html`; SHA256: `145f0f31f77972a0af53688414df404dcef81c2642b14433b8fe5aee5d7f6339`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=159571&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:38.070312+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_159571.html`; SHA256: `d9ac45659c74eeb4ac362990b35b94ffe311e0e446d32f244e16a019dbc79359`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=332735&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:38.523498+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_332735.html`; SHA256: `bc78139bee732f1c6ef60794597be59156ab0031596347eafe87aa22ff278fa5`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=190268&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:38.940301+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_190268.html`; SHA256: `ca4fbb2acbabe6092b8b4fb5a30cf2e2fe60864d6aac3382ca41f43c0ed537a6`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=727457&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:39.357447+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_727457.html`; SHA256: `ebcccec4affc85caa7034781e6f4d2f31a508cf3bf8531b63e07134829dfb3fb`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=714469&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:39.811367+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_714469.html`; SHA256: `005c861f52c7d8f55218799d8f73ba445efe283c1aafaeb39ee0edd08ee7d23a`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=196214&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:40.213011+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_196214.html`; SHA256: `ae9a0a861aeedffa8817fd14e7fb6ca7edb3a1135e378c3957af67c6d384fda1`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=295450&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:40.630998+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_295450.html`; SHA256: `844e6693e16a152e57d59a582e8fb252ef9d77153a534957e3e7bc0db61e8984`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=342125&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:41.072807+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_342125.html`; SHA256: `72a4c31cb6a4dec6c2cc4e617ffc49321a511a589de91acf6fdd0465c6c200ff`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=778872&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:41.473935+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_778872.html`; SHA256: `f620acfebb9816cb64a02635b35af2f16066e1b5168026cccc78cd7ac9e0650e`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=323905&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:41.936950+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_323905.html`; SHA256: `76335fc90e5e6e5670f6b6c82886a08e05b6a8905a4e717d374b9926145b0f19`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=9796&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:42.459409+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_9796.html`; SHA256: `385ac7bd4b25526cc1271189f312d28b967fdd4084cd15a488dcf7288a04f437`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=754163&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:42.911201+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_754163.html`; SHA256: `f37f118dbfd880621aed630454b25bd80a5b17163c94bcc3f5b199c6685ada9f`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=718955&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:43.310416+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_718955.html`; SHA256: `100e63a199ea84456bae2c745670bcd833e87581efea30de5539c055f89847b4`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=733369&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:43.704604+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_733369.html`; SHA256: `2a6b2ae3d1165c2cd48e22fb8e400c6d722673ba8bc08cf88fd4fbfc8c5baba8`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=750950&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:44.123427+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_750950.html`; SHA256: `7eacfbbe8bbaf3bab7c6cc1fa90430966346f5056e7b7ca44e81b4ff8ac2518c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=744411&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:44.541942+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_744411.html`; SHA256: `4c88de95413ac14edc1b52ae682b726ca968b05e9c37fa033e6a3c324f502cc5`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Fenris2010%7CFrosty%7CJabberwock%7CKaint%40yo%7CMadMax%7CMagicBus%7CMrX%7CRcmurphy%7CSikon%7CSophia%7CTheBigCheese%7CTheUnicycle&usprop=groups
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:44.989052+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_users_0.html`; SHA256: `5445bed552c5ce8ca728e49afb7d93f5d2117dfca4225a7ba3a021ab8af0e642`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=750678&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:46.362862+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_750678.html`; SHA256: `03819b63e15744a8c86c4c04620c988f755e670cc1821d253a17714f29f4aecc`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=787562&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:46.796751+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_787562.html`; SHA256: `cbca927bc8b99bfd4f33e83183979d90c2d05a5aef48e0a84b2c0e19072275fa`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=788489&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:47.210329+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_788489.html`; SHA256: `0394fb16d4b4a29d131e2d79962c4219a2c3a748ecd303a7612f897e9111f967`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=788490&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:47.620879+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_788490.html`; SHA256: `4de841539779e48dc9707a76b436e70396b6930f12d5bb7f678cdbd022f52b10`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=756060&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:48.018604+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_756060.html`; SHA256: `6f89be4b03532c7ebdcb0b72e5891dbb1f13c2aed025811a405f94b55530c156`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=164903&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:48.456846+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_164903.html`; SHA256: `049fe3b485e27212e838ec022a6de3ca050ea4de39ccafe602444c8ed3b9a7ab`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=360995&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:48.894629+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_360995.html`; SHA256: `e27e67d2c56034786abf0e3016f3bb2e5de60a3c634e465ec1888010aa45b5ab`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=788491&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:49.318745+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_788491.html`; SHA256: `6d64bafb3eb51a572475751eede89c8398a090e447acbc29018b6fde3e04f42b`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=788492&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:49.709041+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_788492.html`; SHA256: `07e8a2e707419e70a695086d62c333d68e148ddb64e374b1f5c8a840118fccd6`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=447849&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:50.090034+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_447849.html`; SHA256: `8d890478b6329040fff6ec8ed2b72084cc9029f8f1ae3e9a900daa981db6e9b8`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=787560&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:50.511769+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_787560.html`; SHA256: `6807527017eb1f11bb0d8861900c43dc125caa086dd31e6d03b3366464cdb1e4`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=788513&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:51.921855+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_788513.html`; SHA256: `d74490bbbacb31c0be0a24ab42ede796c78841570e67cc4dd538bbc4d5b2561c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=788515&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:52.361231+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_788515.html`; SHA256: `cc51259260a8d4765896a7446ce972ac1296d4680b6c33d6c00725e279116e55`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=696126&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:52.754596+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_696126.html`; SHA256: `13f4c80a506a3eb966d6f9cdbc5dcc2afdfb8048f4ede7f7454bddb7d65c10ef`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=762363&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:53.190169+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_762363.html`; SHA256: `42c5d2f4f011b26f44be3f8b507254e1b00511b5457985097c45a0b05a283483`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=779102&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:54.618010+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_779102.html`; SHA256: `56f5c63de5fec8172614a1b24cf7fdb53a76bb60f1b57525175b559c41a37c0f`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=652448&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:55.024051+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_652448.html`; SHA256: `357fe547934b35df768799f6d0d0e6935c140682db42632c9546ccaeeb16f207`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=101324&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:55.420869+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_101324.html`; SHA256: `ef90dc610e54c72f334887ccbf0f4a719a6e7a7a3ea288c0745fbce19265904c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=217560&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:55.843225+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_217560.html`; SHA256: `437eeffef26c213bdef8af6b09e4c85a2b4f2d76f7db67fb3ac4118b905c11a7`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=569491&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:56.276968+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_569491.html`; SHA256: `3566fcc5d54b41a08c62f4441852e1d78e8b39a37331744fc4f7466f5bf208e8`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=35525&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:56.742418+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_35525.html`; SHA256: `b15d1c571f55a2549a1a35fa748ea426ea024e4835a802c6edb48f4746f17a4a`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=248509&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:57.183858+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_248509.html`; SHA256: `568a467447434b153701a478f069900f2ec9f0cd7d39ca5a682bcac37daa78fa`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=656299&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:57.583077+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_656299.html`; SHA256: `2d34a1537616a1625ae68d55781cef0ad7453daa85b425ca00912656ad580a78`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=808306&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:48:59.863764+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_808306.html`; SHA256: `46ff4d69ed92fc84a2aea11c019724890dbde9db000e7776c3cdcd83a45b3774`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=797564&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:00.243413+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_797564.html`; SHA256: `2c1ce968930fff47aaf0f019f37c4257e82da6a80f1386c7187d6e64eaa42bb3`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Cat+the+Colourful%7CGergdown%7CKeejamdub%7CMadMax%7CMr.+George%7COPOSSUM%7CRadical+Rocko%7CTheBigCheese%7CXamralco&usprop=groups
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:00.693543+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_users_25.html`; SHA256: `d5951cabffec3903e7aa8201cda9651d2849d7dc43e212dc914b255c7d0284b6`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=797648&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:01.084226+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_797648.html`; SHA256: `5ccc0f45af867b49b021aa12ae723daf1a4dc6b78b3b109eff5fab960f8465a5`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=327215&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:01.479186+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_327215.html`; SHA256: `8c5ad23830cf1ab989f0f9989fe0153356f7ecc2958b5871a036733b921ee0db`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=206102&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:01.862597+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_206102.html`; SHA256: `332586f398354ba7e250be199d1bd7a25662b5b1b13693a4a0931af019d22d88`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=206103&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:03.307844+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_206103.html`; SHA256: `c3121b11a65628db72ad6b2c7d11d71cf79ddee8ae31b0e21328d7c9921fc71c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=714462&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:04.702240+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_714462.html`; SHA256: `90e99f14172a1fd99b2dd47d19a364b8c8a77fabe5af7947f678b081eb432c12`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=327216&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:05.109641+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_327216.html`; SHA256: `399b1aaa2102667ca66ed44b00687db88b6f03f7130d4690e1c6cc15803882eb`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=30349&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:05.510938+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_30349.html`; SHA256: `fe4c0c57d66988efbe5cc509b524f58a67b4d027462d26685f8f01c3d3b87a2d`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=13163&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:05.891700+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_13163.html`; SHA256: `bd574d9d08b2f2279a6aca25f9f72696f33f6f1f50df8367bd65f3a00b06705f`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=563352&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:06.338942+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_563352.html`; SHA256: `a974836b7b2788486a4a71ca30a8893e991a7f14c5a5d34b4ef839fc04786278`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=702697&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:07.800629+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_702697.html`; SHA256: `76b51ae99b8e90a8e4dd54a607eca77b3332c884e795e012ee2868fcefce7a2d`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=763714&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:08.188656+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_763714.html`; SHA256: `e7f632e96da592a144438a0f65318fff472b5800564166f713ba0f086b3becd8`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=773437&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:09.585513+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_773437.html`; SHA256: `10f86e90a28add87b38754e812eb69ba3f1a98c6773b7088ec053c09cdf0c2ba`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=13832&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:10.000495+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_13832.html`; SHA256: `40b3af49e07845dc922123e7080e14960eaee64b0987babcfc654a6b21c713fd`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=541499&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:11.448807+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_541499.html`; SHA256: `3a1646eca954485e9598bb9266b4a2ce331d2aa42bf540ab8882031c076d4016`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=546516&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:11.883539+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_546516.html`; SHA256: `912d60d59f2f112610c7ec306690c53f80791c7f9b8d71bfc6496a5731f5e08c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=12819&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:13.311299+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_12819.html`; SHA256: `ed655c5d4e6531659f0c7a475c9c88c264975e35bd9d2b0d7d5ca5bf54706959`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=755737&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:14.769666+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_755737.html`; SHA256: `b5fe3cb6c5457dd9aeaf4f09dc080b10d86b871fca69777006a3ce2886fb4806`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=744795&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:15.169824+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_744795.html`; SHA256: `9b28b0cfda53744c97d59ce2c15ed8c74f20b4a5be4d065b536c22e782f5f827`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=596669&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:16.564660+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_596669.html`; SHA256: `19dcc86e083b39a3d5b1d15fa8c8d5df9e453ad1250b688113111a4393c3d662`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=359479&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:16.953324+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_359479.html`; SHA256: `5a7acfeec22a156bfdd1e8fe2b10ba9a74e914a8ee24da0d6cc5990e3987a8f1`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=774389&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:17.358794+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_774389.html`; SHA256: `2493e30ea87e57bbbd46b07841934a921a9b144ff37c79b097702825bc3740b8`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=567119&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:17.795897+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_567119.html`; SHA256: `363658f2ebdf75c44405451113a536cf8a929dc7f0bce33c31b6e2be8b8bc840`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=593824&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:19.254414+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_593824.html`; SHA256: `cf6d190bec5782ca3a08a18709a243c826c081e08dd01c3ab98e8fa5fe8f22b0`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=705040&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:19.660673+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_705040.html`; SHA256: `5eb701776541d0ca638907f7bf6a89b59ebaaf6c01da3a333819dc90f46a459e`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=392502&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:20.087647+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_392502.html`; SHA256: `5c5afe108c4baf1c3f39ceb50486d66f009c7e1c72bf7efadb6c4a48918478ff`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Andorin+Kato%7CCassie%7CDaniPine3%7CDeletedUser51be906d%7CFutbolExput%7CGergdown%7CHindleyite%7CKippy%7CMadMax%7CSikon&usprop=groups
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:20.498466+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_users_50.html`; SHA256: `181d8c9bf151e7f21ec6710b88da3babc723e5b7d0a941ce7b5558616972897c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=354767&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:20.896641+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_354767.html`; SHA256: `9e5fa9c9cd89fb33ad152883c42e3336f32515c236fae8befc4662c21ee72cbe`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=354770&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:21.333318+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_354770.html`; SHA256: `0f69564ea0b56d2fa070c093b1d33ec6f08e9042877ebd8f87263dcfba1c9bf9`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=39422&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:21.733661+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_39422.html`; SHA256: `5d532c359200076dd77c246d93c020ccc5db49132628563edd264b8a7907d1cc`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=758894&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:23.201731+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_758894.html`; SHA256: `658bb7fd009e4dced5f6f4aa5862db1177bfa72d0b5aeb5d12b9ed210b57626b`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=749414&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:23.607565+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_749414.html`; SHA256: `932533945f0ef33b74bec957b77c6e10702372288d148181e84953af5bb2d937`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=7882&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:23.990839+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_7882.html`; SHA256: `0221b59b52ef97dfce434c93a2c73ab82cb218bf98714557b83175a6f25f47ab`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=197408&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:24.441676+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_197408.html`; SHA256: `b97cbc13cdda26bf28507c518ce2c88b24b489594c805dc34ae5cb61ae9a151f`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=237658&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:24.904024+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_237658.html`; SHA256: `2cc7c4040cd694c2d41e6ae2ee3af70c0c9d4e5505de9392a92378604e0a33ae`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=247304&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:25.346811+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_247304.html`; SHA256: `02271f277f42c7b37d3fb0c7f3fedc8e0554013e26a764dc4c0eb34ea25aa2fc`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=763705&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:25.761463+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_763705.html`; SHA256: `ab62783756eb3735aa98d9b49f018df9125f46721ee9849ab3fa0658ee90c535`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=726759&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:26.172862+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_726759.html`; SHA256: `745a556b1c349764dd424d9c6da6ea870e36fcf937f57a2198b7b44174228de1`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=788661&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:26.577417+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_788661.html`; SHA256: `16f8dd3f8e9b662f25b1e3ae842b2d7462a9333710d5aaa008b1664d1da215b6`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=763706&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:26.979647+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_763706.html`; SHA256: `3f47516a3a85bef0fcb3639cc09512bebe34b358685d3a2739a98deac1a04bc6`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=654116&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:27.394846+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_654116.html`; SHA256: `634fc5c3326f504ba6e084686581ccf3f49cc346d4cd7734d17fa07c2d69014c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=741986&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:27.790868+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_741986.html`; SHA256: `4a89a32a53e11a3042033138acbb9045dbe62f83194f0a73f5ef1c4bc7677b46`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=679649&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:28.175868+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_679649.html`; SHA256: `5dfb6d708c36477331196578e733e3610a20d1e1fe17535b727494440a2bb9cc`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=679648&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:28.580751+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_679648.html`; SHA256: `79822b2a3e126af785cb9d095b65bb6bdf8f914021c49203e257899b42635ff5`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=178236&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:28.983701+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_178236.html`; SHA256: `5636933f6ce6a931fb9281697ee2583b2b5413ea9a7408ae8af811b0fc121dcb`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=178163&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:29.406816+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_178163.html`; SHA256: `865ac1486f2e722ef2905c4d7271a769e025f490f888bf35e44e64313003dc30`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=760635&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:29.856083+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_760635.html`; SHA256: `53e84d2827bb41e7e989ecc35727baa2f7c6c28b9cbc828d4910c7938b6781d7`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=159548&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:30.323058+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_159548.html`; SHA256: `a3abce57ee5b459586454932b24b5b0fea2569d7eac0c8e48f29cd4420f032a2`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=13069&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:30.770378+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_13069.html`; SHA256: `e55ef49b8f088913f85876e8bd9cc492e86ab60a7f5283ff2a511ab237e3d7aa`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=525746&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:31.198952+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_525746.html`; SHA256: `0132d8bd6940ea9ad584b7ff95daa3b6466d3eab5250f0ebafde2055c162a7f7`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=554971&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:31.633427+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_554971.html`; SHA256: `36aded7c30d1c2f68e56b481514c35b834f38e859b28202f950c4ff8d818999a`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=201510&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:32.076689+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_201510.html`; SHA256: `3c0b6dab2ea6d881c98bc74e3fbe9f18e6f6e956c32e63dfb9d62f76d8de7faa`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Alpha+Quintesson%7CBarushi%7CCat+the+Colourful%7CCrocotta1%7CDeletedUser0009%7CDeletedUser51be906d%7CEpicDude%7CJabberwock%7CMadMax%7COPOSSUM%7CPentium5dot1%7CSikon&usprop=groups
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:49:32.570804+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_users_75.html`; SHA256: `e70fcb056bc0c6ced3b3c1f433a85189b747cfd3d3275f1d3c9ce93fd9ac7c75`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=allpages&aplimit=100&apcontinue=010000100110100101101110011000010111001001111001
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:18.254076+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_index_page_100.html`; SHA256: `fca12e0c714a4098df1777daa3659137babae8eb874474c32918766295e2a8be`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=618345&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:19.661427+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_618345.html`; SHA256: `613289c0f2775f9c4a2957bf6d1342b826d52537f78b5238b9141d9482e0e644`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=2291&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:20.104268+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_2291.html`; SHA256: `bff1dffca33c95ad801c5c8baac73133b9be70551eb79a22816fa9fa04105693`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=614239&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:20.586979+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_614239.html`; SHA256: `4903844bb29f4027c0876de96d75311f100d2302ca93c0f3952932efaa40c618`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=230460&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:21.014730+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_230460.html`; SHA256: `97303fe54115d3123819b0ae5d1f6a82260a0859560940c31abbaba6480bcea9`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=282716&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:21.475132+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_282716.html`; SHA256: `073450362484a0a70bab7d2fb1dd6c47fcd38f75535340ba75d46ed9788029d7`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=687272&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:21.950091+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_687272.html`; SHA256: `c25eeadaaec9e16efee1ae3a6c19e676c6b01e8d0baae716dc0e4c80f3852c4a`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=701271&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:22.398133+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_701271.html`; SHA256: `5ac9a24924e32d511d2f2fc8de450ff019fe61e0c8b10ef644942872ae239df6`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=708973&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:22.803377+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_708973.html`; SHA256: `a5f6d9e952c60c3ecf67658835a073ba06a588d90d5c82e6631feb7ba314902c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=97701&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:23.201073+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_97701.html`; SHA256: `bc43004d5231ac70d3d3d4e26ce9587941f8f89fbbdbee6c31354ce906b5e1c3`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=653903&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:23.617347+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_653903.html`; SHA256: `153113434e9ee212d29a4ef2f9c7ecd46da8556c689d0abed106609ea736cbc7`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=787261&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:25.024081+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_787261.html`; SHA256: `94ae347e5169c8ef143038627bb42e549bc53b32ea8eeb509cc187b572a94091`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=518942&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:25.466294+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_518942.html`; SHA256: `7a8c2b16b3ca7f5035ce565982e470a9a39d3c309249ef8166822a52dab9e30c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=433835&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:25.929195+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_433835.html`; SHA256: `d86e6a2bca409950fcfa26fd03ed040078184ca49d4802c530b90a40452dafda`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=436301&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:26.385345+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_436301.html`; SHA256: `7a79bb6c2543eecd634523d23ef6c505a0702e011eb819300bf7c1ec1c63774f`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=576774&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:26.784354+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_576774.html`; SHA256: `f239c5995846a2c1b0f3b7ffd34ad89b2cd29f6869e5c26aa38e4cb295f79da6`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=333995&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:28.206246+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_333995.html`; SHA256: `d24222bb93b9be0972795c5607fcf81f463d3a75c42b70d5d69cc1020c048fd2`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=198627&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:29.667010+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_198627.html`; SHA256: `06cb780031bf7e9b2d33717f93c3cbaf68dea7092b6da947130e8e8def491721`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=656661&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:30.103331+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_656661.html`; SHA256: `6a722919de6059e555d59d272e84f6bd5817d37c65c36d63cf480386cc31b88b`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=60565&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:31.525543+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_60565.html`; SHA256: `25c341994f31a948e33ea94114e021c8ff9d6b6e8286381429f7460e613524f1`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=110247&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:31.975208+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_110247.html`; SHA256: `c2a763af4ba4e2f0b447ee94cd22bc6d45959aa7bffd82a68b2edd37a473c247`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=757295&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:33.438726+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_757295.html`; SHA256: `f110764842f416200102c910875829b94bf0f338fcce41a0c0c843ca030f1461`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=785601&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:34.839595+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_785601.html`; SHA256: `d7e724e7ba6e3dcb2a608bbbe5c970473ff3d28bef1c0cbdde029bd1dc30f757`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=86645&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:35.278627+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_86645.html`; SHA256: `f7aa15dc10c5e16f2429226e0b83015b442bb062968512122dd6b1cee713fafc`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=749125&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:35.690253+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_749125.html`; SHA256: `7f55c21c41ca5e3da6d14ff2d26aebdad52330d9191559dd9c3a87588fe09c16`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=554979&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:36.067856+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_554979.html`; SHA256: `86fa1b10fb53d8dd759ff34ea619fd60a5458e05924e4f43d92203e494fb0d87`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Carlb%7CCassie%7CDavid+Gerard%7CDeletedUser51be906d%7CLyrithya%7CMadMax%7CPF4Eva%7CSapplerx%7CTheBigCheese%7CWillMcC%7CXamralco&usprop=groups
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:36.484225+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_users_100.html`; SHA256: `74dfe35223213cca6fa7e3fd7ad52daef78bf7635fa9f5019a4d91ae6b4f396c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=654014&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:36.883826+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_654014.html`; SHA256: `f8286933886a3ff6d8d3e7e09a64e7257993372746d45ec9c825ccbc5f70f7cc`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=133832&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:37.385455+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_133832.html`; SHA256: `f2b3d5bf6399cbf8c66040571e88630c3f5f377184956f38201c1415da256036`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62007&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:37.866478+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62007.html`; SHA256: `d730711af2414a6371efdaf40497adc28517905e4a39eea7e3becbd902cc4a0c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62009&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:38.335119+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62009.html`; SHA256: `32d6fdd46c2e1496c923a19d14a0baee65915ec74fc1c47aa6e3df02b2b2be64`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62010&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:38.712260+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62010.html`; SHA256: `1e99a1fff50f4ec596e90c6d612ccbea9ad99c1ba81dade98a3d472a18b97cf7`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62011&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:39.105768+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62011.html`; SHA256: `c6e2dbbbf24058dfc4f190f73f68919b99479c302a26f1917eec1d2d454fb40c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62012&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:39.478640+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62012.html`; SHA256: `eddedfe8c5a14193374b307bff6d0c957c7c8bb83f80eef6f905582b39171879`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62013&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:39.891496+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62013.html`; SHA256: `d5f44baf3a74267ab2239e4665f9b54e1498f8256e28cf97e0bd63b258c750e0`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62014&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:40.282435+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62014.html`; SHA256: `2844a147c35595ac6fdd2b8310fa9a5e9dd23a9bf3cc7b40c79df292b69d24c3`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62015&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:40.678458+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62015.html`; SHA256: `ceafcd9fa43dffc2df3f6a168f01e023932cf26cb744d361c80b6e4891a88a5f`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=757294&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:41.085464+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_757294.html`; SHA256: `e94b26419bc238b22505e7e0591cf066de22eb9eb31f1fb504dfa792d9c1fe23`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=799579&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:41.465741+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_799579.html`; SHA256: `e22e96e112e19a338ef41b2ab5b5be509ff126756ad7174e435bf1a510ec9221`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=532748&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:41.882401+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_532748.html`; SHA256: `53e915ba06ea98c283d50031430bc9166ffc6d51813d82ce4582e5b5e7559b9b`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=281331&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:42.319629+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_281331.html`; SHA256: `217c041996c8d71a3bd79ab60bec934c5e849ecbdf0b0210737e1783ba58d85c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=799581&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:42.720358+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_799581.html`; SHA256: `6c0205b6f49ed10098be1457e323f4bd845cfc3f5a91dbdea4e6ea44cf020475`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=798429&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:43.141156+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_798429.html`; SHA256: `acc3260650a795041d7cba37aa13562b21f474a88d098dcd5b83e21e1bf7b0bd`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=230760&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:43.550744+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_230760.html`; SHA256: `dba86284e75afd6e24edc3158e11eeed3447ff31810dca8950df462ba447ba5c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=99318&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:44.021795+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_99318.html`; SHA256: `551c068a19c86fc69975aa695e16b162a035b5e430a2eab3a75058116be46e13`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=144529&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:45.923538+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_144529.html`; SHA256: `a851a7ad9ba34d4ae95025c655a276e891643b3db7da315a84e4e10692af5331`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=560704&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:46.352966+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_560704.html`; SHA256: `a52724dc9a232a9a2f24c1672086b133c59f8b11e381cf77e3a92c9c929586fb`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=783263&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:46.824941+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_783263.html`; SHA256: `425d97644e9ea538dd040205e789a01ec2cf6a189fa67ed6d2e3cf00db790c93`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=548346&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:47.272880+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_548346.html`; SHA256: `55c4f03427fcbc88172815796a8c26f0893f4de0020f4196cfd403aeabb9ca49`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=47579&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:47.711443+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_47579.html`; SHA256: `4f31f65fa6f6a282819134a475cc84655001f1f1301e68c3b0c396520131124a`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=627107&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:48.114392+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_627107.html`; SHA256: `b720472126e1665851124795539b0fbd8b4bca22f7522e31e944faecd9383f2b`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=560688&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:48.542721+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_560688.html`; SHA256: `f9c3a30787bf1a87731c0193961c932b42ec83c8d444be8870a2234c3f2f8839`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=DaniPine3%7CDeletedUser51be906d%7CHymie+the+SpelChek%E2%84%A2+bot%7CMadMax%7COPOSSUM%7CSquaw+Dee%7CTwasBrillig&usprop=groups
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:48.944559+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_users_125.html`; SHA256: `2737560bdc1dfd7ea9d40eeee5a597f2dff495e97f79fa4f3f45c6f007078289`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62016&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:50.360090+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62016.html`; SHA256: `0e5cc31febe880f2c42d9092cb98e624d8e8a28b4db6427dc07dfa9b214ffc19`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62017&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:50.759730+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62017.html`; SHA256: `eb66c3c16a07a7aa7ef6d605cd9d0c7fe1f1cdf741e8fc587755283828f46368`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=701298&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:51.202805+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_701298.html`; SHA256: `58cfecac71e49280d75d6dc9dbb5e15ec05312ce42084be6b709bd8a2d9a296f`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62018&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:51.608791+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62018.html`; SHA256: `cbd58e22ccf5177f7660dcbf0102d9da009c5447826d2e04a474478c96fe68c6`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62019&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:52.048870+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62019.html`; SHA256: `98243da2f0927154e2657f6688bc337e78526779a1dec548034205561d4a3036`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62020&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:52.472619+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62020.html`; SHA256: `e4b6652b6fa7d33e8d9156025b3f860144e7cd3c3fb9ed4ed78da8db994e9ce1`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62021&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:53.873330+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62021.html`; SHA256: `859b180f26ae915d7d0ba489398a5653955a02cbecfbd6e0c362fb105ea79a55`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62022&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:54.256612+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62022.html`; SHA256: `6b75c37493db7a4911d5ec74b97c0ad52b4c42c8d37ba8962fae10573a211bac`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62024&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:54.645888+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62024.html`; SHA256: `84bcac56a7ef4bd3b67dd4bf4bf1c6696e17611c221dfd70c0c4f2ad4c073cc1`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62025&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:56.051738+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62025.html`; SHA256: `306465ba5481a034aa40b5a555e0082ffffb0972869d75e9fe667285f3ac3fcf`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=557925&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:56.453904+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_557925.html`; SHA256: `53c83ef21ce47803034f00b6acbac1cc275dc0a967bb4894a7286de2a14d4b3f`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=556952&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:56.886890+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_556952.html`; SHA256: `7d32f43433021fc68a2a31d925931b0cc3a69e87d63b1801d028b65ecb5eb7ae`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=718851&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:50:57.365640+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_718851.html`; SHA256: `2c9821c0c85edb807cf31cd2cd6b2b898a97beda4bfd6f99e82a0b39f70e369f`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=157384&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:00.782807+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_157384.html`; SHA256: `e1468dd370605916f4830a4d65787dfbae55ed5d10bb16ca42af78c36771acba`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=138667&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:01.231602+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_138667.html`; SHA256: `a1b41d3e0cb47f24fa42cdc1b43d28930d63f4a230cd0681bca054068d0c5040`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=534157&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:01.664227+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_534157.html`; SHA256: `120a24c78e468aa11e17e1eb73155a0af80e2daa42477d90fb183139cb377a2d`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62026&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:02.269757+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62026.html`; SHA256: `528ce8acacfce9435335c00b66824f49d5d2dc564921c26c78587fe0ff1bed52`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62027&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:02.670724+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62027.html`; SHA256: `cac72d66a0bc10f7eff15c0fda6c4522d342aadc71e2a175bee0a24ef7940618`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62028&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:03.050917+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62028.html`; SHA256: `dbd5dd8d364e0f856677fd2f180ba8a944a8b70c05dcc8d7afeab4d49e888ebb`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62029&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:04.467659+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62029.html`; SHA256: `ce6de63dd930966cb7faa15888ab106b85dfa0d2df3bccabc9696c4486f59566`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62030&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:04.887020+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62030.html`; SHA256: `49de51b11c05b83a94175c349d5fba5ef534e534e63f147960c1cde51d764723`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62031&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:05.274657+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62031.html`; SHA256: `d88dc808b20347aaa05a90257a688c48cb528aab00c5676286ac493603d0689f`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62032&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:05.702589+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62032.html`; SHA256: `2d1ce8371402d44e350115c69dff3a6ae9375f7c3fea1207e704c601b6c20b33`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62033&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:09.101249+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62033.html`; SHA256: `3f8cea17221f17fec6b739847cb8d1cee0c17a732979b0c14b78e3c261081970`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62034&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:09.518928+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62034.html`; SHA256: `89c2652c7238ce668a49c10ab0005ea6ba7341a6634fe14e9b4b44bf29832955`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Hymie+the+SpelChek%E2%84%A2+bot%7CMadMax&usprop=groups
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:09.893457+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_users_150.html`; SHA256: `f22c926e4144a1ffac7b01549597b7e0a7666f11661ada55c70e6ca266cfc898`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62035&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:10.260340+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62035.html`; SHA256: `82391a419293cb227766eb9e765f34f3980182dd5c431fc2bcc6383078337991`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62036&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:10.649595+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62036.html`; SHA256: `39cb8fa9f8198ae320a1d406adfa6c566af687d2bb98d9766ab2b0553626f67c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62037&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:11.055254+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62037.html`; SHA256: `2e1e1b61d6244b291afd824fefc2ba0d5e1cdafe8673a20669e7fe543b68b2be`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62039&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:11.465501+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62039.html`; SHA256: `0e0e2ef90e4a120c548d55ea0295e3008a4501a4820c944264f03c6c2168cfde`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62040&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:11.852245+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62040.html`; SHA256: `9cfe7ace2186fc3f2384bbc34b29628e95609c52873c5ab8719f9ad2c68c8c4b`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62041&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:12.233735+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62041.html`; SHA256: `115839bd8e2573ad70df0534d7587b7379b447ea65ff71a6ad2d6cf910aec782`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62043&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:12.631370+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62043.html`; SHA256: `89e5b548b05811efbd23759bc720c7ca5a14ca2cec1cda1b21bf3c2a063eb9ff`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62044&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:13.021247+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62044.html`; SHA256: `a0f93af072d2a402a9bd3e4108df3163a245165f40d6e8949ddcd8ec4c361112`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62045&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:13.420433+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62045.html`; SHA256: `95aa43cc7540a7d24ae1e0e2712b158c156010b3645f8deac09e92f4f90c0c9a`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62046&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:13.877250+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62046.html`; SHA256: `e1d073ce2a646dc432344d8552d0dbb07f317f07e7725f5077fd1fdca27af569`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62047&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:14.291926+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62047.html`; SHA256: `a04f53e2cdf68244f3daa2aae502e51c2f36e6df814b8870990304b371d40b7e`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62048&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:14.677531+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62048.html`; SHA256: `3298f2e999148f2338ca346e89281e951888f6018f453e7161109178bfc4e267`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62049&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:15.066386+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62049.html`; SHA256: `2fb681836d75ce662fa10ff8d7ba7b6f2ce18a1ec3e66fa0bd858cb0ff8b4102`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62050&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:15.472979+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62050.html`; SHA256: `71342162d7a3650c73178c00bcf9e246272d14595bc10abe97d015af6d159d02`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62051&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:15.893365+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62051.html`; SHA256: `267e4c7a00b13b5caf7e84c3f8fd65d10fc681557679fdf441486a01d00b4131`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62052&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:16.289141+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62052.html`; SHA256: `2d2bcf1a7f2e857584bb6b2cad2139269879c6def3f1e4f867c482615f610a84`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62053&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:16.717925+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62053.html`; SHA256: `6de98b8f512bb7ad492d1a7e4418b6cbb885dbad927f84eca2db60a2a8e01845`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62054&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:17.140084+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62054.html`; SHA256: `ef4875d3e3a1adc14d1ae748ddc1d0da9e6745d17944c4b6f04f9063e1d3d431`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62055&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:17.554011+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62055.html`; SHA256: `1ff7f98e854e3a39cb68475cbcddae3f5e3ea89cc37237af5fdd181522c780a6`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62056&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:17.989372+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62056.html`; SHA256: `a33c68d4b578d138c76f48fbeefc6cf1bb34e808c0b7e889e3c178c3a2419d38`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62057&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:18.405462+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62057.html`; SHA256: `494dcea4d9f093ba0fe5c43173cf7de7021fc7c8c29621f7c4a713f13ce1c3f8`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62058&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:18.794352+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62058.html`; SHA256: `e9608ec655a449fac9369c54a38e9daca48330b8972f5f5e981445d55003b11b`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62059&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:19.189794+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62059.html`; SHA256: `787c0828d9fd911d7bd39f820384a132e8f09433e20eae63c064429883c109f0`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62060&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:19.550927+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62060.html`; SHA256: `9e1ec3c036de282ee8412d97e75af6884ca557bed6169f15e6dd6628536f2062`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62061&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:20.954132+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62061.html`; SHA256: `98064a11fbf65bb0949c3e94058e56eeff2e97ced3756521fa0da645ca0fd506`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Hymie+the+SpelChek%E2%84%A2+bot&usprop=groups
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:22.366555+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_users_175.html`; SHA256: `1a04813708c7286b72cf13f8a59b532903658afd0577280da8bfe625d428b376`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=allpages&aplimit=100&apcontinue=1055
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:22.762391+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_index_page_200.html`; SHA256: `04193c8e7dd49833f1ec2df49c648c289d9195d55310c62bde839755cc2d9729`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62062&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:23.131605+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62062.html`; SHA256: `487e0332c6fb74309dde1ac981b5f8d5cbccb759958c4fcddbcdd1efa3e59ae9`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62063&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:23.551475+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62063.html`; SHA256: `ab79e2b7e6ee6cd69669a8c6762ea3d421642cfcaf84c050ca89bb9ce4ca2156`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62064&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:23.955985+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62064.html`; SHA256: `e0ceef31ef3148cae0e7fabcee91f34225eef2ab7be90569d7eddef7d5661208`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62065&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:25.353435+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62065.html`; SHA256: `50db88f95ede8b042898cc69fd8456d760bd9cb1494ad289dd9022b7f56e55a4`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62066&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:25.754519+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62066.html`; SHA256: `3ebbc9acc7abf93447b99ba6412423b103c6e4e0af0b57112a62213e4f54fc91`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=41939&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:26.157163+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_41939.html`; SHA256: `4dcee42b378e525faba8106c265ac23654a882c5dedee6108ccbfa3a23d7def1`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62067&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:27.616326+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62067.html`; SHA256: `1aa3f6318328768d6ce0284e8f34e002e4839a119072e02e18dfa8a2e45b70a4`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62068&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:28.015793+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62068.html`; SHA256: `07d233e18b8b5db3836433ba9f3a205e84b6a87d64785239de2bb9cf85bd599a`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62069&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:29.438734+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62069.html`; SHA256: `50efceab8698ff24242dca7a6735d53cae79cd54a76bd347477ca66af537b7f8`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62070&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:29.859911+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62070.html`; SHA256: `b968bbd6e865bda4dd7ff19521f6fc22fca099e27332b2d7f23fc8ed49e42277`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=701297&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:31.268082+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_701297.html`; SHA256: `8832c52c8cc4b95f6d79f2d994b11ace211c7ace748feac4865c17b33126d8d7`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=779801&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:31.670789+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_779801.html`; SHA256: `095f94424eacc016031becdadff4c11846e14998c9c114a5aa3a1fc0452afcd7`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62071&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:32.103216+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62071.html`; SHA256: `3a63fff9226faef5909ccd4dbbbaa35b323872ec38345785eb3b75070edb0b9d`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62072&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:32.525194+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62072.html`; SHA256: `c4a826095f38a18cfa7e11db3d51db96291b3bc8b01aea90bf1bd00390b95854`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62073&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:32.897558+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62073.html`; SHA256: `e1ed3d1241cb277f3dcbf965ecf1aa058aa39ba960c17d3c7d5b73bbd80cca96`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62074&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:33.353359+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62074.html`; SHA256: `49d5245a31999f605a39e57b8eb323b5a24fa4ccd0185d015dd200b2d3599d75`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62075&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:33.751060+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62075.html`; SHA256: `02d43519f7011544d3ea243cd31d3e1c077d791eb4b224c404a42f4bf0b0a0ff`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62076&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:34.145949+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62076.html`; SHA256: `4f25878dfc638c2f2ee630e58dd8d2089b3996bdbb55eb9927e101d47c40c683`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62077&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:34.529121+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62077.html`; SHA256: `8f6446c9252ebb2210172054db4097dfc72f574515a8970b01dbb7f6971ceab9`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62078&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:34.951260+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62078.html`; SHA256: `d5d44a1a0e978a5ad5c6923e0e5cf86514d08991c11c0b6a117dd8c3709d3aeb`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62079&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:38.361820+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62079.html`; SHA256: `b76677097c4a2ea3b8bc369106c0fa9cd4b33fb8cfd1a3cb6f18edc87356482e`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62080&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:38.778396+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62080.html`; SHA256: `96fdc7fb89e14a52a4e9b9a7451e4944156387108d20d30b0aeda5f319b4f848`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62081&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:39.162934+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62081.html`; SHA256: `fa0313eaf1cf909efde0eb0ef4fd4af22ec715e91bbc7b8bb849a843f69b9500`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62082&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:39.568070+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62082.html`; SHA256: `1b679a402710bc3875b20e7703ab3ed3c7cc1b45185d54aa3c029ec879f9c5fb`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62083&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:39.961639+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62083.html`; SHA256: `7d96e02523cc2d83d0909e124f283df32ff1c05b2b84ab26b1ead4693de4ac4d`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Hymie+the+SpelChek%E2%84%A2+bot%7CMadMax&usprop=groups
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:40.337859+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_users_200.html`; SHA256: `f22c926e4144a1ffac7b01549597b7e0a7666f11661ada55c70e6ca266cfc898`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62084&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:40.734149+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62084.html`; SHA256: `c8da11acc79c27c03ffff3a8ced1436092717181e1498aea3bc71cc442b4125a`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62085&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:41.116596+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62085.html`; SHA256: `b11fca1af801a15ccf31b41ee2d68a2edd844f36f59462e9520cc2469dc1920c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62086&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:41.497636+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62086.html`; SHA256: `800c0e796cf5e58d36f52a4e22ca60173f5c8d04e72853c82c6f871a1cd377be`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62087&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:41.915573+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62087.html`; SHA256: `e34dabc0b60e8f4f1f1f5dc04ad6223cb892e4c0d981591cc583ee28a1358e19`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62088&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:42.312043+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62088.html`; SHA256: `92c7ab0b436f79f00a83d75e90634dc04afc1efef969f9267cec5cd8c1d08c97`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62089&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:42.739512+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62089.html`; SHA256: `39b123dae4e3bb7da01264b0dfb9af12487e1b10101d58930d8745ca533aeb36`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62090&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:43.136273+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62090.html`; SHA256: `aa1720a6d2038ed6c29cc3b6f3c1cf1fec58a9207076cf47d7aa7c558f5c1204`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62091&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:44.546849+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62091.html`; SHA256: `97e5279f1b6b7ecbbdf3c83026b78cbe8d7547f9ef5c59b1018fefe6501c392e`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62092&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:45.921165+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62092.html`; SHA256: `7f807f732aa815e4bfec046c4d5de953b3574b3018847a67c7bab91e2c7890c1`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62093&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:46.398365+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62093.html`; SHA256: `a64877a7f2ad6d7d8791294f22d05ad4a8224eeae36fb6be8a973da499535040`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=750948&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:46.812492+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_750948.html`; SHA256: `4ac2a0279375ef4060fef2e3c6122d33df3f5319920be2489795ebac5dc6d405`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62094&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:47.260460+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62094.html`; SHA256: `0c8f4820ac2af2876f67e13b11397c93fbd30e897417f7c6d0ce4724c652ba60`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62095&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:48.660579+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62095.html`; SHA256: `33e7c162fe63e309296bdadc550c4b169d8eab594c09789bdcbf35ced50fc7ee`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62096&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:49.062092+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62096.html`; SHA256: `adfa157c3f716588deea0640aa743514d5f0dcdc0fcbcc20cadce3f8b2a17246`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62097&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:49.464105+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62097.html`; SHA256: `b64ac80b25f4cf7f1c0a54c6215dae2112580d8524ad3761a91e380e030b1122`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62098&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:49.877185+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62098.html`; SHA256: `c9a20db824f752cbab076e8db5214b9ee2defc8a99a2298a743c6ece00eeb2ed`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62099&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:50.261671+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62099.html`; SHA256: `b9d43377bc4c7a765b113e8fcd894df4ef9e4eadbbf7db1ace2bd5f0ee8f4633`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62100&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:50.662982+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62100.html`; SHA256: `076c6c7aa612f1e30592a778f69b7601c4261392f696ecef2f258b9855700b94`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62101&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:51.072823+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62101.html`; SHA256: `4c8c275d3900acce835c48d3f2585a46f210f13499dbd974c8769878d9e69eb3`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62102&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:51.472100+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62102.html`; SHA256: `bfdd5d45562df90fb66e7f0ab5a6af3d6b17199c208ab7c055a3eb89b6b1f41d`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=739440&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:51.890614+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_739440.html`; SHA256: `41053c8a290f55d23701e1c6e3d806d2a398e0f2bda97cfcb6c463ed4f51be08`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=111887&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:52.286139+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_111887.html`; SHA256: `eeccfa3b936cdf50fcce3068fcb75015d6b356d8d3ab79cfce1f28e495dd1c5f`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=807156&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:53.711954+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_807156.html`; SHA256: `0ae6a7eb7abf75d56ff34e4574c0001332e60060bfd583a1adbce28e26538c5d`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=652676&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:54.106946+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_652676.html`; SHA256: `ffa53095be9f07522d0994ae506164436bbf6ba1482ad897fb61b922d315cffa`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=746323&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:54.523567+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_746323.html`; SHA256: `e0e24c827e032fe4a9ee09d89523e2050e967684aaafd077910a11ba650bb28e`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Cassie%7CHymie+the+SpelChek%E2%84%A2+bot%7CJabberwock%7CMagic+man%7CMrX&usprop=groups
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:54.915463+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_users_225.html`; SHA256: `29eee845d8343b08bf8e4787a3c46b3e747cc2320449225b9a5d77d98a953427`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=788484&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:55.300824+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_788484.html`; SHA256: `7b67adbbcbff9f0d993cdbb363656492090f443cdbcb3885b8ac76d3348f54df`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=701261&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:56.711691+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_701261.html`; SHA256: `65c4b7a739e951a64979510fa0d9eb6022da72a96d07fc8d159898b2655c8288`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=439753&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:58.148493+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_439753.html`; SHA256: `c6b71f25e89eadd78dbcada764bfd8a23b39d02633c1d750cb36584589e4c2e1`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62104&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:58.561884+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62104.html`; SHA256: `c86e3d97286f857361bcebc110c31b17bc36de1fefdd23abe61485df57034e27`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62105&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:58.975946+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62105.html`; SHA256: `10addaca081e6ab4bcb49910e1f72acbef96329f8a8fb0d9f86116d8857af4f4`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62106&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:59.386314+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62106.html`; SHA256: `a312d805f88f8f7178cf47f0c99e924655961cfa1264bcff1b93887233df1ee3`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62107&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:51:59.806180+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62107.html`; SHA256: `4bb2cdf00c24db93055981114ea788df52572fd33d33fc1291137c439ab7753e`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62108&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:00.227438+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62108.html`; SHA256: `27c52b824bacb9e7a42f366d889f6893edd6a2983afd11427344eafdb5c7c9ed`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62109&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:00.631458+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62109.html`; SHA256: `63be55adb823242b230ec10128f56a54ad2f4dd2a3bfaf5585ffb22c8f9e37e2`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62110&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:01.029029+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62110.html`; SHA256: `2d3f87fedbe425cfa31aa18d29dd18098f1356958d47d1d3ce19beb322545023`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62111&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:01.469478+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62111.html`; SHA256: `872026fddb89fdfa1bb8b0f2d2a5d73b78f7466f6f3519b8370c6e5ecb14bec6`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62112&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:02.910515+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62112.html`; SHA256: `246b1c25caf812a53e4d85a979bb8c4607236221d1d5a0a0ead6d57dee7c67f0`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62113&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:03.292601+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62113.html`; SHA256: `f402e9f25298f84be151e836fb3793cc01d896878e88663c9f93550293c658d8`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62114&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:03.698263+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62114.html`; SHA256: `10b0f5512b91aa075e0cf4e964688b93984673b1976517454db2966abea1804e`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62115&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:05.091226+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62115.html`; SHA256: `36e8989cdd1bcea293c95455a42f2c01f8c142ed88f2f5084afd4b30f1b7bfca`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62116&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:05.443566+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62116.html`; SHA256: `b726039cc22c385828a4f52ddd0f8298eee85cbbea7932a14061afcc6243eb1e`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62117&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:05.842901+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62117.html`; SHA256: `a76d6494fbc3d76479c3a46342651d5d352b7d53cd2bee30a60037919b993c87`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62118&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:06.229414+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62118.html`; SHA256: `777fb8b2b5cc104646446e83ca986efdaf7d365ac2524b86f753f5d5c716d28a`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62119&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:06.638274+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62119.html`; SHA256: `c33ea150934b5da17b42c35b45f46a3433099628f487edb6ee0b5b70f32948d3`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62120&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:07.066483+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62120.html`; SHA256: `b27382edb39680d1905d4a49018942a98a90cdd06c6544498315892218adf795`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62121&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:07.496899+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62121.html`; SHA256: `35b27895f0c6225296368a2b78493340a2cb16c09d8dc17b5f3cb546a2f907ed`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62122&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:07.879101+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62122.html`; SHA256: `ae046b6a8c6da856f4e0a836f3881174dfd35b9f4ddf2393d6178705096f956e`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62123&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:08.271723+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62123.html`; SHA256: `61ebfa71c4f67adfef8f05057055d913d2a9490775e46cddf53063a5ec83acb9`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62124&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:08.689299+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62124.html`; SHA256: `fe6eeb471345dfe8ddc9d72e4a33226c2020fa0105a753bd0c403ca86d88b991`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62125&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:10.129757+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62125.html`; SHA256: `f7c0824d39e0bad518f196bd53d3a287e0427afc14315978498b6120839649db`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Hymie+the+SpelChek%E2%84%A2+bot%7CMadMax%7CRAHB%7CTheBigCheese&usprop=groups
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:10.563908+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_users_250.html`; SHA256: `d7012601d45ccd4ea6ca85216e71baf1441ed74c03e90ac712a0e8859cb5b7f0`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62126&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:10.960329+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62126.html`; SHA256: `8a6a9d98cddd8737ee5d2e99423bdaaa6af38bedeb6de55010dd4b128b1a2b22`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62127&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:11.331985+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62127.html`; SHA256: `605d7f83fe1a098e515b238207ac9d58395c5f6d5a9524e74720c71b06108f7b`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62128&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:11.758667+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62128.html`; SHA256: `200674b1fb912047985fe7e132d346df6bd2480903e507d980c0fd200720326e`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62129&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:12.169770+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62129.html`; SHA256: `fa1bfc2b2d144a511d60c61c0fd5c580c3e89032349c6c4453520b92137491a9`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62130&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:12.586976+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62130.html`; SHA256: `0869a41c63a0646f88788032c3584dd68d257ee595baa5eb92b25a5df3699445`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62131&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:12.984574+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62131.html`; SHA256: `ecf60b04422c0e380265e102b76878c958caba5bbdb36509093695edfe51f7ad`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62132&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:13.358225+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62132.html`; SHA256: `80ce018ddf2951b9132bc48af88dc123095c6a925f49577038ff5072ff062581`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62133&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:13.746931+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62133.html`; SHA256: `2883838d67f55ddb07f73016d98c0bbba87b3fc0231322cc3aac01afd8343b22`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62134&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:14.122132+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62134.html`; SHA256: `bf2c93f536d4ce0896c9d2231d872fa68868a7436871db4f6dae88517786e87d`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62135&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:14.522503+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62135.html`; SHA256: `22c7e5892e5d7ab3c536041de1981d7635310b418ee0f6f0cbdd4ae74ed290b8`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62136&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:14.931883+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62136.html`; SHA256: `51c71064d0779d1cefefd70d2b316b6eff4288970b2524468e192ec5c4ca58ab`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62137&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:15.332548+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62137.html`; SHA256: `5f5e7f6ae45573c9e5b0819e8e72854ecafe67d4964703314b65c089e5715287`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62138&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:16.757552+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62138.html`; SHA256: `ad998ce7920df6a18d67072c0dfd644d162eb4b67a3cc9a8166e7d42d767f9e7`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62139&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:17.191635+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62139.html`; SHA256: `d747582cea0dcea7003a874869667f71219bf5ec7c3c3e2a264baf048218b062`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62140&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:18.596428+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62140.html`; SHA256: `76274b214566b25a6a39bffafd2976c22fdd77636b654ce94d442e150f2f92be`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62141&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:19.006301+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62141.html`; SHA256: `a36b7c0a1a631974e5c1aadf4c01f3ee01d7854f944fc947b48397177e35284f`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62142&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:19.422374+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62142.html`; SHA256: `02d796cba0a32b0bf6453f27744cb8be5d0fc4cf3599e122b532a4e01f5b2dd1`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62143&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:19.840664+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62143.html`; SHA256: `3d8f9f10350224df5fd286b1c8efae11e5fb335bda91af2742753799347dba7e`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62144&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:21.265046+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62144.html`; SHA256: `842c25ca1c13f0aa9e1bfc61c695a166bc16b6fd649850cc644103cca4daae92`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62145&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:21.679321+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62145.html`; SHA256: `0c944ee77ee2c54c62eda065668971d704ecf9c3358c52ccede4a2ca8767f454`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62146&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:22.084405+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62146.html`; SHA256: `d9eaacaaeb91c485a1dbf9d500a9a800b2506d0e46d257e9c4f94a2bfa851994`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62147&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:22.507891+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62147.html`; SHA256: `cb1d5d095fcdedb14818e2a0af38973d5b0709d992e74bed47a0edd1e095c26c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62148&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:22.907660+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62148.html`; SHA256: `cb0647e1256ed7067b4c917e1386cf70347cf7ba1d3fd7750a852e2313fb027f`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62149&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:23.299617+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62149.html`; SHA256: `d102f9f8209000b322a93ad7beb3828a8d33653e041bc570c6d537d922f6ffbf`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62150&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:23.708703+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62150.html`; SHA256: `e99f33c1590a82f858f01bb2c876efeceb8c7fc63d6a8e8ef1dfdf049ac8fc50`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Hymie+the+SpelChek%E2%84%A2+bot&usprop=groups
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:31.151265+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_users_275.html`; SHA256: `1a04813708c7286b72cf13f8a59b532903658afd0577280da8bfe625d428b376`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=allpages&aplimit=100&apcontinue=1148
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:31.549080+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_index_page_300.html`; SHA256: `1ef5a05184b635051e90d414a360bb4f37e071f36830b714ec22d3df2ce0f5ba`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62151&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:31.947121+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62151.html`; SHA256: `b0a10f463f1e718e3364c8f2919d4ae43bee613e2e91b78a867ed36798360ae0`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62152&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:32.354295+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62152.html`; SHA256: `778077f96fe23e86bbec7353f070b90f3ece7cac9045d2f25de86f3260b8bfec`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62153&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:32.762364+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62153.html`; SHA256: `8777a039eabb95a29b4561b31f6a7027da4c738b1b696fea198ff2bc4e6742d0`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62154&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:33.147198+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62154.html`; SHA256: `42d34debc320b139517403eb4f2002a5d86a354089438d9ae689619b0ab65fce`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62155&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:33.575561+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62155.html`; SHA256: `8cfe60fbc4b8d1e18fdee91faccbebbeb8c5ce5602b556e0f6debbedca4c8043`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62156&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:33.989048+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62156.html`; SHA256: `2c1844276bf3ea39cea6f27d5e784db2e10a350c0b41013cc13b8bf98598e230`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62158&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:34.420734+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62158.html`; SHA256: `b8bed3b0d943154dec258b2efe57e47e3390baac28355811bb685501d37672c6`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62159&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:34.829363+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62159.html`; SHA256: `acc112b3265802cb0c69259a55f32e833cb33c2afc63513d713ac0a722c5edef`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62160&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:35.233213+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62160.html`; SHA256: `8aded4cd5d14b8bbe08c5d69ec69f2c246cf17b1bc8645ae832326569042c690`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62161&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:35.665131+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62161.html`; SHA256: `93d6e32ee4fb7116eb7b15a205cedce3c5150f399d1e95cea004a280a4f4b72b`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62162&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:36.073742+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62162.html`; SHA256: `ef2f561e2461f385ba764457cf67c997dd8f4c3a79ba01445cd99c4c7530c36e`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62163&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:36.481954+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62163.html`; SHA256: `2dc0825a3ced23e017af1dc478de4e8558f2706b89cd7b184fc92994f1a1187e`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62164&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:36.874747+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62164.html`; SHA256: `d3f8fdf60df72651bfa60a268c4ec6f6832efe4aa39b7af2920317f25aeca631`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62166&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:38.277167+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62166.html`; SHA256: `02265a484c0d85cf56fef0b234932c23c4805705e58ab36e9122dc93f85a2ffd`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62167&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:39.680676+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62167.html`; SHA256: `27ecd699bfc685dbc1d91de688e53f3a62138dffea01841971882b06cf3cb043`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62168&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:40.091752+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62168.html`; SHA256: `c8425ece9ec18df77d84cf357ba5efec34a931bbf439208ce33b423c4c5bb914`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62169&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:40.487351+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62169.html`; SHA256: `2c290cbd4923182e0bb0b85d40164c915a39ed0b6b3a747a57bb7b9acd7994fa`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62170&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:40.909492+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62170.html`; SHA256: `f5995b28b15f78c22c87acd3486501f3ddfa34d1fa5edea58d5775eb8d95018e`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62171&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:41.301591+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62171.html`; SHA256: `517ac5f0a130850ad9b53dc6a99a377715055b8718103eea93057b8289fc1be9`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62172&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:41.700717+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62172.html`; SHA256: `941b310f88ab835bfd8f25d3195e39c045d1708f606b1d3a8f5ccae82a3376a0`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62173&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:42.131339+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62173.html`; SHA256: `fc25e214ea13c1fed96dcfcf469f86f6189b61f64b484b9909fbef158cfac2f4`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62175&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:42.540885+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62175.html`; SHA256: `761ea50df65e33429ee776109a215ac78012b0583c2b82b0d2f65203d8838c12`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62176&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:43.948412+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62176.html`; SHA256: `fa4e6fde374002f03b082dc00e51c80651ba9a5fbf2f8a121cbe2e41d0e87558`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62177&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:45.371466+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62177.html`; SHA256: `f28e6b44ce442a3b8a101a930f31528dd7f3cc93f8c044e0d275964b287f0e95`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62178&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:45.776599+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62178.html`; SHA256: `7d347bd1df115fcbc4ab75070877691715c69fc3c80e1f94efb14ffb9285ca38`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Hymie+the+SpelChek%E2%84%A2+bot&usprop=groups
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:46.196760+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_users_300.html`; SHA256: `1a04813708c7286b72cf13f8a59b532903658afd0577280da8bfe625d428b376`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62179&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:46.552911+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62179.html`; SHA256: `a76efdfb53894b24ca771d00d51295779737dbcdac0b041b7acc9b2b393fd4b4`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62180&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:46.972074+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62180.html`; SHA256: `a6b911c64eddacd498c0f49b217b1f849b81b5de8d7374629b695badf2bc1567`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62182&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:48.366494+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62182.html`; SHA256: `382cf3d37fcd4d8e54e23630b52434f141c1fdff3956a2afdead33cecc8b19c8`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62183&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:48.781864+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62183.html`; SHA256: `5cb2a79ec25b5d161ebd345bafcf6a8c5c4b92cd1e585d2e4d854983c6fc3e7a`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62184&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:49.204633+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62184.html`; SHA256: `486446aba219bdba8db8028b7b39c6de116e37c7edce27017f797077a0095edf`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62185&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:49.593204+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62185.html`; SHA256: `925d4ca3e357bdc6e067724809e6dc5532ad37d4dfb6710449435b9b50ec30b7`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62186&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:49.991958+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62186.html`; SHA256: `45922aae876cbf3a64bf287a8eb010d43972208fc429c23d9942eebe86d3615c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62187&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:50.395847+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62187.html`; SHA256: `f03b8a32ddd1652c557c743f8400eb00f7f8c6a3604c6253d75e9489995b4d9a`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62188&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:50.818378+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62188.html`; SHA256: `24f2a8ec9a127184b367ef35858c7695061402f601451b3bd727696ea366b8d2`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62189&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:52.237271+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62189.html`; SHA256: `64f4e41f5f26d2c166a307f978014bfe76829ff856ef8c5d4dc474265985c6f8`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62190&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:52.637862+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62190.html`; SHA256: `ca20ce25218f85baaf14f171dac24c886e2814156f2938c8ef5ce4deb540d425`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62191&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:53.048038+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62191.html`; SHA256: `fec791d03831d6db7a45062df655820278febe364839103181bcbbaa4e84e7c8`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62192&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:54.480513+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62192.html`; SHA256: `af9491becb27f8a3d15f73282c0e91371ec21e4ab4f0b5036bd5de16e8f65d96`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62194&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:54.874053+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62194.html`; SHA256: `b292f3c0987bce7b75069c7cf521c95843d6452650aed87fb7226d0c124b0d0e`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62195&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:56.281661+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62195.html`; SHA256: `bcaa0af8526b25e74d5ab43799fb1a1498a0ba9643656bdb6ffc080bcdef1e1b`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62196&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:56.686324+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62196.html`; SHA256: `e01076b2ded3bb441dd2921f89ff8330129f1ad0581d2eb896ebf8cb1522203a`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62197&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:57.097206+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62197.html`; SHA256: `3d9172b94e1b1d5b21ef3ef387374efe72854eaf2a2c4a2988b8a0288e475d9f`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62198&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:57.491955+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62198.html`; SHA256: `96085f5b07c4945ae5aecde15c2d27829fc14e35a5977c33984c1cdd2031e729`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62199&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:57.883493+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62199.html`; SHA256: `dd2f8bf06a45f476aa6a486d35f43fe152ad2bcc13139aff13023862da1d51a2`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62200&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:58.324286+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62200.html`; SHA256: `eeaedd0cd1382974f854b47ab250d3803c7e02badc8c8c6cd86c3d2035f70b2b`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62201&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:52:59.728266+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62201.html`; SHA256: `cfb877b4330dddc2110fcff7792950f7c769a73e3777b5951ebe5d2334219377`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62202&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:01.112761+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62202.html`; SHA256: `26aaa730e9974091cb0f2854d2027af384a4b0fe060d515e04442c81819a9b0f`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62203&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:01.533825+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62203.html`; SHA256: `6d9ca15f4875fa42d42f82c2fcf135e7599d6aa99b015e4ae5ca08c5d6ed6b74`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62204&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:01.929508+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62204.html`; SHA256: `130159b926b2f6afe229ce6286681a04a2aad7eacc1f9d908d71dba067ae41b4`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62205&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:02.325441+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62205.html`; SHA256: `6a443de7962ccb2ccaaf5dbcb3a09c95d5e4bf21aedc7bc918e11a3eefc00f51`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Hymie+the+SpelChek%E2%84%A2+bot&usprop=groups
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:02.722560+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_users_325.html`; SHA256: `1a04813708c7286b72cf13f8a59b532903658afd0577280da8bfe625d428b376`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62206&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:03.118545+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62206.html`; SHA256: `a1eda8b469d5d75a11ca2b42889676cdff4e47189aecacb633a07b9161a2e5d1`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=132180&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:04.573454+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_132180.html`; SHA256: `07d3a448291b76f161d482b04aed011d57f20f6db9a4fc8bd5388d2b25ed0db3`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=524322&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:05.037636+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_524322.html`; SHA256: `47159adca0db0d614565981d56174877470ea6a730076a355e8402d8e3a84873`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=565781&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:05.463840+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_565781.html`; SHA256: `bdf2f4d1de5d685ef00ab60ac08446537c0c4260365d11e6b717989c985236c7`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=757283&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:05.898048+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_757283.html`; SHA256: `3504d31c606fab1bd701c97f10ab9a3006f0cb00a296781a99593d7e775ec479`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=771993&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:06.503586+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_771993.html`; SHA256: `aee12be2499284c370dc431e3f6bc893fa384eb18a5c19ce49136cbdeffed913`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=202070&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:06.934570+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_202070.html`; SHA256: `973a3411ce12e73f916d5ef4b0505704b5109608d73899b816005edc98d187c8`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=777794&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:08.399336+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_777794.html`; SHA256: `c310d67d25c087c54aad1e7d6e31cf1c6f364d9349a912275572a0ba8067b302`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=699643&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:09.813874+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_699643.html`; SHA256: `621ca1264d2bdbae8ba0f5afa2857b64d3b7f8e8d7478286fd19245fc8b83d7a`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=565333&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:10.235027+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_565333.html`; SHA256: `39a42ba2078de4a3c5fc8668cb7d3606de2faa8129050f1991ccc56f73db9203`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62207&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:10.685679+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62207.html`; SHA256: `bcd1151185f988ff3df51af13008600a4a274d4526bf0b86172bb1afb80e3bf4`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62208&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:11.155567+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62208.html`; SHA256: `05e7c904b082e00626959970b578e5e8c4f880fbb70bf34c3768040e282f6d62`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62209&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:11.583914+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62209.html`; SHA256: `1bc95c8f725b1a81b7dd074686099e9fdc7209b98ed086c90474057d034dbb98`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62210&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:11.962802+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62210.html`; SHA256: `b3c7f06772f5deaacf0e2ed006fd6dc2b45a55b662e8e91d49c6abecd705e657`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=35881&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:12.429153+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_35881.html`; SHA256: `b4fb179a14e0dc1f2ae9878247ce81b40fd297277dc0baff17ce43d5d96b8421`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62211&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:13.032585+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62211.html`; SHA256: `92d486b299ba3dd817db15f58f3d0cd1a4df4dc7e09a7a2199421b8c6c6409d4`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62212&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:14.417317+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62212.html`; SHA256: `2dea11b839065424df1846647c21989a7f7ef7479e254aa4647d06ce827aa6f2`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62213&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:14.800369+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62213.html`; SHA256: `cb614969fc2b50bf0655e249d596f01c3f30a0ee75fe8ebec82897dc08b447e0`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62214&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:15.213016+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62214.html`; SHA256: `6bc63a64802a253b6376ff148a2861559070ca0a20663de23803387e21e027fd`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62215&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:16.585002+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62215.html`; SHA256: `1361a66bc9e5151cbd58358db2af66e07880820c6d4a9b74e5ececca2f060335`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62217&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:17.015511+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62217.html`; SHA256: `0d096dce4f91712f5e611dfbf668b5b179517572a532ac6cf7256203b7683746`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62218&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:17.397256+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62218.html`; SHA256: `4ccb412ea54ce35130e426bf16e49200d8c4c1085e32da4a5e4f50868eb7c631`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62219&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:18.817824+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62219.html`; SHA256: `0dbff45ada19014218d7a120a2c8b174f9780463ae0c9b8422c6541451f7be0f`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62220&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:19.225492+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62220.html`; SHA256: `a5e7350cf8d9569e1aaf2f81e74a72ac2598b68aa6eee3dc09fd1fa2d8d88794`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=62221&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:19.629011+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_62221.html`; SHA256: `f02e5da1e15ddb329e36aa06a6bf8c9b3037d09bd240c3e5920a30e94bef337d`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=DeletedUser51be906d%7CHymie+the+SpelChek%E2%84%A2+bot%7CMadMax%7CWilly+on+wheels&usprop=groups
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:20.032293+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_users_350.html`; SHA256: `12c5d0a5cc94a543ca87b08b9ad05f87ce8b9d53cec7481c3f214fa9658209f4`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=allpages&aplimit=100&apprefix=A
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:45.021924+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_alpha_index_100.html`; SHA256: `e4642977471512572ad213ac3a816ecf4c58663cd720f247d8201b907d183675`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=2685&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:45.421748+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_2685.html`; SHA256: `9b829769d62ba1bb4930b85763623f1560c793847685f78742f9ff21ccd1780b`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=238367&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:46.867383+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_238367.html`; SHA256: `007dbb7b26d43826075fec190ffcf9f1588069ce2d58bbae154424ad00582721`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=659353&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:47.298240+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_659353.html`; SHA256: `c4da28b02fe0667c655f18f1c9cad6a79ba27f3586924ecd54da8e010a2b974d`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=235875&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:47.756189+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_235875.html`; SHA256: `09be7cca12684392299990c02710c2b6701a5aaaf2e9fe8b656eb16525e4a5d8`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=404426&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:49.204332+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_404426.html`; SHA256: `bfcc5e62eb45ac094bf1372ab2e38df966fdc0a9cefb0d07cc47998bb02ec50d`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=404522&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:49.613444+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_404522.html`; SHA256: `d9bda57dcedcba8b25b95c3a89a67347fc27760acd896433d59ca09fad1babcc`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=1183&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:49.999573+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_1183.html`; SHA256: `9a168256b46f4f57293d27b55f0da5e5da4c87c5334d6adbfd025275d8838fd5`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=657508&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:50.464807+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_657508.html`; SHA256: `6adf8ad2bc444433b32f4022d38ba400b75fca9ff13112729f4f55a837360a1b`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=44435&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:50.909308+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_44435.html`; SHA256: `203cf8b147b6d15a760e7f38d69b85fc25f59d7e5ee5bdb57a3fa2c4d364595a`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=655319&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:51.359809+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_655319.html`; SHA256: `5ce9731ba079b1164d6716b4e200b2d5e16d42d965fc3ae45c348a82dc63d034`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=318631&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:51.766369+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_318631.html`; SHA256: `94f8ca745469d1f9242d1eb3cdebe861f273869b79a4a5781e2eff9a8faccc59`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=777760&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:52.224582+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_777760.html`; SHA256: `007113dcb4c6121baf83c61a19637fa857935a920cae089db4db1240142fe972`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=756621&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:52.660973+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_756621.html`; SHA256: `be06e7c63000fae6d1a47a9c2a97421fdb8f545b83f12f40449197e80fc91385`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=565181&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:53.072296+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_565181.html`; SHA256: `b13c75d170e911b7e179ad16eef3d9af79b2bd35a2a507ecf1a7d88beefb3472`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=23171&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:53.499278+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_23171.html`; SHA256: `5a441d68bc6d2eb8f39aecce5f8ea8362813fb08811071ac165dc3bb726e7f6e`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=705425&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:53.922101+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_705425.html`; SHA256: `61809e7bda7aa75b51e1cf673e22a1bbc90b6a0ee0da655e5ccc77124b336609`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=567943&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:54.340977+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_567943.html`; SHA256: `b91792d8f6c3e5a42cf1615c584f4b67541494355e086dbf0dc77b5a2d13a956`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=593977&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:54.781001+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_593977.html`; SHA256: `f8d0eff4899bc049c1dfd5bf44f3fcb9910d9a8e8f8072bfe43ad9bb110b548c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=802478&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:55.249908+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_802478.html`; SHA256: `e9f2eea5771cfdcbc5c3444eb17370a79b52148a41ca1dff6361355943e16180`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=257796&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:55.625340+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_257796.html`; SHA256: `a43dd631eb048061f5d808b3477eda33ed0f8d3e29b42eb177a04829d908800b`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=272919&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:56.084117+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_272919.html`; SHA256: `02af71994816e90a0efcb54ff3043eb88863d1fa9fd58598d0cd147e66220a4e`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=702877&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:56.571489+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_702877.html`; SHA256: `708b5c10f6334845c7dee0b411e38c80b13924f1b2e151e48937dc1de1fd5b94`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=777316&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:56.967925+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_777316.html`; SHA256: `db32b4c4bdd1c306f490a083eff48acc3adaa1db35198122086e2b22af9bbf23`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=607842&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:57.399193+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_607842.html`; SHA256: `0950084d12aeb3c0e12a455b14473ddf48b157183748ba2c0f0e235dfb871e16`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=141148&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:57.912407+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_141148.html`; SHA256: `5437afa7cca39fdc486509c6436fae866cf963f6c7f8d1f89e1e1995fa08546f`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Dawg%7CDeletedUser0012%7CFamine%7CHappymonkey39%7CMadMax%7CMrX%7CRedHot%7CSayova%7CSog1970%7CTheBigCheese&usprop=groups
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:58.360647+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_users_100_6402f047bbc0.html`; SHA256: `958ae59df3f75a3eba06af8e3fe9e936217068caac88944d9371a6c2e01a6651`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=210454&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:58.775840+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_210454.html`; SHA256: `4ead627c486b7b78aa3d74d8f23884791409dc1bb0078a803ab44b120c1cbd84`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=702842&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:59.254981+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_702842.html`; SHA256: `dc97fc312b61186e5c62e10367f90f3e1cdf492ce9aea4ff5257b4aeaafd7bc2`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=721807&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:53:59.676230+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_721807.html`; SHA256: `a94f8ef9d851c317cb69f71560368abb46e971cb54270b9021e3fde016be1135`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=126681&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:00.081207+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_126681.html`; SHA256: `3730044886feaae9c2528410570aaab513cc31813d2e20c478e8d852e79262ff`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=225992&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:00.532340+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_225992.html`; SHA256: `66dfa2cbeebd7449ae3d0756b57b8b7eadffb3a69bc7a0c875b3647a46bbb6a1`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=745598&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:01.015094+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_745598.html`; SHA256: `6f8eebac1a60cf19ee969f7625019051a744ab2763d1af744f2923cf6f845fd2`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=776591&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:01.389162+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_776591.html`; SHA256: `669fe8598e1b62f1a5624b118491ae66c53c070a8c18c8b737eb41957ee86b53`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=111736&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:01.805972+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_111736.html`; SHA256: `5ad57f88c4395a82a6b71be21aa8073822542867ffc6ae08a694446dca75c44c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=167199&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:02.230540+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_167199.html`; SHA256: `283e994fc0e8324cec26db7ffa82408ae5a25451fbbc0407348e3b6cc0f1823f`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=173471&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:02.646651+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_173471.html`; SHA256: `a22a5968439c1a06c4735fa112adb357dc2276ab5698e6d2272a10ef19a62992`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=547191&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:03.060073+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_547191.html`; SHA256: `8ba075f490fd51d1ca4efa86893dc672c02b977e7abce151637b684557ac5a5a`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=318854&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:03.526457+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_318854.html`; SHA256: `9c6f7d84303e5e0e03de564d5a2baa5e5931374d677365134611bd11dbb64351`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=265024&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:03.941004+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_265024.html`; SHA256: `c11adb8644965292b76f24a7e67156fd0be6ec5df1a27ebe160544ad25759f17`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=551652&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:04.382046+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_551652.html`; SHA256: `db5fb607242856227522f5f6675ffebcf04046358e0f92df19d7f911073cfddf`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=72657&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:04.859954+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_72657.html`; SHA256: `c66425bad0c255184ca22bf51a385e545d36ddd5e2957a314a0486c6c31b95b1`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=211097&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:05.341909+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_211097.html`; SHA256: `694b2faa9c4f49bd9bfb4c4d91a149fe3b96c2b9b94de11b1eec5ab5ae649238`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=129330&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:05.770946+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_129330.html`; SHA256: `56a08b1aa8d801a2f847387ad09bf588fadbb66b09562a50da1bae36b4222d09`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=129331&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:07.901146+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_129331.html`; SHA256: `1d4ef35a96fc529f6aa3ac467a1fb65de7c0db7af2670ef4f75adb528c7b47b7`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=147033&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:09.328964+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_147033.html`; SHA256: `2a89dc007d64362da219f7c90f25788a340df66e6defbb093815ce71f2dcf78a`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=198481&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:09.721225+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_198481.html`; SHA256: `19406feff62af7dc63e6183d83776e2990bd7f1737ad351c13ce80cabdfc925d`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=231838&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:10.177667+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_231838.html`; SHA256: `f93f4829ae03fb919d95a5ad32fe21ff7d96b949cccf1ba15b9f2e066cb9b408`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=133179&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:10.650803+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_133179.html`; SHA256: `78d4d9bc628c6de690967547a9c2f323b419ed7fc7fb7a3523e57419df181032`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=46368&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:12.077095+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_46368.html`; SHA256: `ae3ef7bbb55016164d569c25cd44d0a5901ba69f2b84f7341d3eb71a66ff6bc4`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=44646&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:12.545802+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_44646.html`; SHA256: `f3f3e34b4cc72f0e1e1fe77a5a79c36d111dbecb4c097d5b07effdcac4e22c66`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=286497&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:13.015649+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_286497.html`; SHA256: `5f6b9850272451d421ff684a08cc5f7b46ca0ce4880a763c88a790547d87b5c0`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=AAAAAAAAAAAAAAAAAAAAAAAAAAAAA%7CKippy%7CMadMax%7CSikon%7CXander&usprop=groups
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:13.454420+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_users_125_1bbf8f8eb4ba.html`; SHA256: `aed14479f5b004b5727f802b71ca5f2248b6553baa3bdbc36e0d6ad7e5e1ac78`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=665354&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:13.849155+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_665354.html`; SHA256: `ab03cb018f7978093657e231b8f8dd107b2ad895028bc4662eac1cf40e86e534`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=578927&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:14.298194+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_578927.html`; SHA256: `d72412cd8bc8186dae99237778bb4784d5e6afa13d172f752569a1da3d0ef3b3`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=605972&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:14.752879+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_605972.html`; SHA256: `0852d447ad2947b644f09e90ccb516b041477a34f54cd6c980e47c9b265d1fcd`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=69942&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:15.241528+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_69942.html`; SHA256: `e9097e1cc0ce407051a20fee20eaa655f67a3cc3d926ef0560624296245a524b`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=590258&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:15.697515+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_590258.html`; SHA256: `e52163e386b519685c30d2d8696c8574eb076f264d745dd0bb741d1b77c04e79`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=198483&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:16.170058+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_198483.html`; SHA256: `39420874865d9cd565b777c434d6f83af1bc004e51813fc6b677b1c9ec0b2815`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=198482&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:16.583685+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_198482.html`; SHA256: `9fe1e99a768fcf7f9ff488ca6e82d04f684c8857e37d63ee0d586cf7e0f8ddac`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=739716&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:17.004832+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_739716.html`; SHA256: `7807cac0a6252c1a20a393c95e9608da019e20a6cfa2dd7fabd3db11a2a00349`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=791581&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:17.440854+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_791581.html`; SHA256: `ee1f438591118abd6f1769124bce615d02720d0b333291878efb15f47b24fe7c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=776720&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:17.891525+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_776720.html`; SHA256: `cf8425e648a21368379dd09627de4fb2861ce559239b755aca9b3a07de248739`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=328727&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:18.380084+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_328727.html`; SHA256: `ab2779dfa1d85a50f394a03ae2df3147f67c9f62841b4d5967e9a64ac477b8cb`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=215373&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:18.896104+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_215373.html`; SHA256: `0d5d5ef04f2c8e12403a2c93604937659da6d130cf51c338d7a34df54c0a75a8`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=771597&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:19.384903+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_771597.html`; SHA256: `09b4dab10de835707f5ef92e7c7b12cb9ca732d4cd88c32f1ed6d073bd667160`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=239786&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:19.890395+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_239786.html`; SHA256: `86564a9d8f928e3ba33b9089bed2ba180a251207098b079f14054b53529d0f80`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=196888&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:20.376012+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_196888.html`; SHA256: `b17a3b2a0d3f8b258822ad94ac948de54947a2b6275d8863e206ab5354e9c504`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=336136&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:20.899945+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_336136.html`; SHA256: `b1b9ddb9e0a17aa944b49bc47bbfe93433c61d4ca400545a7e231e7263b434d9`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=742913&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:21.321584+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_742913.html`; SHA256: `835dc774143cb9d3ddef4b870c633152c0d95c772352b35f8fd55d2ce0237141`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=770765&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:21.731909+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_770765.html`; SHA256: `6ac74b1cd9b8710cdac3d75dd923e545c15f450d4380ba621d7555c429ccf1e7`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=534025&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:22.155137+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_534025.html`; SHA256: `9c9245cec5243eb04d774a2ef02c4b719cd70398106774c14dcee0aa2eecff51`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=791775&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:22.626522+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_791775.html`; SHA256: `3adf7c97ba715d90f0d19be33936b0ffd5fd710c0c1fb9c8fb16dff21d1e6df3`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=799612&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:23.070911+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_799612.html`; SHA256: `a28605d6acd80da2f3688a12189ea40b784d4f8bc2567d97bead615963579268`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=787033&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:23.500649+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_787033.html`; SHA256: `f6a0e1c44da0f114304598a20937e8d60dd3fdb48cfb41272470d0b3b1114f1c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=708657&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:24.924681+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_708657.html`; SHA256: `55503d5a4b73db0474e3d778bd4ba152490eec61199f7334bdd734870caaecab`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=346845&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:25.358808+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_346845.html`; SHA256: `3fd50de8d0fea7a726039669dcda02d8f17d0b2b05335dac5b00bf60f8299865`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=743160&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:25.807029+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_743160.html`; SHA256: `5c77bc201da78c0824c9106cbff889bf373ed571adc5afaa0822d35e1e888b3f`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=AAAAAAAAAAAAAAAAAAAAAAAAAAAAA%7CAcataua%7CCassie%7CDaniPine3%7CDeletedUser0001%7CKippy%7CMadMax%7CMagic+man%7COPOSSUM%7CWilly+on+wheels&usprop=groups
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:26.240599+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_users_150_23a40d711b22.html`; SHA256: `f9fa1f71b58cf59d3c0f855e79d1a8a6ea3465832d444dd998405577683085bf`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=743037&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:26.657309+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_743037.html`; SHA256: `ec581e20106d04ccd9992b836c2fc8c2e70e960e25ac3bde4fc893c3272f18f3`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=267725&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:27.083491+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_267725.html`; SHA256: `798505600295ff0a6ee748c6717c4c695b85677d25ae318fa67da0eb5e46f8b7`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=680756&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:27.583276+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_680756.html`; SHA256: `26ac2c0b5174119d2bc646f28f3a8c3c16b56fbccceff02c6481f8c854f01377`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=280740&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:28.015364+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_280740.html`; SHA256: `9f19d7e8d022d340ad7e5431c431d39fca90b4a78039d610145d963d3ffb3c12`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=784999&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:28.415430+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_784999.html`; SHA256: `af6f1b9ab18454212ebe4dd932670a0bbd1100535e71cb1c95da10a2c9cd6e72`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=784998&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:28.834867+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_784998.html`; SHA256: `7f228624cdeefcdee75d685b3a4c27a90896237afb4d4475cc58bdaee49a9f78`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=708656&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:29.247108+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_708656.html`; SHA256: `bb7052d4d4d5275c97d43333f99952a20ceaf1ac02d40302d6d1af4c217297ad`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=606029&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:29.658670+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_606029.html`; SHA256: `9f75eb338bc1a83bb1bdab3cfb6bfa12d77bcdc20e349809f717f85d4ca23fe3`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=277799&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:30.093561+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_277799.html`; SHA256: `6e7e0be6d7cc7583e492ea77c7ce9bbaf85c3427d1fb4093dc30d5562114a9e9`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=779859&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:30.538744+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_779859.html`; SHA256: `f1bbf90db238acea28a3023b8174c786a8e1071bbb2f3858097597a80bc3e523`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=797318&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:31.970666+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_797318.html`; SHA256: `67de53b11330e63b8c0c79b0a695c8fde151db88152035c6ad22b0fd03784526`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=51441&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:32.367919+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_51441.html`; SHA256: `b48a421539e283a50f6edfa60ae519377bee57c64d4cafbba7bf20e07c42d840`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=369396&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:32.815963+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_369396.html`; SHA256: `d633fd202c4d542bd92f994accc4c09d9be9110d34134418b2c2412b145bd48d`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=524798&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:33.265610+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_524798.html`; SHA256: `4b751d4b47249bee7a0ce1dd406bfe1cdf324b03cddea3da436429c8e5b08970`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=506575&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:33.710344+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_506575.html`; SHA256: `905df72ccce01631a5cf5271ec22c27ad52c0e0dacfefd7f1c2de388910829ee`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=208525&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:34.166670+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_208525.html`; SHA256: `bc1cafad6b3a74c363e8dfdeb44efe4bd7d07c773aa001bdebdbc0f982a008e3`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=807008&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:34.627206+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_807008.html`; SHA256: `4394d9579fa88e3c1027299846a861ec62a62161b80687371c60562f52749e5c`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=481994&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:35.027727+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_481994.html`; SHA256: `e4f53d51e9f927413a56267423f6371a2b120e1c7fdc49da65bed5619100d5ed`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=642034&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:36.458926+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_642034.html`; SHA256: `e38daf79111747c0bfbb09c25e749e64116768f0e1b3c6d8492bc69fcf22481f`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=638382&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:37.021640+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_638382.html`; SHA256: `3aff3bfd77fe6b209c1dfd2545f64dbaae5c120972a420283926a83647e30691`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=703088&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:37.436961+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_703088.html`; SHA256: `66450e4294282166aabb0075a61f7a144c46e0760f3a880dbfd0c14e091fc293`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=714339&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:37.861898+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_714339.html`; SHA256: `6f359c34f7bad1bf8c50e166db5b775f9bd7eee1ee475a2acf1eed9a2dd46896`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=437375&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:38.273284+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_437375.html`; SHA256: `5b62985a92c6002b051fb2741b85a31016436859afff193f96f090a414104bcd`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=600301&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:38.737805+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_600301.html`; SHA256: `e95e1c29a651d90b80e09dbc0b68cab058612041d52783bed2e145869138bb83`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&pageids=756361&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccontent&rvslots=main&rvdir=newer&rvlimit=1&rvstart=1970-01-01T00%3A00%3A00Z&rvend=2026-04-30T23%3A59%3A59Z
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:39.149518+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_single_revision_756361.html`; SHA256: `d617c6d9657abbd6702ce437d17afc330ca8d50796d710642435a68701c82f29`.
+- URL: https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Cassie%7CDr.+Skullthumper%7CFish+on+skates%7CInvadingInvader%7CKevin%7CKippy%7CMadMax%7CSquaw+Dee&usprop=groups
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:54:39.587574+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_users_175_41edb8873c19.html`; SHA256: `e170902483b3ba3cda2f5fd59f201f32db91af59bb687142d387f37ac0589113`.

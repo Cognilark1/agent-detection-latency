@@ -1,0 +1,10 @@
+edit_id,site_id,label,timestamp_utc,timestamp_local,timestamp_precision,username,page_name,text,source_ip,asn,asn_source_url,source_url,label_source_url,context_source_url,notes,set,engine,version,rev1_text_hash,history_source_url,label_basis
+dict_de:Haus:1.1,v3_dict_de,human,2002-08-04T20:02:23+00:00,unknown,second,HelmutLeitner,Haus,"* Type: sn
+* Plural: Häuser
+* Rule: das %0, des %0s!des %0es, dem %0!dem %0e, das %0, %1, die %1, der %1, den %1n, die %1
+* Translations: Sm:house En:house
+
+===== Sm:family =
+
+* Translations: En:house 
+",unknown,unknown,unknown,https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=Haus&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Haus,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,B1,ProWiki,1.1,5d6c0e10435f96bf7074f09505c0ec252e5394fb37e5b484292886a3ad018f9d,https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Haus,pre-incident first save + independently documented human account; single-author selected control
