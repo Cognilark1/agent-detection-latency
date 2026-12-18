@@ -1,8 +1,15 @@
 {
-  "status": "attempted, not deployed",
-  "unique_ips": null,
-  "user_agent_diversity": null,
-  "sessions_with_cadence_under_2s": null,
-  "script": "honeypot/metrics.py",
-  "source_url": "https://hub.docker.com/r/cowrie/cowrie"
+  "status": "deployed",
+  "source_url": "https://journalism-somehow-optical-popularity.trycloudflare.com",
+  "script": "honeypot/metrics_v2.py",
+  "attempt_id": "962bcd56c25e4e06b4989153dd63f813",
+  "observation_seconds": 1080.703,
+  "observation_complete": false,
+  "controlled_probes": 1,
+  "unsolicited_requests": 0,
+  "unique_ips": 0,
+  "user_agent_diversity": 0,
+  "sessions_with_cadence_under_2s": 0,
+  "session_definition": "IP and User-Agent pair during observation",
+  "caveat": "Proxy-reported IPs are unverified. Fast cadence does not prove an AI agent. Zero traffic is not evidence of low agent prevalence."
 }

@@ -1,8 +1,11 @@
 {
-  "recorded_utc": "2026-12-17T12:54:14.677779+00:00",
-  "public": false,
-  "pushed": false,
-  "status": "not published; GitHub rejected active credentials (HTTP 401); no valid noninteractive GitHub credential available",
-  "source_url": "https://api.github.com/graphql",
-  "script": "analysis/publish.py"
+  "recorded_utc": "2026-12-18T00:06:58.431216+00:00",
+  "public": true,
+  "pushed": true,
+  "status": "public repository verified",
+  "source_url": "https://github.com/Cognilark1/agent-detection-latency",
+  "script": "analysis/publish.py",
+  "repository_url": "https://github.com/Cognilark1/agent-detection-latency",
+  "verified_commit": "4be6fd1c8fb8e474f44c8932e94acbed6467f277",
+  "remote_commit": "4be6fd1c8fb8e474f44c8932e94acbed6467f277"
 }

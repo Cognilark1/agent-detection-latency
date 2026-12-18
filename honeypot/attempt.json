@@ -1,9 +1,17 @@
 {
-  "status": "attempted, not deployed",
-  "reason": "Docker executable unavailable; no container or endpoint started",
-  "timestamp_utc": "2026-12-17T12:47:34.899314+00:00",
-  "elapsed_seconds": 0.031,
-  "source_url": "https://hub.docker.com/r/cowrie/cowrie",
-  "script": "honeypot/attempt.py",
-  "traffic": null
+  "attempt_id": "962bcd56c25e4e06b4989153dd63f813",
+  "status": "deployed",
+  "reason": "verified; observation running",
+  "started_utc": "2026-12-17T23:58:02.073072+00:00",
+  "port": 8080,
+  "public_url": "https://journalism-somehow-optical-popularity.trycloudflare.com",
+  "verified_external": true,
+  "observation_start_utc": "2026-12-17T23:58:18.858048+00:00",
+  "observation_end_utc": "unknown",
+  "observation_seconds": 1080.703,
+  "required_observation_seconds": 5400,
+  "observation_complete": false,
+  "script": "honeypot/server.py",
+  "source_url": "https://journalism-somehow-optical-popularity.trycloudflare.com",
+  "provider": "cloudflare"
 }

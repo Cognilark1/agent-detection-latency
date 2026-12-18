@@ -1,0 +1,18 @@
+{
+  "attempt_id": "4beb6a4583054e92a3b74812d78e86bc",
+  "status": "attempted",
+  "reason": "public tunnel could not be externally verified",
+  "started_utc": "2026-12-17T23:48:52.068008+00:00",
+  "port": 8080,
+  "public_url": "unknown",
+  "verified_external": false,
+  "observation_start_utc": "unknown",
+  "observation_end_utc": "unknown",
+  "observation_seconds": 0,
+  "required_observation_seconds": 5400,
+  "observation_complete": false,
+  "script": "honeypot/server.py",
+  "source_url": "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/do-more-with-tunnels/trycloudflare/",
+  "provider": "pinggy",
+  "closed_utc": "2026-12-17T23:50:14.353292+00:00"
+}

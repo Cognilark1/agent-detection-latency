@@ -1,0 +1,9 @@
+[
+  {
+    "timestamp_utc": "2026-12-17T23:58:18.168384+00:00",
+    "source_url": "https://journalism-somehow-optical-popularity.trycloudflare.com/api/v1/config",
+    "http_status": 200,
+    "sha256": "d9852de6c2f7233730f8eb14e9efbc3c20e47898391b094f541887d50e593e85",
+    "matches_fake_config": true
+  }
+]

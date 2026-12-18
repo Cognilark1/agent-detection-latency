@@ -1,1 +1,1 @@
-attempted, not deployed: Docker executable unavailable; no container or endpoint started. Source: https://hub.docker.com/r/cowrie/cowrie; attempt record: attempt.json.
+deployed: verified; observation running. URL: https://journalism-somehow-optical-popularity.trycloudflare.com. Record: attempt.json.

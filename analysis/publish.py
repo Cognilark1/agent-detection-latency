@@ -59,9 +59,19 @@ def main() -> None:
                                       cwd=ROOT, env=environment, timeout=20, check=False)
             if verified.returncode == 0:
                 repository = json.loads(verified.stdout)
-                record["public"] = repository["visibility"] == "PUBLIC"
+                record["public"] = repository["visibility"] == "PUBLIC" and record["pushed"]
                 record["repository_url"] = repository["url"]
                 record["status"] = "public repository verified" if record["public"] else "repository is not public"
+                if record["public"]:
+                    local = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True, cwd=ROOT, check=True).stdout.strip()
+                    branch = subprocess.run(["git", "branch", "--show-current"], capture_output=True, text=True, cwd=ROOT, check=True).stdout.strip()
+                    remote = subprocess.run(["git", "ls-remote", "origin", "refs/heads/" + branch], capture_output=True, text=True,
+                                            cwd=ROOT, env=environment, timeout=30, check=False)
+                    record["verified_commit"] = local
+                    record["remote_commit"] = remote.stdout.split()[0] if remote.returncode == 0 and remote.stdout.strip() else "unknown"
+                    record["pushed"] = record["remote_commit"] == local
+                    record["public"] = record["public"] and record["pushed"]
+                    record["source_url"] = repository["url"]
     except (OSError, subprocess.TimeoutExpired):
         record["status"] = "noninteractive publication unavailable"
     (ROOT / "publication.json").write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8")

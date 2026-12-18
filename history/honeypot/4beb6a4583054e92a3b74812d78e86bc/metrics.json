@@ -1,0 +1,15 @@
+{
+  "status": "attempted",
+  "source_url": "unknown",
+  "script": "honeypot/metrics_v2.py",
+  "attempt_id": "4beb6a4583054e92a3b74812d78e86bc",
+  "observation_seconds": 0,
+  "observation_complete": false,
+  "controlled_probes": 0,
+  "unsolicited_requests": "unknown",
+  "unique_ips": "unknown",
+  "user_agent_diversity": "unknown",
+  "sessions_with_cadence_under_2s": "unknown",
+  "session_definition": "IP and User-Agent pair during observation",
+  "caveat": "Proxy-reported IPs are unverified. Fast cadence does not prove an AI agent. Zero traffic is not evidence of low agent prevalence."
+}
