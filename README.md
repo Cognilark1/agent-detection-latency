@@ -96,3 +96,9 @@ All original indicators fired **0/50** in each stratum; positive scores 0/1/2/3 
 Replay the frozen pilot with `python e1.py --input experiments/e1_local/observations.json --output e1_replay.json`; exit 1 records FAIL. New collection requires a fresh registration with task-matched controls, full tool chronology and separate development calibration. E2 waits for its signature inventory and paired collection.
 
 The [honeypot](honeypot/README.md) completed **90 minutes** of observation; controlled health probes are excluded and captured traffic does not establish agent identity. [M3 proposal](M3_BRIEF.md) maps the recorder and disclosure study to problem 08.
+
+## Author
+
+Rovnag Nadirov | GitHub: [Cognilark1](https://github.com/Cognilark1) | [Contact on LinkedIn](https://linkedin.com/in/rovnag-nadirov-spark).
+
+Independent; admitted to BlueDot Impact courses. This records course admission, not employment or a research appointment. Cognilark1 is the account name; ronyclarton is the commit identity of the same person.

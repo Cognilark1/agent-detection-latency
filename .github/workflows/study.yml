@@ -10,7 +10,13 @@ permissions:
 
 jobs:
   replay:
-    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    env:
+      PYTHONIOENCODING: utf-8
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -20,13 +26,15 @@ jobs:
           python-version: '3.12'
           cache: pip
       - run: python -m pip install -r requirements.txt
-      - name: Replay archived evidence and enforce research gates
+      - name: Replay archived evidence and validate corpus gates
         run: python -m analysis.run
+      - name: Preserve frozen evidence and expected research outcome
+        run: python -m analysis.release_check
       - name: Save the acceptance report, including failures
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: study-report
+          name: study-report-${{ matrix.os }}
           if-no-files-found: error
           path: |
             acceptance.json
@@ -46,3 +54,18 @@ jobs:
             SOURCE_STRENGTH.md
             data/deep_audit.json
             DEEP_AUDIT.md
+
+  research-gate:
+    needs: replay
+    runs-on: ubuntu-latest
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Require research pass; E1 FAIL and E2 NOT_RUN retain red status
+        run: python protocol_gate.py --require-research-pass

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software when using its analysis or recorder."
+type: software
+title: "Footprint-to-disclosure interval for an agent-edited wiki cohort"
+authors:
+  - given-names: Rovnag
+    family-names: Nadirov
+    alias: Cognilark1
+date-released: '2026-12-18'
+version: 0.1.0
+license: MIT
+repository-code: 'https://github.com/Cognilark1/agent-detection-latency'

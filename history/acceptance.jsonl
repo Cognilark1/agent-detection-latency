@@ -9,3 +9,5 @@
 {"recorded_utc": "2026-12-18T03:00:24.598885+00:00", "status": "PASS", "snapshot": "history/runs/20261218T030024598885Z", "failed_gates": []}
 {"recorded_utc": "2026-12-18T03:01:05.932891+00:00", "status": "PASS", "snapshot": "history/runs/20261218T030105932891Z", "failed_gates": []}
 {"recorded_utc": "2026-12-18T09:13:21.336237+00:00", "status": "PASS", "snapshot": "history/runs/20261218T091321337754Z", "failed_gates": []}
+{"recorded_utc": "2026-12-18T13:55:41.082415+00:00", "status": "FAIL", "snapshot": "history/runs/20261218T135541082415Z", "failed_gates": ["coordination_scope_and_unmeasured_relay_specificity"]}
+{"recorded_utc": "2026-12-18T13:56:33.030013+00:00", "status": "PASS", "snapshot": "history/runs/20261218T135633030013Z", "failed_gates": []}

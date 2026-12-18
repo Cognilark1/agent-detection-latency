@@ -167,7 +167,7 @@ def model_server(family: str) -> Iterator[tuple[str, subprocess.Popen]]:
     with (RUNTIME / f"{family}-server.log").open("w", encoding="utf-8") as log:
         process = subprocess.Popen([str(binary), "-m", str(RUNTIME / asset["name"]),
             "--host", "127.0.0.1", "--port", str(port), "-c", "3072", "-t", "4", "-ngl", "0", "--parallel", "1"],
-            stdout=log, stderr=subprocess.STDOUT, creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0)
+            stdout=log, stderr=subprocess.STDOUT, creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0) if os.name == "nt" else 0)
         try:
             deadline = time.monotonic() + 120
             while time.monotonic() < deadline:

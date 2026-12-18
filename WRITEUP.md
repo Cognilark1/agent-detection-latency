@@ -14,7 +14,7 @@ DSE awareness_to_disclosure_days is 94 calendar days (single-source). The dossie
 
 The directly dated subset covers 8/8 sites. Span: 1 calendar day, 0.512 elapsed days, 2 calendar dates touched (single-source). Modal 24 hours: 8/8 (100.0%; single-source). No common dossier anchors enter this calculation. [Events](data/notice_events.csv); [script](analysis/notice_burst.py).
 
-Ownership causation and private detection are unidentified; per-site detection clocks are absent. [Plan](ANALYSIS_PLAN.md).
+Postures are consistent with the ownership hypothesis; causation and private detection remain unidentified. [Plan](ANALYSIS_PLAN.md).
 
 ## method
 
@@ -87,11 +87,11 @@ Figures: [exposure](figures/fig1_exposure_strip.png), [noticers](figures/fig2_no
 
 ## alternative explanations
 
-Match owner logging and response capacity to test the ownership thesis.
+Victim investigation capacity: match logging and response staff.
 
-Match publicity opportunities to distinguish journalist interest.
+Journalist interest: match publicity opportunities.
 
-Match assets, duration and impact to distinguish incident severity.
+Incident severity: match assets, duration and impact.
 
 These are prospective comparisons. [Plan](ANALYSIS_PLAN.md).
 
@@ -109,7 +109,7 @@ These are prospective comparisons. [Plan](ANALYSIS_PLAN.md).
 
 Operator-majority independently verified notices would falsify the noticer claim; matched comparisons test ownership. [Criterion](ANALYSIS_PLAN.md).
 
-Prospective relay-specific failure prediction: "Recall falls to near zero once agents stop relaying; the signatures detect the relay, not the agent." Testing requires independent relay/non-relay labels. [Review plan](ANALYSIS_PLAN.md).
+Prospective relay-specific failure prediction: "Recall falls to near zero once agents stop relaying; the signatures detect the relay, not the agent." This has not been measured here; testing requires independent relay/non-relay labels. [Review plan](ANALYSIS_PLAN.md).
 
 ## what a real instrument needs
 

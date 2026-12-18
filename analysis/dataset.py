@@ -1,6 +1,7 @@
 """Build the inventory from archived HTML; keep missing values explicit."""
 
 import csv
+import io
 import json
 import re
 from datetime import datetime, timezone
@@ -98,10 +99,16 @@ def unverified_pointer(site_id: str, quote: str) -> bool:
 
 def write_csv(path, fields: list[str], rows: list[dict]) -> None:
     path.parent.mkdir(exist_ok=True)
-    with path.open("w", newline="", encoding="utf-8") as handle:
-        writer = csv.DictWriter(handle, fieldnames=fields)
-        writer.writeheader()
-        writer.writerows(rows)
+    handle = io.StringIO(newline="")
+    writer = csv.DictWriter(handle, fieldnames=fields, lineterminator="\n")
+    writer.writeheader()
+    writer.writerows(rows)
+    content = handle.getvalue()
+    if path.name in ("sites.csv", "notice_events.csv") and path.parent.name == "data" and path.exists():
+        if path.read_text(encoding="utf-8") != content:
+            raise ValueError(f"Replay would alter frozen evidence: {path}")
+        return
+    path.write_text(content, encoding="utf-8", newline="\n")
 
 
 def main() -> None:

@@ -1,0 +1,298 @@
+﻿2026-12-18T13:56:57.5079329Z Current runner version: '2.338.2'
+2026-12-18T13:56:57.5098349Z ##[group]Runner Image Provisioner
+2026-12-18T13:56:57.5098984Z Hosted Compute Agent
+2026-12-18T13:56:57.5099399Z Version: 20261111.635
+2026-12-18T13:56:57.5099798Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-18T13:56:57.5100731Z Build Date: 2026-11-11T01:49:01Z
+2026-12-18T13:56:57.5101122Z Worker ID: {7c36e080-10c2-411b-8cf9-967a053e29ac}
+2026-12-18T13:56:57.5101738Z Region: eastus2
+2026-12-18T13:56:57.5102191Z Cloud: Azure
+2026-12-18T13:56:57.5102567Z ##[endgroup]
+2026-12-18T13:56:57.5103416Z ##[group]Operating System
+2026-12-18T13:56:57.5103768Z Ubuntu
+2026-12-18T13:56:57.5104059Z 26.04.1
+2026-12-18T13:56:57.5104397Z LTS
+2026-12-18T13:56:57.5104726Z ##[endgroup]
+2026-12-18T13:56:57.5105062Z ##[group]Runner Image
+2026-12-18T13:56:57.5105439Z Image: ubuntu-26.04
+2026-12-18T13:56:57.5105754Z Version: 20261129.15.1
+2026-12-18T13:56:57.5106540Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-18T13:56:57.5107405Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-18T13:56:57.5107953Z ##[endgroup]
+2026-12-18T13:56:57.5108594Z ##[group]GITHUB_TOKEN Permissions
+2026-12-18T13:56:57.5110030Z Contents: read
+2026-12-18T13:56:57.5110366Z Metadata: read
+2026-12-18T13:56:57.5110948Z ##[endgroup]
+2026-12-18T13:56:57.5112280Z Secret source: Actions
+2026-12-18T13:56:57.5112909Z Cache mode: write
+2026-12-18T13:56:57.5113491Z Prepare workflow directory
+2026-12-18T13:56:57.5362766Z Prepare all required actions
+2026-12-18T13:56:57.5394412Z Getting action download info
+2026-12-18T13:56:57.7777192Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-18T13:56:57.8363098Z Download action repository 'actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+2026-12-18T13:56:57.9963482Z Complete job name: check (ubuntu-latest)
+2026-12-18T13:56:58.0470239Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+2026-12-18T13:56:58.0470891Z with:
+2026-12-18T13:56:58.0471155Z   repository: Cognilark1/agent-detection-latency
+2026-12-18T13:56:58.0473207Z   token: ***
+2026-12-18T13:56:58.0473438Z   ssh-strict: true
+2026-12-18T13:56:58.0473675Z   ssh-user: git
+2026-12-18T13:56:58.0473916Z   persist-credentials: true
+2026-12-18T13:56:58.0474174Z   clean: true
+2026-12-18T13:56:58.0474415Z   sparse-checkout-cone-mode: true
+2026-12-18T13:56:58.0474695Z   fetch-depth: 1
+2026-12-18T13:56:58.0474922Z   fetch-tags: false
+2026-12-18T13:56:58.0475165Z   show-progress: true
+2026-12-18T13:56:58.0475403Z   lfs: false
+2026-12-18T13:56:58.0475623Z   submodules: false
+2026-12-18T13:56:58.0475866Z   set-safe-directory: true
+2026-12-18T13:56:58.0476141Z   allow-unsafe-pr-checkout: false
+2026-12-18T13:56:58.0476474Z env:
+2026-12-18T13:56:58.0476698Z   PYTHONIOENCODING: utf-8
+2026-12-18T13:56:58.0476947Z ##[endgroup]
+2026-12-18T13:56:58.2255381Z Syncing repository: Cognilark1/agent-detection-latency
+2026-12-18T13:56:58.2256553Z ##[group]Getting Git version info
+2026-12-18T13:56:58.2257261Z Working directory is '/home/runner/work/agent-detection-latency/agent-detection-latency'
+2026-12-18T13:56:58.2258207Z [command]/usr/bin/git version
+2026-12-18T13:56:58.2272704Z git version 2.56.1
+2026-12-18T13:56:58.2283660Z ##[endgroup]
+2026-12-18T13:56:58.2290704Z Temporarily overriding HOME='/home/runner/work/_temp/a817937b-70e6-4488-ac55-f3cfae2dcafd' before making global git config changes
+2026-12-18T13:56:58.2292144Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-18T13:56:58.2294416Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/agent-detection-latency/agent-detection-latency
+2026-12-18T13:56:58.2341064Z Deleting the contents of '/home/runner/work/agent-detection-latency/agent-detection-latency'
+2026-12-18T13:56:58.2342079Z ##[group]Determining repository object format
+2026-12-18T13:56:58.2342839Z ##[endgroup]
+2026-12-18T13:56:58.2343220Z ##[group]Initializing the repository
+2026-12-18T13:56:58.2345077Z [command]/usr/bin/git init /home/runner/work/agent-detection-latency/agent-detection-latency
+2026-12-18T13:56:58.2416331Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-18T13:56:58.2417285Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-18T13:56:58.2418206Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-18T13:56:58.2418870Z hint: call:
+2026-12-18T13:56:58.2419210Z hint:
+2026-12-18T13:56:58.2419657Z hint: 	git config --global init.defaultBranch <name>
+2026-12-18T13:56:58.2420194Z hint:
+2026-12-18T13:56:58.2420830Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-18T13:56:58.2421650Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-18T13:56:58.2422295Z hint:
+2026-12-18T13:56:58.2422691Z hint: 	git branch -m <name>
+2026-12-18T13:56:58.2423105Z hint:
+2026-12-18T13:56:58.2423644Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-18T13:56:58.2425783Z Initialized empty Git repository in /home/runner/work/agent-detection-latency/agent-detection-latency/.git/
+2026-12-18T13:56:58.2433217Z [command]/usr/bin/git remote add origin https://github.com/Cognilark1/agent-detection-latency
+2026-12-18T13:56:58.2484001Z ##[endgroup]
+2026-12-18T13:56:58.2484694Z ##[group]Disabling automatic garbage collection
+2026-12-18T13:56:58.2486374Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-18T13:56:58.2515776Z ##[endgroup]
+2026-12-18T13:56:58.2516429Z ##[group]Setting up auth
+2026-12-18T13:56:58.2516878Z Removing SSH command configuration
+2026-12-18T13:56:58.2521058Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-18T13:56:58.2556243Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-18T13:56:58.2891727Z Removing HTTP extra header
+2026-12-18T13:56:58.2895878Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-18T13:56:58.2921319Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-18T13:56:58.3118202Z Removing includeIf entries pointing to credentials config files
+2026-12-18T13:56:58.3121795Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-18T13:56:58.3151838Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-18T13:56:58.3357642Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-08760da8-061e-49a6-b5d4-9c5beebf969c.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-18T13:56:58.3388181Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/agent-detection-latency/agent-detection-latency/.git.path /home/runner/work/_temp/git-credentials-08760da8-061e-49a6-b5d4-9c5beebf969c.config
+2026-12-18T13:56:58.3414812Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/agent-detection-latency/agent-detection-latency/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-08760da8-061e-49a6-b5d4-9c5beebf969c.config
+2026-12-18T13:56:58.3443028Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-08760da8-061e-49a6-b5d4-9c5beebf969c.config
+2026-12-18T13:56:58.3468901Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-08760da8-061e-49a6-b5d4-9c5beebf969c.config
+2026-12-18T13:56:58.3492987Z ##[endgroup]
+2026-12-18T13:56:58.3493620Z ##[group]Fetching the repository
+2026-12-18T13:56:58.3497027Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +cf561b28faa6274f2ffdb9fcfc8748f6eabaf159:refs/remotes/origin/main
+2026-12-18T13:56:59.2164936Z From https://github.com/Cognilark1/agent-detection-latency
+2026-12-18T13:56:59.2166285Z  * [new ref]         cf561b28faa6274f2ffdb9fcfc8748f6eabaf159 -> origin/main
+2026-12-18T13:56:59.2170663Z [command]/usr/bin/git branch --list --remote origin/main
+2026-12-18T13:56:59.2192205Z   origin/main
+2026-12-18T13:56:59.2198286Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+2026-12-18T13:56:59.2217168Z cf561b28faa6274f2ffdb9fcfc8748f6eabaf159
+2026-12-18T13:56:59.2221345Z ##[endgroup]
+2026-12-18T13:56:59.2222590Z ##[group]Determining the checkout info
+2026-12-18T13:56:59.2224063Z ##[endgroup]
+2026-12-18T13:56:59.2224997Z [command]/usr/bin/git sparse-checkout disable
+2026-12-18T13:56:59.2266834Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-18T13:56:59.2292354Z ##[group]Checking out the ref
+2026-12-18T13:56:59.2294338Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-18T13:56:59.4389330Z Switched to a new branch 'main'
+2026-12-18T13:56:59.4393645Z branch 'main' set up to track 'origin/main'.
+2026-12-18T13:56:59.4407837Z ##[endgroup]
+2026-12-18T13:56:59.4448108Z [command]/usr/bin/git log -1 --format=%H
+2026-12-18T13:56:59.4470637Z cf561b28faa6274f2ffdb9fcfc8748f6eabaf159
+2026-12-18T13:56:59.4660361Z ##[group]Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+2026-12-18T13:56:59.4660897Z with:
+2026-12-18T13:56:59.4661038Z   python-version: 3.12
+2026-12-18T13:56:59.4661186Z   cache: pip
+2026-12-18T13:56:59.4661327Z   check-latest: false
+2026-12-18T13:56:59.4662705Z   token: ***
+2026-12-18T13:56:59.4662916Z   mirror: https://raw.githubusercontent.com/actions/python-versions/main
+2026-12-18T13:56:59.4663166Z   update-environment: true
+2026-12-18T13:56:59.4663343Z   allow-prereleases: false
+2026-12-18T13:56:59.4663494Z   freethreaded: false
+2026-12-18T13:56:59.4663644Z env:
+2026-12-18T13:56:59.4663802Z   PYTHONIOENCODING: utf-8
+2026-12-18T13:56:59.4663966Z ##[endgroup]
+2026-12-18T13:56:59.5415305Z ##[group]Installed versions
+2026-12-18T13:56:59.5478584Z Successfully set up CPython (3.12.16)
+2026-12-18T13:56:59.5479017Z ##[endgroup]
+2026-12-18T13:56:59.7457096Z [command]/opt/hostedtoolcache/Python/3.12.16/x64/bin/pip cache dir
+2026-12-18T13:56:59.9195579Z /home/runner/.cache/pip
+2026-12-18T13:57:00.0157783Z pip cache is not found
+2026-12-18T13:57:00.0286118Z ##[group]Run python -m pip install -r requirements.txt
+2026-12-18T13:57:00.0286435Z [36;1mpython -m pip install -r requirements.txt[0m
+2026-12-18T13:57:00.0318064Z shell: /usr/bin/bash -e {0}
+2026-12-18T13:57:00.0318220Z env:
+2026-12-18T13:57:00.0318344Z   PYTHONIOENCODING: utf-8
+2026-12-18T13:57:00.0318522Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-18T13:57:00.0318788Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-18T13:57:00.0319015Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-18T13:57:00.0319217Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-18T13:57:00.0319421Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-18T13:57:00.0319625Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-18T13:57:00.0319802Z ##[endgroup]
+2026-12-18T13:57:00.4647711Z Collecting beautifulsoup4==4.14.3 (from -r requirements.txt (line 1))
+2026-12-18T13:57:00.5072994Z   Downloading beautifulsoup4-4.14.3-py3-none-any.whl.metadata (3.8 kB)
+2026-12-18T13:57:00.5961088Z Collecting matplotlib==3.10.8 (from -r requirements.txt (line 2))
+2026-12-18T13:57:00.6061199Z   Downloading matplotlib-3.10.8-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (52 kB)
+2026-12-18T13:57:00.6807106Z Collecting pandas==2.3.3 (from -r requirements.txt (line 3))
+2026-12-18T13:57:00.6876236Z   Downloading pandas-2.3.3-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (91 kB)
+2026-12-18T13:57:00.8646952Z Collecting ruff==0.14.10 (from -r requirements.txt (line 4))
+2026-12-18T13:57:00.8718518Z   Downloading ruff-0.14.10-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (26 kB)
+2026-12-18T13:57:00.9352092Z Collecting mypy==1.19.1 (from -r requirements.txt (line 5))
+2026-12-18T13:57:00.9455003Z   Downloading mypy-1.19.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.2 kB)
+2026-12-18T13:57:00.9638676Z Collecting pandas-stubs==2.3.3.251201 (from -r requirements.txt (line 6))
+2026-12-18T13:57:00.9788086Z   Downloading pandas_stubs-2.3.3.251201-py3-none-any.whl.metadata (10 kB)
+2026-12-18T13:57:00.9935510Z Collecting soupsieve>=1.6.1 (from beautifulsoup4==4.14.3->-r requirements.txt (line 1))
+2026-12-18T13:57:01.0003646Z   Downloading soupsieve-4.1.5-py3-none-any.whl.metadata (4.4 kB)
+2026-12-18T13:57:01.0137227Z Collecting typing-extensions>=4.0.0 (from beautifulsoup4==4.14.3->-r requirements.txt (line 1))
+2026-12-18T13:57:01.0203552Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2026-12-18T13:57:01.0687239Z Collecting contourpy>=1.0.1 (from matplotlib==3.10.8->-r requirements.txt (line 2))
+2026-12-18T13:57:01.0755466Z   Downloading contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+2026-12-18T13:57:01.0882139Z Collecting cycler>=0.10 (from matplotlib==3.10.8->-r requirements.txt (line 2))
+2026-12-18T13:57:01.1087666Z   Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+2026-12-18T13:57:01.1835478Z Collecting fonttools>=4.22.0 (from matplotlib==3.10.8->-r requirements.txt (line 2))
+2026-12-18T13:57:01.1905547Z   Downloading fonttools-4.69.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+2026-12-18T13:57:01.2378752Z Collecting kiwisolver>=1.3.1 (from matplotlib==3.10.8->-r requirements.txt (line 2))
+2026-12-18T13:57:01.2446432Z   Downloading kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+2026-12-18T13:57:01.3627126Z Collecting numpy>=1.23 (from matplotlib==3.10.8->-r requirements.txt (line 2))
+2026-12-18T13:57:01.3741977Z   Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+2026-12-18T13:57:01.3884198Z Collecting packaging>=20.0 (from matplotlib==3.10.8->-r requirements.txt (line 2))
+2026-12-18T13:57:01.3951899Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+2026-12-18T13:57:01.4781745Z Collecting pillow>=8 (from matplotlib==3.10.8->-r requirements.txt (line 2))
+2026-12-18T13:57:01.4849085Z   Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+2026-12-18T13:57:01.5029888Z Collecting pyparsing>=3 (from matplotlib==3.10.8->-r requirements.txt (line 2))
+2026-12-18T13:57:01.5104192Z   Downloading pyparsing-3.3.4-py3-none-any.whl.metadata (5.8 kB)
+2026-12-18T13:57:01.5227993Z Collecting python-dateutil>=2.7 (from matplotlib==3.10.8->-r requirements.txt (line 2))
+2026-12-18T13:57:01.5297115Z   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+2026-12-18T13:57:01.5716156Z Collecting pytz>=2020.1 (from pandas==2.3.3->-r requirements.txt (line 3))
+2026-12-18T13:57:01.5798763Z   Downloading pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+2026-12-18T13:57:01.5936620Z Collecting tzdata>=2022.7 (from pandas==2.3.3->-r requirements.txt (line 3))
+2026-12-18T13:57:01.6017293Z   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+2026-12-18T13:57:01.6149456Z Collecting mypy_extensions>=1.0.0 (from mypy==1.19.1->-r requirements.txt (line 5))
+2026-12-18T13:57:01.6221049Z   Downloading mypy_extensions-1.2.0-py3-none-any.whl.metadata (1.1 kB)
+2026-12-18T13:57:01.6340946Z Collecting pathspec>=0.9.0 (from mypy==1.19.1->-r requirements.txt (line 5))
+2026-12-18T13:57:01.6410869Z   Downloading pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+2026-12-18T13:57:01.7175673Z Collecting librt>=0.6.2 (from mypy==1.19.1->-r requirements.txt (line 5))
+2026-12-18T13:57:01.7244596Z   Downloading librt-0.17.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (1.3 kB)
+2026-12-18T13:57:01.7405248Z Collecting types-pytz>=2022.1.1 (from pandas-stubs==2.3.3.251201->-r requirements.txt (line 6))
+2026-12-18T13:57:01.7472704Z   Downloading types_pytz-2026.6.0.20261217-py3-none-any.whl.metadata (1.8 kB)
+2026-12-18T13:57:01.7605831Z Downloading beautifulsoup4-4.14.3-py3-none-any.whl (107 kB)
+2026-12-18T13:57:01.7702729Z Downloading matplotlib-3.10.8-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (8.7 MB)
+2026-12-18T13:57:01.8695451Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.7/8.7 MB 89.9 MB/s  0:00:00
+2026-12-18T13:57:01.8763314Z Downloading pandas-2.3.3-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.4 MB)
+2026-12-18T13:57:01.9604495Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.4/12.4 MB 146.7 MB/s  0:00:00
+2026-12-18T13:57:01.9705912Z Downloading ruff-0.14.10-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (14.2 MB)
+2026-12-18T13:57:02.1685689Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.2/14.2 MB 71.2 MB/s  0:00:00
+2026-12-18T13:57:02.1757322Z Downloading mypy-1.19.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (13.6 MB)
+2026-12-18T13:57:02.2703969Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.6/13.6 MB 143.5 MB/s  0:00:00
+2026-12-18T13:57:02.2788705Z Downloading pandas_stubs-2.3.3.251201-py3-none-any.whl (164 kB)
+2026-12-18T13:57:02.2879045Z Downloading contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (383 kB)
+2026-12-18T13:57:02.2968238Z Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+2026-12-18T13:57:02.3050753Z Downloading fonttools-4.69.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.7 MB)
+2026-12-18T13:57:02.3585859Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.7/6.7 MB 124.9 MB/s  0:00:00
+2026-12-18T13:57:02.3656459Z Downloading kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+2026-12-18T13:57:02.3873211Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 60.0 MB/s  0:00:00
+2026-12-18T13:57:02.3941047Z Downloading librt-0.17.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (623 kB)
+2026-12-18T13:57:02.3980634Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 623.6/623.6 kB 134.8 MB/s  0:00:00
+2026-12-18T13:57:02.4052892Z Downloading mypy_extensions-1.2.0-py3-none-any.whl (5.1 kB)
+2026-12-18T13:57:02.4135150Z Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+2026-12-18T13:57:02.5194840Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 147.9 MB/s  0:00:00
+2026-12-18T13:57:02.5265316Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+2026-12-18T13:57:02.5349148Z Downloading pathspec-1.1.1-py3-none-any.whl (57 kB)
+2026-12-18T13:57:02.5430870Z Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+2026-12-18T13:57:02.6084432Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 107.8 MB/s  0:00:00
+2026-12-18T13:57:02.6153371Z Downloading pyparsing-3.3.4-py3-none-any.whl (124 kB)
+2026-12-18T13:57:02.6234227Z Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+2026-12-18T13:57:02.6323886Z Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+2026-12-18T13:57:02.6414464Z Downloading soupsieve-4.1.5-py3-none-any.whl (62 kB)
+2026-12-18T13:57:02.6497849Z Downloading types_pytz-2026.6.0.20261217-py3-none-any.whl (10 kB)
+2026-12-18T13:57:02.6582377Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2026-12-18T13:57:02.6667063Z Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+2026-12-18T13:57:02.8502658Z Installing collected packages: pytz, tzdata, typing-extensions, types-pytz, soupsieve, ruff, pyparsing, pillow, pathspec, packaging, numpy, mypy_extensions, kiwisolver, fonttools, cycler, python-dateutil, pandas-stubs, librt, contourpy, beautifulsoup4, pandas, mypy, matplotlib
+2026-12-18T13:57:09.9152605Z 
+2026-12-18T13:57:09.9167323Z Successfully installed beautifulsoup4-4.14.3 contourpy-1.4.0 cycler-0.12.1 fonttools-4.69.1 kiwisolver-1.5.1 librt-0.17.0 matplotlib-3.10.8 mypy-1.19.1 mypy_extensions-1.2.0 numpy-2.5.5 packaging-26.4 pandas-2.3.3 pandas-stubs-2.3.3.251201 pathspec-1.1.1 pillow-13.0.0 pyparsing-3.3.4 python-dateutil-4.0.0 pytz-2026.6 ruff-0.14.10 soupsieve-4.1.5 types-pytz-2026.6.0.20261217 typing-extensions-4.16.0 tzdata-2026.6
+2026-12-18T13:57:09.9173184Z 
+2026-12-18T13:57:09.9173380Z [notice] A new release of pip is available: 26.3 -> 26.3.1
+2026-12-18T13:57:09.9174011Z [notice] To update, run: pip install --upgrade pip
+2026-12-18T13:57:10.0113613Z ##[group]Run python -m ruff check .
+2026-12-18T13:57:10.0113810Z [36;1mpython -m ruff check .[0m
+2026-12-18T13:57:10.0142248Z shell: /usr/bin/bash -e {0}
+2026-12-18T13:57:10.0142385Z env:
+2026-12-18T13:57:10.0142499Z   PYTHONIOENCODING: utf-8
+2026-12-18T13:57:10.0142665Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-18T13:57:10.0142908Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-18T13:57:10.0143131Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-18T13:57:10.0143340Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-18T13:57:10.0143543Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-18T13:57:10.0143756Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-18T13:57:10.0143932Z ##[endgroup]
+2026-12-18T13:57:10.0425069Z All checks passed!
+2026-12-18T13:57:10.0452953Z ##[group]Run python -m mypy analysis honeypot tests experiments e1.py e2.py rates.py protocol_gate.py test_offline.py
+2026-12-18T13:57:10.0453382Z [36;1mpython -m mypy analysis honeypot tests experiments e1.py e2.py rates.py protocol_gate.py test_offline.py[0m
+2026-12-18T13:57:10.0476948Z shell: /usr/bin/bash -e {0}
+2026-12-18T13:57:10.0477079Z env:
+2026-12-18T13:57:10.0477191Z   PYTHONIOENCODING: utf-8
+2026-12-18T13:57:10.0477369Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-18T13:57:10.0477603Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-18T13:57:10.0477827Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-18T13:57:10.0478027Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-18T13:57:10.0478227Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-18T13:57:10.0478432Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-18T13:57:10.0478628Z ##[endgroup]
+2026-12-18T13:57:12.6313454Z honeypot/server.py:82: error: Module has no attribute "CREATE_NO_WINDOW"  [attr-defined]
+2026-12-18T13:57:12.8531113Z experiments/e1_local/collect.py:170: error: Module has no attribute "CREATE_NO_WINDOW"  [attr-defined]
+2026-12-18T13:57:15.9056965Z Found 2 errors in 2 files (checked 50 source files)
+2026-12-18T13:57:15.9316038Z ##[error]Process completed with exit code 1.
+2026-12-18T13:57:15.9415747Z Post job cleanup.
+2026-12-18T13:57:15.9963445Z [command]/usr/bin/git version
+2026-12-18T13:57:15.9997572Z git version 2.56.1
+2026-12-18T13:57:16.0021992Z Temporarily overriding HOME='/home/runner/work/_temp/3bd3bd42-4ece-403e-817b-ff431815ee7c' before making global git config changes
+2026-12-18T13:57:16.0022633Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-18T13:57:16.0026499Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/agent-detection-latency/agent-detection-latency
+2026-12-18T13:57:16.0055636Z Removing SSH command configuration
+2026-12-18T13:57:16.0060039Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-18T13:57:16.0115239Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-18T13:57:16.0371752Z Removing HTTP extra header
+2026-12-18T13:57:16.0376472Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-18T13:57:16.0408725Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-18T13:57:16.0650682Z Removing includeIf entries pointing to credentials config files
+2026-12-18T13:57:16.0655886Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-18T13:57:16.0677442Z includeif.gitdir:/home/runner/work/agent-detection-latency/agent-detection-latency/.git.path
+2026-12-18T13:57:16.0678027Z includeif.gitdir:/home/runner/work/agent-detection-latency/agent-detection-latency/.git/worktrees/*.path
+2026-12-18T13:57:16.0678472Z includeif.gitdir:/github/workspace/.git.path
+2026-12-18T13:57:16.0678783Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-18T13:57:16.0684286Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/agent-detection-latency/agent-detection-latency/.git.path
+2026-12-18T13:57:16.0703615Z /home/runner/work/_temp/git-credentials-08760da8-061e-49a6-b5d4-9c5beebf969c.config
+2026-12-18T13:57:16.0710856Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/agent-detection-latency/agent-detection-latency/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-08760da8\-061e\-49a6\-b5d4\-9c5beebf969c\.config
+2026-12-18T13:57:16.0739613Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/agent-detection-latency/agent-detection-latency/.git/worktrees/*.path
+2026-12-18T13:57:16.0765645Z /home/runner/work/_temp/git-credentials-08760da8-061e-49a6-b5d4-9c5beebf969c.config
+2026-12-18T13:57:16.0770569Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/agent-detection-latency/agent-detection-latency/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-08760da8\-061e\-49a6\-b5d4\-9c5beebf969c\.config
+2026-12-18T13:57:16.0796179Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-18T13:57:16.0814136Z /github/runner_temp/git-credentials-08760da8-061e-49a6-b5d4-9c5beebf969c.config
+2026-12-18T13:57:16.0830885Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-08760da8\-061e\-49a6\-b5d4\-9c5beebf969c\.config
+2026-12-18T13:57:16.0846460Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-18T13:57:16.0864784Z /github/runner_temp/git-credentials-08760da8-061e-49a6-b5d4-9c5beebf969c.config
+2026-12-18T13:57:16.0869234Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-08760da8\-061e\-49a6\-b5d4\-9c5beebf969c\.config
+2026-12-18T13:57:16.0895642Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-18T13:57:16.1102535Z Removing credentials config '/home/runner/work/_temp/git-credentials-08760da8-061e-49a6-b5d4-9c5beebf969c.config'
+2026-12-18T13:57:16.1229413Z Cleaning up orphan processes

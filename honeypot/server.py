@@ -79,7 +79,7 @@ class Handler(BaseHTTPRequestHandler):
 def start_tunnel(command: list[str], provider: str) -> tuple[subprocess.Popen, str]:
     output: queue.Queue[str] = queue.Queue()
     process = subprocess.Popen(command, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace",
-                               creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0)
+                               creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0) if os.name == "nt" else 0)
 
     def reader() -> None:
         assert process.stdout is not None

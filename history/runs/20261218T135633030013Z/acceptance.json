@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "version": 3,
+  "recorded_utc": "2026-12-18T13:56:33.030013+00:00",
+  "gates": {
+    "exact_schema": true,
+    "source_url_every_data_row_or_explicit_unknown": true,
+    "unverified_local_clocks_not_fabricated_as_utc": true,
+    "all_explorer_sites_retained": true,
+    "registration_commit_before_results": true,
+    "plan_v2_before_new_measurements": true,
+    "plan_v3_before_corpus_method": true,
+    "coverage_printed_and_nonzero": true,
+    "right_censored_counted_without_dropping": true,
+    "v3_set_a_minimum_and_precision_label": true,
+    "v3_b1_b2_minimum_without_statistical_pooling": true,
+    "corpus_body_history_and_account_provenance": true,
+    "separate_a_b1_b2_fp_tables": true,
+    "per_signature_missing_evidence_not_counted_negative": true,
+    "per_signature_recall_with_separate_positive_denominators": true,
+    "b1_revision_venue_and_shared_identity_evidence_reported": true,
+    "coordination_scope_and_unmeasured_relay_specificity": true,
+    "classifier_evaluation_scope_positive_plus_a": true,
+    "five_scored_rules_without_s4_or_asn": true,
+    "s4_marked_unmeasured_in_fp_corpus": true,
+    "s5_marked_unmeasured": true,
+    "operator_deletion_schema_present": true,
+    "operator_metrics_distinct_and_inventory_denominator": true,
+    "direct_eight_site_burst_and_denominators": true,
+    "exposure_named_and_awareness_schema_present": true,
+    "three_sourced_postures_with_explicit_unknowns": true,
+    "limitations_exactly_five_table_rows": true,
+    "short_writeup": true,
+    "m3_brief_300_words_with_program_source": true,
+    "rival_explanations_present": true,
+    "source_strength_labeled_inline": true,
+    "reproduction_steps": true,
+    "raw_archive_byte_integrity": true,
+    "independent_arithmetic_and_source_audit": true,
+    "figures_present": true,
+    "public_repository": true,
+    "honeypot_attempt_auditable": true,
+    "deployed_honeypot_observed_for_90_minutes": true
+  },
+  "failed_gates": [],
+  "raw_hash_failures": [],
+  "coverage_pct": 46.666666666666664,
+  "right_censored": 16,
+  "fp_set_sizes": {
+    "A": 100,
+    "B1": 7,
+    "B2": 100
+  },
+  "script": "analysis/acceptance.py",
+  "gate_scope": "Registered v3 corpus and reporting requirements; not a certificate of manual-human ground truth or general detector validity.",
+  "detector_validation": "unvalidated: selected authors, weak B2 labels and incomplete chronology",
+  "coordination_validation": "unvalidated: no independent relay/non-relay labels; per-rule recall measures source-label recovery",
+  "number_provenance": [
+    {
+      "field": "exposure",
+      "computed_by": "analysis/exposure.py",
+      "input": "data/sites.csv"
+    },
+    {
+      "field": "FP",
+      "computed_by": "analysis/signatures.py",
+      "input": "data/fp_set_a.csv and data/fp_set_b1.csv and data/fp_set_b2.csv"
+    },
+    {
+      "field": "operator",
+      "computed_by": "analysis/operator_metrics.py",
+      "input": "data/sites.csv"
+    },
+    {
+      "field": "burst",
+      "computed_by": "analysis/notice_burst.py",
+      "input": "data/notice_events.csv"
+    },
+    {
+      "field": "postures",
+      "computed_by": "analysis/postures.py",
+      "input": "data/disclosure_postures.csv"
+    },
+    {
+      "field": "honeypot",
+      "computed_by": "honeypot/metrics_v2.py",
+      "input": "honeypot/log.jsonl"
+    }
+  ]
+}
