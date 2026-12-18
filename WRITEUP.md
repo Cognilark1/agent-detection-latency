@@ -85,23 +85,13 @@ B1 is a **single-author control**: n=7, one identified author (HelmutLeitner), n
 
 Full positive sample n=100 (single-source). Denominators are rule-specific; missingness leaves population recall unknown. [Bounds](data/signature_recall.csv). These measure source-label recovery.
 
-|Set|Rule|FP hits / total n|Observable n|Population FP|
-|---|---|---|---|---|
-|B1|S1|0/7|7|0.0% (single-source)|
-|B1|S2|0/7|7|0.0% (single-source)|
-|B1|S3|0/7|0|unknown (single-source)|
-|B1|S6|0/7|7|0.0% (single-source)|
-|B1|S7|0/7|7|0.0% (single-source)|
-|B2|S1|0/100|100|0.0% (single-source)|
-|B2|S2|0/100|100|0.0% (single-source)|
-|B2|S3|0/100|0|unknown (single-source)|
-|B2|S6|0/100|100|0.0% (single-source)|
-|B2|S7|0/100|100|0.0% (single-source)|
-|A|S1|2/100|100|2.0% (single-source)|
-|A|S2|0/100|100|0.0% (single-source)|
-|A|S3|6/100|6|unknown (single-source)|
-|A|S6|0/100|100|0.0% (single-source)|
-|A|S7|0/100|100|0.0% (single-source)|
+|Rule|A: FP/total; observable; rate|B1: FP/total; observable; rate|B2: FP/total; observable; rate|
+|---|---|---|---|
+|S1|2/100; 100; 2.0% (single-source)|0/7; 7; 0.0% (single-source)|0/100; 100; 0.0% (single-source)|
+|S2|0/100; 100; 0.0% (single-source)|0/7; 7; 0.0% (single-source)|0/100; 100; 0.0% (single-source)|
+|S3|6/100; 6; unknown (single-source)|0/7; 0; unknown (single-source)|0/100; 0; unknown (single-source)|
+|S6|0/100; 100; 0.0% (single-source)|0/7; 7; 0.0% (single-source)|0/100; 100; 0.0% (single-source)|
+|S7|0/100; 100; 0.0% (single-source)|0/7; 7; 0.0% (single-source)|0/100; 100; 0.0% (single-source)|
 
 The composite recovers 5/77 complete-evidence positives and misses 72 (single-source). Positive+A: precision 1, recall 0.06494, F1 0.122; only 6 human controls are complete. Determinate score bounds: precision 1, recall 0.05263, F1 0.1 (single-source). S3 is low-observability: unavailable in A 94/100 and B2 100/100; completeness selects the cohort. [Scores](data/signature_scores.json); [rates](results.json).
 
@@ -117,6 +107,8 @@ Incident severity: match assets, duration and impact.
 
 These are prospective comparisons. [Plan](ANALYSIS_PLAN.md).
 
+Source tiers: single-source 13; corroborated 0; replicated 0. [Dependencies](data/source_tiers_v6.json).
+
 ## limitations
 
 |Limitation|Consequence|
@@ -127,17 +119,11 @@ These are prospective comparisons. [Plan](ANALYSIS_PLAN.md).
 |Sparse actor chronology|S3 population FP remains unknown; S4 is unmeasured in controls.|
 |Single-source dates and unmatched incidents|Official lab knowledge and ownership causation remain unconfirmed.|
 
-## what would falsify this
+## Prospective test
 
-Operator-majority independently verified notices would falsify the noticer claim; matched comparisons test ownership. [Criterion](ANALYSIS_PLAN.md).
+Operator-majority independently verified notices would falsify the noticer claim; matched comparisons test ownership. Relay prediction: "Recall falls to near zero once agents stop relaying; the signatures detect the relay, not the agent." This has not been measured here; independent relay/non-relay labels are required. [Criterion](ANALYSIS_PLAN.md).
 
-Prospective relay-specific failure prediction: "Recall falls to near zero once agents stop relaying; the signatures detect the relay, not the agent." This has not been measured here; testing requires independent relay/non-relay labels. [Review plan](ANALYSIS_PLAN.md).
-
-## what a real instrument needs
-
-Record distinct UTC clocks, complete chronology and matched manual controls; freeze rules before held-out evaluation. [Proposal](M3_BRIEF.md).
-
-The separate honeypot keeps controlled-probe exclusions and completed observation. It does not establish agent identity. [Evidence](honeypot/README.md). Acceptance uses registered v3 corpus gates; passing them is not proof of detector validity. [Gate](analysis/acceptance.py).
+Record distinct UTC clocks, complete chronology and matched manual controls; freeze rules before held-out evaluation. [Proposal](M3_BRIEF.md). The [honeypot](honeypot/README.md) retains completed observation and probe exclusions. Registered v3 [corpus gates](analysis/acceptance.py) validate evidence integrity; agent identity requires a separate evaluation.
 
 ## What this metric can and cannot identify
 

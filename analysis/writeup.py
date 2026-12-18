@@ -74,11 +74,14 @@ def main():
         population_rate = "unknown" if info["population_recall"] is None else format(info["population_recall"], ".2%")
         lines.append(f"| {rule} | {full['true_positives']}/{full['total_agent_n']} | {complete_rate} | {info['true_positives']}/{info['observable_agent_n']} | {population_rate} |")
     lines += ["", f"Full positive sample n={s['sampled_agent_n']} (single-source). Denominators are rule-specific; missingness leaves population recall unknown. [Bounds](data/signature_recall.csv). These measure source-label recovery."]
-    lines += ["", "| Set | Rule | FP hits / total n | Observable n | Population FP |", "| --- | --- | --- | --- | --- |"]
-    for name in ("B1", "B2", "A"):
-        for rule, info in s["negative_sets"][name]["per_signature_fp"].items():
+    lines += ["", "| Rule | A: FP/total; observable; rate | B1: FP/total; observable; rate | B2: FP/total; observable; rate |", "| --- | --- | --- | --- |"]
+    for rule in s["scored_rules"]:
+        cells = [rule]
+        for name in ("A", "B1", "B2"):
+            info = s["negative_sets"][name]["per_signature_fp"][rule]
             rate = info["population_fp_rate"]
-            lines.append(f"| {name} | {rule} | {info['false_positives']}/{info['total_human_n']} | {info['observable_human_n']} | {'unknown' if rate is None else format(rate, '.1%')} (single-source) |")
+            cells.append(f"{info['false_positives']}/{info['total_human_n']}; {info['observable_human_n']}; {'unknown' if rate is None else format(rate, '.1%')} (single-source)")
+        lines.append("| " + " | ".join(cells) + " |")
     primary, bounded = s["primary_complete_evidence"], s["determinate_score_bounds"]
     lines += ["", f"The composite recovers {primary['tp']}/{primary['agent_n']} complete-evidence positives and misses {primary['fn']} (single-source). Positive+A: precision {value(primary['precision'])}, recall {value(primary['recall'])}, F1 {value(primary['f1'])}; only {primary['human_n']} human controls are complete. Determinate score bounds: precision {value(bounded['precision'])}, recall {value(bounded['recall'])}, F1 {value(bounded['f1'])} (single-source). S3 is low-observability: unavailable in A 94/100 and B2 100/100; completeness selects the cohort. [Scores](data/signature_scores.json); [rates](results.json).", "",
               "Figures: [exposure](figures/fig1_exposure_strip.png), [noticers](figures/fig2_noticer_split.png), [separate FP sets](figures/fig3_fp_by_signature.png).", "",
@@ -93,12 +96,9 @@ def main():
               "| Shared A/B1 author evidence and weak B2 labels | FP estimates do not establish an independent human baseline. |",
               "| Sparse actor chronology | S3 population FP remains unknown; S4 is unmeasured in controls. |",
               "| Single-source dates and unmatched incidents | Official lab knowledge and ownership causation remain unconfirmed. |", "",
-              "## what would falsify this", "",
-              "Operator-majority independently verified notices would falsify the noticer claim; matched comparisons test ownership. [Criterion](ANALYSIS_PLAN.md).", "",
-              "Prospective relay-specific failure prediction: \"Recall falls to near zero once agents stop relaying; the signatures detect the relay, not the agent.\" This has not been measured here; testing requires independent relay/non-relay labels. [Review plan](ANALYSIS_PLAN.md).", "",
-              "## what a real instrument needs", "",
-              "Record distinct UTC clocks, complete chronology and matched manual controls; freeze rules before held-out evaluation. [Proposal](M3_BRIEF.md).", "",
-              "The separate honeypot keeps controlled-probe exclusions and completed observation. It does not establish agent identity. [Evidence](honeypot/README.md). Acceptance uses registered v3 corpus gates; passing them is not proof of detector validity. [Gate](analysis/acceptance.py).", ""]
+              "## Prospective test", "",
+              "Operator-majority independently verified notices would falsify the noticer claim; matched comparisons test ownership. Relay prediction: \"Recall falls to near zero once agents stop relaying; the signatures detect the relay, not the agent.\" This has not been measured here; independent relay/non-relay labels are required. [Criterion](ANALYSIS_PLAN.md).", "",
+              "Record distinct UTC clocks, complete chronology and matched manual controls; freeze rules before held-out evaluation. [Proposal](M3_BRIEF.md). The [honeypot](honeypot/README.md) retains completed observation and probe exclusions. Registered v3 [corpus gates](analysis/acceptance.py) validate evidence integrity; agent identity requires a separate evaluation.", ""]
     text = "\n".join(lines) + identification_section(ROOT) + uncertainty_section(ROOT) + e1_section(ROOT) + revision_section(ROOT)
     text = text.replace("# Exposure before public disclosure", "# Footprint-to-disclosure intervals")
     text = text.replace("| Exposure |", "| Footprint-to-disclosure interval |")
@@ -106,6 +106,9 @@ def main():
     text = text.replace("-day exposure median", "-day footprint-to-disclosure median")
     if (ROOT / "data/selection_v6.json").exists():
         text = text.replace("\n## results\n", "\n" + selection_section(ROOT) + "\n## results\n")
+    if (ROOT / "data/source_tiers_v6.json").exists():
+        counts = json.loads((ROOT / "data/source_tiers_v6.json").read_text(encoding="utf-8"))["counts"]
+        text = text.replace("\n## limitations\n", f"\nSource tiers: single-source {counts['single-source']}; corroborated {counts['corroborated']}; replicated {counts['replicated']}. [Dependencies](data/source_tiers_v6.json).\n\n## limitations\n")
     (ROOT / "WRITEUP.md").write_text(compact_tables(augment(text, ROOT)), encoding="utf-8")
     print("WRITEUP.md generated from v3 measurements.")
 
