@@ -53,6 +53,8 @@ The 102-day footprint-to-disclosure median rests on 14 sites clustered in May-Ju
 
 [B1 provenance](results.json); [exclusions](data/dictionary_retry.json).
 
+B1 is a **single-author control**: n=7, one identified author (HelmutLeitner), not a population. A/B1 share author and identity evidence. Identity attribution does not prove manual authorship of every revision. [Identity and revision sources](data/b1_control_v5.json).
+
 | Rule | Complete-positive hits / n | Recall, complete | Full-sample hits / observable n | Recall, full population |
 | --- | --- | --- | --- | --- |
 | S1 | 8/77 | 10.39% | 9/100 | 9.00% |

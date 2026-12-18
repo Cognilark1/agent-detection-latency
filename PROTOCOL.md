@@ -9,6 +9,8 @@ E2_STATUS: not_conducted
 B1_N: 7
 B1_INDEPENDENCE: shared_author_identity_with_A; not_independent_human_baseline
 
+B1 is a single-author control, n=7, one identified author (HelmutLeitner), not a population. The shared DSE biography is identity evidence, not proof of manual authorship of each revision.
+
 The [original protocol](protocol_original/PROTOCOL.md) records the earlier design; the sections below specify the current experiments.
 
 **NIDS.** [Sommer & Paxson, Outside the Closed World](https://www.icir.org/robin/papers/oakland10-ml.pdf) discuss costly errors and the difficulty of obtaining clean traffic. Import the review queue and the label audit into evaluation, at the expense of a simple benchmark ranking.

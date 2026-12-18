@@ -1,0 +1,23 @@
+{
+  "control_id": "B1",
+  "label": "single-author control",
+  "n": 7,
+  "identified_author_n": 1,
+  "identified_authors": [
+    "HelmutLeitner"
+  ],
+  "population": false,
+  "identity_source_urls": [
+    "https://wikiservice.at/dse/wiki.cgi?HelmutLeitner"
+  ],
+  "revision_source_urls": [
+    "https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=-Forms%2FRule_sn&cmd=page&version=1.1&edit=1&html=0",
+    "https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=-Forms&cmd=page&version=1.1&edit=1&html=0",
+    "https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=Context&cmd=page&version=1.1&edit=1&html=0",
+    "https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=GermanDictionary&cmd=page&version=1.1&edit=1&html=0",
+    "https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=Haus&cmd=page&version=1.1&edit=1&html=0",
+    "https://wikiservice.at/dict/en/wiki.cgi?action=archive&id=Context&cmd=page&version=1.1&edit=1&html=0",
+    "https://wikiservice.at/dict/en/wiki.cgi?action=archive&id=house&cmd=page&version=1.1&edit=1&html=0"
+  ],
+  "scope": "One source-identified author; shared identity evidence with A; manual authorship and population representativeness unverified"
+}
