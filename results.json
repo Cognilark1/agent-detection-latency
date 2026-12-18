@@ -161,18 +161,123 @@
     "status": "IP attribution inference; not confirmed lab knowledge; not disclosure absence proof"
   },
   "signatures": {
-    "status": "incomplete FP study; historical negative revision bodies and per-edit ASN unavailable",
+    "version": 2,
+    "status": "measured comparator; insufficient A",
     "script": "analysis/signatures.py",
+    "scored_rules": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S6",
+      "S7"
+    ],
     "threshold": 3,
     "sampled_agent_n": 100,
-    "sampled_human_metadata_n": 2,
+    "negative_sets": {
+      "B": {
+        "n": 1,
+        "per_signature_fp": {
+          "S1": {
+            "false_positives": 0,
+            "observable_human_n": 1,
+            "unavailable_human_n": 0,
+            "fp_rate": 0.0,
+            "scope": "sourced saved human revisions; observable evidence only"
+          },
+          "S2": {
+            "false_positives": 0,
+            "observable_human_n": 1,
+            "unavailable_human_n": 0,
+            "fp_rate": 0.0,
+            "scope": "sourced saved human revisions; observable evidence only"
+          },
+          "S3": {
+            "false_positives": 0,
+            "observable_human_n": 1,
+            "unavailable_human_n": 0,
+            "fp_rate": 0.0,
+            "scope": "sourced saved human revisions; observable evidence only"
+          },
+          "S4": {
+            "false_positives": 0,
+            "observable_human_n": 1,
+            "unavailable_human_n": 0,
+            "fp_rate": 0.0,
+            "scope": "sourced saved human revisions; observable evidence only"
+          },
+          "S6": {
+            "false_positives": 0,
+            "observable_human_n": 1,
+            "unavailable_human_n": 0,
+            "fp_rate": 0.0,
+            "scope": "sourced saved human revisions; observable evidence only"
+          },
+          "S7": {
+            "false_positives": 0,
+            "observable_human_n": 1,
+            "unavailable_human_n": 0,
+            "fp_rate": 0.0,
+            "scope": "sourced saved human revisions; observable evidence only"
+          }
+        }
+      },
+      "A": {
+        "n": 0,
+        "per_signature_fp": {
+          "S1": {
+            "false_positives": 0,
+            "observable_human_n": 0,
+            "unavailable_human_n": 0,
+            "fp_rate": null,
+            "scope": "sourced saved human revisions; observable evidence only"
+          },
+          "S2": {
+            "false_positives": 0,
+            "observable_human_n": 0,
+            "unavailable_human_n": 0,
+            "fp_rate": null,
+            "scope": "sourced saved human revisions; observable evidence only"
+          },
+          "S3": {
+            "false_positives": 0,
+            "observable_human_n": 0,
+            "unavailable_human_n": 0,
+            "fp_rate": null,
+            "scope": "sourced saved human revisions; observable evidence only"
+          },
+          "S4": {
+            "false_positives": 0,
+            "observable_human_n": 0,
+            "unavailable_human_n": 0,
+            "fp_rate": null,
+            "scope": "sourced saved human revisions; observable evidence only"
+          },
+          "S6": {
+            "false_positives": 0,
+            "observable_human_n": 0,
+            "unavailable_human_n": 0,
+            "fp_rate": null,
+            "scope": "sourced saved human revisions; observable evidence only"
+          },
+          "S7": {
+            "false_positives": 0,
+            "observable_human_n": 0,
+            "unavailable_human_n": 0,
+            "fp_rate": null,
+            "scope": "sourced saved human revisions; observable evidence only"
+          }
+        }
+      }
+    },
+    "evaluation_scope": "positive + A only; never pool B",
     "primary_complete_evidence": {
-      "n": 0,
-      "agent_n": 0,
+      "n": 77,
+      "agent_n": 77,
       "human_n": 0,
-      "tp": 0,
+      "tp": 8,
       "fp": 0,
-      "fn": 0,
+      "fn": 69,
       "tn": 0,
       "precision": null,
       "recall": null,
@@ -181,12 +286,12 @@
       "both_classes_evaluable": false
     },
     "determinate_score_bounds": {
-      "n": 72,
-      "agent_n": 72,
+      "n": 95,
+      "agent_n": 95,
       "human_n": 0,
       "tp": 8,
       "fp": 0,
-      "fn": 64,
+      "fn": 87,
       "tn": 0,
       "precision": null,
       "recall": null,
@@ -194,67 +299,69 @@
       "classifier_fp_rate": null,
       "both_classes_evaluable": false
     },
-    "indeterminate_n": 30,
+    "indeterminate_n": 5,
     "per_signature_fp": {
       "S1": {
         "false_positives": 0,
         "observable_human_n": 0,
-        "unavailable_human_n": 2,
+        "unavailable_human_n": 0,
         "fp_rate": null,
-        "scope": "available metadata only; not a complete saved-revision test"
+        "scope": "sourced saved human revisions; observable evidence only"
       },
       "S2": {
         "false_positives": 0,
-        "observable_human_n": 2,
+        "observable_human_n": 0,
         "unavailable_human_n": 0,
-        "fp_rate": 0.0,
-        "scope": "available metadata only; not a complete saved-revision test"
+        "fp_rate": null,
+        "scope": "sourced saved human revisions; observable evidence only"
       },
       "S3": {
         "false_positives": 0,
         "observable_human_n": 0,
-        "unavailable_human_n": 2,
+        "unavailable_human_n": 0,
         "fp_rate": null,
-        "scope": "available metadata only; not a complete saved-revision test"
+        "scope": "sourced saved human revisions; observable evidence only"
       },
       "S4": {
         "false_positives": 0,
-        "observable_human_n": 2,
-        "unavailable_human_n": 0,
-        "fp_rate": 0.0,
-        "scope": "available metadata only; not a complete saved-revision test"
-      },
-      "S5": {
-        "false_positives": 0,
         "observable_human_n": 0,
-        "unavailable_human_n": 2,
+        "unavailable_human_n": 0,
         "fp_rate": null,
-        "scope": "available metadata only; not a complete saved-revision test"
+        "scope": "sourced saved human revisions; observable evidence only"
       },
       "S6": {
         "false_positives": 0,
-        "observable_human_n": 2,
+        "observable_human_n": 0,
         "unavailable_human_n": 0,
-        "fp_rate": 0.0,
-        "scope": "available metadata only; not a complete saved-revision test"
+        "fp_rate": null,
+        "scope": "sourced saved human revisions; observable evidence only"
       },
       "S7": {
         "false_positives": 0,
         "observable_human_n": 0,
-        "unavailable_human_n": 2,
+        "unavailable_human_n": 0,
         "fp_rate": null,
-        "scope": "available metadata only; not a complete saved-revision test"
+        "scope": "sourced saved human revisions; observable evidence only"
       }
     },
     "unavailable_rule_counts": {
-      "S1": 2,
+      "S1": 0,
       "S2": 0,
-      "S3": 25,
+      "S3": 23,
       "S4": 0,
-      "S5": 102,
       "S6": 0,
-      "S7": 2
+      "S7": 0
     },
-    "caveat": "Metadata-only humans and weakly attributed positives do not validate classifier precision or recall for human saved edits. Missing evidence is not a negative."
+    "caveat": "Archive retention omits unsaved changes. Human account identity is not proof of manual authorship. Unknown evidence is not a negative."
+  },
+  "asn_unmeasured_per_edit": {
+    "status": "unmeasured",
+    "reason": "asn_unmeasured_per_edit",
+    "scored": false,
+    "cohort_pct": 98.5,
+    "cohort_denominator": "approximately 17,000 agent-like DSEWiki edits; not the explorer's 7,203-edit census",
+    "source_url": "https://collusion.wiki/",
+    "full_ip_available_in_negative_archives": true,
+    "caveat": "Full archive IPs do not supply independently verified per-edit ASN; S5 stays outside scoring."
   }
 }
