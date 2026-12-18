@@ -47593,5 +47593,124 @@
       }
     ],
     "sha256": "b1033b28d53a41b84f2ed879375be42abeafee8b456318520977bc8f826d4ff7"
+  },
+  {
+    "name": "audit_dossier",
+    "url": "https://collusion.wiki/",
+    "path": "raw/audit_dossier.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-18T02:04:02.678304+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "ed3837275f149628d018b59f747798467d390af149eae8e6da447cc18079f094"
+  },
+  {
+    "name": "audit_hf_notice",
+    "url": "https://huggingface.co/blog/security-incident-july-2026",
+    "path": "raw/audit_hf_notice.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-18T02:04:03.928987+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "f0c5c504c370db181c5d5bef74039910b6913a24d51d2fd040bb4106b54035ae"
+  },
+  {
+    "name": "audit_hf_timeline",
+    "url": "https://huggingface.co/blog/agent-intrusion-technical-timeline",
+    "path": "raw/audit_hf_timeline.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-18T02:04:04.953706+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "b44f6130ad895a36e0e44ad891afd6c6f265d9efb57f8da714aa31dc25b96f41"
+  },
+  {
+    "name": "audit_openai",
+    "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+    "path": "raw/audit_openai.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-18T02:04:05.760003+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "9da9c7429c11f73ef8ee1313b846b0b3823ce34d77f81553bfa5c486f89c5bdf"
+  },
+  {
+    "name": "audit_metr",
+    "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+    "path": "raw/audit_metr.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-18T02:04:07.609748+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "400c1ab745df772dbe768551b60c2e8ad780541e087e89113ff36f93222099bf"
+  },
+  {
+    "name": "audit_anthropic",
+    "url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+    "path": "raw/audit_anthropic.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-18T02:04:08.425206+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "6543f18163aa1119cdfd2ad02ba472694bba4d2e43303ea69464de46b6bf492f"
+  },
+  {
+    "name": "audit_snowflake",
+    "url": "https://raw.githubusercontent.com/twitter-archive/snowflake/snowflake-2010/src/main/scala/com/twitter/service/snowflake/IdWorker.scala",
+    "path": "raw/audit_snowflake.html",
+    "success": true,
+    "attempts": [
+      {
+        "fetch_utc": "2026-12-18T02:04:09.067568+00:00",
+        "http_status": "200",
+        "exit_code": 0,
+        "challenge": false,
+        "error": "",
+        "success": true
+      }
+    ],
+    "sha256": "c8773af3e74fccad15789cb1307d638d339397c6ac1303f00ab0a5d45b78b380"
   }
 ]

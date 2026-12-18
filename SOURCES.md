@@ -13937,3 +13937,38 @@ Failed responses are saved for audit, not used as evidence.
   UTC fetch: 2026-12-18T00:09:35.538734+00:00
   Status: unknown after retry; HTTP 200; attempts 2.
   Raw: `raw/fp_archive_dict_en_749ab2c0d06c42ae.html`; SHA256: `b1033b28d53a41b84f2ed879375be42abeafee8b456318520977bc8f826d4ff7`.
+- URL: https://collusion.wiki/
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:04:02.678304+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/audit_dossier.html`; SHA256: `ed3837275f149628d018b59f747798467d390af149eae8e6da447cc18079f094`.
+- URL: https://huggingface.co/blog/security-incident-july-2026
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:04:03.928987+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/audit_hf_notice.html`; SHA256: `f0c5c504c370db181c5d5bef74039910b6913a24d51d2fd040bb4106b54035ae`.
+- URL: https://huggingface.co/blog/agent-intrusion-technical-timeline
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:04:04.953706+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/audit_hf_timeline.html`; SHA256: `b44f6130ad895a36e0e44ad891afd6c6f265d9efb57f8da714aa31dc25b96f41`.
+- URL: https://openai.com/index/hugging-face-incident-and-the-road-ahead/
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:04:05.760003+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/audit_openai.html`; SHA256: `9da9c7429c11f73ef8ee1313b846b0b3823ce34d77f81553bfa5c486f89c5bdf`.
+- URL: https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:04:07.609748+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/audit_metr.html`; SHA256: `400c1ab745df772dbe768551b60c2e8ad780541e087e89113ff36f93222099bf`.
+- URL: https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:04:08.425206+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/audit_anthropic.html`; SHA256: `6543f18163aa1119cdfd2ad02ba472694bba4d2e43303ea69464de46b6bf492f`.
+- URL: https://raw.githubusercontent.com/twitter-archive/snowflake/snowflake-2010/src/main/scala/com/twitter/service/snowflake/IdWorker.scala
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T02:04:09.067568+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/audit_snowflake.html`; SHA256: `c8773af3e74fccad15789cb1307d638d339397c6ac1303f00ab0a5d45b78b380`.
