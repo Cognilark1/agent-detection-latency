@@ -15,8 +15,8 @@
       "status": "undersized"
     },
     "B": {
-      "eligible_known_human_revisions": 5,
-      "sampled": 5,
+      "eligible_known_human_revisions": 6,
+      "sampled": 6,
       "saved_human_revisions": 1,
       "target": 100,
       "first_date": "2002-08-14T20:14:29+00:00",

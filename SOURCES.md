@@ -13807,121 +13807,6 @@ Failed responses are saved for audit, not used as evidence.
   UTC fetch: 2026-12-18T00:01:26.594363+00:00
   Status: fetched; content requires verification; HTTP 200; attempts 1.
   Raw: `raw\fp_archive_dse_bd2b8a407c25757e.html`; SHA256: `b525388ad98487fc67b7aab3c1e0c4ceecc99a1bdcbe4a701653179b3d56c832`.
-- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=-Forms
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:27.752782+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_de_db4b583ea9681846.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
-- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=-Forms/Rule_Generic
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:27.752782+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_de_c244f21b4112ad3a.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
-- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=-Forms/Rule_sf
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:27.752782+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_de_46b8734ef9daae41.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
-- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=-Forms/Rule_sm
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:27.763743+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_de_df9608cc8107dd30.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
-- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=-Forms/Rule_sn
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:27.763743+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_de_237e2ecebd3707db.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
-- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Bau
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:27.766444+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_de_561cff39a61cc2d0.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
-- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Bauen
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:28.297207+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_de_2e9202beab788cec.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
-- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Context
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:28.304265+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_de_a6e600a10fede40f.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
-- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=GermanDictionary
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:28.325527+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_de_28746927fd17428d.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
-- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Haus
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:28.334517+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_de_50976ad58f5da02b.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
-- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Katze
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:28.344313+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_de_cf95e1c70fb246cf.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
-- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Maus
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:28.361640+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_de_51c62d69a62c78d9.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
-- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=TextSearch
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:28.828799+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_de_e2fab59bf700171b.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
-- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Vogel
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:28.863502+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_de_568cfef572328144.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
-- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=m%fcssen
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:28.883719+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_de_766e751873ec8857.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
-- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=Context
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:29.404497+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_en_a6e600a10fede40f.html`; SHA256: `b1033b28d53a41b84f2ed879375be42abeafee8b456318520977bc8f826d4ff7`.
-- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=EnglishDictionary
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:29.404497+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_en_59e4ac81104a4f6e.html`; SHA256: `b1033b28d53a41b84f2ed879375be42abeafee8b456318520977bc8f826d4ff7`.
-- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=Looking
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:29.404497+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_en_afa37c88bbb1c4e2.html`; SHA256: `b1033b28d53a41b84f2ed879375be42abeafee8b456318520977bc8f826d4ff7`.
-- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=SandBox
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:29.404497+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_en_c5b255fe657811ad.html`; SHA256: `b1033b28d53a41b84f2ed879375be42abeafee8b456318520977bc8f826d4ff7`.
-- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=TextSearch
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:29.404497+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_en_e2fab59bf700171b.html`; SHA256: `b1033b28d53a41b84f2ed879375be42abeafee8b456318520977bc8f826d4ff7`.
-- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=house
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:29.404497+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_en_d6e21286621a8586.html`; SHA256: `b1033b28d53a41b84f2ed879375be42abeafee8b456318520977bc8f826d4ff7`.
-- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=looking
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:29.951045+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_en_14f22c3ccfb754c8.html`; SHA256: `b1033b28d53a41b84f2ed879375be42abeafee8b456318520977bc8f826d4ff7`.
-- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=what
-  Supports: Raw source; verify its scope before use.
-  UTC fetch: 2026-12-18T00:01:30.022569+00:00
-  Status: unknown after retry; HTTP 200; attempts 1.
-  Raw: `raw\fp_archive_dict_en_749ab2c0d06c42ae.html`; SHA256: `b1033b28d53a41b84f2ed879375be42abeafee8b456318520977bc8f826d4ff7`.
 - URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Haus
   Supports: Raw source; verify its scope before use.
   UTC fetch: 2026-12-18T00:03:28.938113+00:00
@@ -13932,3 +13817,123 @@ Failed responses are saved for audit, not used as evidence.
   UTC fetch: 2026-12-17T23:57:14.342142+00:00
   Status: fetched; content requires verification; HTTP 200; attempts 1.
   Raw: `raw\fp_selected_body_probe.html`; SHA256: `a6ef568d9ea394ed26cce1c0f8b3e09e71523aa04d31a39805f54ca83b661a5d`.
+- URL: https://m3fellowship.com/
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:08:22.261466+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw\m3_program.html`; SHA256: `fa7e89899cb9d44a3cc279e109cd5fd2c5a68631f1df10ade5f1e64d610fcad8`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=-Forms
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:03.318554+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_de_db4b583ea9681846.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=-Forms/Rule_Generic
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:04.832830+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_de_c244f21b4112ad3a.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=-Forms/Rule_sf
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:06.293878+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_de_46b8734ef9daae41.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=-Forms/Rule_sm
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:07.742460+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_de_df9608cc8107dd30.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=-Forms/Rule_sn
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:09.165592+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_de_237e2ecebd3707db.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Bau
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:10.621518+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_de_561cff39a61cc2d0.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Bauen
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:12.096989+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_de_2e9202beab788cec.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Context
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:13.532703+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_de_a6e600a10fede40f.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=GermanDictionary
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:14.986612+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_de_28746927fd17428d.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Haus
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:16.445309+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_de_50976ad58f5da02b.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Katze
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:17.909407+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_de_cf95e1c70fb246cf.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Maus
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:19.349042+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_de_51c62d69a62c78d9.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=TextSearch
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:20.822714+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_de_e2fab59bf700171b.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Vogel
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:22.276300+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_de_568cfef572328144.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=m%fcssen
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:23.766755+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_de_766e751873ec8857.html`; SHA256: `340031fda88ce0754876c5e0bb95ed5b6449e83945cae65f536931c729416a20`.
+- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=Context
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:25.222121+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_en_a6e600a10fede40f.html`; SHA256: `b1033b28d53a41b84f2ed879375be42abeafee8b456318520977bc8f826d4ff7`.
+- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=EnglishDictionary
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:26.695187+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_en_59e4ac81104a4f6e.html`; SHA256: `b1033b28d53a41b84f2ed879375be42abeafee8b456318520977bc8f826d4ff7`.
+- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=Looking
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:28.187897+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_en_afa37c88bbb1c4e2.html`; SHA256: `b1033b28d53a41b84f2ed879375be42abeafee8b456318520977bc8f826d4ff7`.
+- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=SandBox
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:29.647034+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_en_c5b255fe657811ad.html`; SHA256: `b1033b28d53a41b84f2ed879375be42abeafee8b456318520977bc8f826d4ff7`.
+- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=TextSearch
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:31.129572+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_en_e2fab59bf700171b.html`; SHA256: `b1033b28d53a41b84f2ed879375be42abeafee8b456318520977bc8f826d4ff7`.
+- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=house
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:32.602628+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_en_d6e21286621a8586.html`; SHA256: `b1033b28d53a41b84f2ed879375be42abeafee8b456318520977bc8f826d4ff7`.
+- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=looking
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:34.050547+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_en_14f22c3ccfb754c8.html`; SHA256: `b1033b28d53a41b84f2ed879375be42abeafee8b456318520977bc8f826d4ff7`.
+- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=what
+  Supports: Raw source; verify its scope before use.
+  UTC fetch: 2026-12-18T00:09:35.538734+00:00
+  Status: unknown after retry; HTTP 200; attempts 2.
+  Raw: `raw\fp_archive_dict_en_749ab2c0d06c42ae.html`; SHA256: `b1033b28d53a41b84f2ed879375be42abeafee8b456318520977bc8f826d4ff7`.

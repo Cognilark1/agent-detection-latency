@@ -63,8 +63,15 @@ def session(site: str) -> str:
 
 def request_raw(name: str, url: str, cookie: str) -> dict:
     target = ROOT / "raw" / f"{name}.html"
-    attempts = []
-    for _ in range(2):
+    manifest_path = ROOT / "raw/manifest.json"
+    manifest = json.loads(manifest_path.read_text())
+    prior = next((r for r in manifest if r["name"] == name and r["url"] == url), None)
+    if prior is not None and (prior["success"] or len(prior["attempts"]) >= 2):
+        return prior
+    attempts = list(prior["attempts"]) if prior else []
+    body = target.read_bytes() if target.exists() else b""
+    ok = False
+    for _ in range(2 - len(attempts)):
         stamp = datetime.now(timezone.utc).isoformat()
         command = ["curl.exe", "-sSL", "--fail-with-body", "--connect-timeout", "8", "--max-time", "25",
                    "-A", "detection-latency-study/1.0", "-o", str(target), "-w", "%{http_code}"]
@@ -75,10 +82,10 @@ def request_raw(name: str, url: str, cookie: str) -> dict:
         challenge = bool(re.search(rb"<title>\s*(Just a moment|Access Denied)|cf-chl-|your access rate is too high|You don't have access to this WikiWeb", body, re.I))
         ok = result.returncode == 0 and result.stdout.startswith("2") and bool(body) and not challenge
         attempts.append({"fetch_utc": stamp, "http_status": result.stdout, "exit_code": result.returncode,
-                         "success": ok, "challenge": challenge, "error": result.stderr.strip()})
+                         "success": ok, "challenge": challenge, "error": "Rate-limit/permission page" if challenge else result.stderr.strip()})
         if ok:
             break
-        if challenge:
+        if challenge and len(attempts) < 2:
             time.sleep(30)
     return {"name": name, "url": url, "path": str(target.relative_to(ROOT)), "success": ok,
             "attempts": attempts, "sha256": hashlib.sha256(body).hexdigest() if body else None}
@@ -99,6 +106,9 @@ def parse_archive(body: bytes, site: str, page: str, url: str, raw_path: str) ->
     for match in re.finditer(r"(?m)^revision (\d+\.\d+)\b(.*?)(?=^-{20,}|^={20,}|\Z)", text, re.S):
         block, version = match[2], match[1]
         meta = re.search(r"(?m)^IP\|([^\n]*)", block)
+        if meta is None and version == "1.1":
+            # RCS stores first-version save metadata in the file description.
+            meta = re.search(r"description:\s*IP\|([^\n]*)", text)
         if meta is None:
             continue
         bits = ("IP|" + meta[1]).strip().split("|")
