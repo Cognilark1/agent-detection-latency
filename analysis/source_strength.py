@@ -3,6 +3,7 @@
 import json
 
 from analysis.fetch import ROOT
+from analysis.v5_report import B1_NOTE
 
 
 def display_value(value):
@@ -53,6 +54,8 @@ def main():
              "| Headline | Value | Independent confirmations | Label | Scope |", "| --- | --- | --- | --- | --- |"]
     lines.extend(f"| {r['claim']} | {display_value(r['value'])} | {r['independent_confirmation_count']} | {r['label']} | {r['scope']} |" for r in output)
     lines.extend(["", "URLs and script provenance: [data/source_strength.json](data/source_strength.json). Single-source does not mean invented; it means independent corroboration is missing.", ""])
+    if (ROOT / "data/b1_control_v5.json").exists():
+        lines += ["", B1_NOTE, ""]
     (ROOT / "SOURCE_STRENGTH.md").write_text("\n".join(lines), encoding="utf-8")
     print(json.dumps(output))
 

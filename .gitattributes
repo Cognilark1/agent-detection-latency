@@ -7,3 +7,5 @@ experiments/runtime/results/** -text
 *.txt text eol=lf
 *.yml text eol=lf
 *.yaml text eol=lf
+# Native verification output is preserved verbatim.
+verification/v5/*.txt -text whitespace=cr-at-eol,-trailing-space,-blank-at-eof

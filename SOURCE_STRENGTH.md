@@ -21,3 +21,5 @@ Count is independent corroboration of every necessary component. It is not a cou
 | fp_corpus_A | 100 | 1 | single-source | Single source-labelled corpus. Human account evidence does not independently prove manual authorship of each save. |
 
 URLs and script provenance: [data/source_strength.json](data/source_strength.json). Single-source does not mean invented; it means independent corroboration is missing.
+
+B1 is a **single-author control**: n=7, one identified author (HelmutLeitner), not a population. A/B1 share author and identity evidence. Identity attribution does not prove manual authorship of every revision. [Identity and revision sources](data/b1_control_v5.json).

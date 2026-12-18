@@ -6,6 +6,8 @@ import json
 from analysis.fetch import ROOT
 from analysis.identifiability import report_section as identification_section
 from analysis.uncertainty import report_section as uncertainty_section
+from analysis.recall_v5 import report_section as revision_section
+from analysis.v5_report import augment
 from experiments.e1_local.summary import section as e1_section
 
 
@@ -87,12 +89,12 @@ def main():
               "## what a real instrument needs", "",
               "Record distinct UTC clocks, complete chronology and matched manual controls; freeze rules before held-out evaluation. [Proposal](M3_BRIEF.md).", "",
               "The separate honeypot keeps controlled-probe exclusions and completed observation. It does not establish agent identity. [Evidence](honeypot/README.md). Acceptance uses registered v3 corpus gates; passing them is not proof of detector validity. [Gate](analysis/acceptance.py).", ""]
-    text = "\n".join(lines) + identification_section(ROOT) + uncertainty_section(ROOT) + e1_section(ROOT)
+    text = "\n".join(lines) + identification_section(ROOT) + uncertainty_section(ROOT) + e1_section(ROOT) + revision_section(ROOT)
     text = text.replace("# Exposure before public disclosure", "# Footprint-to-disclosure intervals")
     text = text.replace("| Exposure |", "| Footprint-to-disclosure interval |")
     text = text.replace("Median exposure", "Median footprint-to-disclosure interval").replace("Exposure min", "Interval min")
     text = text.replace("-day exposure median", "-day footprint-to-disclosure median")
-    (ROOT / "WRITEUP.md").write_text(text, encoding="utf-8")
+    (ROOT / "WRITEUP.md").write_text(augment(text, ROOT), encoding="utf-8")
     print("WRITEUP.md generated from v3 measurements.")
 
 
