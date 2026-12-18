@@ -5,7 +5,7 @@ import json
 
 from analysis.dataset import soup_for, write_csv
 from analysis.fetch import ROOT
-from analysis.latency import interval
+from analysis.exposure import interval
 
 
 def main() -> None:
@@ -19,16 +19,16 @@ def main() -> None:
     date = str(publication["datetime"])
     rows = [
         {"posture": "victim_disclosed", "incident": "Hugging Face", "first_footprint_utc": hf["first_footprint_utc"],
-         "first_notice_utc": hf["first_notice_utc"], "latency_days": interval(hf["first_footprint_utc"], hf["first_notice_utc"]),
+         "first_notice_utc": hf["first_notice_utc"], "exposure_days": interval(hf["first_footprint_utc"], hf["first_notice_utc"]),
          "metric": "single incident interval", "n": 1, "coverage_pct": "unknown", "burst_span_days": "unknown",
          "source_url": hf["notice_source_url"], "footprint_source_url": hf["footprint_source_url"],
          "notes": "Earliest documented HF-site account/access actions; later exploit milestone is a different onset."},
         {"posture": "self_audited", "incident": "Anthropic cybersecurity incident assessment", "first_footprint_utc": "unknown",
-         "first_notice_utc": date, "latency_days": "unknown", "metric": "onset unavailable; no latency inference", "n": "unknown",
+         "first_notice_utc": date, "exposure_days": "unknown", "metric": "onset unavailable; no latency inference", "n": "unknown",
          "coverage_pct": "unknown", "burst_span_days": "unknown", "source_url": source["url"], "footprint_source_url": "unknown",
          "notes": "Original publication from time datetime; modification/update dates are not first disclosure. Multiple incidents, not a matched population."},
         {"posture": "volunteer_archaeology", "incident": "collusion.wiki site cohort", "first_footprint_utc": "unknown",
-         "first_notice_utc": results["notice_burst"]["first_notices"]["min_notice"][:10], "latency_days": results["median"],
+         "first_notice_utc": results["notice_burst"]["first_notices"]["min_notice"][:10], "exposure_days": results["median"],
          "metric": "median paired site intervals; common approximate notice anchors", "n": results["n"],
          "coverage_pct": results["coverage_pct"], "burst_span_days": results["notice_burst"]["first_notices"]["span_days"],
          "source_url": "https://collusion.wiki/explorer/sites/", "footprint_source_url": "https://collusion.wiki/explorer/sites/",

@@ -14,7 +14,7 @@ from analysis.fetch import ROOT, SOURCES
 FIELDS = ["site_id", "domain", "platform_type", "first_footprint_utc",
           "footprint_source_url", "first_notice_utc", "notice_source_url",
           "noticer", "n_edits", "confidence", "notes", "operator_deletion_start", "operator_deletion_source_url",
-          "operator_awareness_start", "operator_awareness_source_url"]
+          "operator_awareness_start", "operator_awareness_source_url", "awareness_to_disclosure_days"]
 PLATFORMS = {"wiki": "wiki", "pastebin": "pastebin", "URL shortener": "shortener",
              "package registry": "registry"}
 DOMAIN_ALIASES = {
@@ -42,7 +42,10 @@ NOTICE_MAP = {
     "uoft.me": ("notice_uoft", "uoft.me", "community"),
     "is.gd": ("notice_uoft", "is.gd", "community"),
 }
-HN_MAP = {"paste.linuxiarz.pl": ("hn_paste_notice", "paste.linuxiarz.pl"),
+HN_MAP = {"dse": ("v3_hn_49563657", "wikiservice.at&#x2F;dse"),
+          "fractal": ("v3_hn_49563657", "wikiservice.at&#x2F;fractal"),
+          "probier": ("v3_hn_49563657", "wikiservice.at&#x2F;probier"),
+          "paste.linuxiarz.pl": ("hn_paste_notice", "paste.linuxiarz.pl"),
           "ludism.org": ("hn_paste_notice", "ludism.org"),
           "prowiki.org_wiki4d": ("hn_wiki4d_notice", "prowiki.org")}
 
@@ -173,12 +176,14 @@ def main() -> None:
             "notes": "; ".join(notes),
             "operator_deletion_start": "unknown", "operator_deletion_source_url": "unknown",
             "operator_awareness_start": "unknown", "operator_awareness_source_url": "unknown",
+            "awareness_to_disclosure_days": "unknown",
         }
         if site_id == "dse":
             assert "A human moderator noticed the agent spam posts on June 2nd, at 23:24 UTC" in report_text
             assert "changelog of the entire website overwritten with link dumps and repair it" in report_text
             row["operator_awareness_start"] = "2026-06-02"
             row["operator_awareness_source_url"] = SOURCES["collusion"]
+            row["awareness_to_disclosure_days"] = (datetime.fromisoformat("2026-09-04") - datetime.fromisoformat(row["operator_awareness_start"])).days
             row["notes"] += "; Operator repair observed 2026-06-02T23:24:00Z; first deletion date not established. Awareness is content response, not attribution to agents."
         rows.append(row)
         evidence.append({"site_id": site_id, "source_url": detail_url,

@@ -8,6 +8,7 @@ from analysis.dataset import HN_MAP, NOTICE_MAP, soup_for, write_csv, x_notice
 from analysis.fetch import ROOT
 
 FIELDS = ["notice_date", "site_id", "noticer", "source_url", "precision"]
+PRIMARY_SITES = {"dse", "fractal", "probier", "ludism.org", "paste.linuxiarz.pl", "rmn.re", "wikiservice.at_user_milk", "anna.fyi"}
 
 
 def burst(events: list[dict], total_sites: int) -> dict:
@@ -84,15 +85,20 @@ def main() -> None:
     all_result = burst(events, results["total_sites"])
     all_times = [datetime.fromisoformat(r["notice_date"].replace("Z", "+00:00")).replace(tzinfo=timezone.utc)
                  for r in events]
+    direct_events = [r for r in events if r["precision"] != "approximate_anchor"]
+    primary = burst([r for r in direct_events if r["site_id"] in PRIMARY_SITES], len(PRIMARY_SITES))
+    primary["subset_denominator"] = len(PRIMARY_SITES)
+    primary["calendar_dates_touched"] = primary["span_days"] + 1 if primary["span_days"] is not None else None
     result = {"script": "analysis/notice_burst.py", "input": "data/notice_events.csv",
+              "primary_eight_site_direct_notices": primary,
               "first_notices": all_result,
-              "direct_source_sensitivity": burst([r for r in events if r["precision"] != "approximate_anchor"], results["total_sites"]),
+              "direct_source_sensitivity": burst(direct_events, results["total_sites"]),
               "all_publication_events": {"n": len(events), "distinct_source_urls": len({r["source_url"] for r in events}),
                                          "min": min(all_times).isoformat(), "max": max(all_times).isoformat(),
                                          "span_days": (max(all_times).date() - min(all_times).date()).days},
               "approximate_anchor_events": sum(r["precision"] == "approximate_anchor" for r in events),
               "excluded_sources": audit,
-              "caveat": "Modal 24h is a midnight-normalized proxy for day-only anchors. Common 4 September anchors mechanically tighten per-site latency. Later follow-up publications are not first notices."}
+              "caveat": "Primary burst uses only directly dated notices in the requested eight-site subset. Full anchored cohort is a sensitivity, not an independent burst. Public notice does not identify private detection. Calendar-day span is max date minus min date; dates touched is reported separately."}
     results["notice_burst"] = result
     (ROOT / "results.json").write_text(json.dumps(results, indent=2, allow_nan=False) + "\n", encoding="utf-8")
     print(json.dumps(result, indent=2))
