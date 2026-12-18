@@ -19307,3 +19307,8 @@ Failed responses are saved for audit, not used as evidence.
   UTC fetch: 2026-12-18T02:54:39.587574+00:00
   Status: fetched; content requires verification; HTTP 200; attempts 1.
   Raw: `raw/v3_b2_users_175_41edb8873c19.html`; SHA256: `e170902483b3ba3cda2f5fd59f201f32db91af59bb687142d387f37ac0589113`.
+- URL: https://en.uncyclopedia.co/wiki/User:Hymie_the_SpelChek%E2%84%A2_bot
+  Supports: Confirms a candidate account is a bot. This account is excluded from the selected B2 corpus; no selected control was relabelled.
+  UTC fetch: 2026-12-18T02:57:40.454590+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/v3_b2_hymie_user.html`; SHA256: `345a377cda91b11637f8ce16061f5af54c0c49c6e16f16687a3308eb4f2a6b7a`.

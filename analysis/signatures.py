@@ -216,8 +216,8 @@ def main() -> None:
         ax.set_ylim(-0.02, 1.13)
         ax.set_yticks([0, 0.25, 0.5, 0.75, 1], ["0%", "25%", "50%", "75%", "100%"])
         count = len(sets[name])
-        noun = "revision" if count == 1 else "revisions"
-        ax.set_title(f"Set {name}: {count} saved human {noun}", loc="left")
+        noun = "control" if count == 1 else "controls"
+        ax.set_title(f"Set {name}: {count} source-labelled {noun}", loc="left")
         ax.spines[["top", "right"]].set_visible(False)
     axes[0].set_ylabel("False-positive rate among source-labelled controls")
     fig.text(0.02, 0.02, "Separate engines and sets. S4/S5 outside scoring. Sparse S3 chronology stays unknown. Source: fp_set_a/b1/b2.csv; analysis/signatures.py.", fontsize=8)

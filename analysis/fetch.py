@@ -42,6 +42,7 @@ SUPPORTS = {
     "dse_revisions_mike_umlaut": "Selected historical revision lookup; response is a current new-page template, not historical text.",
     "human_helmut": "Participant biography supports human identity; not proof of manual authorship of each edit.",
     "human_peter": "Participant lookup only; current new-page template does not establish human identity.",
+    "v3_b2_hymie_user": "Confirms a candidate account is a bot. This account is excluded from the selected B2 corpus; no selected control was relabelled.",
 }
 
 

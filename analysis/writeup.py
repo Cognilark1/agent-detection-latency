@@ -19,7 +19,8 @@ def main():
     lines = ["# Exposure before public disclosure", "", "## what is unmeasured", "",
              "| Disclosure posture | Public notice | Exposure | Source |", "| --- | --- | --- | --- |"]
     for row in r["disclosure_postures"]["rows"]:
-        lines.append(f"| {row['posture'].replace('_', ' ')} | {row['first_notice_utc']} (single-source) | {value(row['exposure_days'])} days (single-source) | [Source]({row['source_url']}) |")
+        exposure = "unknown" if row["exposure_days"] in (None, "unknown") else f"{value(row['exposure_days'])} days (single-source)"
+        lines.append(f"| {row['posture'].replace('_', ' ')} | {row['first_notice_utc']} (single-source) | {exposure} | [Source]({row['source_url']}) |")
     lines += ["", f"DSE awareness_to_disclosure_days is {awareness['days']:g} calendar days (single-source). The dossier dates a changelog repair to 2 June, not first deletion or agent attribution. Exact repair-to-midnight-anchor sensitivity is {awareness['elapsed_days_sensitivity']:g} days. [Source](https://collusion.wiki/); [script](analysis/operator_metrics.py).", "",
               f"The requested eight-site directly dated subset covers {p['known_sites']}/{p['subset_denominator']} sites. Span: {p['span_days']} calendar day, {p['elapsed_span_days']:.3f} elapsed days, {p['calendar_dates_touched']} calendar dates touched (single-source). Modal 24 hours: {p['modal_24h_sites']}/{p['known_sites']} ({p['modal_24h_share_known']:.1%}; single-source). No common dossier anchors enter this calculation. [Events](data/notice_events.csv); [script](analysis/notice_burst.py).", "",
               "The contrast is consistent with the ownership hypothesis. Ownership causation remains unidentified. True detection requires a per-site detection clock; public notice alone does not measure private detection. [Plan](ANALYSIS_PLAN.md).", "",
