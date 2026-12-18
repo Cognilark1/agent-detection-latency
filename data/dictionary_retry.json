@@ -1,0 +1,36 @@
+{
+  "script": "analysis/dictionary_retry.py",
+  "recorded_utc": "2026-12-18T09:08:26.067066+00:00",
+  "before_n": 1,
+  "added_n": 6,
+  "achieved_n": 7,
+  "target_n": 30,
+  "max_histories_per_target": 30,
+  "targets": [
+    {
+      "site": "v3_dict_de",
+      "source_url": "https://wikiservice.at/dict/de/wiki.cgi?action=index",
+      "indexed_pages": 15,
+      "histories_examined": 15,
+      "added_n": 4,
+      "rejections": {
+        "no_eligible_documented_first_save": 10,
+        "already_in_b1": 1
+      },
+      "why_stopped": "index exhausted"
+    },
+    {
+      "site": "v3_dict_en",
+      "source_url": "https://wikiservice.at/dict/en/wiki.cgi?action=index",
+      "indexed_pages": 8,
+      "histories_examined": 8,
+      "added_n": 2,
+      "rejections": {
+        "no_eligible_documented_first_save": 6
+      },
+      "why_stopped": "index exhausted"
+    }
+  ],
+  "identity_source_url": "https://wikiservice.at/dse/wiki.cgi?HelmutLeitner",
+  "caveat": "Dictionary revision venue is distinct from DSE identity evidence. Shared author/identity provenance prevents an independent human baseline."
+}

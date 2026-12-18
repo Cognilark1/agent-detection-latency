@@ -51,7 +51,13 @@ def write_sources(manifest: list[dict]) -> None:
     for row in manifest:
         support = SUPPORTS.get(row["name"])
         if support is None:
-            support = ("Site-specific inventory, artifact ranges and discovery attribution; not the publication date."
+            support = ("Dictionary page index for the bounded post-review first-save attempt."
+                       if row["name"].startswith("review_v3_dict_") else
+                       "RCS page history: listed revisions, original save timestamps and account names."
+                       if row["name"].startswith("review_history_") else
+                       "Selected documented version 1.1 body; compare against its saved RCS history."
+                       if row["name"].startswith("review_body_") else
+                       "Site-specific inventory, artifact ranges and discovery attribution; not the publication date."
                        if row["name"].startswith("site_") else
                        "Dated site-specific public disclosure; verify body and UTC publication metadata."
                        if row["name"].startswith(("notice_", "hn_")) else "Raw source; verify its scope before use.")

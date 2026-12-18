@@ -35,7 +35,7 @@
       "why_small": "target reached"
     },
     "B1": {
-      "n": 1,
+      "n": 7,
       "targets": [
         {
           "set": "B1",
@@ -71,7 +71,8 @@
           "metadata_method": "archive access failed; remaining index not examined"
         }
       ],
-      "why_small": "see ordered target logs; no pooling with MediaWiki"
+      "why_small": "bounded dictionary retry; see data/dictionary_retry.json; shared author/identity evidence with A",
+      "review_retry": "data/dictionary_retry.json"
     },
     "B2": {
       "set": "B2",

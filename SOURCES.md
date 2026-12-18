@@ -19312,3 +19312,158 @@ Failed responses are saved for audit, not used as evidence.
   UTC fetch: 2026-12-18T02:57:40.454590+00:00
   Status: fetched; content requires verification; HTTP 200; attempts 1.
   Raw: `raw/v3_b2_hymie_user.html`; SHA256: `345a377cda91b11637f8ce16061f5af54c0c49c6e16f16687a3308eb4f2a6b7a`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=index
+  Supports: Dictionary page index for the bounded post-review first-save attempt.
+  UTC fetch: 2026-12-18T09:07:57.834877+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_v3_dict_de_index.html`; SHA256: `a36341aba144c562c9d143a6419eee48d6e46b43b4ab243ee9790ad2bf725331`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=-Forms
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:07:59.547560+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_c0297cea25248ca3.html`; SHA256: `ed28566bc8f5f09da6eca92003fe2103eeef8932758db4f383464bf9f602ec37`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=-Forms&cmd=page&version=1.1&edit=1&html=0
+  Supports: Selected documented version 1.1 body; compare against its saved RCS history.
+  UTC fetch: 2026-12-18T09:08:00.494037+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_body_c0297cea25248ca3.html`; SHA256: `49af092ac9df71b0ca2c92467122052d1b3118b6982f98e170783cee66c70d03`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=-Forms/Rule_Generic
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:08:01.351505+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_1023220881e0f624.html`; SHA256: `0487aec3cb0ed24ae2c07de873251323fdd51d59cc051da3fd3b364547d44352`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=-Forms/Rule_sf
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:08:02.271284+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_98a5e483145e43c0.html`; SHA256: `2d9d93b4783108a5a064474acd60ed59a33fd0745003e538949995f3beabb592`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=-Forms/Rule_sm
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:08:03.187681+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_883fda19eabcface.html`; SHA256: `d8d38ceabb2f8c00d170e845d74de476c1a6c44a354c327abac01563c973b2df`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=-Forms/Rule_sn
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:08:04.015122+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_d3c35cfa6bc56779.html`; SHA256: `67abc06a8e3784ae76a6c6cb85aa1cc1e6a05c2a39b7599e59985b2bd34509be`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=-Forms%2FRule_sn&cmd=page&version=1.1&edit=1&html=0
+  Supports: Selected documented version 1.1 body; compare against its saved RCS history.
+  UTC fetch: 2026-12-18T09:08:04.866718+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_body_d3c35cfa6bc56779.html`; SHA256: `1c9c981a7a6ef2398df8654eb1134b8767e6b127f9a60d8c193c1fa5348280e3`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Bau
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:08:05.806353+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_e48cda2f11c95710.html`; SHA256: `b0debca51e7d31059c7a7bdb8e9648f00ba2e8885ac2b3d07179956a276ff94a`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Bauen
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:08:06.693666+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_3d7d280ec981dee2.html`; SHA256: `cafdaf32ef5255cbb074605ee1026129939ee2172ad8dcad025f64d6fd1538f9`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Context
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:08:07.549159+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_3482d7942f298dd5.html`; SHA256: `840815383bfc16ebe88f9040f9be9ab04d4cf2f4e47baf0d7d6834a59a41c8d7`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=Context&cmd=page&version=1.1&edit=1&html=0
+  Supports: Selected documented version 1.1 body; compare against its saved RCS history.
+  UTC fetch: 2026-12-18T09:08:08.456662+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_body_3482d7942f298dd5.html`; SHA256: `d74683cefc4d969bbac6ee9ba27d5465e031d6734b3e952e1b322650c17dbd52`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=GermanDictionary
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:08:09.325316+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_91f6166fce5d8d09.html`; SHA256: `a9790617e2ebfcaff3a682c302450dd3557bd011432b8237a20a2aebc8a933b4`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=GermanDictionary&cmd=page&version=1.1&edit=1&html=0
+  Supports: Selected documented version 1.1 body; compare against its saved RCS history.
+  UTC fetch: 2026-12-18T09:08:10.242021+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_body_91f6166fce5d8d09.html`; SHA256: `11e2bdc26b404f40e6f599fe8f132ff59bb9d88047a55799e48fe2ae03bd5698`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Haus
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:08:11.081933+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_6b6f91fed7dabcbd.html`; SHA256: `958e85c1211588ef7e09af580c6b19edec9b8a9d03b45f1c40748ae7feebcca6`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Katze
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:08:12.020831+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_9bd77cd480354121.html`; SHA256: `dc6834c58539fada7466e4bc1bef22d957b4a4da9b0b18b79aa73c66bef4b0e2`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Maus
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:08:12.914078+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_471ae444df5d6c56.html`; SHA256: `35cedb212a30f8238e1d82e9a6fbc0b7f8183eec6a3ec5445a3887e84400b856`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=TextSearch
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:08:13.796891+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_b53113091059cec1.html`; SHA256: `c8d96ed5d804eeb0753394f03559190b9553c29e4615959e312ffb1d159204b8`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Vogel
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:08:14.624909+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_35cb603a323800c1.html`; SHA256: `7e59eb9bc30249f731d24e3acb00b5185727155a17bbf5ee25a0a2eb4757089d`.
+- URL: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=m%fcssen
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:08:15.470550+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_b1234ac91767ddf5.html`; SHA256: `717b2fb81c2ee43a93312e8985cdd9a7642d7e9b4e537b0798a00a72e99433fc`.
+- URL: https://wikiservice.at/dict/en/wiki.cgi?action=index
+  Supports: Dictionary page index for the bounded post-review first-save attempt.
+  UTC fetch: 2026-12-18T09:08:16.332953+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_v3_dict_en_index.html`; SHA256: `d6c2a0f8c83588c7a56bd3e593a1fb958fa65a46886f3de3c2a07482834e178e`.
+- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=Context
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:08:17.188513+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_3ed3045230a2e92b.html`; SHA256: `445e8c676967b4ee9afb811b2551b3915c9617a3416cc8ea781622da9b7dba3e`.
+- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&id=Context&cmd=page&version=1.1&edit=1&html=0
+  Supports: Selected documented version 1.1 body; compare against its saved RCS history.
+  UTC fetch: 2026-12-18T09:08:18.039508+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_body_3ed3045230a2e92b.html`; SHA256: `d18058201ffcb54da012507daf4f53bf235400a7b3b5b557346aab57a617f2c3`.
+- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=EnglishDictionary
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:08:18.906131+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_1a60ba0a399b9a98.html`; SHA256: `a076514f3e6b2acd44df07d8758772302ac56b079c5c4fa3d1f1199741c9f974`.
+- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=Looking
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:08:19.797551+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_9bb41026a473eec3.html`; SHA256: `b62bd8c48342a9a3f215b63568ba3059b4faf35818e4a113b97f5e817ab5abcc`.
+- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=SandBox
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:08:20.736465+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_c950521ef546fb50.html`; SHA256: `c0cc3cc03e95303426ceefb6370571d6cf0b563ade29b8729cf1fff991e18f85`.
+- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=TextSearch
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:08:21.647380+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_53d9470088062401.html`; SHA256: `7e0753559502c4678eb269ab83b40f2f5897d0e67589e2ad17f39703bc9c36a3`.
+- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=house
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:08:22.504161+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_9457778548bf74ad.html`; SHA256: `54912c653c636675911e5009b293c5bd42b410990f2895d5c16fffb5cd169a86`.
+- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&id=house&cmd=page&version=1.1&edit=1&html=0
+  Supports: Selected documented version 1.1 body; compare against its saved RCS history.
+  UTC fetch: 2026-12-18T09:08:23.481551+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_body_9457778548bf74ad.html`; SHA256: `cafc1bbb0e3e5d9c2baf4f58755764442b6244a9802d3d4b33286e773a55f5b9`.
+- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=looking
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:08:24.364202+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_4eef010544f0c5e5.html`; SHA256: `982ccb5f8add0ce1dcd0aaa68acb569f973ad0dcc07496ead50c79cabf60793a`.
+- URL: https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=what
+  Supports: RCS page history: listed revisions, original save timestamps and account names.
+  UTC fetch: 2026-12-18T09:08:25.221947+00:00
+  Status: fetched; content requires verification; HTTP 200; attempts 1.
+  Raw: `raw/review_history_2df5b1c077a237a0.html`; SHA256: `e80f7448b4f5cb6031dc3a6555753d703bf6bbccfe7c1a6d07ecd4375b568d05`.

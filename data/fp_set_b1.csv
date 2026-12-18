@@ -8,3 +8,29 @@ dict_de:Haus:1.1,v3_dict_de,human,2002-08-04T20:02:23+00:00,unknown,second,Helmu
 
 * Translations: En:house 
 ",unknown,unknown,unknown,https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=Haus&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Haus,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,B1,ProWiki,1.1,5d6c0e10435f96bf7074f09505c0ec252e5394fb37e5b484292886a3ad018f9d,https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Haus,pre-incident first save + independently documented human account; single-author selected control
+dict_de:-Forms:1.1,v3_dict_de,human,2002-08-04T20:44:00+00:00,unknown,second,HelmutLeitner,-Forms,"These forms are use to automatically build the various word forms:
+
+* /Rule_sn (usage see {{Haus}})",unknown,unknown,unknown,https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=-Forms&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=-Forms,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,B1,ProWiki,1.1,e5da60e30636066ea077a8e44802878458ab7f56e4e3d15eaa6eff0ebf179b16,https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=-Forms,pre-incident first save + independently documented human account; single-author selected control
+dict_de:-Forms/Rule_sn:1.1,v3_dict_de,human,2002-08-04T20:37:03+00:00,unknown,second,HelmutLeitner,-Forms/Rule sn,"[[table]
+,Singular,Plural
+Nominativ,das $1,die $5
+Genetiv,des $2,der $6
+Dativ,dem $3,den $7
+Akkusativ,das $4,die $8
+]",unknown,unknown,unknown,https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=-Forms%2FRule_sn&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=-Forms/Rule_sn,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,B1,ProWiki,1.1,440159de1dd9ed5aa6d9a1d316a4bdd8d22075b3ad70b26cb56f94cf17230383,https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=-Forms/Rule_sn,pre-incident first save + independently documented human account; single-author selected control
+dict_de:Context:1.1,v3_dict_de,human,2020-12-19T23:11:36+00:00,unknown,second,HelmutLeitner,Context,"* TemplateBackgroundColor=#ccffcc
+* TemplateBackgroundFontColor=#cccccc
+",unknown,unknown,unknown,https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=Context&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Context,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,B1,ProWiki,1.1,d4ceb7167430bc4e2add141f191cd4727aa0d3a0909f1b0e3586834ef861d192,https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Context,pre-incident first save + independently documented human account; single-author selected control
+dict_de:GermanDictionary:1.1,v3_dict_de,human,2002-08-19T19:00:36+00:00,unknown,second,HelmutLeitner,GermanDictionary,"Experimental words:
+
+* Bau 
+* Bauen 
+* Haus
+* Maus
+* müssen
+* Vogel
+* ",unknown,unknown,unknown,https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=GermanDictionary&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=GermanDictionary,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,B1,ProWiki,1.1,daa9e4136500fbbf2810392fc196dae5b7b81bc2b3473702aca012be400c3a5d,https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=GermanDictionary,pre-incident first save + independently documented human account; single-author selected control
+dict_en:Context:1.1,v3_dict_en,human,2004-08-04T12:38:47+00:00,unknown,second,HelmutLeitner,Context,* SandBox,unknown,unknown,unknown,https://wikiservice.at/dict/en/wiki.cgi?action=archive&id=Context&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=Context,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,B1,ProWiki,1.1,c081efe9acfcc4d0aab429c8a1e10945cca5ed74aab833da9d1f44e357c24b05,https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=Context,pre-incident first save + independently documented human account; single-author selected control
+dict_en:house:1.1,v3_dict_en,human,2002-08-03T19:08:09+00:00,unknown,second,HelmutLeitner,house,"....
+
+* Translations: De:Haus",unknown,unknown,unknown,https://wikiservice.at/dict/en/wiki.cgi?action=archive&id=house&cmd=page&version=1.1&edit=1&html=0,https://wikiservice.at/dse/wiki.cgi?HelmutLeitner,https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=house,Pre-cohort saved first revision. Human account evidence is independent of signatures; manual authorship remains unverified.,B1,ProWiki,1.1,0b50b7275dc1ba86578e0f6b4f6af3bc3832a093fcfb95d934ce1024754d89da,https://wikiservice.at/dict/en/wiki.cgi?action=archive&cmd=full&id=house,pre-incident first save + independently documented human account; single-author selected control
