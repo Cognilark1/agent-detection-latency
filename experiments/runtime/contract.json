@@ -5,11 +5,12 @@
   "pairs": 100,
   "seed": 20261218,
   "warmup_pairs": 5,
-  "optional_local_model": {"pairs": 5, "warmup_requests": 1, "max_tokens": 8, "temperature": 0, "expected_text": "OK", "reduced": true},
+  "optional_local_model": {"pairs": 5, "warmup_requests": 1, "max_tokens": 8, "temperature": 0, "expected_text": "OK", "reduced": true, "slo_ms": {"first_content": 10000, "total": 30000}},
   "percentiles": [50, 95, 99],
   "client_slo_ms": {"first_content": 250, "total": 500},
   "ci_gates": {"minimum_successful_pairs": 100, "max_p95_fixture_total_ms": 500, "max_export_drops": 0, "required_failure_cases": 2},
   "scenarios": ["stream", "empty_stream", "http_error", "independent_tools_serial", "independent_tools_parallel"],
+  "telemetry": {"wire_format": "OTLP/HTTP JSON", "semantic_convention_commit": "be91a29c007560828cf82358377c5cf9a6d4f1c9", "semantic_convention_status": "Development; partial naming alignment, not certified conformance", "custom_namespace": "runtime", "metric_unit": "s", "sampling": "Local archive retains all spans; optional collector keeps failures, slow traces and a sample", "retries": 0},
   "rules": [
     "Use monotonic elapsed clocks and UTC timestamps; archive source commits, contract hashes, raw turns and environment.",
     "Never replace absent engine queue, prefill, decode, TTFT or TPOT evidence with zero or a client-derived estimate.",
