@@ -99,8 +99,8 @@ These are prospective comparisons. [Plan](ANALYSIS_PLAN.md).
 
 | Limitation | Consequence |
 | --- | --- |
-| Partial source-selected footprints | Full-inventory exposure is unidentified. |
-| Shared disclosure anchors | Headline exposure is not private detection latency. |
+| Partial source-selected footprints | Full-inventory interval is unidentified. |
+| Shared disclosure anchors | Shared publication clocks measure disclosure, not private detection. |
 | Shared A/B1 author evidence and weak B2 labels | FP estimates do not establish an independent human baseline. |
 | Sparse actor chronology | S3 population FP remains unknown; S4 is unmeasured in controls. |
 | Single-source dates and unmatched incidents | Official lab knowledge and ownership causation remain unconfirmed. |

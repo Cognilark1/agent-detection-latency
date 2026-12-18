@@ -4,7 +4,7 @@ Arithmetic consistency is not detector validation or ownership causation. All nu
 
 ## Results
 
-Exposure median/Q1/Q3: 102/101/103 days (single-source). The full-inventory median remains unidentified. Missing starts outnumber paired sites.
+Footprint-to-disclosure interval (exposure_days) median/Q1/Q3: 102/101/103 days (single-source). The full-inventory median remains unidentified. Missing starts outnumber paired sites.
 Direct eight-site burst: 1 calendar day, 0.512 elapsed days; modal 24 hours 8/8 (single-source). No dossier anchors enter this subset.
 First-save control sizes A/B1/B2: 100/7/100 (single-source). They are never pooled for FP statistics.
 

@@ -347,7 +347,7 @@ def write_report(audit):
     lines = ["# Independent v3 audit", "",
              "Arithmetic consistency is not detector validation or ownership causation. All numbers below are computed by [analysis/deep_audit.py](analysis/deep_audit.py). [Inputs](data/deep_audit.json).", "",
              "## Results", "",
-             f"Exposure median/Q1/Q3: {stats['median']:g}/{stats['q1']:g}/{stats['q3']:g} days (single-source). The full-inventory median remains unidentified. Missing starts outnumber paired sites.",
+             f"Footprint-to-disclosure interval (exposure_days) median/Q1/Q3: {stats['median']:g}/{stats['q1']:g}/{stats['q3']:g} days (single-source). The full-inventory median remains unidentified. Missing starts outnumber paired sites.",
              f"Direct eight-site burst: {primary['span_days']} calendar day, {primary['elapsed_span_days']:.3f} elapsed days; modal 24 hours {primary['modal_24h_sites']}/{primary['known_sites']} (single-source). No dossier anchors enter this subset.",
              f"First-save control sizes A/B1/B2: {sizes['A']}/{sizes['B1']}/{sizes['B2']} (single-source). They are never pooled for FP statistics.", "",
              "## Independent checks", "", "| Check | Result |", "| --- | --- |"]

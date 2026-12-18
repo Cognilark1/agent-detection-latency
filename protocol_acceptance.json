@@ -1,6 +1,6 @@
 {
   "preservation": "PASS",
-  "research": "PARTIAL",
+  "research": "FAIL",
   "computed_by": "protocol_gate.py",
   "preservation_gates": {
     "b1_count_agrees_across_protocol_writeup_results_and_corpus": true,

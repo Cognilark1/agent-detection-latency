@@ -119,8 +119,10 @@ def evaluate(root: Path) -> dict:
         gates["e2_inventory_prerequisite_explicit"] = "70 published / 30 held_back" in protocol and "This inventory does not exist here" in protocol
         gates["authorisation_limit_in_abstract"] = "Authorisation is not a behavioural property." in protocol.split("## Kill list")[0]
         gates["not_detector_before_e1_passes"] = "Not a detector before E1 passes." in protocol
+        research_status = ("FAIL" if any(g["status"] in ("FAIL", "INVALID") for g in research.values()) else
+                           "NOT_RUN" if all(g["status"] == "NOT_RUN" for g in research.values()) else "PARTIAL")
         return {"preservation": "PASS" if all(gates.values()) else "FAIL",
-                "research": "NOT_RUN" if all(g["status"] == "NOT_RUN" for g in research.values()) else "PARTIAL",
+                "research": research_status,
                 "computed_by": "protocol_gate.py", "preservation_gates": gates,
                 "research_gates": research,
                 "indicator_capability": self_test(root),
@@ -180,14 +182,17 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parent)
     parser.add_argument("--output", type=Path)
+    parser.add_argument("--require-research-pass", action="store_true")
     args = parser.parse_args()
     report = evaluate(args.root)
     text = json.dumps(report, indent=2) + "\n"
     if args.output:
         args.output.write_text(text, encoding="utf-8")
     print(text, end="")
-    # CI checks integrity only; exit zero never means a research gate passed.
-    raise SystemExit(0 if report["preservation"] == "PASS" else 1)
+    integrity = report["preservation"] == "PASS" and report.get("indicator_capability", {}).get("status") == "PASS"
+    if args.require_research_pass:
+        integrity = integrity and all(gate["status"] == "PASS" for gate in report["research_gates"].values())
+    raise SystemExit(0 if integrity else 1)
 
 
 if __name__ == "__main__":

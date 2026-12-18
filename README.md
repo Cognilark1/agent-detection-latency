@@ -1,103 +1,98 @@
-# Exposure before public disclosure
+# Footprint-to-disclosure interval for an agent-edited wiki cohort
 
 [![Engineering checks](https://github.com/Cognilark1/agent-detection-latency/actions/workflows/engineering.yml/badge.svg)](https://github.com/Cognilark1/agent-detection-latency/actions/workflows/engineering.yml)
 [![Study acceptance](https://github.com/Cognilark1/agent-detection-latency/actions/workflows/study.yml/badge.svg)](https://github.com/Cognilark1/agent-detection-latency/actions/workflows/study.yml)
 
-A source-linked measurement of exposure from the first documented agent artifact to located public disclosure. Shared disclosure anchors do not measure private detection.
+Engineering badge = code health. Study badge = research gate; red is expected while E1 fails and E2 remains unrun. Successful replay checks preserve those research outcomes.
 
-The current median exposure is **102 days**, from **14 of 30 sites**: **46.67% coverage** (single-source). Many notice dates are shared publication anchors. The primary burst uses the requested eight-site subset with directly dated notices. It excludes anchors. [Results](results.json) | [Write-up](WRITEUP.md) | [Coverage](coverage.md) | [Source strength](SOURCE_STRENGTH.md).
+**Status:** pre-registered before repository computation, with candidate numbers known and no blinding; corpus gate **PASS** under v3; frozen E1 **FAIL**, reported unchanged; E2 **NOT_RUN** pending its signature-family inventory.
 
-The [acceptance report](acceptance.json) applies the registered v3 gates and prints achieved A/B1/B2 sizes. A is DSE; B1 is ProWiki; B2 is MediaWiki. Their FP tables are separate. Passing the corpus gate does not validate manual-human labels or detector performance across platforms. Earlier FAIL records remain in [history](history/acceptance.jsonl).
+Validated: the archived corpus passes its registered evidence and reproduction checks, and hand-written controls verify indicator capability. Unvalidated: agent specificity, deployment performance, private detection clocks and ownership causation have no supporting validation here.
 
-The [adversarial audit](DEEP_AUDIT.md) independently recomputes the statistics and records corrected notices, timing errors and source dependencies. [Audit data](data/deep_audit.json).
+| Finding | Number | Scope |
+| --- | --- | --- |
+| Public disclosure burst | **8/8** primary sites in a **1-day** calendar span; **0.512** elapsed days; **100.0%** in the modal 24 hours | Requested directly dated subset; single-source components, not an independent burst replication. |
+| Located operator notices | **0/30** inventory sites | Earliest located public attribution; incomplete searches and anchors leave private awareness unobserved. |
+| Resolution limit | **1-day** direct first-notice span versus **2-day** paired IQR | Specified heuristic emits "site-level detection timing not identifiable"; paired day-normalized notices have zero variance. |
+| Instrument capability | Literal error **0/200**; structural error **55/200**; E1 and E1-B alerts **0/200** | Hand-written controls pass; E1-B is post-hoc and retains threshold two. Frozen E1 remains FAIL. |
+
+[Findings](results.json) | [Resolution](data/identifiability.json) | [Capability](experiments/e1_local/instrument_capability.json) | [Write-up](WRITEUP.md).
+
+**Limitations:** the source-selected inventory has **46.67%** paired coverage (**14/30**); headline estimates depend on one source family for necessary components. Shared anchors are public publication clocks. Registration was not blinded. S3 is unavailable in **94/100** of A and **100/100** of B2, so complete-evidence classifier rates select a small cohort. Human labels and probe tasks have additional selection bias.
+
+The repo name and "latency" are legacy labels. The measured quantity is the **footprint-to-disclosure interval (exposure_days)**, with a complete-case median of **102 days**, rather than private detection latency.
 
 ## Reproduce
 
-Python 3.12. Run from the repository root on Windows:
+Use Python 3.12 and the committed archive. Replay reads saved sources, regenerates derived analyses and refuses changes to protected evidence. It neither fetches sources nor starts model collection.
 
 ```powershell
+$env:PYTHONIOENCODING='utf-8'
 python -m venv .venv
-.venv\Scripts\python.exe -m pip install -r requirements.txt
-.venv\Scripts\python.exe -m analysis.run
+.venv/Scripts/python.exe -m pip install -r requirements.txt
+.venv/Scripts/python.exe -m analysis.run
 ```
 
-The replay reads the committed raw files. It does not fetch sources or start a honeypot. It regenerates the dataset, statistics, figures, write-up and acceptance report. Exit code 1 means a research gate failed.
+On Linux use `.venv/bin/python`. The corpus replay succeeds when the v3 gate passes. Run the separate research gate to obtain the expected failing exit code:
 
-On Linux or macOS, use `.venv/bin/python`. Fresh FP acquisition uses Windows curl; the archived replay uses Python only.
+```powershell
+$env:PYTHONIOENCODING='utf-8'
+.venv/Scripts/python.exe protocol_gate.py --output protocol_acceptance.json --require-research-pass
+```
 
 ## Check the code
 
 ```powershell
-.venv\Scripts\python.exe -m ruff check .
-.venv\Scripts\python.exe -m mypy analysis honeypot tests experiments e1.py e2.py rates.py protocol_gate.py test_offline.py
-.venv\Scripts\python.exe -m unittest discover -s tests -v
-.venv\Scripts\python.exe -m unittest test_offline -v
-.venv\Scripts\python.exe protocol_gate.py
+$env:PYTHONIOENCODING='utf-8'
+.venv/Scripts/python.exe -m ruff check .
+.venv/Scripts/python.exe -m mypy analysis honeypot tests experiments e1.py e2.py rates.py protocol_gate.py test_offline.py
+.venv/Scripts/python.exe -m unittest discover -s tests -v
+.venv/Scripts/python.exe -m unittest test_offline -v
+.venv/Scripts/python.exe -m experiments.e1_local.summary --self-test
+.venv/Scripts/python.exe -m experiments.e1_local.audit
 ```
 
-GitHub runs [engineering checks](.github/workflows/engineering.yml) and [study acceptance](.github/workflows/study.yml) separately. The study job keeps its failing exit code and uploads the report. Unit tests use synthetic edge cases; they never enter the measurement data.
+Synthetic checks verify implementation only; fixture records never enter the measured corpus. [Engineering workflow](.github/workflows/engineering.yml) and [study workflow](.github/workflows/study.yml) separate successful reproduction from a failed research gate.
 
-## Read the evidence
+## Evidence index
 
-| File | What it contains |
+| Read | Content |
 | --- | --- |
-| [ANALYSIS_PLAN.md](ANALYSIS_PLAN.md) | Original definitions and amendments, with the commit order preserved. |
-| [SOURCES.md](SOURCES.md) | Source URLs, fetch times, attempts and raw hashes. |
-| [data/sites.csv](data/sites.csv) | The full site inventory, missing dates and notice anchors. |
-| [data/fp_corpus_acquisition.json](data/fp_corpus_acquisition.json) | Actual A/B1/B2 sizes, ordered retrieval failures and label limitations. |
-| [data/notice_events.csv](data/notice_events.csv) | Exact post times, dated publications and approximate anchors. |
-| [data/disclosure_postures.csv](data/disclosure_postures.csv) | Hugging Face, Anthropic and the wiki cohort. |
-| [NOTES.md](NOTES.md) | Source conflicts and decisions that changed the analysis. |
+| [WRITEUP.md](WRITEUP.md) | Findings, uncertainty and the frozen E1 failure. |
+| [results.json](results.json) | Retrospective measurements; existing values retained. |
+| [SOURCES.md](SOURCES.md), [SOURCE_STRENGTH.md](SOURCE_STRENGTH.md) | Fetch records, hashes and source dependencies. |
+| [data/sites.csv](data/sites.csv), [data/notice_events.csv](data/notice_events.csv) | Full inventory, missing origins and publication clocks. |
+| [data/uncertainty.json](data/uncertainty.json), [data/km_curve.csv](data/km_curve.csv) | Conditional intervals, known-origin survival and S3 sensitivity. |
+| [experiments/e1_local](experiments/e1_local) | Frozen observations, report, traces, audit and post-hoc diagnosis. |
+| [PROTOCOL.md](PROTOCOL.md), [ANALYSIS_PLAN.md](ANALYSIS_PLAN.md) | Prospective design and historical registrations. |
+| [DEEP_AUDIT.md](DEEP_AUDIT.md), [NOTES.md](NOTES.md) | Corrected source errors and unresolved uncertainty. |
+| [history](history) | Earlier FAIL snapshots, archived write-up and phase checks. |
 
-Every data row has a source URL. Missing values stay `unknown`. Failed responses are archived for audit and excluded from evidence. Gzip exports retain their original bytes despite the `.html` filenames. [Raw manifest](raw/manifest.json).
-
-The original plan was committed before fetching and repository results. Candidate results were already known. The registration was not blinded. Check the order with `git log --reverse --oneline`.
+Missing values remain `unknown`; failed source responses remain archived and excluded. Each source family's multiple URLs contribute one dependency, not multiple confirmations.
 
 ## Interpretation
 
-The moderator's first documented repair and the first agent attribution are separate measurements. The repair-to-notice interval is a calendar-day gap, not a count of days spent deleting pages. The lab-knowledge date comes from IP attribution. [Operator calculation](analysis/operator_metrics.py) | [Source decisions](NOTES.md).
+The 102-day interval measures a documented footprint's distance to public disclosure. The moderator's content repair, agent attribution and publication are distinct clocks. Prospective owner records are needed to observe private detection.
 
-The retrospective candidate coordination signatures score five rules: S1, S2, S3, S6 and S7. Prospective E1 instead scores three text indicators with threshold two; its outputs are separate from the five-rule replay. They are not a general agent detector. [Per-rule recall](data/signature_recall.csv) reports positive-label recovery and missing evidence. S4 and ASN stay unscored. Only positives+A enter composite evaluation. B1 contains dictionary revisions, with the same author/identity evidence as A; it is not an independent human baseline. [Dictionary retry](data/dictionary_retry.json) records achieved n and exclusions. [Signature analysis](analysis/signatures.py).
+The retrospective composite scores five rules, threshold three. A/B1/B2 contain **100/7/100** revisions, reported separately; A/B1 share author evidence and B2 has weaker manual labels. Only positives+A enter classifier metrics. S3 has low observability as stated above; [without-S3 sensitivity](data/uncertainty.json) retains the frozen threshold.
+
+Known-origin Kaplan?Meier uses **14** disclosed sites with zero conventional censoring. Its median **101 days** is the first survival crossing; the complete-case median **102 days** averages the middle pair. The full-inventory survival curve is unidentified because **16** origins are missing. [Conditional uncertainty](data/uncertainty.json) retains both estimates.
 
 ## Prospective collection
 
-The [protocol](PROTOCOL.md) separates the three E1 text indicators from the five retrospective rules. E1 contains 200 controlled sessions: 100 Qwen2.5-7B/Mistral-7B probes and 100 model-free scripted clients. Inference ran locally on the Molab GPU, without paid API calls. Tasks, seeds and threshold two were frozen before collection.
+The local E1 acquisition used **100** Qwen2.5-7B/Mistral-7B probes and **100** model-free scripted clients on the Molab GPU without paid API calls. The three text indicators and threshold two were frozen before collection. Scripted clients substitute for unavailable verified crawlers; repeated tasks invalidate binomial independence.
 
-The pilot's gate rejects zero recall; the [diagnosis below](WRITEUP.md#e1-diagnosis) identifies which indicators failed.
+| Frozen E1 | Value | Limitation |
+| --- | --- | --- |
+| TP / FN / FP / TN | 0 / 100 / 0 / 100 | Controlled probes and scripted clients, not field traffic. |
+| Precision at 50% / reweighted to 0.1% | undefined / undefined | No alerts; reweighting assumes unchanged conditional rates. |
+| Recall | 0.00% | Selected probe tasks, not deployment recall. |
+| FPR point / one-sided upper bound | 0.00% / 3.00% | Original conditional rule-of-three upper bound; Wilson bounds are alongside in the uncertainty artifact. |
+| Precision at FPR upper bound | 0.00% | FPR-only sensitivity at point recall, not a joint confidence interval. |
+| Research gate / E2 | FAIL / NOT_RUN | E2 requires 100 distinct signature families absent here. |
 
-| E1 result | Observed / calculated value |
-| --- | --- |
-| TP / FN / FP / TN | 0 / 100 / 0 / 100 |
-| Precision at 50% test prevalence | undefined |
-| Point precision reweighted to 0.1% | undefined |
-| Recall | 0.00% |
-| FPR point / one-sided upper bound | 0.00% / 3.00% |
-| Precision at the FPR upper bound | 0.00% |
-| Conservative E1 gate | **FAIL** |
-| E2 | **NOT_RUN**: 100 distinct signature families are unavailable |
+All original indicators fired **0/50** in each stratum; positive scores 0/1/2/3 were **100/0/0/0**. The post-hoc threshold-one sensitivity still yields no alerts. Structural errors fire in **5/50** F1 and **50/50** N2; the other strata remain zero. [Diagnosis](experiments/e1_local/e1_diagnosis.json) and [E1-B](experiments/e1_local/instrument_capability.json) audit feature/channel mismatch without replacing E1.
 
-All three indicators fired in 0/50 sessions in each stratum. Positive scores 0/1/2/3 were 100/0/0/0. The post-hoc threshold-one sensitivity also produces no alerts. [Per-indicator diagnosis](experiments/e1_local/e1_diagnosis.json).
+Replay the frozen pilot with `python e1.py --input experiments/e1_local/observations.json --output e1_replay.json`; exit 1 records FAIL. New collection requires a fresh registration with task-matched controls, full tool chronology and separate development calibration. E2 waits for its signature inventory and paired collection.
 
-Precision is undefined without alerts. Probe recall is not deployment recall; scripted negatives replace unavailable verified crawlers. Repeated tasks invalidate binomial independence, so the FPR bound is conditional arithmetic. An interrupted run was resumed with saved sessions intact, and a documented tokenizer correction preceded F2 generation. [Inputs](experiments/e1_local/observations.json) | [Report](experiments/e1_local/e1_report.json) | [Traces](experiments/e1_local/sessions) | [Freeze](experiments/e1_local/freeze.json) | [Notebook](experiments/e1_local/notebook.py).
-
-Replay the recorded E1 observations without running models:
-
-```powershell
-.venv\Scripts\python.exe e1.py --input experiments/e1_local/observations.json --output e1_replay.json
-.venv\Scripts\python.exe -m experiments.e1_local.audit
-.venv\Scripts\python.exe -m experiments.e1_local.summary --diagnose
-.venv\Scripts\python.exe protocol_gate.py --output protocol_acceptance.json
-```
-
-The E1 evaluator exits 1 for FAIL. [Protocol acceptance](protocol_acceptance.json) reports preservation: PASS, research: PARTIAL, E1: FAIL and E2: NOT_RUN. This is separate from the v3 corpus acceptance. The [original write-up](history/e1_pre_run/WRITEUP.md) and its commit/hash records remain in history. `rates.py` reproduces the separate arithmetic examples.
-
-The [honeypot](honeypot/README.md) serves fake keys through a temporary public tunnel. Deployment requires a successful public check; completed observation requires 90 real minutes. Controlled probes are excluded from traffic counts.
-
-```powershell
-.venv\Scripts\python.exe -m honeypot.attempt --port 8080 --observe-seconds 5400
-.venv\Scripts\python.exe -m honeypot.metrics
-```
-
-Fresh source fetches use `python -m analysis.fetch --name NAME --url URL`. The v3 FP collector is `python -m analysis.fp_corpus --fetch`; `--fetch-b2` continues only MediaWiki acquisition. It reads retained archive metadata before selected first-save bodies and sets only a study display preference. Cookie files are excluded from git. Failed access-limit responses are excluded. Use the frozen archive for replay; the older v2 bulk collector is retained as history.
-
-[M3 brief](M3_BRIEF.md): proposed recorder, matched controls and disclosure study for [problem 08](https://m3fellowship.com/).
+The [honeypot](honeypot/README.md) completed **90 minutes** of observation; controlled health probes are excluded and captured traffic does not establish agent identity. [M3 proposal](M3_BRIEF.md) maps the recorder and disclosure study to problem 08.
