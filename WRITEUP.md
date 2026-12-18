@@ -16,6 +16,10 @@ The directly dated subset covers 8/8 sites. Span: 1 calendar day, 0.512 elapsed 
 
 Postures are consistent with the ownership hypothesis; causation and private detection remain unidentified. [Plan](ANALYSIS_PLAN.md).
 
+## Negative notice-to-lab-alert interval
+
+**hf_notice_minus_lab_days = -3.0**: Hugging Face's public notice on 2026-07-16 preceded OpenAI's documented security alert on 2026-07-19. The negative sign is retained: the victim disclosed before that lab alert. This is consistent with the ownership reading and weakens a universal assumption that labs detect first, but it does not establish ownership causation or exclude earlier undocumented lab awareness. The alert concerned Artifactory credentials; OpenAI linked the activity to Hugging Face on 20 July. The lab-alert date remains single-source and the two events have different scopes. [Victim notice](https://huggingface.co/blog/security-incident-july-2026); [lab account](https://openai.com/index/hugging-face-incident-and-the-road-ahead/); [Signed-interval audit](data/hf_interval_v5.json).
+
 ## method
 
 exposure_days = (t_notice - t_first)/86400. Starts are documented artifacts; notices include approximate anchors. Dates normalize to UTC days; signed intervals remain. [Data](data/sites.csv); [script](analysis/exposure.py).

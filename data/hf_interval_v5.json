@@ -1,0 +1,14 @@
+{
+  "stage": "S9",
+  "from_stage": "S5",
+  "to_stage": "S9",
+  "hf_notice_minus_lab_days": -3.0,
+  "alias_of": "results.json:hf_incident.lab_known_to_public_days",
+  "notice_date": "2026-07-16",
+  "documented_lab_alert_date": "2026-07-19",
+  "source_urls": [
+    "https://huggingface.co/blog/security-incident-july-2026",
+    "https://openai.com/index/hugging-face-incident-and-the-road-ahead/"
+  ],
+  "scope": "Signed difference of documented UTC days; an unrelated Artifactory alert, not proof of first lab awareness or simultaneous Hugging Face attribution"
+}

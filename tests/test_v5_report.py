@@ -1,7 +1,7 @@
 import unittest
 
 from analysis.fetch import ROOT
-from analysis.v5_report import B1_NOTE, augment, b1_evidence
+from analysis.v5_report import B1_NOTE, augment, b1_evidence, hf_evidence, hf_paragraph
 
 
 class ReportTests(unittest.TestCase):
@@ -19,3 +19,11 @@ class ReportTests(unittest.TestCase):
         self.assertIn(original, new)
         self.assertIn(B1_NOTE, new)
         self.assertEqual(augment(new, ROOT), new)
+
+    def test_negative_interval_keeps_sign_and_event_scopes(self):
+        record = hf_evidence(ROOT)
+        self.assertEqual(record["hf_notice_minus_lab_days"], -3.0)
+        paragraph = hf_paragraph(ROOT)
+        self.assertIn("Artifactory", paragraph)
+        self.assertIn("undocumented lab awareness", paragraph)
+        self.assertIn("single-source", paragraph)
