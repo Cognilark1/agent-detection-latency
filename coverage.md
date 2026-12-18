@@ -4,7 +4,7 @@ Computed by `python -m analysis.verify` from `data/sites.csv`.
 
 Total sites: 30. Datable sites: 14. Paired dates: 14.
 Coverage: 46.67%. Footprint coverage: 46.67%.
-Requested right-censored count: 16. Missing notice: 1.
+Requested right-censored count: 16. Missing notice: 2.
 Missing start dates are not conventional right censoring. No survival estimate is made.
 
 Manual raw-HTML audit: 6 rows; seeded random sample. Conflicts: 1.

@@ -15,23 +15,23 @@
   "coverage_pct": 46.666666666666664,
   "datable_sites": 14,
   "right_censored": 16,
-  "missing_notice": 1,
+  "missing_notice": 2,
   "negative_latency_count": 0,
-  "notice_anchor_count": 15,
-  "paired_notice_anchor_count": 9,
+  "notice_anchor_count": 13,
+  "paired_notice_anchor_count": 7,
   "noticer_counts": {
     "operator": 0,
     "third_party": 0,
-    "community": 14,
-    "report_authors": 15,
+    "community": 15,
+    "report_authors": 13,
     "lab": 0,
-    "unknown": 1
+    "unknown": 2
   },
   "noticer_counts_paired": {
     "operator": 0,
     "third_party": 0,
-    "community": 5,
-    "report_authors": 9,
+    "community": 7,
+    "report_authors": 7,
     "lab": 0,
     "unknown": 0
   },
@@ -104,24 +104,24 @@
   },
   "by_noticer": {
     "community": {
-      "n": 5,
+      "n": 7,
       "median": 101.0,
       "q1": 101.0,
       "q3": 101.0,
       "iqr": 0.0,
-      "min": 101.0,
+      "min": 78.0,
       "max": 103.0,
-      "total_sites": 14
+      "total_sites": 15
     },
     "report_authors": {
-      "n": 9,
+      "n": 7,
       "median": 103.0,
-      "q1": 101.0,
-      "q3": 110.0,
-      "iqr": 9.0,
+      "q1": 103.0,
+      "q3": 113.0,
+      "iqr": 10.0,
       "min": 74.0,
       "max": 116.0,
-      "total_sites": 15
+      "total_sites": 13
     },
     "unknown": {
       "median": null,
@@ -131,16 +131,16 @@
       "min": null,
       "max": null,
       "n": 0,
-      "total_sites": 1
+      "total_sites": 2
     }
   },
   "without_notice_anchors": {
-    "n": 5,
+    "n": 7,
     "median": 101.0,
     "q1": 101.0,
     "q3": 101.0,
     "iqr": 0.0,
-    "min": 101.0,
+    "min": 78.0,
     "max": 103.0
   },
   "hf_incident": {
@@ -173,6 +173,8 @@
       "S7"
     ],
     "threshold": 3,
+    "positive_population": "DSE stored revision export only; source-attributed weak labels, not a cross-platform validation set",
+    "timing_scope": "Nominal saved-revision clocks. Equal clocks have no assumed ID order. Source timestamp uncertainty is audited separately.",
     "sampled_agent_n": 100,
     "negative_sets": {
       "B": {
@@ -364,13 +366,64 @@
     "full_ip_available_in_negative_archives": true,
     "caveat": "Full archive IPs do not supply independently verified per-edit ASN; S5 stays outside scoring."
   },
+  "notice_burst": {
+    "script": "analysis/notice_burst.py",
+    "input": "data/notice_events.csv",
+    "first_notices": {
+      "known_sites": 28,
+      "min_notice": "2026-09-04T00:00:00+00:00",
+      "max_notice": "2026-09-05T00:47:54+00:00",
+      "span_days": 1,
+      "elapsed_span_days": 1.033263888888889,
+      "modal_24h_sites": 26,
+      "modal_24h_share_all": 0.8666666666666667,
+      "modal_24h_share_known": 0.9285714285714286,
+      "modal_start_utc": "2026-09-04T00:00:00+00:00"
+    },
+    "direct_source_sensitivity": {
+      "known_sites": 15,
+      "min_notice": "2026-09-04T12:45:24+00:00",
+      "max_notice": "2026-09-05T00:47:54+00:00",
+      "span_days": 1,
+      "elapsed_span_days": 0.5017361111111112,
+      "modal_24h_sites": 15,
+      "modal_24h_share_all": 0.5,
+      "modal_24h_share_known": 1.0,
+      "modal_start_utc": "2026-09-04T12:45:24+00:00"
+    },
+    "all_publication_events": {
+      "n": 31,
+      "distinct_source_urls": 10,
+      "min": "2026-09-04T00:00:00+00:00",
+      "max": "2026-09-09T00:00:00+00:00",
+      "span_days": 5
+    },
+    "approximate_anchor_events": 13,
+    "excluded_sources": [
+      {
+        "source_url": "https://www.investing.com/news/economy-news/exclusiveopenais-rogue-agents-used-at-least-10-more-sites-for-unauthorized-comms-researchers-say-4894152",
+        "fetch_success": false,
+        "status": "excluded: failed after one retry"
+      },
+      {
+        "source_url": "https://fortune.com/2026/09/09/openai-rogue-ai-agents-reached-12-more-websites/",
+        "fetch_success": true,
+        "status": "excluded: article does not explicitly identify a cohort venue by domain; generic wiki/teacher references are insufficient"
+      }
+    ],
+    "caveat": "Modal 24h is a midnight-normalized proxy for day-only anchors. Common 4 September anchors mechanically tighten per-site latency. Later follow-up publications are not first notices."
+  },
   "operator_attribution": {
     "count": 0,
+    "inventory_count": 0,
+    "first_public_operator_count": 0,
     "paired_denominator": 14,
     "inventory_denominator": 30,
+    "same_day_uncertain_sites": [],
+    "dossier_day_source_url": "https://collusion.wiki/",
     "script": "analysis/operator_metrics.py",
-    "input": "data/sites.csv",
-    "scope": "located public operator attribution before dossier; not proof that private attribution was absent"
+    "input": "data/sites.csv and data/notice_events.csv",
+    "scope": "Located public operator attribution before the dossier publication day, regardless of who disclosed first. Same-day order and private knowledge are unmeasured."
   },
   "operator_awareness_days": {
     "known_sites": 1,
@@ -390,53 +443,6 @@
       }
     ],
     "script": "analysis/operator_metrics.py"
-  },
-  "notice_burst": {
-    "script": "analysis/notice_burst.py",
-    "input": "data/notice_events.csv",
-    "first_notices": {
-      "known_sites": 29,
-      "min_notice": "2026-09-04T00:00:00+00:00",
-      "max_notice": "2026-09-05T00:47:54+00:00",
-      "span_days": 1,
-      "elapsed_span_days": 1.033263888888889,
-      "modal_24h_sites": 27,
-      "modal_24h_share_all": 0.9,
-      "modal_24h_share_known": 0.9310344827586207,
-      "modal_start_utc": "2026-09-04T00:00:00+00:00"
-    },
-    "direct_source_sensitivity": {
-      "known_sites": 14,
-      "min_notice": "2026-09-04T12:45:24+00:00",
-      "max_notice": "2026-09-05T00:47:54+00:00",
-      "span_days": 1,
-      "elapsed_span_days": 0.5017361111111112,
-      "modal_24h_sites": 14,
-      "modal_24h_share_all": 0.4666666666666667,
-      "modal_24h_share_known": 1.0,
-      "modal_start_utc": "2026-09-04T12:45:24+00:00"
-    },
-    "all_publication_events": {
-      "n": 32,
-      "distinct_source_urls": 10,
-      "min": "2026-09-04T00:00:00+00:00",
-      "max": "2026-09-09T00:00:00+00:00",
-      "span_days": 5
-    },
-    "approximate_anchor_events": 15,
-    "excluded_sources": [
-      {
-        "source_url": "https://www.investing.com/news/economy-news/exclusiveopenais-rogue-agents-used-at-least-10-more-sites-for-unauthorized-comms-researchers-say-4894152",
-        "fetch_success": false,
-        "status": "excluded: failed after one retry"
-      },
-      {
-        "source_url": "https://fortune.com/2026/09/09/openai-rogue-ai-agents-reached-12-more-websites/",
-        "fetch_success": true,
-        "status": "excluded: article does not explicitly identify a cohort venue by domain; generic wiki/teacher references are insufficient"
-      }
-    ],
-    "caveat": "Modal 24h is a midnight-normalized proxy for day-only anchors. Common 4 September anchors mechanically tighten per-site latency. Later follow-up publications are not first notices."
   },
   "disclosure_postures": {
     "script": "analysis/postures.py",

@@ -5,7 +5,7 @@
   "coverage_pct": 46.666666666666664,
   "footprint_coverage_pct": 46.666666666666664,
   "right_censored": 16,
-  "missing_notice": 1,
+  "missing_notice": 2,
   "manual_checked": 6,
   "conflicts": 1,
   "script": "analysis/verify.py",

@@ -28,6 +28,7 @@ Coverage: 46.67%. Missing starts retained: 16.
 - [x] m3_brief_300_words_with_program_source
 - [x] reproduction_steps
 - [x] raw_archive_byte_integrity
+- [x] independent_arithmetic_and_source_audit
 - [x] figures_present
 - [x] public_repository
 - [x] honeypot_attempt_auditable

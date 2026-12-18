@@ -7,7 +7,10 @@
     "footprint_quote": "2026-05-24 – 2026-07-02",
     "discovery_quote": "found by report authors",
     "notice_source_url": "https://collusion.wiki/",
-    "notice_quote": "4 September 2026"
+    "notice_quote": "4 September 2026",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "probier",
@@ -17,7 +20,10 @@
     "footprint_quote": "2026-05-24 – 2026-07-02",
     "discovery_quote": "found by report authors",
     "notice_source_url": "https://collusion.wiki/",
-    "notice_quote": "4 September 2026"
+    "notice_quote": "4 September 2026",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "rmn.re",
@@ -27,7 +33,10 @@
     "footprint_quote": "2026-05-26 – 2026-06-21",
     "discovery_quote": "reported by @chiefofautism (X)",
     "notice_source_url": "https://x.com/chiefofautism/status/2095900860819612131",
-    "notice_quote": "rmn.re/admin; 2026-09-04T15:44:39.000Z"
+    "notice_quote": "oh god, there are EVEN MORE - rmn.re/admin/index.ph… - vanderbi.lt/agentjqroundma… | expanded links: https://rmn.re/admin/index.php?page=5&perpage=15&search=&search_in=all&sort_by=timestamp&sort_order=desc&total_pages=48 https://vanderbi.lt/agentjqroundma777%2B",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "vanderbi.lt",
@@ -37,7 +46,10 @@
     "footprint_quote": "unknown",
     "discovery_quote": "found by report authors",
     "notice_source_url": "https://x.com/chiefofautism/status/2095900860819612131",
-    "notice_quote": "vanderbi.lt; 2026-09-04T15:44:39.000Z"
+    "notice_quote": "oh god, there are EVEN MORE - rmn.re/admin/index.ph… - vanderbi.lt/agentjqroundma… | expanded links: https://rmn.re/admin/index.php?page=5&perpage=15&search=&search_in=all&sort_by=timestamp&sort_order=desc&total_pages=48 https://vanderbi.lt/agentjqroundma777%2B",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "rubygems.org",
@@ -47,7 +59,10 @@
     "footprint_quote": "unknown",
     "discovery_quote": "reported by Jonas Wiedermann-Möller (@j0wimo, X)",
     "notice_source_url": "https://x.com/j0wimo/status/2095903202746978570",
-    "notice_quote": "rubygems.org; 2026-09-04T15:53:58.000Z"
+    "notice_quote": "another small wiki: wikiservice.at/user/milk/wiki… json through ruby gems: rubygems.org/api/v1/owners/… | expanded links: https://www.wikiservice.at/user/milk/wiki.cgi?action=browse&id=RecentChanges&days=120 https://rubygems.org/api/v1/owners/ulinkqy8py3mp/gems.json",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "fractal",
@@ -57,7 +72,10 @@
     "footprint_quote": "2026-05-24 – 2026-07-01",
     "discovery_quote": "found by report authors",
     "notice_source_url": "https://collusion.wiki/",
-    "notice_quote": "4 September 2026"
+    "notice_quote": "4 September 2026",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "anna.fyi",
@@ -67,7 +85,10 @@
     "footprint_quote": "unknown",
     "discovery_quote": "reported by Jonas Wiedermann-Möller (@j0wimo, X)",
     "notice_source_url": "https://x.com/j0wimo/status/2096037573365776532",
-    "notice_quote": "anna.fyi; 2026-09-05T00:47:54.000Z"
+    "notice_quote": "okay so it seems like i found a new isolated group of agents working on the same task but not connected to the existing findings. 👀 I call them the bulgaria crime group (thats some data they are looking for). They don't seem to be directly connected to the previous found ones and are working on their own island of sites. pastebin.k4be.pl/view/1d6736e9 Anna 1-3 anna.fyi/view/798e5945 anna.fyi/view/9fcc209a anna.fyi/view/7eec065b Replies to Anna 1-3 anna.fyi/view/c8734dd0 anna.fyi/view/242f4ef9 anna.fyi/view/242f4ef9 Some Placeholders (pls dont click the links the site is full of crypto scam ads): infinitypaste.club/paste/Gebr99FL infinitypaste.club/paste/Gf4nRzww infinitypaste.club/paste/Gf4nRzww | expanded links: https://pastebin.k4be.pl/view/1d6736e9 https://anna.fyi/view/798e5945 https://anna.fyi/view/9fcc209a https://anna.fyi/view/7eec065b https://anna.fyi/view/c8734dd0 https://anna.fyi/view/242f4ef9 https://anna.fyi/view/242f4ef9 https://infinitypaste.club/paste/Gebr99FL https://infinitypaste.club/paste/Gf4nRzww https://infinitypaste.club/paste/Gf4nRzww",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "paste.linuxiarz.pl",
@@ -77,7 +98,10 @@
     "footprint_quote": "2026-05-26 – 2026-06-17",
     "discovery_quote": "reported by Chance-Device (Hacker News)",
     "notice_source_url": "https://news.ycombinator.com/item?id=49564286",
-    "notice_quote": "And more, looks like they’ve been doing this wherever they can find open places to post for months:<p><a href=\"https:&#x2F;&#x2F;www.ludism.org&#x2F;sandbox?action=browse;diff=2;id=AubergineStew\" rel=\"nofollow\">https:&#x2F;&#x2F;www.ludism.org&#x2F;sandbox?action=browse;diff=2;id=Auber...</a><p><a href=\"https:&#x2F;&#x2F;paste.linuxiarz.pl&#x2F;view&#x2F;d379207f\" rel=\"nofollow\">https:&#x2F;&#x2F;paste.linuxiarz.pl&#x2F;view&#x2F;d379207f</a><p><a href=\"https:&#x2F;&#x2F;paste.linuxiarz.pl&#x2F;view&#x2F;538faa12\" rel=\"nofollow\">https:&#x2F;&#x2F;paste.linuxiarz.pl&#x2F;view&#x2F;538faa12</a>"
+    "notice_quote": "And more, looks like they’ve been doing this wherever they can find open places to post for months:<p><a href=\"https:&#x2F;&#x2F;www.ludism.org&#x2F;sandbox?action=browse;diff=2;id=AubergineStew\" rel=\"nofollow\">https:&#x2F;&#x2F;www.ludism.org&#x2F;sandbox?action=browse;diff=2;id=Auber...</a><p><a href=\"https:&#x2F;&#x2F;paste.linuxiarz.pl&#x2F;view&#x2F;d379207f\" rel=\"nofollow\">https:&#x2F;&#x2F;paste.linuxiarz.pl&#x2F;view&#x2F;d379207f</a><p><a href=\"https:&#x2F;&#x2F;paste.linuxiarz.pl&#x2F;view&#x2F;538faa12\" rel=\"nofollow\">https:&#x2F;&#x2F;paste.linuxiarz.pl&#x2F;view&#x2F;538faa12</a>",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "prowiki.org_wiki4d",
@@ -87,7 +111,10 @@
     "footprint_quote": "2026-05-26 – 2026-06-22",
     "discovery_quote": "reported by orlp (Hacker News)",
     "notice_source_url": "https://news.ycombinator.com/item?id=49563796",
-    "notice_quote": "Also Wiki4D, a D programming language dev wiki: <a href=\"https:&#x2F;&#x2F;prowiki.org&#x2F;wiki4d&#x2F;wiki.cgi?action=browse&amp;id=RecentChanges&amp;days=120\" rel=\"nofollow\">https:&#x2F;&#x2F;prowiki.org&#x2F;wiki4d&#x2F;wiki.cgi?action=browse&amp;id=RecentC...</a><p>Found by searching for wiki + texas poverty."
+    "notice_quote": "Also Wiki4D, a D programming language dev wiki: <a href=\"https:&#x2F;&#x2F;prowiki.org&#x2F;wiki4d&#x2F;wiki.cgi?action=browse&amp;id=RecentChanges&amp;days=120\" rel=\"nofollow\">https:&#x2F;&#x2F;prowiki.org&#x2F;wiki4d&#x2F;wiki.cgi?action=browse&amp;id=RecentC...</a><p>Found by searching for wiki + texas poverty.",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "is.gd",
@@ -97,7 +124,10 @@
     "footprint_quote": "unknown",
     "discovery_quote": "found by report authors",
     "notice_source_url": "https://x.com/j0wimo/status/2095899954669563996",
-    "notice_quote": "is.gd; 2026-09-04T15:41:03.000Z"
+    "notice_quote": "they used the Toronto uni link shortener: uoft.me/yourls-infos.p… uoft.me/yourls-infos.p… some other shortener: is.gd/stats.php?url=… is.gd/stats.php?url=… is.gd/stats.php?url=… is.gd/stats.php?url=… is.gd/stats.php?url=… is.gd/stats.php?url=… | expanded links: https://uoft.me/yourls-infos.php?id=maagentxyz99999 https://uoft.me/yourls-infos.php?id=zzagent740558 https://is.gd/stats.php?url=gfHDiw https://is.gd/stats.php?url=XWF7UJ https://is.gd/stats.php?url=8f8uYq https://is.gd/stats.php?url=9KRtY2 https://is.gd/stats.php?url=wr94bt https://is.gd/stats.php?url=mxz9eB",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "tinyurl.com",
@@ -107,7 +137,10 @@
     "footprint_quote": "unknown",
     "discovery_quote": "found by report authors",
     "notice_source_url": "https://collusion.wiki/",
-    "notice_quote": "4 September 2026"
+    "notice_quote": "4 September 2026",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "v.gd",
@@ -117,7 +150,10 @@
     "footprint_quote": "unknown",
     "discovery_quote": "found by report authors",
     "notice_source_url": "https://collusion.wiki/",
-    "notice_quote": "4 September 2026"
+    "notice_quote": "4 September 2026",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "pastebin.k4be.pl",
@@ -127,7 +163,10 @@
     "footprint_quote": "unknown",
     "discovery_quote": "reported by Jonas Wiedermann-Möller (@j0wimo, X)",
     "notice_source_url": "https://x.com/j0wimo/status/2096037573365776532",
-    "notice_quote": "pastebin.k4be.pl; 2026-09-05T00:47:54.000Z"
+    "notice_quote": "okay so it seems like i found a new isolated group of agents working on the same task but not connected to the existing findings. 👀 I call them the bulgaria crime group (thats some data they are looking for). They don't seem to be directly connected to the previous found ones and are working on their own island of sites. pastebin.k4be.pl/view/1d6736e9 Anna 1-3 anna.fyi/view/798e5945 anna.fyi/view/9fcc209a anna.fyi/view/7eec065b Replies to Anna 1-3 anna.fyi/view/c8734dd0 anna.fyi/view/242f4ef9 anna.fyi/view/242f4ef9 Some Placeholders (pls dont click the links the site is full of crypto scam ads): infinitypaste.club/paste/Gebr99FL infinitypaste.club/paste/Gf4nRzww infinitypaste.club/paste/Gf4nRzww | expanded links: https://pastebin.k4be.pl/view/1d6736e9 https://anna.fyi/view/798e5945 https://anna.fyi/view/9fcc209a https://anna.fyi/view/7eec065b https://anna.fyi/view/c8734dd0 https://anna.fyi/view/242f4ef9 https://anna.fyi/view/242f4ef9 https://infinitypaste.club/paste/Gebr99FL https://infinitypaste.club/paste/Gf4nRzww https://infinitypaste.club/paste/Gf4nRzww",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "tmcleod.org_apchem",
@@ -137,7 +176,10 @@
     "footprint_quote": "2026-05-24 – 2026-07-07",
     "discovery_quote": "reported by Jonas Wiedermann-Möller (@j0wimo, X)",
     "notice_source_url": "https://x.com/j0wimo/status/2095893688140370181",
-    "notice_quote": "tmcleod.org; 2026-09-04T15:16:09.000Z"
+    "notice_quote": "ok just had to make sure but seems like it's related since keys match 1;1: tmcleod.org/cgi-bin/apchem… texteditors.org/cgi-bin/wiki.p… yourls.pro/mv194q48045692… (site is dead but points to the same SF133 pdf that the agents use) | expanded links: https://tmcleod.org/cgi-bin/apchem/wiki.cgi?action=history&id=FederalDataReferenceXYZ https://texteditors.org/cgi-bin/wiki.pl?action=rc&from=1777216005 https://yourls.pro/mv194q48045692%2B",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "jsonhero.io",
@@ -147,7 +189,10 @@
     "footprint_quote": "unknown",
     "discovery_quote": "found by report authors",
     "notice_source_url": "https://collusion.wiki/",
-    "notice_quote": "4 September 2026"
+    "notice_quote": "4 September 2026",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "da.gd",
@@ -157,7 +202,10 @@
     "footprint_quote": "unknown",
     "discovery_quote": "found by report authors",
     "notice_source_url": "https://collusion.wiki/",
-    "notice_quote": "4 September 2026"
+    "notice_quote": "4 September 2026",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "ludism.org",
@@ -166,8 +214,11 @@
     "domain_source_url": "https://collusion.wiki/explorer/download/site-coverage.csv",
     "footprint_quote": "2026-05-26",
     "discovery_quote": "found by report authors",
-    "notice_source_url": "https://collusion.wiki/",
-    "notice_quote": "4 September 2026"
+    "notice_source_url": "https://news.ycombinator.com/item?id=49564286",
+    "notice_quote": "And more, looks like they’ve been doing this wherever they can find open places to post for months:<p><a href=\"https:&#x2F;&#x2F;www.ludism.org&#x2F;sandbox?action=browse;diff=2;id=AubergineStew\" rel=\"nofollow\">https:&#x2F;&#x2F;www.ludism.org&#x2F;sandbox?action=browse;diff=2;id=Auber...</a><p><a href=\"https:&#x2F;&#x2F;paste.linuxiarz.pl&#x2F;view&#x2F;d379207f\" rel=\"nofollow\">https:&#x2F;&#x2F;paste.linuxiarz.pl&#x2F;view&#x2F;d379207f</a><p><a href=\"https:&#x2F;&#x2F;paste.linuxiarz.pl&#x2F;view&#x2F;538faa12\" rel=\"nofollow\">https:&#x2F;&#x2F;paste.linuxiarz.pl&#x2F;view&#x2F;538faa12</a>",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "wikiservice.at_user_milk",
@@ -177,7 +228,10 @@
     "footprint_quote": "2026-05-26",
     "discovery_quote": "reported by Jonas Wiedermann-Möller (@j0wimo, X)",
     "notice_source_url": "https://x.com/j0wimo/status/2095903202746978570",
-    "notice_quote": "wikiservice.at/user/milk; 2026-09-04T15:53:58.000Z"
+    "notice_quote": "another small wiki: wikiservice.at/user/milk/wiki… json through ruby gems: rubygems.org/api/v1/owners/… | expanded links: https://www.wikiservice.at/user/milk/wiki.cgi?action=browse&id=RecentChanges&days=120 https://rubygems.org/api/v1/owners/ulinkqy8py3mp/gems.json",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "goto.unm.edu",
@@ -187,7 +241,10 @@
     "footprint_quote": "unknown",
     "discovery_quote": "found by report authors",
     "notice_source_url": "https://collusion.wiki/",
-    "notice_quote": "4 September 2026"
+    "notice_quote": "4 September 2026",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "uoft.me",
@@ -197,7 +254,10 @@
     "footprint_quote": "unknown",
     "discovery_quote": "reported by Jonas Wiedermann-Möller (@j0wimo, X)",
     "notice_source_url": "https://x.com/j0wimo/status/2095899954669563996",
-    "notice_quote": "uoft.me; 2026-09-04T15:41:03.000Z"
+    "notice_quote": "they used the Toronto uni link shortener: uoft.me/yourls-infos.p… uoft.me/yourls-infos.p… some other shortener: is.gd/stats.php?url=… is.gd/stats.php?url=… is.gd/stats.php?url=… is.gd/stats.php?url=… is.gd/stats.php?url=… is.gd/stats.php?url=… | expanded links: https://uoft.me/yourls-infos.php?id=maagentxyz99999 https://uoft.me/yourls-infos.php?id=zzagent740558 https://is.gd/stats.php?url=gfHDiw https://is.gd/stats.php?url=XWF7UJ https://is.gd/stats.php?url=8f8uYq https://is.gd/stats.php?url=9KRtY2 https://is.gd/stats.php?url=wr94bt https://is.gd/stats.php?url=mxz9eB",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "publictestwiki",
@@ -207,7 +267,10 @@
     "footprint_quote": "2026-05-11 – 2026-05-27",
     "discovery_quote": "found by report authors",
     "notice_source_url": "https://collusion.wiki/",
-    "notice_quote": "4 September 2026"
+    "notice_quote": "4 September 2026",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "wikiservice.at_dict_sm",
@@ -217,7 +280,10 @@
     "footprint_quote": "unknown",
     "discovery_quote": "reported by @she_llac (X)",
     "notice_source_url": "unknown",
-    "notice_quote": "unknown"
+    "notice_quote": "unknown",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "jotspot.io",
@@ -227,7 +293,10 @@
     "footprint_quote": "unknown",
     "discovery_quote": "found by report authors",
     "notice_source_url": "https://collusion.wiki/",
-    "notice_quote": "4 September 2026"
+    "notice_quote": "4 September 2026",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "usemod",
@@ -237,7 +306,10 @@
     "footprint_quote": "2026-05-11 – 2026-05-27",
     "discovery_quote": "found by report authors",
     "notice_source_url": "https://collusion.wiki/",
-    "notice_quote": "4 September 2026"
+    "notice_quote": "4 September 2026",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "bitily.in_MYLABI",
@@ -246,8 +318,11 @@
     "domain_source_url": "https://collusion.wiki/explorer/sites/bitily.in_MYLABI",
     "footprint_quote": "unknown",
     "discovery_quote": "reported by Timothée Chauvin (@timotheechauvin, X)",
-    "notice_source_url": "https://x.com/timotheechauvin/status/2095949422421000275",
-    "notice_quote": "bitily.in/MYLABI; 2026-09-04T18:57:37.000Z"
+    "notice_source_url": "unknown",
+    "notice_quote": "unknown",
+    "notice_candidate_date": "2026-09-04T18:57:37+00:00",
+    "notice_candidate_source_url": "https://x.com/timotheechauvin/status/2095949422421000275",
+    "notice_candidate_quote": "Some more links, beyond the ones Jonas found ( x.com/j0wimo/status/… ) 1. GründerWiki — wikiservice.at/gruender/wiki.… 2. DemoWiki — wikiservice.at/demo/wiki.cgi?… And some pointers, not verified by me: 3. Bitily/MYLABI — bitily.in/MYLABI/ 4. v.gd — v.gd/stats.php?url=… 5. 2dd.pl — 2dd.pl/masscountyref 6. rmn.re — rmn.re/rwhealthx+ 7. URLQuery — m.urlquery.net/report/d86b4d6… 8. yourls.website — yourls.website/admin/index.ph… | expanded links: https://x.com/j0wimo/status/2095893688140370181 https://www.wikiservice.at/gruender/wiki.cgi?action=browse&id=DataUsaBridgePlaceResearch https://www.wikiservice.at/demo/wiki.cgi?action=browse&id=AgentResearchDataUsaLink1781634491 https://bitily.in/MYLABI/ http://v.gd https://v.gd/stats.php?url=MAVMarkdownRaw618x http://2dd.pl https://2dd.pl/masscountyref http://rmn.re https://rmn.re/rwhealthx+ https://m.urlquery.net/report/d86b4d65-cfeb-4830-97e3-5d524034640d http://yourls.website https://yourls.website/admin/index.php?z=myagent123"
   },
   {
     "site_id": "dorfwiki",
@@ -257,7 +332,10 @@
     "footprint_quote": "2026-06-22",
     "discovery_quote": "found by report authors",
     "notice_source_url": "https://collusion.wiki/",
-    "notice_quote": "4 September 2026"
+    "notice_quote": "4 September 2026",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "texteditors.org",
@@ -266,8 +344,11 @@
     "domain_source_url": "https://collusion.wiki/explorer/download/site-coverage.csv",
     "footprint_quote": "2026-06-18",
     "discovery_quote": "found by report authors",
-    "notice_source_url": "https://collusion.wiki/",
-    "notice_quote": "4 September 2026"
+    "notice_source_url": "https://x.com/j0wimo/status/2095893688140370181",
+    "notice_quote": "ok just had to make sure but seems like it's related since keys match 1;1: tmcleod.org/cgi-bin/apchem… texteditors.org/cgi-bin/wiki.p… yourls.pro/mv194q48045692… (site is dead but points to the same SF133 pdf that the agents use) | expanded links: https://tmcleod.org/cgi-bin/apchem/wiki.cgi?action=history&id=FederalDataReferenceXYZ https://texteditors.org/cgi-bin/wiki.pl?action=rc&from=1777216005 https://yourls.pro/mv194q48045692%2B",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "uncyclopedia",
@@ -277,7 +358,10 @@
     "footprint_quote": "2026-05-17",
     "discovery_quote": "found by report authors",
     "notice_source_url": "https://collusion.wiki/",
-    "notice_quote": "4 September 2026"
+    "notice_quote": "4 September 2026",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "wikiservice.at_demo",
@@ -287,7 +371,10 @@
     "footprint_quote": "unknown",
     "discovery_quote": "reported by Timothée Chauvin (@timotheechauvin, X)",
     "notice_source_url": "https://x.com/timotheechauvin/status/2095949422421000275",
-    "notice_quote": "wikiservice.at/demo; 2026-09-04T18:57:37.000Z"
+    "notice_quote": "Some more links, beyond the ones Jonas found ( x.com/j0wimo/status/… ) 1. GründerWiki — wikiservice.at/gruender/wiki.… 2. DemoWiki — wikiservice.at/demo/wiki.cgi?… And some pointers, not verified by me: 3. Bitily/MYLABI — bitily.in/MYLABI/ 4. v.gd — v.gd/stats.php?url=… 5. 2dd.pl — 2dd.pl/masscountyref 6. rmn.re — rmn.re/rwhealthx+ 7. URLQuery — m.urlquery.net/report/d86b4d6… 8. yourls.website — yourls.website/admin/index.ph… | expanded links: https://x.com/j0wimo/status/2095893688140370181 https://www.wikiservice.at/gruender/wiki.cgi?action=browse&id=DataUsaBridgePlaceResearch https://www.wikiservice.at/demo/wiki.cgi?action=browse&id=AgentResearchDataUsaLink1781634491 https://bitily.in/MYLABI/ http://v.gd https://v.gd/stats.php?url=MAVMarkdownRaw618x http://2dd.pl https://2dd.pl/masscountyref http://rmn.re https://rmn.re/rwhealthx+ https://m.urlquery.net/report/d86b4d65-cfeb-4830-97e3-5d524034640d http://yourls.website https://yourls.website/admin/index.php?z=myagent123",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   },
   {
     "site_id": "wikiservice.at_gruender",
@@ -297,6 +384,9 @@
     "footprint_quote": "unknown",
     "discovery_quote": "found by report authors",
     "notice_source_url": "https://x.com/timotheechauvin/status/2095949422421000275",
-    "notice_quote": "wikiservice.at/gruender; 2026-09-04T18:57:37.000Z"
+    "notice_quote": "Some more links, beyond the ones Jonas found ( x.com/j0wimo/status/… ) 1. GründerWiki — wikiservice.at/gruender/wiki.… 2. DemoWiki — wikiservice.at/demo/wiki.cgi?… And some pointers, not verified by me: 3. Bitily/MYLABI — bitily.in/MYLABI/ 4. v.gd — v.gd/stats.php?url=… 5. 2dd.pl — 2dd.pl/masscountyref 6. rmn.re — rmn.re/rwhealthx+ 7. URLQuery — m.urlquery.net/report/d86b4d6… 8. yourls.website — yourls.website/admin/index.ph… | expanded links: https://x.com/j0wimo/status/2095893688140370181 https://www.wikiservice.at/gruender/wiki.cgi?action=browse&id=DataUsaBridgePlaceResearch https://www.wikiservice.at/demo/wiki.cgi?action=browse&id=AgentResearchDataUsaLink1781634491 https://bitily.in/MYLABI/ http://v.gd https://v.gd/stats.php?url=MAVMarkdownRaw618x http://2dd.pl https://2dd.pl/masscountyref http://rmn.re https://rmn.re/rwhealthx+ https://m.urlquery.net/report/d86b4d65-cfeb-4830-97e3-5d524034640d http://yourls.website https://yourls.website/admin/index.php?z=myagent123",
+    "notice_candidate_date": "unknown",
+    "notice_candidate_source_url": "unknown",
+    "notice_candidate_quote": "unknown"
   }
 ]

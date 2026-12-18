@@ -1,0 +1,244 @@
+{
+  "computed_by": "analysis/deep_audit.py",
+  "computed_utc": "2026-12-18T02:19:02.442368+00:00",
+  "baseline_source_url": "https://github.com/Cognilark1/agent-detection-latency/tree/f35e87b4d5979539a2de3e936bfe3f9d04886a78",
+  "consistency_checks": {
+    "full_inventory": true,
+    "raw_hashes": true,
+    "published_expanded_export_hash": true,
+    "statistics": true,
+    "notice_windows": true,
+    "coverage": true,
+    "all_scored_rules": true,
+    "x_id_clocks": true,
+    "missing_counts": true,
+    "noticer_counts": true,
+    "hf_signed_intervals": true,
+    "ip_inference_interval_only": true,
+    "operator_awareness_intervals": true,
+    "operator_attribution_events": true,
+    "separate_fp_denominators": true,
+    "honeypot_counts": true
+  },
+  "mismatches": {
+    "inventory": [],
+    "statistics": [],
+    "burst": [],
+    "rules": [],
+    "raw_hashes": []
+  },
+  "inventory": {
+    "sites": 30,
+    "source_url": "https://collusion.wiki/explorer/sites/",
+    "raw_files_checked": 2794,
+    "domain_groups": {
+      "prowiki.org": 2,
+      "wikiservice.at": 6,
+      "rmn.re": 1,
+      "vanderbi.lt": 1,
+      "rubygems.org": 1,
+      "anna.fyi": 1,
+      "paste.linuxiarz.pl": 1,
+      "is.gd": 1,
+      "tinyurl.com": 1,
+      "v.gd": 1,
+      "pastebin.k4be.pl": 1,
+      "tmcleod.org": 1,
+      "jsonhero.io": 1,
+      "da.gd": 1,
+      "ludism.org": 1,
+      "goto.unm.edu": 1,
+      "uoft.me": 1,
+      "publictestwiki.com": 1,
+      "jotspot.io": 1,
+      "usemod.org": 1,
+      "bitily.in": 1,
+      "dorfwiki.org": 1,
+      "texteditors.org": 1,
+      "en.uncyclopedia.co": 1
+    }
+  },
+  "independent_statistics": {
+    "n": 14,
+    "median": 102.0,
+    "q1": 101.0,
+    "q3": 103.0,
+    "iqr": 2.0,
+    "min": 74.0,
+    "max": 116.0
+  },
+  "full_inventory_median": "unknown: more than half the sites lack starts",
+  "export_population": {
+    "explorer_reported_agent_edits": 7203,
+    "held_revision_rows": 14591,
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "scope": "Distinct published populations. Do not substitute or sum their denominators."
+  },
+  "temporal_resolution": {
+    "tied_actor_clock_groups": 77,
+    "rows_in_tied_groups": 166,
+    "declared_uncertainty_seconds": {
+      "1": 14591
+    },
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "scope": "Scores use nominal clocks. Timestamp uncertainty can matter near rule boundaries."
+  },
+  "legacy_repeated_failed_requests": [
+    {
+      "source_url": "https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Haus",
+      "longest_recorded_failure_streak": 4,
+      "scope": "Legacy acquisition/probe phases. Failed responses are excluded; the audit did not retry this endpoint."
+    }
+  ],
+  "date_precision_sensitivity": {
+    "nominal_precise_notice_median": 102.33123842592593,
+    "conditional_median_lower": 101.33123842592593,
+    "conditional_median_upper": 102.64934606481481,
+    "scope": "Within-day timing only, conditional on located notices and anchors. Not bounds on true first disclosure."
+  },
+  "notice_burst": {
+    "with_anchors": {
+      "known_sites": 28,
+      "span_days": 1,
+      "elapsed_span_days": 1.033263888888889,
+      "modal_24h_sites": 26,
+      "modal_24h_share_all": 0.8666666666666667,
+      "modal_24h_share_known": 0.9285714285714286
+    },
+    "direct_sources": {
+      "known_sites": 15,
+      "span_days": 1,
+      "elapsed_span_days": 0.5017361111111112,
+      "modal_24h_sites": 15,
+      "modal_24h_share_all": 0.5,
+      "modal_24h_share_known": 1.0
+    },
+    "without_explicitly_unverified_pointer": {
+      "known_sites": 28,
+      "span_days": 1,
+      "elapsed_span_days": 1.033263888888889,
+      "modal_24h_sites": 26,
+      "modal_24h_share_all": 0.8666666666666667,
+      "modal_24h_share_known": 0.9285714285714286
+    }
+  },
+  "burst_change": {
+    "before": {
+      "known_sites": 29,
+      "min_notice": "2026-09-04T00:00:00+00:00",
+      "max_notice": "2026-09-05T00:47:54+00:00",
+      "span_days": 1,
+      "elapsed_span_days": 1.033263888888889,
+      "modal_24h_sites": 27,
+      "modal_24h_share_all": 0.9,
+      "modal_24h_share_known": 0.9310344827586207,
+      "modal_start_utc": "2026-09-04T00:00:00+00:00"
+    },
+    "after": {
+      "known_sites": 28,
+      "span_days": 1,
+      "elapsed_span_days": 1.033263888888889,
+      "modal_24h_sites": 26,
+      "modal_24h_share_all": 0.8666666666666667,
+      "modal_24h_share_known": 0.9285714285714286
+    }
+  },
+  "excluded_notice_candidates": [
+    {
+      "site_id": "bitily.in_MYLABI",
+      "source_url": "https://x.com/timotheechauvin/status/2095949422421000275",
+      "post_timestamp": "2026-09-04T18:57:37+00:00",
+      "quote": "Some more links, beyond the ones Jonas found ( x.com/j0wimo/status/\u00e2\u20ac\u00a6 ) 1. Gr\u00c3\u00bcnderWiki \u00e2\u20ac\u201d wikiservice.at/gruender/wiki.\u00e2\u20ac\u00a6 2. DemoWiki \u00e2\u20ac\u201d wikiservice.at/demo/wiki.cgi?\u00e2\u20ac\u00a6 And some pointers, not verified by me: 3. Bitily/MYLABI \u00e2\u20ac\u201d bitily.in/MYLABI/ 4. v.gd \u00e2\u20ac\u201d v.gd/stats.php?url=\u00e2\u20ac\u00a6 5. 2dd.pl \u00e2\u20ac\u201d 2dd.pl/masscountyref 6. rmn.re \u00e2\u20ac\u201d rmn.re/rwhealthx+ 7. URLQuery \u00e2\u20ac\u201d m.urlquery.net/report/d86b4d6\u00e2\u20ac\u00a6 8. yourls.website \u00e2\u20ac\u201d yourls.website/admin/index.ph\u00e2\u20ac\u00a6 | expanded links: https://x.com/j0wimo/status/2095893688140370181 https://www.wikiservice.at/gruender/wiki.cgi?action=browse&id=DataUsaBridgePlaceResearch https://www.wikiservice.at/demo/wiki.cgi?action=browse&id=AgentResearchDataUsaLink1781634491 https://bitily.in/MYLABI/ http://v.gd https://v.gd/stats.php?url=MAVMarkdownRaw618x http://2dd.pl https://2dd.pl/masscountyref http://rmn.re https://rmn.re/rwhealthx+ https://m.urlquery.net/report/d86b4d65-cfeb-4830-97e3-5d524034640d http://yourls.website https://yourls.website/admin/index.php?z=myagent123"
+    }
+  ],
+  "noticer_change": {
+    "before": {
+      "operator": 0,
+      "third_party": 0,
+      "community": 5,
+      "report_authors": 9,
+      "lab": 0,
+      "unknown": 0
+    },
+    "after": {
+      "operator": 0,
+      "third_party": 0,
+      "community": 7,
+      "report_authors": 7,
+      "lab": 0,
+      "unknown": 0
+    },
+    "corrected_sites": [
+      "ludism.org",
+      "texteditors.org"
+    ]
+  },
+  "x_clock_checks": [
+    {
+      "source_url": "https://x.com/j0wimo/status/2095893688140370181",
+      "metadata_utc": "2026-09-04T15:16:09.000Z",
+      "id_clock_utc": "2026-09-04T15:16:09.731000+00:00",
+      "difference_seconds": 0.731,
+      "within_metadata_second": true,
+      "method_source_url": "https://raw.githubusercontent.com/twitter-archive/snowflake/snowflake-2010/src/main/scala/com/twitter/service/snowflake/IdWorker.scala"
+    },
+    {
+      "source_url": "https://x.com/chiefofautism/status/2095900860819612131",
+      "metadata_utc": "2026-09-04T15:44:39.000Z",
+      "id_clock_utc": "2026-09-04T15:44:39.831000+00:00",
+      "difference_seconds": 0.831,
+      "within_metadata_second": true,
+      "method_source_url": "https://raw.githubusercontent.com/twitter-archive/snowflake/snowflake-2010/src/main/scala/com/twitter/service/snowflake/IdWorker.scala"
+    },
+    {
+      "source_url": "https://x.com/j0wimo/status/2095903202746978570",
+      "metadata_utc": "2026-09-04T15:53:58.000Z",
+      "id_clock_utc": "2026-09-04T15:53:58.190000+00:00",
+      "difference_seconds": 0.19,
+      "within_metadata_second": true,
+      "method_source_url": "https://raw.githubusercontent.com/twitter-archive/snowflake/snowflake-2010/src/main/scala/com/twitter/service/snowflake/IdWorker.scala"
+    },
+    {
+      "source_url": "https://x.com/j0wimo/status/2096037573365776532",
+      "metadata_utc": "2026-09-05T00:47:54.000Z",
+      "id_clock_utc": "2026-09-05T00:47:54.642000+00:00",
+      "difference_seconds": 0.642,
+      "within_metadata_second": true,
+      "method_source_url": "https://raw.githubusercontent.com/twitter-archive/snowflake/snowflake-2010/src/main/scala/com/twitter/service/snowflake/IdWorker.scala"
+    },
+    {
+      "source_url": "https://x.com/timotheechauvin/status/2095949422421000275",
+      "metadata_utc": "2026-09-04T18:57:37.000Z",
+      "id_clock_utc": "2026-09-04T18:57:37.819000+00:00",
+      "difference_seconds": 0.819,
+      "within_metadata_second": true,
+      "method_source_url": "https://raw.githubusercontent.com/twitter-archive/snowflake/snowflake-2010/src/main/scala/com/twitter/service/snowflake/IdWorker.scala"
+    },
+    {
+      "source_url": "https://x.com/j0wimo/status/2095899954669563996",
+      "metadata_utc": "2026-09-04T15:41:03.000Z",
+      "id_clock_utc": "2026-09-04T15:41:03.788000+00:00",
+      "difference_seconds": 0.788,
+      "within_metadata_second": true,
+      "method_source_url": "https://raw.githubusercontent.com/twitter-archive/snowflake/snowflake-2010/src/main/scala/com/twitter/service/snowflake/IdWorker.scala"
+    }
+  ],
+  "positive_label_recovery": {
+    "agent_predictions": 8,
+    "complete_source_labelled_revisions": 77,
+    "fraction": 0.1038961038961039,
+    "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
+    "scope": "DSE-only weak-label recovery. Not validated recall or precision; no adequate human baseline."
+  },
+  "honeypot": {
+    "unsolicited_requests": 8,
+    "unique_ips": 3,
+    "user_agent_diversity": 1,
+    "sessions_with_cadence_under_2s": 3,
+    "source_url": "https://journalism-somehow-optical-popularity.trycloudflare.com",
+    "monotonic_seconds": 5400.016,
+    "utc_clock_seconds": 5399.542788,
+    "scope": "Initial external check plus listening window. Continuous external availability and agent identity are unmeasured."
+  },
+  "epistemic_status": "Arithmetic consistency is not four-source confirmation. Ownership causation, true first dates and classifier validity remain unmeasured."
+}
