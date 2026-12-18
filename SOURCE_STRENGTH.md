@@ -23,3 +23,9 @@ Count is independent corroboration of every necessary component. It is not a cou
 URLs and script provenance: [data/source_strength.json](data/source_strength.json). Single-source does not mean invented; it means independent corroboration is missing.
 
 B1 is a **single-author control**: n=7, one identified author (HelmutLeitner), not a population. A/B1 share author and identity evidence. Identity attribution does not prove manual authorship of every revision. [Identity and revision sources](data/b1_control_v5.json).
+
+## Three-tier dependency classification
+
+Single-source: one necessary component has one independent origin. Corroborated: every necessary component has at least two independent origins. Replicated: corroborated and repeated on independently collected evidence. Multiple URLs, different sites and same-data Linux replay do not raise a tier.
+
+Claim counts: **single-source 13 / corroborated 0 / replicated 0**. Zero corroborated describes this headline ledger; it does not show that the entire field has no other evidence. [Component ledger](data/source_tiers_v6.json).
