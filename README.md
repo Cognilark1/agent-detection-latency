@@ -1,5 +1,8 @@
 # Agent detection latency
 
+[![Engineering checks](https://github.com/Cognilark1/agent-detection-latency/actions/workflows/engineering.yml/badge.svg)](https://github.com/Cognilark1/agent-detection-latency/actions/workflows/engineering.yml)
+[![Study acceptance](https://github.com/Cognilark1/agent-detection-latency/actions/workflows/study.yml/badge.svg)](https://github.com/Cognilark1/agent-detection-latency/actions/workflows/study.yml)
+
 A source-linked measurement of the gap between an agent's first recorded activity and the first public notice that a site was used.
 
 The current median is **102 days**, from **14 of 30 sites**: **46.67% coverage**. Many notice dates are shared publication anchors. The result describes the available record; the true first disclosure may be earlier. [Results](results.json) | [Write-up](WRITEUP.md) | [Coverage audit](coverage.md).
