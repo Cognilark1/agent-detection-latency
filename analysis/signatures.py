@@ -1,4 +1,4 @@
-"""Six scored signatures. A and B remain separate; S5 is unmeasured."""
+"""Five scored signatures. Separate A, B1 and B2; retain missing cadence."""
 
 import fnmatch
 import json
@@ -15,7 +15,7 @@ import pandas as pd
 
 from analysis.fetch import ROOT
 
-RULES = ["S1", "S2", "S3", "S4", "S6", "S7"]
+RULES = ["S1", "S2", "S3", "S6", "S7"]
 UNKNOWN = {None, "", "unknown"}
 RELAY = re.compile(r"\bR[1-5] (due|CONFIRMED)\b|ETA \d")
 
@@ -132,8 +132,12 @@ def rule_rates(scored: list[dict]) -> dict:
         observed = [r for r in humans if r["rules"][rule] is not None]
         hits = sum(r["rules"][rule] is True for r in observed)
         rates[rule] = {"false_positives": hits, "observable_human_n": len(observed),
+                       "total_human_n": len(humans),
                        "unavailable_human_n": len(humans) - len(observed),
                        "fp_rate": hits / len(observed) if observed else None,
+                       "population_fp_rate": hits / len(humans) if humans and len(observed) == len(humans) else None,
+                       "fp_lower_bound": hits / len(humans) if humans else None,
+                       "fp_upper_bound": (hits + len(humans) - len(observed)) / len(humans) if humans else None,
                        "scope": "sourced saved human revisions; observable evidence only"}
     return rates
 
@@ -141,35 +145,45 @@ def rule_rates(scored: list[dict]) -> dict:
 def main() -> None:
     from analysis.dataset import source_text, write_csv
     positives = [r for r in pd.read_csv(ROOT / "data/edits.csv", keep_default_na=False).to_dict("records") if r["label"] == "agent"]
-    sets = {name: pd.read_csv(ROOT / f"data/fp_set_{name.lower()}.csv", keep_default_na=False).to_dict("records") for name in ("A", "B")}
+    sets = {name: pd.read_csv(ROOT / f"data/fp_set_{name.lower()}.csv", keep_default_na=False).to_dict("records") for name in ("A", "B1", "B2")}
     context = pd.read_csv(ROOT / "data/edit_context.csv", keep_default_na=False).to_dict("records")
     archive = pd.read_csv(ROOT / "data/fp_archive_metadata.csv", keep_default_na=False).to_dict("records")
     # All archive metadata supplies chronology, including unsampled and unknown authors.
     positive_timed = timing(context)
     negative_timed = timing([{**r, "timestamp_local": "unknown", "timestamp_precision": "second"} for r in archive])
     scored = []
-    for name, rows in (("positive", positives), ("A", sets["A"]), ("B", sets["B"])):
+    for name, rows in (("positive", positives), *sets.items()):
         for row in rows:
             timed = positive_timed if name == "positive" else negative_timed
-            rules = evaluate(row, timed.get(row["edit_id"], (None, None)))
+            clocks = timed.get(row["edit_id"], (None, None))
+            if name != "positive":
+                # A located short interval proves cadence; sparse history cannot prove absence.
+                clocks = (True if clocks[0] is True else None, None)
+            evidence = evaluate(row, clocks)
+            rules = {rule: evidence[rule] for rule in RULES}
             lower, upper, pred = prediction(rules)
             scored.append({"edit_id": row["edit_id"], "label": row["label"], "set": name, "source_url": row["source_url"],
                            "rules": rules, "score_min": lower, "score_max": upper,
+                           "descriptive_s4": evidence["S4"] if name == "positive" else "unmeasured_in_fp_corpus",
                            "prediction": "unknown" if pred is None else "agent" if pred else "human"})
     evaluation = [r for r in scored if r["set"] in ("positive", "A")]
     complete = [(r["label"], r["prediction"] == "agent") for r in evaluation if all(v is not None for v in r["rules"].values())]
     bounded = [(r["label"], r["prediction"] == "agent") for r in evaluation if r["prediction"] != "unknown"]
-    rates = {name: rule_rates([r for r in scored if r["set"] == name]) for name in ("B", "A")}
-    result = {"version": 2, "status": "measured comparator; insufficient A" if len(sets["A"]) < 50 else "descriptive signature study",
+    rates = {name: rule_rates([r for r in scored if r["set"] == name]) for name in ("B1", "B2", "A")}
+    primary, bounds = metrics(complete), metrics(bounded)
+    if len(sets["A"]) < 50:
+        primary["precision"] = bounds["precision"] = "insufficient n"
+    result = {"version": 3, "status": "descriptive first-save controls; manual authorship unverified",
               "script": "analysis/signatures.py", "scored_rules": RULES, "threshold": 3,
+              "s4_status": "unmeasured_in_fp_corpus", "s4_scored": False,
               "positive_population": "DSE stored revision export only; source-attributed weak labels, not a cross-platform validation set",
               "timing_scope": "Nominal saved-revision clocks. Equal clocks have no assumed ID order. Source timestamp uncertainty is audited separately.",
-              "sampled_agent_n": len(positives), "negative_sets": {n: {"n": len(sets[n]), "per_signature_fp": rates[n]} for n in ("B", "A")},
-              "evaluation_scope": "positive + A only; never pool B", "primary_complete_evidence": metrics(complete),
-              "determinate_score_bounds": metrics(bounded), "indeterminate_n": sum(r["prediction"] == "unknown" for r in evaluation),
+              "sampled_agent_n": len(positives), "negative_sets": {n: {"n": len(sets[n]), "engine": "MediaWiki" if n == "B2" else "ProWiki", "per_signature_fp": rates[n]} for n in ("B1", "B2", "A")},
+              "evaluation_scope": "positive + A only; never pool B1/B2", "primary_complete_evidence": primary,
+              "determinate_score_bounds": bounds, "indeterminate_n": sum(r["prediction"] == "unknown" for r in evaluation),
               "per_signature_fp": rates["A"],
               "unavailable_rule_counts": {rule: sum(r["rules"][rule] is None for r in evaluation) for rule in RULES},
-              "caveat": "Archive retention omits unsaved changes. Human account identity is not proof of manual authorship. Unknown evidence is not a negative."}
+              "caveat": "A/B1 are selected first-save controls from documented accounts. B2 uses weaker non-bot proxies. S3 negatives need complete chronology; missing evidence stays unknown. Complete-evidence metrics select on observed cadence. No cross-platform detector validation is claimed."}
     text = source_text("collusion")
     assert "98.5%" in text and "17,000 edits on DSEWiki" in text
     asn = {"status": "unmeasured", "reason": "asn_unmeasured_per_edit", "scored": False,
@@ -181,18 +195,18 @@ def main() -> None:
     results["asn_unmeasured_per_edit"] = asn
     (ROOT / "results.json").write_text(json.dumps(results, indent=2, allow_nan=False) + "\n", encoding="utf-8")
     (ROOT / "data/signature_scores.json").write_text(json.dumps(scored, indent=2, allow_nan=False) + "\n", encoding="utf-8")
-    for name in ("B", "A"):
-        rows = [{"signature": rule, **info, "script": "analysis/signatures.py", "source_url": "https://wikiservice.at/dict/de/wiki.cgi?action=index" if name == "B" else "https://wikiservice.at/dse/wiki.cgi?action=index"}
+    for name in ("B1", "B2", "A"):
+        rows = [{"signature": rule, **info, "script": "analysis/signatures.py", "source_url": "https://en.uncyclopedia.co/w/api.php" if name == "B2" else "https://wikiservice.at/dict/de/wiki.cgi?action=index" if name == "B1" else "https://prowiki.org/dse/wiki.cgi?action=index"}
                 for rule, info in rates[name].items()]
         write_csv(ROOT / f"data/fp_rates_{name.lower()}.csv", [str(key) for key in rows[0]],
                   [{str(key): "unknown" if value is None else value for key, value in row.items()} for row in rows])
-    fig, axes = plt.subplots(1, 2, figsize=(11, 4.5), sharey=True)
-    for ax, name in zip(axes, ("B", "A")):
+    fig, axes = plt.subplots(1, 3, figsize=(14, 4.5), sharey=True)
+    for ax, name in zip(axes, ("B1", "B2", "A")):
         for i, rule in enumerate(RULES):
             info = rates[name][rule]
-            rate = info["fp_rate"]
+            rate = info["population_fp_rate"]
             if rate is None:
-                ax.text(i, 0.04, "unknown\nn=0", ha="center", fontsize=8)
+                ax.text(i, 0.04, f"unknown\nobserved={info['observable_human_n']}/{info['total_human_n']}", ha="center", fontsize=7)
             else:
                 ax.bar(i, rate, color="#286599", width=0.6)
                 ax.scatter(i, rate, color="#286599", s=20)
@@ -205,12 +219,12 @@ def main() -> None:
         noun = "revision" if count == 1 else "revisions"
         ax.set_title(f"Set {name}: {count} saved human {noun}", loc="left")
         ax.spines[["top", "right"]].set_visible(False)
-    axes[0].set_ylabel("False-positive rate among observable human revisions")
-    fig.text(0.02, 0.02, "B first: same engine, separate comparator. S5 unmeasured. Unknown is not zero. Inputs: data/fp_set_a.csv, data/fp_set_b.csv.", fontsize=8)
+    axes[0].set_ylabel("False-positive rate among source-labelled controls")
+    fig.text(0.02, 0.02, "Separate engines and sets. S4/S5 outside scoring. Sparse S3 chronology stays unknown. Source: fp_set_a/b1/b2.csv; analysis/signatures.py.", fontsize=8)
     fig.tight_layout(rect=(0, 0.07, 1, 1))
     fig.savefig(ROOT / "figures/fig3_fp_by_signature.png", dpi=180)
     plt.close(fig)
-    print(json.dumps({"A_n": len(sets["A"]), "B_n": len(sets["B"]), "primary_A": result["primary_complete_evidence"], "B_S1": rates["B"]["S1"]}))
+    print(json.dumps({"set_sizes": {n: len(rows) for n, rows in sets.items()}, "primary_A": primary, "bounded_A": bounds}))
 
 
 if __name__ == "__main__":

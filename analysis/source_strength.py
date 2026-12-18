@@ -1,0 +1,49 @@
+"""Count independent corroboration of necessary components, not URLs."""
+
+import json
+
+from analysis.fetch import ROOT
+
+
+def main():
+    results = json.loads((ROOT / "results.json").read_text(encoding="utf-8"))
+    dossier = "https://collusion.wiki/"
+    explorer = "https://collusion.wiki/explorer/sites/"
+    hf = results["hf_incident"]["sources"]
+    rows = [
+        ("exposure_median", results["median"], [explorer], "Artifact starts have only the dossier family; other notices do not corroborate those starts."),
+        ("coverage_pct", results["coverage_pct"], [explorer], "Coverage of this source-selected inventory, not the incident universe."),
+        ("operator_attribution", f"{results['operator_attribution']['count']}/{results['total_sites']}", [dossier, explorer], "One collected evidence ledger. Absence of a located event is not independently confirmed absence."),
+        ("awareness_to_disclosure_days", results["awareness_to_disclosure_days"]["observations"][0]["days"], [dossier], "Repair time and dossier date share one account."),
+        ("wiki_employee_ip_to_dossier_days", results["wiki_lab_ip_inference"]["days"], [dossier], "IP inference only; no official knowledge confirmation."),
+        ("hf_exposure_days", results["hf_incident"]["first_to_public_days"], hf, "HF/OpenAI corroborate notice; onset depends on supplied OpenAI records used by METR."),
+        ("hf_notice_minus_lab_days", results["hf_incident"]["lab_known_to_public_days"], hf, "Lab detection date comes from OpenAI alone."),
+        ("anthropic_notice_date", results["disclosure_postures"]["rows"][1]["first_notice_utc"], [results["disclosure_postures"]["rows"][1]["source_url"]], "Original company publication; onset unknown."),
+    ]
+    primary = results["notice_burst"]["primary_eight_site_direct_notices"]
+    from analysis.fp_corpus import csv_read
+    events = csv_read("notice_events.csv")
+    from analysis.notice_burst import PRIMARY_SITES
+    notice_sources = sorted({r["source_url"] for r in events if r["site_id"] in PRIMARY_SITES and r["precision"] == "second"})
+    rows.extend([(key, primary[field], notice_sources, "Each site's focal disclosure has one dated publication. Different sites' publications are components, not independent replications of the burst.")
+                 for key, field in (("direct_burst_span_days", "span_days"), ("direct_modal_24h_share", "modal_24h_share_known"))])
+    for name, info in results["signatures"]["negative_sets"].items():
+        data = csv_read(f"fp_set_{name.lower()}.csv")
+        sources = sorted({r["label_source_url"] for r in data}) or ["https://prowiki.org/dse/wiki.cgi?action=index" if name == "A" else "https://en.uncyclopedia.co/w/api.php" if name == "B2" else "https://wikiservice.at/dict/de/wiki.cgi?action=index"]
+        rows.append(("fp_corpus_" + name, info["n"], sources, "Single source-labelled corpus. Human account evidence does not independently prove manual authorship of each save."))
+    output = [{"claim": key, "value": value, "independent_confirmation_count": 1,
+               "label": "single-source", "source_urls": urls, "scope": scope, "computed_by": "analysis/source_strength.py"}
+              for key, value, urls, scope in rows]
+    results["source_strength"] = output
+    (ROOT / "data/source_strength.json").write_text(json.dumps(output, indent=2) + "\n", encoding="utf-8")
+    (ROOT / "results.json").write_text(json.dumps(results, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+    lines = ["# Source strength", "", "Count is independent corroboration of every necessary component. It is not a count of URLs. Different site observations are not replications of the same estimate. Computations do not add sources.", "",
+             "| Headline | Value | Independent confirmations | Label | Scope |", "| --- | --- | --- | --- | --- |"]
+    lines.extend(f"| {r['claim']} | {r['value']} | {r['independent_confirmation_count']} | {r['label']} | {r['scope']} |" for r in output)
+    lines.extend(["", "URLs and script provenance: [data/source_strength.json](data/source_strength.json). Single-source does not mean invented; it means independent corroboration is missing.", ""])
+    (ROOT / "SOURCE_STRENGTH.md").write_text("\n".join(lines), encoding="utf-8")
+    print(json.dumps(output))
+
+
+if __name__ == "__main__":
+    main()

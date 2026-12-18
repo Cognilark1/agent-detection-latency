@@ -128,10 +128,10 @@ def independent_rules(row, context):
     def missing(value):
         return value in (None, "unknown", "")
     text, name, page = row["text"], row["username"], row["page_name"]
-    s3, s4 = temporal(row, context)
+    s3, _ = temporal(row, context)
     return {"S1": None if text == "unknown" else text.startswith("Beschreibe hier die neue Seite."),
             "S2": None if missing(name) else name.startswith(("OpenAI", "OAI")) or name.endswith(("Agent", "Scout", "Helper")),
-            "S3": s3, "S4": s4, "S6": None if missing(page) else page.startswith("ZZZ"),
+            "S3": s3, "S6": None if missing(page) else page.startswith("ZZZ"),
             "S7": None if text == "unknown" else bool(re.search(r"\bR[1-5] (due|CONFIRMED)\b|ETA \d", text))}
 
 
@@ -176,12 +176,14 @@ def main() -> None:
     context = rows("edit_context.csv")
     archive = [{**r, "timestamp_precision": "second", "timestamp_local": "unknown"} for r in rows("fp_archive_metadata.csv")]
     sample = {(r["edit_id"], name): r for name, sample_rows in (("positive", [r for r in rows("edits.csv") if r["label"] == "agent"]),
-              ("A", rows("fp_set_a.csv")), ("B", rows("fp_set_b.csv"))) for r in sample_rows}
+              ("A", rows("fp_set_a.csv")), ("B1", rows("fp_set_b1.csv")), ("B2", rows("fp_set_b2.csv"))) for r in sample_rows}
     scores = json.loads((ROOT / "data/signature_scores.json").read_text(encoding="utf-8"))
     rule_mismatches = []
     for scored in scores:
         row = sample[(scored["edit_id"], scored["set"])]
         computed = independent_rules(row, context if scored["set"] == "positive" else archive)
+        if scored["set"] != "positive":
+            computed["S3"] = True if computed["S3"] is True else None
         low = sum(v is True for v in computed.values())
         high = low + sum(v is None for v in computed.values())
         predicted = "agent" if low >= 3 else "human" if high < 3 else "unknown"
@@ -232,18 +234,24 @@ def main() -> None:
     checks["ip_inference_interval_only"] = inference["days"] == (stamp(inference["report_publication_date"]) - stamp(inference["inferred_visit_date"])).total_seconds() / 86400
     checks["operator_awareness_intervals"] = all(observation["days"] == (stamp(observation["notice_date"]) - stamp(observation["awareness_start"])).total_seconds() / 86400 and
                      observation["elapsed_days_sensitivity"] == (stamp(observation["notice_date"]) - stamp(observation["exact_start_utc"])).total_seconds() / 86400
-                     for observation in results["operator_awareness_days"]["observations"])
+                     for observation in results["awareness_to_disclosure_days"]["observations"])
     cutoff = stamp("2026-09-04")
     operators = {r["site_id"] for r in events if r["noticer"] == "operator" and stamp(r["notice_date"]) < cutoff}
     checks["operator_attribution_events"] = results["operator_attribution"]["count"] == len(operators & set(intervals))
+    checks["operator_attribution_inventory_denominator"] = results["operator_attribution"]["count"] == len(operators & set(by_id)) and results["operator_attribution"]["denominator"] == len(data)
+    requested = {"dse", "fractal", "probier", "ludism.org", "paste.linuxiarz.pl", "rmn.re", "wikiservice.at_user_milk", "anna.fyi"}
+    primary, _ = cluster([r for r in events if r["site_id"] in requested and r["precision"] != "approximate_anchor"], len(requested))
+    checks["primary_direct_burst"] = all(results["notice_burst"]["primary_eight_site_direct_notices"][key] == number for key, number in primary.items())
+    checks["five_rules_s4_descriptive"] = all(set(r["rules"]) == {"S1", "S2", "S3", "S6", "S7"} for r in scores) and results["signatures"]["s4_status"] == "unmeasured_in_fp_corpus"
     fp_checks = []
-    for name in ("A", "B"):
+    for name in ("A", "B1", "B2"):
         for rule, info in results["signatures"]["negative_sets"][name]["per_signature_fp"].items():
             observed = [r for r in scores if r["set"] == name and r["rules"][rule] is not None]
             hits = sum(r["rules"][rule] is True for r in observed)
             fp_checks.append(info["observable_human_n"] == len(observed) and info["false_positives"] == hits and
                              info["fp_rate"] == (hits / len(observed) if observed else None))
     checks["separate_fp_denominators"] = all(fp_checks)
+    checks["first_save_body_hashes"] = all(hashlib.sha256(row["text"].encode("utf-8")).hexdigest() == row["rev1_text_hash"] for name in ("A", "B1", "B2") for row in rows(f"fp_set_{name.lower()}.csv"))
     complete = [r for r in scores if r["set"] == "positive" and all(v is not None for v in r["rules"].values())]
     hits = sum(r["prediction"] == "agent" for r in complete)
     tied = Counter((r["site_id"], r["username"], r["timestamp_utc"]) for r in context
@@ -292,7 +300,7 @@ def main() -> None:
              "date_precision_sensitivity": {"nominal_precise_notice_median": statistics.median(exact_notice),
                      "conditional_median_lower": statistics.median(lows), "conditional_median_upper": statistics.median(highs),
                      "scope": "Within-day timing only, conditional on located notices and anchors. Not bounds on true first disclosure."},
-             "notice_burst": {"with_anchors": nominal, "direct_sources": direct,
+             "notice_burst": {"primary_eight_direct_sites": primary, "with_anchors": nominal, "direct_sources": direct,
                               "without_explicitly_unverified_pointer": cluster([r for r in events if r["site_id"] != "bitily.in_MYLABI"], len(data))[0]},
              "burst_change": {"before": baseline["notice_burst"]["first_notices"], "after": nominal},
              "excluded_notice_candidates": [{"site_id": r["site_id"], "source_url": r["notice_candidate_source_url"],
@@ -301,6 +309,7 @@ def main() -> None:
              "noticer_change": {"before": baseline["noticer_counts_paired"], "after": results["noticer_counts_paired"],
                                 "corrected_sites": ["ludism.org", "texteditors.org"]},
              "x_clock_checks": clock_checks,
+             "fp_corpus_sizes": {name: len(rows(f"fp_set_{name.lower()}.csv")) for name in ("A", "B1", "B2")},
              "positive_label_recovery": {"agent_predictions": hits, "complete_source_labelled_revisions": len(complete),
                     "fraction": hits / len(complete) if complete else None, "source_url": EXPORT,
                     "scope": "DSE-only weak-label recovery. Not validated recall or precision; no adequate human baseline."},
@@ -318,50 +327,35 @@ def main() -> None:
 
 
 def write_report(audit):
-    stats, dates = audit["independent_statistics"], audit["date_precision_sensitivity"]
-    after = audit["noticer_change"]["after"]
-    recovery = audit["positive_label_recovery"]
-    lines = ["# Adversarial audit", "", "The arithmetic can be reproduced. The study is not validated. FP acceptance still fails.", "",
-             "All numbers below are computed by [analysis/deep_audit.py](analysis/deep_audit.py). Inputs and checks: [data/deep_audit.json](data/deep_audit.json).",
-             "The comparison starts from the published [baseline](" + audit["baseline_source_url"] + "). The audit was registered after results were known. [Plan](ANALYSIS_PLAN.md).", "",
-             "## What changed", "", "HN item 49564286 names Ludism as well as the paste site. The focal X post names TextEditors as well as the chemistry wiki. Both notices were omitted from the mappings.",
-             "Sources: https://news.ycombinator.com/item?id=49564286 and https://x.com/j0wimo/status/2095893688140370181.",
-             f"Paired community/report-author counts are now {after['community']}/{after['report_authors']}. The median remains {stats['median']:g} days. The source correction changes attribution, not the onset definition.", "",
-             "Bitily was only an explicitly unverified pointer. Its notice date is now unknown; its dated post and quote remain as an excluded candidate in the evidence ledger. This weakens the primary burst. Source: https://x.com/timotheechauvin/status/2095949422421000275.",
-             f"The modal proxy falls from {audit['burst_change']['before']['modal_24h_sites']}/{audit['inventory']['sites']} to {audit['burst_change']['after']['modal_24h_sites']}/{audit['inventory']['sites']}. It is a date-normalized proxy, not an exact physical disclosure interval.", "",
-             "X text is now restricted to the focal post, with its canonical URL, expanded links and publication metadata. Replies cannot borrow the focal timestamp. The original Twitter ID implementation independently reproduces the same metadata second for every retained X post. [Clock records](data/deep_audit.json); [implementation source](raw/audit_snowflake.html).", "",
-             "S4 now includes all co-timestamped edits. Lexical revision IDs cannot decide which edit sees a burst. Missing page names remain indeterminate when they could supply the third distinct page. S3 does not guess the first member of a tied group. Synthetic counterexamples have regression tests. [Tests](tests/test_deep_audit.py).", "",
-             "Operator attribution now considers located operator events before the dossier day, even when a third party disclosed first. Same-day ordering stays unknown. The FP gate rejects impossible and timezone-free revision clocks. The required sample sizes are unchanged.", "",
-             "## Independent recomputation", "", "| Check | Result |", "| --- | --- |"]
-    lines += [f"| {name.replace('_', ' ')} | {'consistent' if passed else 'DISCREPANCY'} |" for name, passed in audit["consistency_checks"].items()]
-    lines += ["", f"Paired median/Q1/Q3: {stats['median']:g}/{stats['q1']:g}/{stats['q3']:g}. Python statistics, datetime and a brute-force window calculation were used without importing the measurement helpers.",
-              f"Using precise notice times while retaining midnight footprint dates gives a nominal median of {dates['nominal_precise_notice_median']:.3f} days. Conditional within-day median bounds are {dates['conditional_median_lower']:.3f} to {dates['conditional_median_upper']:.3f} days. These do not bound the true first notice.", "",
-              "The full-inventory median is unidentified: missing starts outnumber dated sites. Missingness is selected by platform and record retention. More unseen footprints can make measured latency too short; missed earlier notices can make it too long. Their effects do not cancel by assumption.", "",
-              "## Source independence", "", "| Claim | Evidence families | What is still missing |", "| --- | --- | --- |",
-              "| Wiki starts and inventory | [Explorer](https://collusion.wiki/explorer/sites/), site cards and exports belong to the same dossier family. | Independent recovery of each site's original first artifact. |",
-              "| Moderator repair and employee-IP visit | [Dossier account](https://collusion.wiki/). | Independent operator log; official lab knowledge and its date. |",
-              "| HF site onset | [OpenAI](https://openai.com/index/hugging-face-incident-and-the-road-ahead/) and [METR](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/) accounts. METR used supplied OpenAI records. | Independent earliest-possible onset; shared logs are not separate experiments. |",
-              "| HF public disclosure | [HF publication](https://huggingface.co/blog/security-incident-july-2026); OpenAI explicitly confirms the disclosure day. | Proof that no earlier public disclosure exists. |",
-              "| Anthropic notice | [Original company publication](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents). | Incident-specific footprint dates and a matched population. |",
-              "| Post dates | [X metadata](https://x.com/j0wimo/status/2095893688140370181) plus encoded IDs; [HN epoch timestamp](https://hacker-news.firebaseio.com/v0/item/49564286.json). | These check clocks, not complete discovery history or author identity. |", "",
-              "Primary sources were refreshed and saved with UTC times and hashes. Quotations, including unavailable markers, are in [data/audit_sources.json](data/audit_sources.json). Four independent confirmations do not exist for every claim. Multiple URLs from one publisher or one supplied dataset cannot supply them.", "",
-              "A post clock also does not reconstruct edit history. The archived focal text is known; the first appearance of every link within that post has not been independently recovered. Second-precision metadata must not be read as second-precision incident knowledge.", "",
-              "## What the classifier actually says", "",
-              f"The six-rule threshold predicts agent for {recovery['agent_predictions']}/{recovery['complete_source_labelled_revisions']} complete-evidence source-labelled DSE revisions ({recovery['fraction']:.1%}). This weak-label recovery fraction is not validated recall. Precision and the registered positive+A metrics remain unknown.",
-              "The positive sample is restricted to DSE. Export labels are source attribution, not independent ground truth. S1 is a generic software default; names, cadence, ZZZ and relay text are hypotheses rather than exclusive signs of an agent. No performance claim transfers to other platforms.",
-              "B's only recovered save is an old dictionary update, not a matched new-page creation sample. Its German-template test is also mismatched to the observed English default. Its zero hit supplies no reliable estimate of S1 on human-created pages. A has no recovered saved human revisions. Do not pool them.", "",
-              "The source ledger also records extra failed requests to a legacy endpoint across acquisition and probe phases. A global two-attempt interpretation was not met there. Those responses are not evidence and were not fetched again in this audit. The record is retained rather than erased. [Request audit](data/deep_audit.json).", "",
-              "## Competing explanations", "",
-              "The notice burst partly measures a shared publication anchor. The direct-source subset also clusters, but it was found through the same disclosure episode. It is not a random sample of independent incidents. Shared hosts and common authors further reduce independence.",
-              "Asset ownership is confounded with incident, platform, institutional resources, access to logs and source selection. The three postures do not identify ownership as a cause. The registered operator-share falsifier tests the descriptive noticer split; it cannot by itself falsify the causal ownership hypothesis.", "",
-              "```mermaid", "flowchart LR", "  incident[Incident and platform] --> owner[Asset owner and response]",
-              "  incident --> logs[Available logs]", "  owner --> disclosure[Public disclosure]", "  logs --> selection[Evidence selected for the study]",
-              "  disclosure --> selection", "  anchor[Shared publication anchor] --> measured[Measured latency and burst]",
-              "  selection --> measured", "```", "",
-              "## Honeypot", "",
-              "Traffic counts agree with the independent log replay. Unlabelled requests can include previews or third-party checks. The observed fast sessions do not identify agents. The timer used a monotonic clock; UTC endpoint timestamps differ slightly. This is a listening window with initial external verification, not continuous external-availability measurement.", "",
-              "## Remaining verdict", "",
-              "Source mappings and temporal code errors found in this audit were repaired. Arithmetic replay agrees with the inputs. Unknowns, weaker results and previous failures remain. The FP sets are still undersized. No ownership effect or validated detector is claimed. [Acceptance](acceptance.json).", ""]
+    stats = audit["independent_statistics"]
+    primary = audit["notice_burst"]["primary_eight_direct_sites"]
+    sizes = audit["fp_corpus_sizes"]
+    lines = ["# Independent v3 audit", "",
+             "Arithmetic consistency is not detector validation or ownership causation. All numbers below are computed by [analysis/deep_audit.py](analysis/deep_audit.py). [Inputs](data/deep_audit.json).", "",
+             "## Results", "",
+             f"Exposure median/Q1/Q3: {stats['median']:g}/{stats['q1']:g}/{stats['q3']:g} days (single-source). The full-inventory median remains unidentified. Missing starts outnumber paired sites.",
+             f"Direct eight-site burst: {primary['span_days']} calendar day, {primary['elapsed_span_days']:.3f} elapsed days; modal 24 hours {primary['modal_24h_sites']}/{primary['known_sites']} (single-source). No dossier anchors enter this subset.",
+             f"First-save control sizes A/B1/B2: {sizes['A']}/{sizes['B1']}/{sizes['B2']} (single-source). They are never pooled for FP statistics.", "",
+             "## Independent checks", "", "| Check | Result |", "| --- | --- |"]
+    lines += [f"| {key.replace('_', ' ')} | {'consistent' if passed else 'DISCREPANCY'} |" for key, passed in audit["consistency_checks"].items()]
+    lines += ["", "The audit uses a standard-library inventory parser, statistics.quantiles and brute-force temporal windows. It does not call measurement helpers. It checks working raw hashes and the publisher's expanded export checksum.", "",
+              "## Source corrections", "",
+              "HN 49563657's epoch is 4 September 2026 12:30:32 UTC, not 3 September. It names DSE, fractal and probier, not Ludism. HN 49564286 names Ludism and paste.linuxiarz at 4 September 13:24:13 UTC. [First item](https://hacker-news.firebaseio.com/v0/item/49563657.json); [second item](https://hacker-news.firebaseio.com/v0/item/49564286.json).",
+              "Existing X notices remain focal-post-specific. Encoded ID clocks agree with metadata seconds; that does not independently reconstruct post edit history or incident knowledge. Bitily's unverified pointer stays excluded. [Source ledger](data/site_evidence.json).",
+              "Operator attribution counts all inventory sites. Missing footprint dates do not remove a site from the denominator. A before-dossier claim still needs dated attribution. The DSE interval is changelog-repair awareness to disclosure, not continuous deletion. [Operator computation](analysis/operator_metrics.py).", "",
+              "## Corpus and temporal evidence", "",
+              "Direct revision=1 and oldid=1 probes returned current content. The documented RCS fallback can recover listed version 1.1. A missing version may yield an empty textarea with a fabricated-looking caption; such responses are excluded. [Acquisition](data/fp_corpus_acquisition.json).",
+              "A selects first saves from a documented human account. This creates author and surviving-page selection. B1 is ProWiki; B2 is MediaWiki with weaker registered non-bot proxies. A historical date or present account group cannot prove manual authorship of each save.",
+              "Five rules are scored. S4 is descriptive and unmeasured in the FP corpus. S5 is not scored. Sparse first-save history cannot prove S3 absence. Located short intervals are measurable positives; other missing chronology stays unknown. Population rates and observable rates have different denominators. [Scores](data/signature_scores.json).", "",
+              "## Source strength and competing explanations", "",
+              "The dossier inventory, site cards and export belong to one source family. METR used OpenAI-supplied records. HF and OpenAI corroborate the HF disclosure day, but the earliest site action and lab detection have weaker corroboration. Anthropic's original publication time is recorded; onset remains unknown. [Strength table](SOURCE_STRENGTH.md).",
+              "The three postures are consistent with an ownership hypothesis. Victim response capacity, journalist interest and incident severity remain rival explanations. Matching those factors prospectively is necessary to distinguish them. Source selection and shared publication dates can affect exposure.",
+              "A nominal precise-notice sensitivity does not bound true first disclosure. Unseen artifacts may make exposure too short; missed earlier notices may make it too long. The full inventory has selected missingness.", "",
+              "## Provenance and prospective logs", "",
+              "Prior commits, failed runs and the failed multi-page MediaWiki query remain archived. Legacy extra failed requests are retained and excluded. The v3 corpus does not use recent-changes lookback as historical text evidence.",
+              "Honeypot counts reproduce from the saved logs. Controlled probes are excluded. A listening window with initial route verification does not establish continuous availability or agent identity. [Log metrics](honeypot/metrics.json).", "",
+              "## Verdict", "",
+              "The registered v3 corpus gate is reported separately from detector validity. Passing a sample-size/reporting gate cannot certify labels, complete chronology or causal ownership. [Acceptance](acceptance.json).", ""]
     (ROOT / "DEEP_AUDIT.md").write_text("\n".join(lines), encoding="utf-8")
 
 

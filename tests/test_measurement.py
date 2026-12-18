@@ -5,7 +5,7 @@ from typing import Any
 
 import pandas as pd
 
-from analysis.latency import interval, stats
+from analysis.exposure import interval, stats
 from analysis.signatures import evaluate, metrics, prediction, rule_rates, timing
 
 

@@ -37,5 +37,10 @@ jobs:
             data/fp_acquisition.json
             data/fp_rates_a.csv
             data/fp_rates_b.csv
+            data/fp_rates_b1.csv
+            data/fp_rates_b2.csv
+            data/fp_corpus_acquisition.json
+            data/source_strength.json
+            SOURCE_STRENGTH.md
             data/deep_audit.json
             DEEP_AUDIT.md

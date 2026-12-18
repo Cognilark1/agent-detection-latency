@@ -1,113 +1,75 @@
-"""Render the registered measurements, including unknown and weaker results."""
+"""Generate the short v3 report; source labels follow the source-strength ledger."""
 
 import json
+
 from analysis.fetch import ROOT
 
 
-def value(number, suffix="") -> str:
-    return "unknown" if number is None or number == "unknown" else f"{number:g}{suffix}"
+def value(number):
+    return "unknown" if number is None else f"{number:.4g}" if isinstance(number, (int, float)) else str(number)
 
 
-def main() -> None:
-    results = json.loads((ROOT / "results.json").read_text(encoding="utf-8"))
-    signatures = results["signatures"]
-    awareness = results["operator_awareness_days"]["observations"]
-    operator = results["operator_attribution"]
-    burst = results["notice_burst"]["first_notices"]
-    direct = results["notice_burst"]["direct_source_sensitivity"]
-    hf = results["hf_incident"]
-    wiki = results["wiki_lab_ip_inference"]
-    lines = ["# Detection latency and disclosure", "", "## what is unmeasured", "",
-             "| Disclosure posture | Public notice | Latency | Source |", "| --- | --- | --- | --- |"]
-    for row in results["disclosure_postures"]["rows"]:
-        lines.append(f"| {row['posture'].replace('_', ' ')} | {row['first_notice_utc']} | {value(row['latency_days'], ' days')} ({row['metric']}) | [Source]({row['source_url']}) |")
-    lines += ["", f"The moderator was already responding to the content: the dossier dates a changelog repair to 2 June. The gap to the notice anchor is {value(awareness[0]['days'])} calendar days. "
-              f"Using the repair's UTC timestamp and a midnight notice anchor gives {value(awareness[0]['elapsed_days_sensitivity'])} days. "
-              "The first deletion date and the date of agent recognition are unknown. "
-              "[Dossier](https://collusion.wiki/); [computation](analysis/operator_metrics.py).", "",
-              f"The first notices cluster around 4-5 September. Their span is {burst['span_days']} calendar day and {burst['elapsed_span_days']:.3f} elapsed days. "
-              f"The midnight-normalized modal 24-hour proxy contains {burst['modal_24h_sites']}/{results['total_sites']} sites "
-              f"({burst['modal_24h_share_all']:.0%}); among known notices, {burst['modal_24h_share_known']:.1%}. "
-              f"Without approximate anchors, {direct['modal_24h_sites']}/{direct['known_sites']} directly dated sites fit within 24 hours. "
-              "Many rows share the 4 September publication anchor. That makes the latency distribution mechanically tight. The records contain several publications in a short window. "
-              "[Events](data/notice_events.csv); [computation](analysis/notice_burst.py).", "",
-              "The comparison motivates a prospective test of asset ownership and disclosure. It does not establish a causal effect. "
-              "Private detection and unlocated public disclosures remain unmeasured. [Plan](ANALYSIS_PLAN.md). "
-              "The inventory shares hosts and one disclosure episode. It does not supply independent ownership experiments. [Adversarial audit](DEEP_AUDIT.md).", "",
+def main():
+    r = json.loads((ROOT / "results.json").read_text(encoding="utf-8"))
+    p = r["notice_burst"]["primary_eight_site_direct_notices"]
+    direct = r["notice_burst"]["direct_source_sensitivity"]
+    awareness = r["awareness_to_disclosure_days"]["observations"][0]
+    s = r["signatures"]
+    acquisition = json.loads((ROOT / "data/fp_corpus_acquisition.json").read_text(encoding="utf-8"))
+    lines = ["# Exposure before public disclosure", "", "## what is unmeasured", "",
+             "| Disclosure posture | Public notice | Exposure | Source |", "| --- | --- | --- | --- |"]
+    for row in r["disclosure_postures"]["rows"]:
+        lines.append(f"| {row['posture'].replace('_', ' ')} | {row['first_notice_utc']} (single-source) | {value(row['exposure_days'])} days (single-source) | [Source]({row['source_url']}) |")
+    lines += ["", f"DSE awareness_to_disclosure_days is {awareness['days']:g} calendar days (single-source). The dossier dates a changelog repair to 2 June, not first deletion or agent attribution. Exact repair-to-midnight-anchor sensitivity is {awareness['elapsed_days_sensitivity']:g} days. [Source](https://collusion.wiki/); [script](analysis/operator_metrics.py).", "",
+              f"The requested eight-site directly dated subset covers {p['known_sites']}/{p['subset_denominator']} sites. Span: {p['span_days']} calendar day, {p['elapsed_span_days']:.3f} elapsed days, {p['calendar_dates_touched']} calendar dates touched (single-source). Modal 24 hours: {p['modal_24h_sites']}/{p['known_sites']} ({p['modal_24h_share_known']:.1%}; single-source). No common dossier anchors enter this calculation. [Events](data/notice_events.csv); [script](analysis/notice_burst.py).", "",
+              "The contrast is consistent with the ownership hypothesis. Ownership causation remains unidentified. True detection requires a per-site detection clock; public notice alone does not measure private detection. [Plan](ANALYSIS_PLAN.md).", "",
               "## method", "",
-              "The beginning of each explorer date range is the first documented artifact. Missing starts remain unknown; signed latency is kept. "
-              "Notice dates come from focal X posts and HN timestamps or marked dossier anchors. Replies cannot borrow the focal post's date. The Reuters fetch failed after its retry. "
-              "Bitily's explicitly unverified pointer is excluded; its notice stays unknown. "
-              "Fortune's generic venue references do not establish a dated, named cohort site. "
-              "[Inventory](data/sites.csv); [fetch evidence](SOURCES.md); [source exclusions](results.json).", "",
-              "The original plan was committed before fetching and repository results. Candidate numbers had already been supplied. The amendment was committed before the additional measurements. "
-              "The registration was not blinded. [Plan and amendment](ANALYSIS_PLAN.md); [history](history/acceptance.jsonl).", "",
-              "Revision lists were read before selected bodies. ProWiki's versioned archive supplies the saved text; its TS field supplies the original save time. "
-              "Account identity has a separate citation. The archive cannot establish every unsaved change or who manually wrote each save. "
-              "A uses the registered DSE date window. B uses the dictionary wikis on the same engine. Their FP tables are separate. Only A enters classifier evaluation with the positives. "
-              "[Acquisition](analysis/fp_acquire.py); [audit](data/fp_acquisition.json).", "",
-              "The score uses S1, S2, S3, S4, S6 and S7, with the registered threshold of 3. Missing features remain unavailable. "
-              "S5 is outside the score: there is no verified per-edit ASN attribution. A full historical IP alone does not resolve it. "
-              "[Classifier](analysis/signatures.py); [score bounds](data/signature_scores.json).", "",
-              "## results", "",
-              "| Measure | Value |", "| --- | --- |",
-              f"| Paired sites / inventory | {results['n']} / {results['total_sites']} |",
-              f"| Coverage | {results['coverage_pct']:.2f}% |",
-              f"| Missing starts, requested right-censored count | {results['right_censored']} |",
-              f"| Missing notice | {results['missing_notice']} |",
-              f"| Median / Q1 / Q3 | {results['median']:g} / {results['q1']:g} / {results['q3']:g} days |",
-              f"| Min / max | {results['min']:g} / {results['max']:g} days |",
-              f"| Located operator attribution, paired | {operator['count']} / {operator['paired_denominator']} |",
-              f"| Community / report authors, paired | {results['noticer_counts_paired']['community']} / {results['noticer_counts_paired']['report_authors']} |",
-              f"| HF exploit milestone to notice | {hf['requested_exploit_milestone_to_public_days']:g} days |",
-              f"| HF notice minus lab detection | {hf['lab_known_to_public_days']:g} days |", "",
-              "Values: [results.json](results.json). Scripts: [latency](analysis/latency.py), [operator metrics](analysis/operator_metrics.py).", "",
-              f"The {results['median']:g}-day median rests on {results['n']} sites clustered in May-June. "
-              f"The tight IQR ({results['q1']:g}-{results['q3']:g}) reflects the date window and shared anchors, not edit density. "
-              "The inventory retains the missing starts. The requested right-censored label is not conventional survival censoring. "
-              "[Coverage](coverage.md); [data](data/sites.csv).", "",
-              f"The {wiki['inferred_visit_date']} lab-knowledge date is IP attribution, not official confirmation. "
-              f"Its interval to the dossier is {wiki['days']:g} days. This does not prove continuous lab knowledge or absence of all earlier disclosure. "
-              "[Source](https://collusion.wiki/); [computation](analysis/latency.py).", "",
-              "B is shown first because it tests the template rule. "
-              "The dictionary default observed here is English; the fixed S1 rule is German. "
-              "Its S1 rate is based on one revision, so it cannot establish how often the German default appears in human-created pages. "
-              "[Dictionary response](raw/fp_b_de_rc520.html); [FP tables](data/fp_rates_b.csv).", "",
-              "| Set | Signature | Human n observable | FP hits | FP rate |", "| --- | --- | --- | --- | --- |"]
-    for name in ("B", "A"):
-        for rule, row in signatures["negative_sets"][name]["per_signature_fp"].items():
-            rate = "unknown" if row["fp_rate"] is None else f"{row['fp_rate']:.1%}"
-            lines.append(f"| {name} | {rule} | {row['observable_human_n']} | {row['false_positives'] if row['observable_human_n'] else 'unknown'} | {rate} |")
-    primary = signatures["primary_complete_evidence"]
-    lines += ["", f"A has {signatures['negative_sets']['A']['n']} sourced saved human revisions; B has {signatures['negative_sets']['B']['n']}. "
-              f"Positive sample: {signatures['sampled_agent_n']} dataset-attributed revisions. "
-              f"Precision / recall / F1 on positive+A: {value(primary['precision'])} / {value(primary['recall'])} / {value(primary['f1'])}. "
-              "The baseline is too small to evaluate the detector or rank the rules. The acceptance gate therefore fails. "
-              "[Measurements](results.json); [acquisition audit](data/fp_acquisition.json). "
-              "The positive sample is DSE-only and weakly labelled. Its low source-label recovery is reported separately; it is not validated recall. [Independent audit](data/deep_audit.json).", "",
-              "Figures: [latency strip](figures/fig1_latency_strip.png), [noticer split](figures/fig2_noticer_split.png), "
-              "[separate A/B FP](figures/fig3_fp_by_signature.png).", "",
-              "## limitations", "",
-              "| Limitation | Consequence |", "| --- | --- |",
-              "| Partial footprint coverage | Earlier unseen artifacts can change latency. |",
-              "| Shared approximate notice anchors | Tight IQR and modal-24h proxy depend on date precision. |",
-              "| Missing and selected human revisions | A/B cannot validate classifier performance; English B is mismatched for German S1. |",
-              "| IP-based lab inference | Private knowledge and non-disclosure are unconfirmed. |",
-              "| Selected incident postures | Asset ownership is not a causal estimate. |", "",
+              "exposure_days = (t_notice - t_first)/86400. The explorer range start is a documented artifact date. Notices are located publications or approximate dossier anchors. The headline retains date-only normalization. Negative intervals remain. [Data](data/sites.csv); [script](analysis/exposure.py).", "",
+              f"The full record contains {direct['known_sites']} directly dated sites; eight form the requested primary subset (single-source). Eight is not the total evidence count. HN epoch 1788525032 is 4 September 2026 12:30:32 UTC; 1788528253 is 4 September 13:24:13 UTC. The first item names DSE, fractal and probier. Ludism occurs in the second. [HN 49563657](https://hacker-news.firebaseio.com/v0/item/49563657.json); [HN 49564286](https://hacker-news.firebaseio.com/v0/item/49564286.json).", "",
+              "browse revision=1 and oldid=1 returned current content. The documented RCS fallback recovered listed version 1.1 bodies. Empty unavailable versions were excluded. A uses pre-11-May DSE first saves from independently documented accounts. B1 uses ProWiki dictionaries. B2 uses pre-May MediaWiki saves and weaker non-bot account proxies. These are source-labelled controls; manual authorship is unverified. [Methods](data/fp_corpus_acquisition.json); [collector](analysis/fp_corpus.py).", "",
+              "Five scored rules: S1, S2, S3, S6, S7; threshold 3. S4 is descriptive, unmeasured_in_fp_corpus. S5 stays outside scoring. Isolated first saves do not provide complete actor chronology. Observed short S3 intervals can be positive; missing intervals cannot be false. Report observable denominators and bounds. A/B1/B2 are never pooled. Precision/recall use positives+A only. [Classifier](analysis/signatures.py).", "",
+              "The original plan preceded repository results; candidate numbers were known. Plan v3 preceded the new method. Earlier FAIL snapshots remain. [Registration](ANALYSIS_PLAN.md); [history](history/acceptance.jsonl).", "",
+              "## results", "", "| Measure | Value |", "| --- | --- |",
+              f"| Paired sites / inventory | {r['n']}/{r['total_sites']} (single-source) |",
+              f"| Coverage | {r['coverage_pct']:.2f}% (single-source) |",
+              f"| Missing starts / notices | {r['right_censored']}/{r['missing_notice']} (single-source) |",
+              f"| Median exposure / Q1 / Q3 | {r['median']:g}/{r['q1']:g}/{r['q3']:g} days (single-source) |",
+              f"| Exposure min / max | {r['min']:g}/{r['max']:g} days (single-source) |",
+              f"| Located operator attribution | {r['operator_attribution']['count']}/{r['operator_attribution']['denominator']} (single-source) |",
+              f"| Paired community / report authors | {r['noticer_counts_paired']['community']}/{r['noticer_counts_paired']['report_authors']} (single-source) |",
+              f"| HF notice minus lab detection | {r['hf_incident']['lab_known_to_public_days']:g} days (single-source) |", "",
+              "Values: [results.json](results.json). Independent corroboration of necessary components: [source-strength ledger](SOURCE_STRENGTH.md). Multiple URLs from one account are one family. Different sites' posts do not replicate the whole burst.", "",
+              f"The {r['median']:g}-day exposure median rests on {r['n']} sites clustered in May-June. Shared anchors mechanically tighten the IQR. This is not edit density or private detection delay. Missing starts remain; their requested right-censored label is not conventional survival censoring. The employee-IP-to-dossier interval is {r['wiki_lab_ip_inference']['days']:g} days (single-source). It is IP attribution, not official lab knowledge. [Source](https://collusion.wiki/); [audit](DEEP_AUDIT.md).", "",
+              "| Set / engine | n | Why this n |", "| --- | --- | --- |"]
+    for name in ("A", "B1", "B2"):
+        info = acquisition["sets"][name]
+        lines.append(f"| {name} / {'MediaWiki' if name == 'B2' else 'ProWiki'} | {info['n']} (single-source) | {info.get('why_small', 'See target logs.')} |")
+    lines += ["", "| Set | Rule | FP hits / total n | Observable n | Population FP |", "| --- | --- | --- | --- | --- |"]
+    for name in ("B1", "B2", "A"):
+        for rule, info in s["negative_sets"][name]["per_signature_fp"].items():
+            rate = info["population_fp_rate"]
+            lines.append(f"| {name} | {rule} | {info['false_positives']}/{info['total_human_n']} | {info['observable_human_n']} | {'unknown' if rate is None else format(rate, '.1%')} (single-source) |")
+    primary, bounded = s["primary_complete_evidence"], s["determinate_score_bounds"]
+    lines += ["", f"Positive sample: {s['sampled_agent_n']} source-labelled DSE revisions. Complete-evidence positive+A: precision {value(primary['precision'])}, recall {value(primary['recall'])}, F1 {value(primary['f1'])}; evaluable human n={primary['human_n']} (single-source). Determinate score bounds: precision {value(bounded['precision'])}, recall {value(bounded['recall'])}, F1 {value(bounded['f1'])} (single-source). Missing cadence selects the complete subset. Selected authors and proxy labels prevent broad performance claims. [Scores](data/signature_scores.json); [rates](results.json).", "",
+              "Figures: [exposure](figures/fig1_exposure_strip.png), [noticers](figures/fig2_noticer_split.png), [separate FP sets](figures/fig3_fp_by_signature.png).", "",
+              "## alternative explanations", "",
+              "Victim investigation capacity: compare owners matched on logging and response staff; an ownership difference persisting after matching would distinguish the ownership thesis.", "",
+              "Journalist interest: compare otherwise similar incidents with equal publicity opportunities; notice following coverage rather than owner response would support this rival.", "",
+              "Incident severity: match incidents on affected assets, duration and operational impact; differences explained by severity would weaken the ownership thesis.", "",
+              "These are prospective distinguishing observations, not effects estimated by the three-arm table. [Plan](ANALYSIS_PLAN.md).", "",
+              "## limitations", "", "| Limitation | Consequence |", "| --- | --- |",
+              "| Partial source-selected footprints | Full-inventory exposure is unidentified. |",
+              "| Shared disclosure anchors | Headline exposure is not private detection latency. |",
+              "| Selected authors and non-bot proxies | FP estimates do not transfer to all human edits. |",
+              "| Sparse actor chronology | S3 population FP remains unknown; S4 is unmeasured in controls. |",
+              "| Single-source dates and unmatched incidents | Official lab knowledge and ownership causation remain unconfirmed. |", "",
               "## what would falsify this", "",
-              "The registered claim would fail if operators supplied at least half of independently verified first public notices. "
-              "Anchored notices cannot settle that test. A matched prospective study can weaken the ownership hypothesis even if this split persists. "
-              "[Criterion](ANALYSIS_PLAN.md).", "",
+              "The descriptive noticer claim fails if operators supply at least half of independently verified first public notices. A matched prospective comparison can contradict ownership even if this selected split persists. [Criterion](ANALYSIS_PLAN.md).", "",
               "## what a real instrument needs", "",
-              "Record UTC request and revision clocks, original bodies, operator alerts, identity evidence and public disclosure. "
-              "Collect matched human saved edits and independent labels. Keep private awareness, agent attribution and public notice separate. "
-              "Evaluate frozen rules on held-out data. [Requirements](ANALYSIS_PLAN.md); [M3 proposal](M3_BRIEF.md).", "",
-              "The honeypot is a separate prospective attempt. Controlled probes are excluded. "
-              "Deployment and completed observation are distinct fields. [Evidence](honeypot/README.md); [metrics](honeypot/metrics.json).", "",
-              "Acceptance remains FAIL while the human baseline and classifier evidence are missing. "
-              "Engineering checks cannot substitute for research evidence. [Gates](analysis/acceptance.py).", ""]
+              "Record UTC activity, operator awareness, attribution and public disclosure separately. Preserve complete actor chronology and matched manual-human controls. Freeze rules before held-out evaluation. Keep a source ledger and response records. [Proposal](M3_BRIEF.md).", "",
+              "The separate honeypot keeps controlled-probe exclusions and completed observation. It does not establish agent identity. [Evidence](honeypot/README.md). Acceptance uses registered v3 corpus gates; passing them is not proof of detector validity. [Gate](analysis/acceptance.py).", ""]
     (ROOT / "WRITEUP.md").write_text("\n".join(lines), encoding="utf-8")
-    print("WRITEUP.md generated from computed, source-linked measurements.")
+    print("WRITEUP.md generated from v3 measurements.")
 
 
 if __name__ == "__main__":
