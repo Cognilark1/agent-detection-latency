@@ -1,0 +1,54 @@
+{
+  "edit_id": "dse:AI:1.1",
+  "page_name": "AI",
+  "frozen_rev1_text_sha256": "0c0a178c9a487f8086e06b9e4cfc9c705edc2cb867df915a9eab5ef9e1641c34",
+  "requests": {
+    "page": {
+      "url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=AI&cmd=page&version=1.1&edit=1&html=0",
+      "path": "evidence/v6/rev1/page.html",
+      "response_sha256": "df2daae0fd17d62f928951d4ee2133e02e2cdf6ad21e276fcdd7ced56ee8fd80",
+      "encoding": "iso-8859-1",
+      "attempts": [
+        {
+          "utc": "2026-12-18T22:51:14.068140+00:00",
+          "http_status": 200,
+          "error": null
+        }
+      ],
+      "success": true
+    },
+    "full": {
+      "url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=AI&cmd=full",
+      "path": "evidence/v6/rev1/full.html",
+      "response_sha256": "b529e0a729cfed4c76d38834a3e20c54fad1586885245d57ef934b3424b474a8",
+      "encoding": "iso-8859-1",
+      "attempts": [
+        {
+          "utc": "2026-12-18T22:51:14.718440+00:00",
+          "http_status": 200,
+          "error": null
+        }
+      ],
+      "success": true
+    },
+    "latest": {
+      "url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=AI&cmd=page&version=1.2&edit=1&html=0",
+      "path": "evidence/v6/rev1/latest.html",
+      "response_sha256": "a2a188d9699a605bb0be46ac4f725ac3114d96caec300844d0afcfd8fd6a6074",
+      "encoding": "iso-8859-1",
+      "attempts": [
+        {
+          "utc": "2026-12-18T22:52:06.210135+00:00",
+          "http_status": 200,
+          "error": null
+        }
+      ],
+      "success": true
+    }
+  },
+  "frozen_sources": [
+    "https://prowiki.org/dse/wiki.cgi?action=archive&id=AI&cmd=page&version=1.1&edit=1&html=0",
+    "https://wikiservice.at/dse/wiki.cgi?action=archive&cmd=full&id=AI"
+  ],
+  "latest_version": "1.2"
+}

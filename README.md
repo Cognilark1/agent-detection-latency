@@ -52,6 +52,7 @@ $env:PYTHONIOENCODING='utf-8'
 .venv/Scripts/python.exe -m unittest test_offline -v
 .venv/Scripts/python.exe -m experiments.e1_local.summary --self-test
 .venv/Scripts/python.exe -m experiments.e1_local.audit
+.venv/Scripts/python.exe -m analysis.v5_gate
 ```
 
 Synthetic checks verify implementation only; fixture records never enter the measured corpus. [Engineering workflow](.github/workflows/engineering.yml) and [study workflow](.github/workflows/study.yml) separate successful reproduction from a failed research gate.

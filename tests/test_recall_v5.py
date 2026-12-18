@@ -3,6 +3,7 @@ import unittest
 from analysis.recall_v5 import proportional
 from analysis.recall_v5 import FOUR_RULES, build
 from analysis.fetch import ROOT
+from analysis.v5_gate import evaluate as integration_evaluate
 import json
 
 
@@ -39,3 +40,9 @@ class ProportionalTests(unittest.TestCase):
         self.assertEqual(report["E1b"]["unit"], "saved revision, not session")
         self.assertEqual(report["E1b"]["rules"], FOUR_RULES)
         self.assertEqual(len(report["sensitivity"]), 3)
+
+    def test_integration_keeps_research_failure_and_old_numbers(self):
+        report = integration_evaluate(ROOT)
+        self.assertEqual(report["status"], "PASS", report.get("failed_gates"))
+        self.assertEqual(report["E1"]["status"], "FAIL")
+        self.assertEqual(report["E1b"]["status"], "POST_HOC_NOT_VALIDATED")

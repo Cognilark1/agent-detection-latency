@@ -50,7 +50,7 @@ def editorial_text(text: str) -> str:
 
 def b1_checks(protocol: str, writeup: str, results: dict, rows: list[dict]) -> dict[str, bool]:
     pn = re.search(r"(?m)^B1_N:\s*(\d+)\s*$", protocol)
-    wn = re.search(r"\| B1 / ProWiki \| (\d+) \(single-source\)", writeup)
+    wn = re.search(r"\|\s*B1 / ProWiki\s*\|\s*(\d+) \(single-source\)", writeup)
     signatures = results.get("signatures", {})
     reported = signatures.get("negative_sets", {}).get("B1", {}).get("n")
     provenance = signatures.get("b1_provenance", {})
@@ -64,7 +64,7 @@ def b1_checks(protocol: str, writeup: str, results: dict, rows: list[dict]) -> d
         "B1_INDEPENDENCE: shared_author_identity_with_A; not_independent_human_baseline" in protocol
         and "A/B1 share author and identity evidence." in protocol
         and "A/B1 share author and identity evidence." in writeup
-        and bool(re.search(r"\| B1 / ProWiki .*not independent", writeup))
+        and bool(re.search(r"\|\s*B1 / ProWiki\s*\|[^\n]*not independent", writeup))
         and provenance.get("independence") == "not established; shared author and identity evidence with A"
         and bool(provenance.get("shared_authors_with_a")) and bool(provenance.get("shared_identity_sources_with_a")),
         "b1_revision_and_identity_sources_have_separate_roles": bool(rows)
