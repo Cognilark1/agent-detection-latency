@@ -209,6 +209,9 @@ def sample(metadata: list[dict], *, fetch_bodies: bool = True) -> None:
         dates = [r["timestamp_utc"] for r in output]
         audit["sets"][name.upper()] = {"eligible_known_human_revisions": len(eligible), "sampled": len(chosen),
                                       "saved_human_revisions": len(output), "target": 100,
+                                      "unique_authors": len({r["username"] for r in output}),
+                                      "distinct_pages": len({(r["site_id"], r["page_name"]) for r in output}),
+                                      "unavailable_sampled_bodies": len(chosen) - len(output),
                                       "first_date": min(dates) if dates else "unknown", "last_date": max(dates) if dates else "unknown",
                                       "source_urls": [BASES[s] + "wiki.cgi?action=index" for s in sorted(sites)],
                                       "status": "undersized" if len(output) < 50 else "sample acquired"}
@@ -226,6 +229,17 @@ def main() -> None:
     else:
         import csv
         metadata = list(csv.DictReader((ROOT / "data/fp_archive_metadata.csv").open(encoding="utf-8")))
+        manifest = json.loads((ROOT / "raw/manifest.json").read_text())
+        scan = []
+        for site in BASES:
+            records = [r for r in manifest if r["name"].startswith(f"fp_archive_{site}_")]
+            scan.append({"site_id": site, "indexed_pages": len(pages(site)), "archives_requested": len(records),
+                         "successful_fetches": sum(r["success"] for r in records),
+                         "failed_fetches": sum(not r["success"] for r in records),
+                         "parsed_saved_revisions": sum(r["site_id"] == site for r in metadata),
+                         "source_url": BASES[site] + "wiki.cgi?action=index",
+                         "script": "analysis/fp_acquire.py", "caveat": "Counts include original archive requests and all verified metadata sources. Failed responses are excluded."})
+        (ROOT / "data/fp_archive_scan.json").write_text(json.dumps(scan, indent=2) + "\n", encoding="utf-8")
         sample(metadata, fetch_bodies=False)
 
 

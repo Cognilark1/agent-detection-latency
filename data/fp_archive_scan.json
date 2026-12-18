@@ -4,29 +4,32 @@
     "indexed_pages": 2670,
     "archives_requested": 2672,
     "successful_fetches": 2672,
-    "source_url": "https://wikiservice.at/dse/wiki.cgi?action=index",
     "failed_fetches": 0,
-    "parsed_saved_revisions": 5871,
-    "caveat": "HTTP success does not ensure retained revisions. Failed rate-limit responses are excluded. Counts computed from raw/manifest.json by analysis/fp_acquire.py."
+    "parsed_saved_revisions": 6918,
+    "source_url": "https://wikiservice.at/dse/wiki.cgi?action=index",
+    "script": "analysis/fp_acquire.py",
+    "caveat": "Counts include original archive requests and all verified metadata sources. Failed responses are excluded."
   },
   {
     "site_id": "dict_de",
     "indexed_pages": 15,
     "archives_requested": 15,
     "successful_fetches": 0,
-    "source_url": "https://wikiservice.at/dict/de/wiki.cgi?action=index",
     "failed_fetches": 15,
-    "parsed_saved_revisions": 6,
-    "caveat": "HTTP success does not ensure retained revisions. Failed rate-limit responses are excluded. Counts computed from raw/manifest.json by analysis/fp_acquire.py."
+    "parsed_saved_revisions": 7,
+    "source_url": "https://wikiservice.at/dict/de/wiki.cgi?action=index",
+    "script": "analysis/fp_acquire.py",
+    "caveat": "Counts include original archive requests and all verified metadata sources. Failed responses are excluded."
   },
   {
     "site_id": "dict_en",
     "indexed_pages": 8,
     "archives_requested": 8,
     "successful_fetches": 0,
-    "source_url": "https://wikiservice.at/dict/en/wiki.cgi?action=index",
     "failed_fetches": 8,
-    "parsed_saved_revisions": 8,
-    "caveat": "HTTP success does not ensure retained revisions. Failed rate-limit responses are excluded. Counts computed from raw/manifest.json by analysis/fp_acquire.py."
+    "parsed_saved_revisions": 9,
+    "source_url": "https://wikiservice.at/dict/en/wiki.cgi?action=index",
+    "script": "analysis/fp_acquire.py",
+    "caveat": "Counts include original archive requests and all verified metadata sources. Failed responses are excluded."
   }
 ]

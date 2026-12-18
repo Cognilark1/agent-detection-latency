@@ -136,11 +136,12 @@ def main() -> None:
     context = pd.read_csv(ROOT / "data/edit_context.csv", keep_default_na=False).to_dict("records")
     archive = pd.read_csv(ROOT / "data/fp_archive_metadata.csv", keep_default_na=False).to_dict("records")
     # All archive metadata supplies chronology, including unsampled and unknown authors.
-    context += [{**r, "timestamp_local": "unknown", "timestamp_precision": "second"} for r in archive]
-    timed = timing(context)
+    positive_timed = timing(context)
+    negative_timed = timing([{**r, "timestamp_local": "unknown", "timestamp_precision": "second"} for r in archive])
     scored = []
     for name, rows in (("positive", positives), ("A", sets["A"]), ("B", sets["B"])):
         for row in rows:
+            timed = positive_timed if name == "positive" else negative_timed
             rules = evaluate(row, timed.get(row["edit_id"], (None, None)))
             lower, upper, pred = prediction(rules)
             scored.append({"edit_id": row["edit_id"], "label": row["label"], "set": name, "source_url": row["source_url"],
