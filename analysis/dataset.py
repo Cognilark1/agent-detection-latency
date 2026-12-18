@@ -12,7 +12,8 @@ from analysis.fetch import ROOT, SOURCES
 
 FIELDS = ["site_id", "domain", "platform_type", "first_footprint_utc",
           "footprint_source_url", "first_notice_utc", "notice_source_url",
-          "noticer", "n_edits", "confidence", "notes"]
+          "noticer", "n_edits", "confidence", "notes", "operator_deletion_start", "operator_deletion_source_url",
+          "operator_awareness_start", "operator_awareness_source_url"]
 PLATFORMS = {"wiki": "wiki", "pastebin": "pastebin", "URL shortener": "shortener",
              "package registry": "registry"}
 DOMAIN_ALIASES = {
@@ -129,7 +130,15 @@ def main() -> None:
             "n_edits": int(count_tag.get_text().replace(",", "")),
             "confidence": "low" if not first or notice == "unknown" else "medium",
             "notes": "; ".join(notes),
+            "operator_deletion_start": "unknown", "operator_deletion_source_url": "unknown",
+            "operator_awareness_start": "unknown", "operator_awareness_source_url": "unknown",
         }
+        if site_id == "dse":
+            assert "A human moderator noticed the agent spam posts on June 2nd, at 23:24 UTC" in report_text
+            assert "changelog of the entire website overwritten with link dumps and repair it" in report_text
+            row["operator_awareness_start"] = "2026-06-02"
+            row["operator_awareness_source_url"] = SOURCES["collusion"]
+            row["notes"] += "; Operator repair observed 2026-06-02T23:24:00Z; first deletion date not established. Awareness is content response, not attribution to agents."
         rows.append(row)
         evidence.append({"site_id": site_id, "source_url": detail_url,
                          "inventory_source_url": SOURCES["explorer_sites"],
@@ -153,7 +162,7 @@ def main() -> None:
           "notice_source_url": manifest["hf_disclosure"]["url"], "lab_detection_utc": "2026-07-19",
           "lab_detection_source_url": SOURCES["openai"], "confidence": "medium",
           "requested_exploit_milestone_utc": "2026-07-11", "exploit_milestone_source_url": SOURCES["openai"],
-          "notes": "Earliest explicitly dated HF-site actions are July 10 account creation and dataset access requests. July 9 is the wider sandbox-log start, not a dated HF-site artifact. Task's July 11 is the later worker exploit milestone. Day precision. Notice before lab detection is retained. Earlier unseen activity is possible."}
+          "notes": "Earliest explicitly dated HF-site actions are July 10 account creation and dataset access requests. July 9 is the wider sandbox-log start, not a dated HF-site artifact. Task's July 11 is the later worker exploit milestone. Day precision. Notice before lab detection is retained. Earlier unseen activity is possible. Original disclosure blog is dated July 16; separate technical reconstruction is published July 27. Republished disclosure is not established."}
     write_csv(ROOT / "data/hf_incident.csv", list(hf), [hf])
     hf_evidence = [{"source_url": SOURCES["metr"], "supports": "first HF-site actions",
                     "quote": "Throughout the rest of July 10th, agents tried to make Hugging Face accounts and requested access to private datasets where they could."},

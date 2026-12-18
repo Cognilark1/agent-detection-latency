@@ -363,5 +363,32 @@
     "source_url": "https://collusion.wiki/",
     "full_ip_available_in_negative_archives": true,
     "caveat": "Full archive IPs do not supply independently verified per-edit ASN; S5 stays outside scoring."
+  },
+  "operator_attribution": {
+    "count": 0,
+    "paired_denominator": 14,
+    "inventory_denominator": 30,
+    "script": "analysis/operator_metrics.py",
+    "input": "data/sites.csv",
+    "scope": "located public operator attribution before dossier; not proof that private attribution was absent"
+  },
+  "operator_awareness_days": {
+    "known_sites": 1,
+    "paired_denominator": 14,
+    "observations": [
+      {
+        "site_id": "dse",
+        "awareness_start": "2026-06-02",
+        "notice_date": "2026-09-04",
+        "days": 94.0,
+        "event_type": "changelog repair",
+        "source_url": "https://collusion.wiki/",
+        "exact_start_utc": "2026-06-02T23:24:00Z",
+        "elapsed_days_sensitivity": 93.025,
+        "deletion_start": "unknown",
+        "caveat": "Calendar-day interval. Not continuous deletion or proof of agent recognition."
+      }
+    ],
+    "script": "analysis/operator_metrics.py"
   }
 }

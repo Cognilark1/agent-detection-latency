@@ -11,3 +11,8 @@ The source audit is recorded in data/manual_audit.json. Coverage is computed by 
 - The DSE list contains only a small number of entries in the requested human date window. Counts and selected metadata will be computed in analysis/prepare_edits.py. Source: https://wikiservice.at/dse/wiki.cgi?action=rc&days=9999&edits=1
 - Truncated IP prefixes do not identify each edit's ASN. Unknown evidence stays unavailable. Source: https://collusion.wiki/explorer/download
 - Registration preceded fetching and repository results. The requester had already supplied candidate results. This is not a blinded registration. Source: ANALYSIS_PLAN.md and git history.
+
+- The dossier dates changelog repair to June 2 at 23:24 UTC. It does not establish deletion beginning on that day. Keep deletion unknown and measure awareness from the repair separately. Source: https://collusion.wiki/
+- July 27 labels the separate HF technical reconstruction. July 16 labels the original disclosure article. A republished July 16 article is not established. Sources: https://huggingface.co/blog/agent-intrusion-technical-timeline and https://huggingface.co/blog/security-incident-july-2026
+- The archive command needs `cmd=full` for metadata and `cmd=page&version=...&edit=1&html=0` for a saved body. Plain browse revision arguments return current content. Source: https://www.prowiki.org/prowiki/wiki.cgi?Command/ActionArchive
+- Rate-limit pages can return HTTP 200. They are failures, not negative observations. Source: https://wikiservice.at/dict/de/wiki.cgi?action=archive&cmd=full&id=Haus
