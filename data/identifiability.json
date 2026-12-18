@@ -1,0 +1,36 @@
+{
+  "analysis": "post-hoc; registered clocks retained",
+  "computed_by": "analysis/identifiability.py",
+  "n": 14,
+  "variance_ddof": 1,
+  "variance_units": "days squared",
+  "var_exposure_days": 138.7967032967033,
+  "var_notice_date": 0.0,
+  "var_footprint_date": 138.7967032967033,
+  "cov_notice_footprint": 0.0,
+  "variance_identity": 138.7967032967033,
+  "notice_share_under_independence": 0.0,
+  "ranges_days": {
+    "notice": [
+      20700.0,
+      20700.0
+    ],
+    "footprint": [
+      20584.0,
+      20626.0
+    ],
+    "exposure": [
+      74.0,
+      116.0
+    ]
+  },
+  "paired_notice_span_days": 0.0,
+  "exposure_iqr_days": 2.0,
+  "notice_side_span_days": 1,
+  "notice_side_n": 18,
+  "resolution_population": "all directly dated sites, earliest notice once per site; calendar-day span",
+  "direct_event_span_days": 0.5120601851851851,
+  "resolution_threshold_days": 1.0,
+  "verdict": "site-level detection timing not identifiable",
+  "scope": "The span/IQR rule is a requested resolution heuristic, not an identification theorem. The endpoint is a disclosure burst; missing private detection clocks prevent detection inference. The variance decomposition does not assign causal contributions."
+}

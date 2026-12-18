@@ -4,6 +4,7 @@ import csv
 import json
 
 from analysis.fetch import ROOT
+from analysis.identifiability import report_section as identification_section
 from experiments.e1_local.summary import section as e1_section
 
 
@@ -28,7 +29,7 @@ def main():
         lines.append(f"| {row['posture'].replace('_', ' ')} | {row['first_notice_utc']} (single-source) | {exposure} | [Source]({row['source_url']}) |")
     lines += ["", f"DSE awareness_to_disclosure_days is {awareness['days']:g} calendar days (single-source). The dossier dates a changelog repair to 2 June, not first deletion or agent attribution. Exact repair-to-midnight-anchor sensitivity is {awareness['elapsed_days_sensitivity']:g} days. [Source](https://collusion.wiki/); [script](analysis/operator_metrics.py).", "",
               f"The requested eight-site directly dated subset covers {p['known_sites']}/{p['subset_denominator']} sites. Span: {p['span_days']} calendar day, {p['elapsed_span_days']:.3f} elapsed days, {p['calendar_dates_touched']} calendar dates touched (single-source). Modal 24 hours: {p['modal_24h_sites']}/{p['known_sites']} ({p['modal_24h_share_known']:.1%}; single-source). No common dossier anchors enter this calculation. [Events](data/notice_events.csv); [script](analysis/notice_burst.py).", "",
-              "The contrast is consistent with the ownership hypothesis. Ownership causation remains unidentified. True detection requires a per-site detection clock; public notice alone does not measure private detection. [Plan](ANALYSIS_PLAN.md).", "",
+              "Ownership causation and private detection are unidentified; per-site detection clocks are absent. [Plan](ANALYSIS_PLAN.md).", "",
               "## method", "",
               "exposure_days = (t_notice - t_first)/86400. The explorer range start is a documented artifact date. Notices are located publications or approximate dossier anchors. The headline retains date-only normalization. Negative intervals remain. [Data](data/sites.csv); [script](analysis/exposure.py).", "",
               f"The full record contains {direct['known_sites']} directly dated sites; eight form the requested primary subset (single-source). Eight is not the total evidence count. HN epoch 1788525032 is 4 September 2026 12:30:32 UTC; 1788528253 is 4 September 13:24:13 UTC. The first item names DSE, fractal and probier. Ludism occurs in the second. [HN 49563657](https://hacker-news.firebaseio.com/v0/item/49563657.json); [HN 49564286](https://hacker-news.firebaseio.com/v0/item/49564286.json).", "",
@@ -51,7 +52,7 @@ def main():
         info = acquisition["sets"][name]
         reason = "Dictionary revisions; same wiki family and author/identity evidence as A, not independent. Indexes exhausted; see retry log." if name == "B1" else info.get("why_small", "See target logs.")
         lines.append(f"| {name} / {'MediaWiki' if name == 'B2' else 'ProWiki'} | {info['n']} (single-source) | {reason} |")
-    lines += ["", "B1 revision venues and shared identity evidence are separated in [results.json](results.json). The bounded German/English recheck and exclusions are in [dictionary_retry.json](data/dictionary_retry.json).", "",
+    lines += ["", "B1 provenance: [results](results.json); [recheck and exclusions](data/dictionary_retry.json).", "",
               "| Rule | Complete-positive hits / n | Recall, complete | Full-sample hits / observable n | Recall, full population |",
               "| --- | --- | --- | --- | --- |"]
     for rule, info in s["per_signature_recall"].items():
@@ -69,10 +70,10 @@ def main():
     lines += ["", f"The composite recovers {primary['tp']}/{primary['agent_n']} complete-evidence positives and misses {primary['fn']} (single-source). Positive+A: precision {value(primary['precision'])}, recall {value(primary['recall'])}, F1 {value(primary['f1'])}; only {primary['human_n']} human controls are complete. Determinate score bounds: precision {value(bounded['precision'])}, recall {value(bounded['recall'])}, F1 {value(bounded['f1'])} (single-source). High precision does not offset missed positives. Missing cadence selects the complete subset. [Scores](data/signature_scores.json); [rates](results.json).", "",
               "Figures: [exposure](figures/fig1_exposure_strip.png), [noticers](figures/fig2_noticer_split.png), [separate FP sets](figures/fig3_fp_by_signature.png).", "",
               "## alternative explanations", "",
-              "Victim investigation capacity: compare owners matched on logging and response staff; an ownership difference persisting after matching would distinguish the ownership thesis.", "",
-              "Journalist interest: compare otherwise similar incidents with equal publicity opportunities; notice following coverage rather than owner response would support this rival.", "",
-              "Incident severity: match incidents on affected assets, duration and operational impact; differences explained by severity would weaken the ownership thesis.", "",
-              "These are prospective distinguishing observations, not effects estimated by the three-arm table. [Plan](ANALYSIS_PLAN.md).", "",
+              "Match owner logging and response capacity to test the ownership thesis.", "",
+              "Match publicity opportunities to distinguish journalist interest.", "",
+              "Match assets, duration and impact to distinguish incident severity.", "",
+              "These are prospective comparisons. [Plan](ANALYSIS_PLAN.md).", "",
               "## limitations", "", "| Limitation | Consequence |", "| --- | --- |",
               "| Partial source-selected footprints | Full-inventory exposure is unidentified. |",
               "| Shared disclosure anchors | Headline exposure is not private detection latency. |",
@@ -85,7 +86,12 @@ def main():
               "## what a real instrument needs", "",
               "Record UTC activity, operator awareness, attribution and public disclosure separately. Preserve complete actor chronology and matched manual-human controls. Freeze rules before held-out evaluation. Keep a source ledger and response records. [Proposal](M3_BRIEF.md).", "",
               "The separate honeypot keeps controlled-probe exclusions and completed observation. It does not establish agent identity. [Evidence](honeypot/README.md). Acceptance uses registered v3 corpus gates; passing them is not proof of detector validity. [Gate](analysis/acceptance.py).", ""]
-    (ROOT / "WRITEUP.md").write_text("\n".join(lines) + e1_section(ROOT), encoding="utf-8")
+    text = "\n".join(lines) + identification_section(ROOT) + e1_section(ROOT)
+    text = text.replace("# Exposure before public disclosure", "# Footprint-to-disclosure intervals")
+    text = text.replace("| Exposure |", "| Footprint-to-disclosure interval |")
+    text = text.replace("Median exposure", "Median footprint-to-disclosure interval").replace("Exposure min", "Interval min")
+    text = text.replace("-day exposure median", "-day footprint-to-disclosure median")
+    (ROOT / "WRITEUP.md").write_text(text, encoding="utf-8")
     print("WRITEUP.md generated from v3 measurements.")
 
 

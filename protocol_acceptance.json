@@ -187,6 +187,11 @@
     ],
     "scope": "Hand-written controls test implementation capability, not detector specificity or deployment performance."
   },
+  "identifiability": {
+    "status": "PASS",
+    "verdict": "site-level detection timing not identifiable",
+    "scope": "Artifact and verdict presence; not a research-performance gate."
+  },
   "failed_preservation_gates": [],
   "b1_n": 7,
   "working_byte_hashes_match_original": {

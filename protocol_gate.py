@@ -16,6 +16,22 @@ def canonical_hash(path: Path) -> str:
     return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 
 
+def numeric_claims(text: str) -> set[str]:
+    """Numbers in prose/tables, excluding Markdown link targets."""
+    text = re.sub(r"\]\([^)]*\)", "]", text)
+    return set(re.findall(r"(?<![\w])[-+]?\d+(?:\.\d+)?", text))
+
+
+def identification_gate(root: Path) -> dict:
+    try:
+        result = json.loads((root / "data/identifiability.json").read_text(encoding="utf-8"))
+        passed = isinstance(result.get("verdict"), str) and bool(result["verdict"])
+        return {"status": "PASS" if passed else "FAIL", "verdict": result.get("verdict"),
+                "scope": "Artifact and verdict presence; not a research-performance gate."}
+    except (OSError, ValueError):
+        return {"status": "NOT_RUN", "reason": "Identifiability artifact absent or invalid"}
+
+
 def section(text: str, heading: str) -> str:
     start = text.index(f"## {heading}\n")
     ends = [p for p in (text.find('\n## ', start + 1), text.find('\n<div ', start + 1)) if p != -1]
@@ -74,7 +90,10 @@ def evaluate(root: Path) -> dict:
             archived = root / preservation_paths.get(name, name)
             original = archived.read_bytes().replace(b"\r\n", b"\n")
             current = (root / name).read_bytes().replace(b"\r\n", b"\n")
-            return canonical_hash(archived) == digest and (name not in preservation_paths or current.startswith(original))
+            # The user authorized prose restructuring. Preserve the archived bytes and
+            # all original numeric claims rather than require the old prose as a prefix.
+            return canonical_hash(archived) == digest and (name not in preservation_paths or
+                    numeric_claims(original.decode("utf-8")) <= numeric_claims(current.decode("utf-8")))
         gates["controlling_files_preserved"] = all(preserved(name, expected["digest"])
                                                   for name, expected in evidence["canonical_utf8_lf_sha256"].items())
         gates["supplied_snapshot_preserved"] = all(canonical_hash(root / name) == expected["digest"]
@@ -105,6 +124,7 @@ def evaluate(root: Path) -> dict:
                 "computed_by": "protocol_gate.py", "preservation_gates": gates,
                 "research_gates": research,
                 "indicator_capability": self_test(root),
+                "identifiability": identification_gate(root),
                 "failed_preservation_gates": [name for name, passed in gates.items() if not passed], "b1_n": len(rows),
                 "working_byte_hashes_match_original": {name: hashlib.sha256((root / preservation_paths.get(name, name)).read_bytes()).hexdigest() == expected["digest"] for name, expected in evidence["sha256"].items()},
                 "preservation_paths": preservation_paths,

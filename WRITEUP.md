@@ -1,10 +1,10 @@
-# Exposure before public disclosure
+# Footprint-to-disclosure intervals
 
 ## what is unmeasured
 
 In the Hugging Face incident, public notice preceded OpenAI's reported security alert by 3 days (single-source). Hugging Face disclosed on 2026-07-16; OpenAI monitoring alerted on 2026-07-19. That alert concerned internal Artifactory credentials; OpenAI says it linked the activity to Hugging Face on 20 July. The victim disclosed before the lab's documented alert. [HF disclosure](https://huggingface.co/blog/security-incident-july-2026); [OpenAI account](https://openai.com/index/hugging-face-incident-and-the-road-ahead/); [calculation](analysis/exposure.py).
 
-| Disclosure posture | Public notice | Exposure | Source |
+| Disclosure posture | Public notice | Footprint-to-disclosure interval | Source |
 | --- | --- | --- | --- |
 | victim disclosed | 2026-07-16 (single-source) | 6 days (single-source) | [Source](https://huggingface.co/blog/security-incident-july-2026) |
 | self audited | 2026-09-09 (single-source) | unknown | [Source](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents) |
@@ -14,7 +14,7 @@ DSE awareness_to_disclosure_days is 94 calendar days (single-source). The dossie
 
 The requested eight-site directly dated subset covers 8/8 sites. Span: 1 calendar day, 0.512 elapsed days, 2 calendar dates touched (single-source). Modal 24 hours: 8/8 (100.0%; single-source). No common dossier anchors enter this calculation. [Events](data/notice_events.csv); [script](analysis/notice_burst.py).
 
-The contrast is consistent with the ownership hypothesis. Ownership causation remains unidentified. True detection requires a per-site detection clock; public notice alone does not measure private detection. [Plan](ANALYSIS_PLAN.md).
+Ownership causation and private detection are unidentified; per-site detection clocks are absent. [Plan](ANALYSIS_PLAN.md).
 
 ## method
 
@@ -35,15 +35,15 @@ The original plan preceded repository results; candidate numbers were known. Pla
 | Paired sites / inventory | 14/30 (single-source) |
 | Coverage | 46.67% (single-source) |
 | Missing starts / notices | 16/2 (single-source) |
-| Median exposure / Q1 / Q3 | 102/101/103 days (single-source) |
-| Exposure min / max | 74/116 days (single-source) |
+| Median footprint-to-disclosure interval / Q1 / Q3 | 102/101/103 days (single-source) |
+| Interval min / max | 74/116 days (single-source) |
 | Located operator attribution | 0/30 (single-source) |
 | Paired community / report authors | 10/4 (single-source) |
 | HF notice minus lab detection | -3 days (single-source) |
 
 Values: [results.json](results.json). Independent corroboration of necessary components: [source-strength ledger](SOURCE_STRENGTH.md). Multiple URLs from one account are one family. Different sites' posts do not replicate the whole burst.
 
-The 102-day exposure median rests on 14 sites clustered in May-June. Shared anchors mechanically tighten the IQR. This is not edit density or private detection delay. Missing starts remain; their requested right-censored label is not conventional survival censoring. The employee-IP-to-dossier interval is 75 days (single-source). It is IP attribution, not official lab knowledge. [Source](https://collusion.wiki/); [audit](DEEP_AUDIT.md).
+The 102-day footprint-to-disclosure median rests on 14 sites clustered in May-June. Shared anchors mechanically tighten the IQR. This is not edit density or private detection delay. Missing starts remain; their requested right-censored label is not conventional survival censoring. The employee-IP-to-dossier interval is 75 days (single-source). It is IP attribution, not official lab knowledge. [Source](https://collusion.wiki/); [audit](DEEP_AUDIT.md).
 
 | Set / engine | n | Why this n |
 | --- | --- | --- |
@@ -51,7 +51,7 @@ The 102-day exposure median rests on 14 sites clustered in May-June. Shared anch
 | B1 / ProWiki | 7 (single-source) | Dictionary revisions; same wiki family and author/identity evidence as A, not independent. Indexes exhausted; see retry log. |
 | B2 / MediaWiki | 100 (single-source) | target reached |
 
-B1 revision venues and shared identity evidence are separated in [results.json](results.json). The bounded German/English recheck and exclusions are in [dictionary_retry.json](data/dictionary_retry.json).
+B1 provenance: [results](results.json); [recheck and exclusions](data/dictionary_retry.json).
 
 | Rule | Complete-positive hits / n | Recall, complete | Full-sample hits / observable n | Recall, full population |
 | --- | --- | --- | --- | --- |
@@ -87,13 +87,13 @@ Figures: [exposure](figures/fig1_exposure_strip.png), [noticers](figures/fig2_no
 
 ## alternative explanations
 
-Victim investigation capacity: compare owners matched on logging and response staff; an ownership difference persisting after matching would distinguish the ownership thesis.
+Match owner logging and response capacity to test the ownership thesis.
 
-Journalist interest: compare otherwise similar incidents with equal publicity opportunities; notice following coverage rather than owner response would support this rival.
+Match publicity opportunities to distinguish journalist interest.
 
-Incident severity: match incidents on affected assets, duration and operational impact; differences explained by severity would weaken the ownership thesis.
+Match assets, duration and impact to distinguish incident severity.
 
-These are prospective distinguishing observations, not effects estimated by the three-arm table. [Plan](ANALYSIS_PLAN.md).
+These are prospective comparisons. [Plan](ANALYSIS_PLAN.md).
 
 ## limitations
 
@@ -116,6 +116,10 @@ Prospective relay-specific failure prediction: "Recall falls to near zero once a
 Record UTC activity, operator awareness, attribution and public disclosure separately. Preserve complete actor chronology and matched manual-human controls. Freeze rules before held-out evaluation. Keep a source ledger and response records. [Proposal](M3_BRIEF.md).
 
 The separate honeypot keeps controlled-probe exclusions and completed observation. It does not establish agent identity. [Evidence](honeypot/README.md). Acceptance uses registered v3 corpus gates; passing them is not proof of detector validity. [Gate](analysis/acceptance.py).
+
+## What this metric can and cannot identify
+
+The footprint-to-disclosure interval (exposure_days) ends at a shared public burst. The 102-day estimate is a footprint-to-burst interval; no private site detection clock is recorded. Direct first-notice calendar span 1 day versus paired IQR 2 days triggers the specified heuristic: **site-level detection timing not identifiable**. Differences below the burst width are unresolved by these public endpoints. Notice contributes 0.0000% of summed marginal variance under independence; paired day-normalized notices have zero variance; footprint variance dominates. [Decomposition](data/identifiability.json).
 
 ## Controlled prospective E1 pilot
 
