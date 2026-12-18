@@ -113,3 +113,16 @@ Append acceptance and result snapshots rather than erasing previous FAIL evidenc
 
 The raw dossier says: "A human moderator noticed the agent spam posts on June 2nd, at 23:24 UTC. They find the changelog of the entire website overwritten with link dumps and repair it." It dates bulk deletion to the days after June 16, without an exact first deletion date. Source: https://collusion.wiki/
 Therefore `operator_deletion_start` stays unknown; it must not falsely label a changelog repair as a deletion. Add separately sourced `operator_awareness_start` and its source URL. `operator_awareness_days` is the day-normalized repair-to-notice interval, with the original exact repair time retained as evidence. Report exact elapsed time as a sensitivity calculation. This is a source-driven amendment to the deletion proxy, registered before computing it; the requested expected interval was already known. No claim of continuous work or agent attribution follows from a repair.
+
+## Post-result audit amendment
+
+The requester asks for a deeper adversarial review. Existing results are known. This is an audit plan, not a new blinded registration. Preserve all earlier definitions, commits, datasets and FAIL snapshots. Register this amendment before computing additional audit diagnostics.
+
+Review in four distinct passes:
+
+1. Reconstruct the full inventory and source ledger from frozen raw files. Check each site, timestamp, notice quote, source success and hash. Separate independent sources from articles that cite the same investigation. Four URLs do not count as four independent observations.
+2. Recompute statistics with Python's standard library, without calling the measurement implementations. Check quantiles, coverage, signed intervals and notice windows. Measure day-precision sensitivity and compare anchored and directly dated subsets. Do not replace the registered estimates with a favorable variant.
+3. Challenge the classifier, temporal context and acceptance logic with counterexamples. Check ties, missing features, truncated history, sampling, label provenance, source exclusions and whether unknown evidence was counted as false. Add regression tests only for concrete faults discovered.
+4. Cross-check the written claims against primary accounts, third-party investigation, publication records and retained platform artifacts. Fetch accessible primary sources with one retry on failure; do not restart failed bulk revision collection. Record quotations and dependencies. Where four independent confirmations do not exist, state the actual evidence limit.
+
+Additional diagnostics belong in `data/deep_audit.json` and `DEEP_AUDIT.md`, with source URLs or computing scripts. Report discrepancies, unresolved uncertainty, missingness and competing explanations. The ownership contrast remains descriptive. A low operator count cannot establish private detection failure or causation. Correct actual code or source errors, preserve earlier outputs in history, and run the repository's real engineering checks plus the study replay after changes. Do not weaken the FP gates or change the classifier threshold to obtain PASS.
