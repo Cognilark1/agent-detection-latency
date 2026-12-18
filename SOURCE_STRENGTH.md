@@ -14,7 +14,7 @@ Count is independent corroboration of every necessary component. It is not a cou
 | anthropic_notice_date | 2026-09-09 | 1 | single-source | Original company publication; onset unknown. |
 | direct_burst_span_days | 1 | 1 | single-source | Each site's focal disclosure has one dated publication. Different sites' publications are components, not independent replications of the burst. |
 | direct_modal_24h_share | 1.0 | 1 | single-source | Each site's focal disclosure has one dated publication. Different sites' publications are components, not independent replications of the burst. |
-| fp_corpus_B1 | 1 | 1 | single-source | Single source-labelled corpus. Human account evidence does not independently prove manual authorship of each save. |
+| fp_corpus_B1 | 7 | 1 | single-source | Dictionary revision bodies; author identity is sourced to a DSE biography shared with A. B1 is not an independent human population. |
 | fp_corpus_B2 | 100 | 1 | single-source | Single source-labelled corpus. Human account evidence does not independently prove manual authorship of each save. |
 | fp_corpus_A | 100 | 1 | single-source | Single source-labelled corpus. Human account evidence does not independently prove manual authorship of each save. |
 

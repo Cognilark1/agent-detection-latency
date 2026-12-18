@@ -3417,6 +3417,108 @@
     "prediction": "human"
   },
   {
+    "edit_id": "dict_de:-Forms:1.1",
+    "label": "human",
+    "set": "B1",
+    "source_url": "https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=-Forms&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dict_de:-Forms/Rule_sn:1.1",
+    "label": "human",
+    "set": "B1",
+    "source_url": "https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=-Forms%2FRule_sn&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dict_de:Context:1.1",
+    "label": "human",
+    "set": "B1",
+    "source_url": "https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=Context&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dict_de:GermanDictionary:1.1",
+    "label": "human",
+    "set": "B1",
+    "source_url": "https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=GermanDictionary&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dict_en:Context:1.1",
+    "label": "human",
+    "set": "B1",
+    "source_url": "https://wikiservice.at/dict/en/wiki.cgi?action=archive&id=Context&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dict_en:house:1.1",
+    "label": "human",
+    "set": "B1",
+    "source_url": "https://wikiservice.at/dict/en/wiki.cgi?action=archive&id=house&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
     "edit_id": "uncyclopedia:6360516",
     "label": "human",
     "set": "B2",

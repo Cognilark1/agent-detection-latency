@@ -6,7 +6,7 @@ Arithmetic consistency is not detector validation or ownership causation. All nu
 
 Exposure median/Q1/Q3: 102/101/103 days (single-source). The full-inventory median remains unidentified. Missing starts outnumber paired sites.
 Direct eight-site burst: 1 calendar day, 0.512 elapsed days; modal 24 hours 8/8 (single-source). No dossier anchors enter this subset.
-First-save control sizes A/B1/B2: 100/1/100 (single-source). They are never pooled for FP statistics.
+First-save control sizes A/B1/B2: 100/7/100 (single-source). They are never pooled for FP statistics.
 
 ## Independent checks
 
@@ -31,6 +31,7 @@ First-save control sizes A/B1/B2: 100/1/100 (single-source). They are never pool
 | five rules s4 descriptive | consistent |
 | separate fp denominators | consistent |
 | first save body hashes | consistent |
+| per rule recall denominators and bounds | consistent |
 | honeypot counts | consistent |
 
 The audit uses a standard-library inventory parser, statistics.quantiles and brute-force temporal windows. It does not call measurement helpers. It checks working raw hashes and the publisher's expanded export checksum.
@@ -44,8 +45,10 @@ Operator attribution counts all inventory sites. Missing footprint dates do not 
 ## Corpus and temporal evidence
 
 Direct revision=1 and oldid=1 probes returned current content. The documented RCS fallback can recover listed version 1.1. A missing version may yield an empty textarea with a fabricated-looking caption; such responses are excluded. [Acquisition](data/fp_corpus_acquisition.json).
-A selects first saves from a documented human account. This creates author and surviving-page selection. B1 is ProWiki; B2 is MediaWiki with weaker registered non-bot proxies. A historical date or present account group cannot prove manual authorship of each save.
+A selects first saves from a documented human account. B1 contains dictionary revisions, not DSE revisions, but shares A's author and DSE identity biography. It is not an independent human baseline. B2 uses weaker registered non-bot proxies. Historical dates and present account groups cannot prove manual authorship of each save. [Bounded recheck](data/dictionary_retry.json).
 Five rules are scored. S4 is descriptive and unmeasured in the FP corpus. S5 is not scored. Sparse first-save history cannot prove S3 absence. Located short intervals are measurable positives; other missing chronology stays unknown. Population rates and observable rates have different denominators. [Scores](data/signature_scores.json).
+
+These are candidate coordination signatures, not a general agent detector. The audit checks per-rule positive recovery on the full sample and complete-evidence subset separately. No independently labelled relay/non-relay split exists, so relay specificity remains unmeasured. [Per-rule recall](data/signature_recall.csv).
 
 ## Source strength and competing explanations
 

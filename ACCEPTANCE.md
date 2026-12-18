@@ -18,6 +18,9 @@ Coverage: 46.67%. Missing starts retained: 16.
 - [x] corpus_body_history_and_account_provenance
 - [x] separate_a_b1_b2_fp_tables
 - [x] per_signature_missing_evidence_not_counted_negative
+- [x] per_signature_recall_with_separate_positive_denominators
+- [x] b1_revision_venue_and_shared_identity_evidence_reported
+- [x] coordination_scope_and_unmeasured_relay_specificity
 - [x] classifier_evaluation_scope_positive_plus_a
 - [x] five_scored_rules_without_s4_or_asn
 - [x] s4_marked_unmeasured_in_fp_corpus

@@ -1,6 +1,6 @@
 {
   "computed_by": "analysis/deep_audit.py",
-  "computed_utc": "2026-12-18T03:00:19.040618+00:00",
+  "computed_utc": "2026-12-18T09:12:55.585211+00:00",
   "baseline_source_url": "https://github.com/Cognilark1/agent-detection-latency/tree/f35e87b4d5979539a2de3e936bfe3f9d04886a78",
   "consistency_checks": {
     "full_inventory": true,
@@ -22,6 +22,7 @@
     "five_rules_s4_descriptive": true,
     "separate_fp_denominators": true,
     "first_save_body_hashes": true,
+    "per_rule_recall_denominators_and_bounds": true,
     "honeypot_counts": true
   },
   "mismatches": {
@@ -34,7 +35,7 @@
   "inventory": {
     "sites": 30,
     "source_url": "https://collusion.wiki/explorer/sites/",
-    "raw_files_checked": 3862,
+    "raw_files_checked": 3893,
     "domain_groups": {
       "prowiki.org": 2,
       "wikiservice.at": 6,
@@ -237,7 +238,7 @@
   ],
   "fp_corpus_sizes": {
     "A": 100,
-    "B1": 1,
+    "B1": 7,
     "B2": 100
   },
   "positive_label_recovery": {

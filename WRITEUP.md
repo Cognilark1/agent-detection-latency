@@ -2,6 +2,8 @@
 
 ## what is unmeasured
 
+In the Hugging Face incident, public notice preceded OpenAI's reported security alert by 3 days (single-source). Hugging Face disclosed on 2026-07-16; OpenAI monitoring alerted on 2026-07-19. That alert concerned internal Artifactory credentials; OpenAI says it linked the activity to Hugging Face on 20 July. The victim disclosed before the lab's documented alert. [HF disclosure](https://huggingface.co/blog/security-incident-july-2026); [OpenAI account](https://openai.com/index/hugging-face-incident-and-the-road-ahead/); [calculation](analysis/exposure.py).
+
 | Disclosure posture | Public notice | Exposure | Source |
 | --- | --- | --- | --- |
 | victim disclosed | 2026-07-16 (single-source) | 6 days (single-source) | [Source](https://huggingface.co/blog/security-incident-july-2026) |
@@ -20,9 +22,9 @@ exposure_days = (t_notice - t_first)/86400. The explorer range start is a docume
 
 The full record contains 18 directly dated sites; eight form the requested primary subset (single-source). Eight is not the total evidence count. HN epoch 1788525032 is 4 September 2026 12:30:32 UTC; 1788528253 is 4 September 13:24:13 UTC. The first item names DSE, fractal and probier. Ludism occurs in the second. [HN 49563657](https://hacker-news.firebaseio.com/v0/item/49563657.json); [HN 49564286](https://hacker-news.firebaseio.com/v0/item/49564286.json).
 
-browse revision=1 and oldid=1 returned current content. The documented RCS fallback recovered listed version 1.1 bodies. Empty unavailable versions were excluded. A uses pre-11-May DSE first saves from independently documented accounts. B1 uses ProWiki dictionaries. B2 uses pre-May MediaWiki saves and weaker non-bot account proxies. These are source-labelled controls; manual authorship is unverified. [Methods](data/fp_corpus_acquisition.json); [collector](analysis/fp_corpus.py).
+browse revision=1 and oldid=1 returned current content. The RCS fallback recovered listed version 1.1 bodies; empty versions were excluded. A uses DSE first saves. B1 revisions come from ProWiki dictionaries; their DSE biography URL supports author identity, not revision venue. A/B1 share author and identity evidence. B2 uses MediaWiki saves with weaker non-bot proxies. Manual authorship is unverified. [Methods](data/fp_corpus_acquisition.json); [dictionary retry](data/dictionary_retry.json).
 
-Five scored rules: S1, S2, S3, S6, S7; threshold 3. S4 is descriptive, unmeasured_in_fp_corpus. S5 stays outside scoring. Isolated first saves do not provide complete actor chronology. Observed short S3 intervals can be positive; missing intervals cannot be false. Report observable denominators and bounds. A/B1/B2 are never pooled. Precision/recall use positives+A only. [Classifier](analysis/signatures.py).
+These are candidate coordination signatures, not an agent detector. The rules cover templates, names, cadence and relay-like content. Five scored rules: S1, S2, S3, S6, S7; threshold 3. S4 is descriptive and unmeasured in controls; S5 stays unscored. Sparse chronology leaves S3 unknown. A/B1/B2 stay separate. Precision/recall use positives+A only. Independent relay/non-relay labels do not exist; coordination specificity is unvalidated. [Signature analysis](analysis/signatures.py).
 
 The original plan preceded repository results; candidate numbers were known. Plan v3 preceded the new method. Earlier FAIL snapshots remain. [Registration](ANALYSIS_PLAN.md); [history](history/acceptance.jsonl).
 
@@ -46,16 +48,28 @@ The 102-day exposure median rests on 14 sites clustered in May-June. Shared anch
 | Set / engine | n | Why this n |
 | --- | --- | --- |
 | A / ProWiki | 100 (single-source) | target reached |
-| B1 / ProWiki | 1 (single-source) | see ordered target logs; no pooling with MediaWiki |
+| B1 / ProWiki | 7 (single-source) | Dictionary revisions; same wiki family and author/identity evidence as A, not independent. Indexes exhausted; see retry log. |
 | B2 / MediaWiki | 100 (single-source) | target reached |
+
+B1 revision venues and shared identity evidence are separated in [results.json](results.json). The bounded German/English recheck and exclusions are in [dictionary_retry.json](data/dictionary_retry.json).
+
+| Rule | Complete-positive hits / n | Recall, complete | Full-sample hits / observable n | Recall, full population |
+| --- | --- | --- | --- | --- |
+| S1 | 8/77 | 10.39% | 9/100 | 9.00% |
+| S2 | 30/77 | 38.96% | 36/100 | 36.00% |
+| S3 | 37/77 | 48.05% | 37/77 | unknown |
+| S6 | 1/77 | 1.30% | 1/100 | 1.00% |
+| S7 | 12/77 | 15.58% | 18/100 | 18.00% |
+
+Full positive sample n=100 (single-source). Each rule keeps its own observable denominator. Missing evidence makes population recall unknown; bounds are in [signature_recall.csv](data/signature_recall.csv). These are source-label recovery rates, not a general agent or coordination validation.
 
 | Set | Rule | FP hits / total n | Observable n | Population FP |
 | --- | --- | --- | --- | --- |
-| B1 | S1 | 0/1 | 1 | 0.0% (single-source) |
-| B1 | S2 | 0/1 | 1 | 0.0% (single-source) |
-| B1 | S3 | 0/1 | 0 | unknown (single-source) |
-| B1 | S6 | 0/1 | 1 | 0.0% (single-source) |
-| B1 | S7 | 0/1 | 1 | 0.0% (single-source) |
+| B1 | S1 | 0/7 | 7 | 0.0% (single-source) |
+| B1 | S2 | 0/7 | 7 | 0.0% (single-source) |
+| B1 | S3 | 0/7 | 0 | unknown (single-source) |
+| B1 | S6 | 0/7 | 7 | 0.0% (single-source) |
+| B1 | S7 | 0/7 | 7 | 0.0% (single-source) |
 | B2 | S1 | 0/100 | 100 | 0.0% (single-source) |
 | B2 | S2 | 0/100 | 100 | 0.0% (single-source) |
 | B2 | S3 | 0/100 | 0 | unknown (single-source) |
@@ -67,7 +81,7 @@ The 102-day exposure median rests on 14 sites clustered in May-June. Shared anch
 | A | S6 | 0/100 | 100 | 0.0% (single-source) |
 | A | S7 | 0/100 | 100 | 0.0% (single-source) |
 
-Positive sample: 100 source-labelled DSE revisions. Complete-evidence positive+A: precision 1, recall 0.06494, F1 0.122; evaluable human n=6 (single-source). Determinate score bounds: precision 1, recall 0.05263, F1 0.1 (single-source). Missing cadence selects the complete subset. Selected authors and proxy labels prevent broad performance claims. [Scores](data/signature_scores.json); [rates](results.json).
+The composite recovers 5/77 complete-evidence positives and misses 72 (single-source). Positive+A: precision 1, recall 0.06494, F1 0.122; only 6 human controls are complete. Determinate score bounds: precision 1, recall 0.05263, F1 0.1 (single-source). High precision does not offset missed positives. Missing cadence selects the complete subset. [Scores](data/signature_scores.json); [rates](results.json).
 
 Figures: [exposure](figures/fig1_exposure_strip.png), [noticers](figures/fig2_noticer_split.png), [separate FP sets](figures/fig3_fp_by_signature.png).
 
@@ -87,13 +101,15 @@ These are prospective distinguishing observations, not effects estimated by the 
 | --- | --- |
 | Partial source-selected footprints | Full-inventory exposure is unidentified. |
 | Shared disclosure anchors | Headline exposure is not private detection latency. |
-| Selected authors and non-bot proxies | FP estimates do not transfer to all human edits. |
+| Shared A/B1 author evidence and weak B2 labels | FP estimates do not establish an independent human baseline. |
 | Sparse actor chronology | S3 population FP remains unknown; S4 is unmeasured in controls. |
 | Single-source dates and unmatched incidents | Official lab knowledge and ownership causation remain unconfirmed. |
 
 ## what would falsify this
 
 The descriptive noticer claim fails if operators supply at least half of independently verified first public notices. A matched prospective comparison can contradict ownership even if this selected split persists. [Criterion](ANALYSIS_PLAN.md).
+
+Prospective relay-specific failure prediction: "Recall falls to near zero once agents stop relaying; the signatures detect the relay, not the agent." This has not been measured here. Independent relay/non-relay labels are required to test it. [Review plan](ANALYSIS_PLAN.md).
 
 ## what a real instrument needs
 
