@@ -231,6 +231,9 @@ class ProtocolTests(unittest.TestCase):
         protocol = "B1_N: 7\nB1_INDEPENDENCE: shared_author_identity_with_A; not_independent_human_baseline\nA/B1 share author and identity evidence."
         writeup = "| B1 / ProWiki | 7 (single-source) | not independent. |\nA/B1 share author and identity evidence."
         self.assertTrue(all(b1_checks(protocol, writeup, result, rows).values()))
+        compact = "\n".join("|".join(cell.strip() for cell in line.split("|")) for line in writeup.splitlines())
+        self.assertTrue(all(b1_checks(protocol, compact, result, rows).values()))
+        self.assertFalse(all(b1_checks(protocol, compact.replace("not independent.", "independent."), result, rows).values()))
         self.assertFalse(all(b1_checks(protocol.replace("B1_N: 7", "B1_N: 1"), writeup, result, rows).values()))
         old = copy.deepcopy(result)
         old["signatures"]["negative_sets"]["B1"]["n"] = 1

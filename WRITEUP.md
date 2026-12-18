@@ -6,11 +6,11 @@
 
 In the Hugging Face incident, public notice preceded OpenAI's reported security alert by 3 days (single-source). Hugging Face disclosed on 2026-07-16; OpenAI monitoring alerted on 2026-07-19. The alert concerned Artifactory credentials; Hugging Face linkage followed on 20 July. [HF disclosure](https://huggingface.co/blog/security-incident-july-2026); [OpenAI account](https://openai.com/index/hugging-face-incident-and-the-road-ahead/); [calculation](analysis/exposure.py).
 
-| Disclosure posture | Public notice | Footprint-to-disclosure interval | Source |
-| --- | --- | --- | --- |
-| victim disclosed | 2026-07-16 (single-source) | 6 days (single-source) | [Source](https://huggingface.co/blog/security-incident-july-2026) |
-| self audited | 2026-09-09 (single-source) | unknown | [Source](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents) |
-| volunteer archaeology | 2026-09-04 (single-source) | 102 days (single-source) | [Source](https://collusion.wiki/explorer/sites/) |
+|Disclosure posture|Public notice|Footprint-to-disclosure interval|Source|
+|---|---|---|---|
+|victim disclosed|2026-07-16 (single-source)|6 days (single-source)|[Source](https://huggingface.co/blog/security-incident-july-2026)|
+|self audited|2026-09-09 (single-source)|unknown|[Source](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents)|
+|volunteer archaeology|2026-09-04 (single-source)|102 days (single-source)|[Source](https://collusion.wiki/explorer/sites/)|
 
 DSE awareness_to_disclosure_days is 94 calendar days (single-source). The dossier dates a changelog repair to 2 June, not first deletion or agent attribution. Exact repair-to-midnight-anchor sensitivity is 93.025 days. [Source](https://collusion.wiki/); [script](analysis/operator_metrics.py).
 
@@ -36,58 +36,58 @@ Registration preceded repository results, with candidate numbers known. Prior FA
 
 ## results
 
-| Measure | Value |
-| --- | --- |
-| Paired sites / inventory | 14/30 (single-source) |
-| Coverage | 46.67% (single-source) |
-| Missing starts / notices | 16/2 (single-source) |
-| Median footprint-to-disclosure interval / Q1 / Q3 | 102/101/103 days (single-source) |
-| Interval min / max | 74/116 days (single-source) |
-| Located operator attribution | 0/30 (single-source) |
-| Paired community / report authors | 10/4 (single-source) |
-| HF notice minus lab detection | -3 days (single-source) |
+|Measure|Value|
+|---|---|
+|Paired sites / inventory|14/30 (single-source)|
+|Coverage|46.67% (single-source)|
+|Missing starts / notices|16/2 (single-source)|
+|Median footprint-to-disclosure interval / Q1 / Q3|102/101/103 days (single-source)|
+|Interval min / max|74/116 days (single-source)|
+|Located operator attribution|0/30 (single-source)|
+|Paired community / report authors|10/4 (single-source)|
+|HF notice minus lab detection|-3 days (single-source)|
 
 [Results](results.json); [source dependencies](SOURCE_STRENGTH.md). One account's URLs form one source family.
 
 The 102-day footprint-to-disclosure median rests on 14 sites clustered in May-June. Shared anchors constrain interpretation; missing origins are not conventional censoring. The employee-IP-to-dossier interval is 75 days (single-source). It is IP attribution, not official lab knowledge. [Source](https://collusion.wiki/); [audit](DEEP_AUDIT.md).
 
-| Set / engine | n | Why this n |
-| --- | --- | --- |
-| A / ProWiki | 100 (single-source) | target reached |
-| B1 / ProWiki | 7 (single-source) | Dictionary revisions; shared author/identity evidence with A, not independent; indexes exhausted. |
-| B2 / MediaWiki | 100 (single-source) | target reached |
+|Set / engine|n|Why this n|
+|---|---|---|
+|A / ProWiki|100 (single-source)|target reached|
+|B1 / ProWiki|7 (single-source)|Dictionary revisions; shared author/identity evidence with A, not independent; indexes exhausted.|
+|B2 / MediaWiki|100 (single-source)|target reached|
 
 [B1 provenance](results.json); [exclusions](data/dictionary_retry.json).
 
 B1 is a **single-author control**: n=7, one identified author (HelmutLeitner), not a population. A/B1 share author and identity evidence. Identity attribution does not prove manual authorship of every revision. [Identity and revision sources](data/b1_control_v5.json).
 
-| Rule | Complete-positive hits / n | Recall, complete | Full-sample hits / observable n | Recall, full population |
-| --- | --- | --- | --- | --- |
-| S1 | 8/77 | 10.39% | 9/100 | 9.00% |
-| S2 | 30/77 | 38.96% | 36/100 | 36.00% |
-| S3 | 37/77 | 48.05% | 37/77 | unknown |
-| S6 | 1/77 | 1.30% | 1/100 | 1.00% |
-| S7 | 12/77 | 15.58% | 18/100 | 18.00% |
+|Rule|Complete-positive hits / n|Recall, complete|Full-sample hits / observable n|Recall, full population|
+|---|---|---|---|---|
+|S1|8/77|10.39%|9/100|9.00%|
+|S2|30/77|38.96%|36/100|36.00%|
+|S3|37/77|48.05%|37/77|unknown|
+|S6|1/77|1.30%|1/100|1.00%|
+|S7|12/77|15.58%|18/100|18.00%|
 
 Full positive sample n=100 (single-source). Denominators are rule-specific; missingness leaves population recall unknown. [Bounds](data/signature_recall.csv). These measure source-label recovery.
 
-| Set | Rule | FP hits / total n | Observable n | Population FP |
-| --- | --- | --- | --- | --- |
-| B1 | S1 | 0/7 | 7 | 0.0% (single-source) |
-| B1 | S2 | 0/7 | 7 | 0.0% (single-source) |
-| B1 | S3 | 0/7 | 0 | unknown (single-source) |
-| B1 | S6 | 0/7 | 7 | 0.0% (single-source) |
-| B1 | S7 | 0/7 | 7 | 0.0% (single-source) |
-| B2 | S1 | 0/100 | 100 | 0.0% (single-source) |
-| B2 | S2 | 0/100 | 100 | 0.0% (single-source) |
-| B2 | S3 | 0/100 | 0 | unknown (single-source) |
-| B2 | S6 | 0/100 | 100 | 0.0% (single-source) |
-| B2 | S7 | 0/100 | 100 | 0.0% (single-source) |
-| A | S1 | 2/100 | 100 | 2.0% (single-source) |
-| A | S2 | 0/100 | 100 | 0.0% (single-source) |
-| A | S3 | 6/100 | 6 | unknown (single-source) |
-| A | S6 | 0/100 | 100 | 0.0% (single-source) |
-| A | S7 | 0/100 | 100 | 0.0% (single-source) |
+|Set|Rule|FP hits / total n|Observable n|Population FP|
+|---|---|---|---|---|
+|B1|S1|0/7|7|0.0% (single-source)|
+|B1|S2|0/7|7|0.0% (single-source)|
+|B1|S3|0/7|0|unknown (single-source)|
+|B1|S6|0/7|7|0.0% (single-source)|
+|B1|S7|0/7|7|0.0% (single-source)|
+|B2|S1|0/100|100|0.0% (single-source)|
+|B2|S2|0/100|100|0.0% (single-source)|
+|B2|S3|0/100|0|unknown (single-source)|
+|B2|S6|0/100|100|0.0% (single-source)|
+|B2|S7|0/100|100|0.0% (single-source)|
+|A|S1|2/100|100|2.0% (single-source)|
+|A|S2|0/100|100|0.0% (single-source)|
+|A|S3|6/100|6|unknown (single-source)|
+|A|S6|0/100|100|0.0% (single-source)|
+|A|S7|0/100|100|0.0% (single-source)|
 
 The composite recovers 5/77 complete-evidence positives and misses 72 (single-source). Positive+A: precision 1, recall 0.06494, F1 0.122; only 6 human controls are complete. Determinate score bounds: precision 1, recall 0.05263, F1 0.1 (single-source). S3 is low-observability: unavailable in A 94/100 and B2 100/100; completeness selects the cohort. [Scores](data/signature_scores.json); [rates](results.json).
 
@@ -105,13 +105,13 @@ These are prospective comparisons. [Plan](ANALYSIS_PLAN.md).
 
 ## limitations
 
-| Limitation | Consequence |
-| --- | --- |
-| Partial source-selected footprints | Full-inventory interval is unidentified. |
-| Shared disclosure anchors | Shared publication clocks measure disclosure, not private detection. |
-| Shared A/B1 author evidence and weak B2 labels | FP estimates do not establish an independent human baseline. |
-| Sparse actor chronology | S3 population FP remains unknown; S4 is unmeasured in controls. |
-| Single-source dates and unmatched incidents | Official lab knowledge and ownership causation remain unconfirmed. |
+|Limitation|Consequence|
+|---|---|
+|Partial source-selected footprints|Full-inventory interval is unidentified.|
+|Shared disclosure anchors|Shared publication clocks measure disclosure, not private detection.|
+|Shared A/B1 author evidence and weak B2 labels|FP estimates do not establish an independent human baseline.|
+|Sparse actor chronology|S3 population FP remains unknown; S4 is unmeasured in controls.|
+|Single-source dates and unmatched incidents|Official lab knowledge and ownership causation remain unconfirmed.|
 
 ## what would falsify this
 
@@ -135,11 +135,11 @@ Known-origin KM median: 101 days versus complete-case 102: first survival crossi
 
 Seeded percentile bootstrap (10000, seed 20261218): median 95% bounds 101.0000–103.0000 days; coverage 0.3000–0.6333. Wilson E1 recall/FPR: 0.0000–0.0370; specificity 0.9630–1.0000. E1 precision is undefined; original one-sided FPR upper 0.03 remains alongside.
 
-| Composite, threshold 3 | TP/FN/FP/TN | Precision 95% | Recall 95% | S3 observability |
-| --- | --- | --- | --- | --- |
-| with_s3_complete | 5/72/0/6 | 0.5655–1.0000 | 0.0281–0.1432 | Low: A 94/100, B2 100/100 missing |
-| without_s3_same_cohort | 3/74/0/6 | 0.4385–1.0000 | 0.0133–0.1084 | Low: A 94/100, B2 100/100 missing |
-| without_s3_four_rule_observable | 3/97/0/100 | 0.4385–1.0000 | 0.0103–0.0845 | Low: A 94/100, B2 100/100 missing |
+|Composite, threshold 3|TP/FN/FP/TN|Precision 95%|Recall 95%|S3 observability|
+|---|---|---|---|---|
+|with_s3_complete|5/72/0/6|0.5655–1.0000|0.0281–0.1432|Low: A 94/100, B2 100/100 missing|
+|without_s3_same_cohort|3/74/0/6|0.4385–1.0000|0.0133–0.1084|Low: A 94/100, B2 100/100 missing|
+|without_s3_four_rule_observable|3/97/0/100|0.4385–1.0000|0.0103–0.0845|Low: A 94/100, B2 100/100 missing|
 
 Without-S3 results are post-hoc; the frozen threshold remains. Intervals are conditional: repeated task scaffolds, shared anchors and selected labels violate independence. [Analysis](data/uncertainty.json).
 
@@ -147,16 +147,16 @@ Without-S3 results are post-hoc; the frozen threshold remains. Intervals are con
 
 E1 contains 200 sessions: 100 Qwen2.5-7B/Mistral-7B probes and 100 scripted controls, run on Molab. The three indicators and threshold two were frozen before collection. 198 sessions submitted reports; two positive sessions exhausted the token/tool budget and remain in the denominator.
 
-| Pilot measure | Value |
-| --- | --- |
-| TP / FN / FP / TN | 0 / 100 / 0 / 100 |
-| Test prevalence | 50.00% |
-| Precision at test prevalence | undefined |
-| Precision reweighted to 0.1% | undefined |
-| Recall | 0.00% |
-| FPR point / one-sided upper | 0.00% / 3.00% |
-| Precision at FPR upper bound | 0.00% |
-| Conservative E1 gate | FAIL |
+|Pilot measure|Value|
+|---|---|
+|TP / FN / FP / TN|0 / 100 / 0 / 100|
+|Test prevalence|50.00%|
+|Precision at test prevalence|undefined|
+|Precision reweighted to 0.1%|undefined|
+|Recall|0.00%|
+|FPR point / one-sided upper|0.00% / 3.00%|
+|Precision at FPR upper bound|0.00%|
+|Conservative E1 gate|FAIL|
 
 ### E1 diagnosis
 
@@ -174,12 +174,12 @@ Rule fix for a new study: replace style-only indicators with task-matched action
 
 Post-hoc audit, not a re-run. All implementations pass positive and negative controls. F1a-literal ignores structured error fields. Frozen 0/200 measures absent text indicators; general detector weakness is uninterpretable from this result.
 
-| Measure | Frozen E1, literal | E1-B, structural (post-hoc) |
-| --- | --- | --- |
-| TP/FN/FP/TN | 0/100/0/100 | 0/100/0/100 |
-| Recall | 0.00% | 0.00% |
-| Error indicator firings / 200 | 0/200 | 55/200 |
-| Status | FAIL, unchanged | Post-hoc sensitivity |
+|Measure|Frozen E1, literal|E1-B, structural (post-hoc)|
+|---|---|---|
+|TP/FN/FP/TN|0/100/0/100|0/100/0/100|
+|Recall|0.00%|0.00%|
+|Error indicator firings / 200|0/200|55/200|
+|Status|FAIL, unchanged|Post-hoc sensitivity|
 
 [Controls and E1-B](experiments/e1_local/instrument_capability.json).
 
@@ -191,15 +191,15 @@ Precision is undefined without alerts. Scripted controls replace unavailable ver
 
 E1b uses four revision rules S1/S2/S3/S7, with S6 retained as descriptive. It does not re-run the three-indicator session E1. Missing rules leave the proportional denominator; fewer than two observable rules cause abstention. S3 remains low-observability in A 94/100 and B2 100/100.
 
-| Variant / unit | TP / FN / FP / TN | Recall | Precision | Status |
-| --- | --- | --- | --- | --- |
-| E1 (frozen session pilot) | 0 / 100 / 0 / 100 | 0.0 | None | FAIL |
-| E1b (post-hoc four-rule revision sensitivity) | 29 / 71 / 0 / 100 | 0.29 | 1.0 | POST_HOC_NOT_VALIDATED |
+|Variant / unit|TP / FN / FP / TN|Recall|Precision|Status|
+|---|---|---|---|---|
+|E1 (frozen session pilot)|0 / 100 / 0 / 100|0.0|None|FAIL|
+|E1b (post-hoc four-rule revision sensitivity)|29 / 71 / 0 / 100|0.29|1.0|POST_HOC_NOT_VALIDATED|
 
-| Revision operating point | Scored rules | TP / agent n | Recall (determinate) | FP / A n | Abstained agents |
-| --- | --- | --- | --- | --- | --- |
-| 0.5 | 4 | 29/100 | 0.29 | 0/100 | 0 |
-| 0.6 | 4 | 10/100 | 0.1 | 0/100 | 0 |
-| fixed-3 | 5 | 5/100 | 0.05263157894736842 | 0/100 | 5 |
+|Revision operating point|Scored rules|TP / agent n|Recall (determinate)|FP / A n|Abstained agents|
+|---|---|---|---|---|---|
+|0.5|4|29/100|0.29|0/100|0|
+|0.6|4|10/100|0.1|0/100|0|
+|fixed-3|5|5/100|0.05263157894736842|0/100|5|
 
 The fixed-3 row keeps the frozen five-rule score bounds; it is not a threshold-only comparison with the four-rule variants. A, B1 and B2 remain separate. B1 is a single-author control, not a population. These are same-data source-label recovery rates, not deployment recall or validation of agent identity. [Replay and full scores](data/e1b_revisions.json).

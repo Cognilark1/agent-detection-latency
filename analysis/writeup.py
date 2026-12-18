@@ -15,6 +15,15 @@ def value(number):
     return "unknown" if number is None else f"{number:.4g}" if isinstance(number, (int, float)) else str(number)
 
 
+def compact_tables(text: str) -> str:
+    """Preserve Markdown cells while avoiding whitespace-only table tokens."""
+    return "\n".join(
+        "|".join(cell.strip() for cell in line.split("|"))
+        if line.startswith("|") and line.endswith("|") else line
+        for line in text.splitlines()
+    ) + "\n"
+
+
 def main():
     r = json.loads((ROOT / "results.json").read_text(encoding="utf-8"))
     p = r["notice_burst"]["primary_eight_site_direct_notices"]
@@ -94,7 +103,7 @@ def main():
     text = text.replace("| Exposure |", "| Footprint-to-disclosure interval |")
     text = text.replace("Median exposure", "Median footprint-to-disclosure interval").replace("Exposure min", "Interval min")
     text = text.replace("-day exposure median", "-day footprint-to-disclosure median")
-    (ROOT / "WRITEUP.md").write_text(augment(text, ROOT), encoding="utf-8")
+    (ROOT / "WRITEUP.md").write_text(compact_tables(augment(text, ROOT)), encoding="utf-8")
     print("WRITEUP.md generated from v3 measurements.")
 
 

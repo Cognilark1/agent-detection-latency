@@ -80,6 +80,7 @@ def build(root: Path, *, drop_s6: bool = False) -> dict:
     source_paths = ("data/signature_scores.json", "results.json", "experiments/e1_local/e1_report.json")
     report = {"analysis": "post-hoc, same retained evidence; no new acquisition", "computed_by": "analysis/recall_v5.py",
               "source_sha256": {p: hashlib.sha256((root / p).read_bytes()).hexdigest() for p in source_paths},
+              "source_canonical_sha256": {p: hashlib.sha256((root / p).read_bytes().replace(b"\r\n", b"\n")).hexdigest() for p in source_paths},
               "scored_rules": rules, "s3_observability": "low: unavailable in A 94/100 and B2 100/100; unknown rules excluded only in proportional variants",
               "S6": {"role": "descriptive" if drop_s6 else "scored", "published_hits": results["signatures"]["per_signature_recall"]["S6"]["true_positives"],
                      "published_agent_n": results["signatures"]["sampled_agent_n"]},
@@ -98,6 +99,12 @@ def build(root: Path, *, drop_s6: bool = False) -> dict:
                       for r in rows if r["set"] in ("positive", "A")]
         report["matched_four_rule_fixed3_observed_hits"] = metrics(four_fixed)
     return report
+
+
+def same_recorded(fresh: dict, recorded: dict) -> bool:
+    """Keep acquisition byte hashes; compare canonical source content across OSes."""
+    return ({k: v for k, v in fresh.items() if k != "source_sha256"} ==
+            {k: v for k, v in recorded.items() if k != "source_sha256"})
 
 
 def report_section(root: Path) -> str:
