@@ -1,23 +1,32 @@
 [
   {
     "repository": "actions/checkout",
-    "tag": "v4",
-    "commit": "11d5960a326750d5838078e36cf38b85af677262",
-    "source_url": "https://api.github.com/repos/actions/checkout/git/ref/tags/v4",
-    "fetch_utc": "2026-12-18T00:29:53.415350+00:00"
+    "tag": "v7.0.1",
+    "commit": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+    "source_url": "https://api.github.com/repos/actions/checkout/git/ref/tags/v7.0.1",
+    "runtime": "node24",
+    "runtime_source_url": "https://api.github.com/repos/actions/checkout/contents/action.yml?ref=3d3c42e5aac5ba805825da76410c181273ba90b1",
+    "release_source_url": "https://github.com/actions/checkout/releases/tag/v7.0.1",
+    "fetch_utc": "2026-12-18T01:32:36.283420+00:00"
   },
   {
     "repository": "actions/setup-python",
-    "tag": "v5",
-    "commit": "a26af69be951a213d495a4c3e4e4022e16d87065",
-    "source_url": "https://api.github.com/repos/actions/setup-python/git/ref/tags/v5",
-    "fetch_utc": "2026-12-18T00:29:54.589196+00:00"
+    "tag": "v7.1.0",
+    "commit": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+    "source_url": "https://api.github.com/repos/actions/setup-python/git/ref/tags/v7.1.0",
+    "runtime": "node24",
+    "runtime_source_url": "https://api.github.com/repos/actions/setup-python/contents/action.yml?ref=6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+    "release_source_url": "https://github.com/actions/setup-python/releases/tag/v7.1.0",
+    "fetch_utc": "2026-12-18T01:32:37.815558+00:00"
   },
   {
     "repository": "actions/upload-artifact",
-    "tag": "v4",
-    "commit": "ea165f8d65b6e75b540449e92b4886f43607fa02",
-    "source_url": "https://api.github.com/repos/actions/upload-artifact/git/ref/tags/v4",
-    "fetch_utc": "2026-12-18T00:29:55.632535+00:00"
+    "tag": "v7.0.2",
+    "commit": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+    "source_url": "https://api.github.com/repos/actions/upload-artifact/git/ref/tags/v7.0.2",
+    "runtime": "node24",
+    "runtime_source_url": "https://api.github.com/repos/actions/upload-artifact/contents/action.yml?ref=cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+    "release_source_url": "https://github.com/actions/upload-artifact/releases/tag/v7.0.2",
+    "fetch_utc": "2026-12-18T01:32:39.462874+00:00"
   }
 ]
