@@ -56,10 +56,15 @@ def evaluate(root: Path) -> dict:
         evidence = json.loads((root / "protocol_evidence.json").read_text(encoding="utf-8"))
         original = (root / "protocol_original/PROTOCOL.md").read_text(encoding="utf-8")
         gates = b1_checks(protocol, writeup, results, rows)
-        gates["controlling_files_preserved"] = all(canonical_hash(root / name) == expected
+        gates["controlling_files_preserved"] = all(canonical_hash(root / name) == expected["digest"]
                                                   for name, expected in evidence["canonical_utf8_lf_sha256"].items())
-        gates["supplied_snapshot_preserved"] = all(canonical_hash(root / name) == expected
+        gates["supplied_snapshot_preserved"] = all(canonical_hash(root / name) == expected["digest"]
                                                   for name, expected in evidence["supplied_snapshot_canonical_sha256"].items())
+        gates["hash_records_identify_prior_commits"] = all(
+            bool(re.fullmatch(r"[0-9a-f]{40}", record["recorded_in_commit"]))
+            and bool(re.fullmatch(r"[0-9a-f]{40}", record["content_commit"]))
+            for group in ("sha256", "canonical_utf8_lf_sha256", "supplied_snapshot_canonical_sha256")
+            for record in evidence[group].values())
         gates["eight_protocol_pages"] = protocol.count('<div style="break-before:page"></div>') == 7
         for heading in ("Four observers, not four names for disclosure", "Observability at the point of capture", "Adversarial review", "Falsification and scope"):
             gates[f"preserved_{heading}"] = section(protocol, heading) == section(original, heading)
@@ -72,13 +77,25 @@ def evaluate(root: Path) -> dict:
         gates["e2_inventory_prerequisite_explicit"] = "70 published / 30 held_back" in protocol and "This inventory does not exist here" in protocol
         gates["authorisation_limit_in_abstract"] = "Authorisation is not a behavioural property." in protocol.split("## Kill list")[0]
         gates["not_detector_before_e1_passes"] = "Not a detector before E1 passes." in protocol
-        return {"status": "PASS" if all(gates.values()) else "FAIL", "computed_by": "protocol_gate.py", "gates": gates,
-                "failed_gates": [name for name, passed in gates.items() if not passed], "b1_n": len(rows),
-                "working_byte_hashes_match_original": {name: hashlib.sha256((root / name).read_bytes()).hexdigest() == expected for name, expected in evidence["sha256"].items()},
-                "scope": "Protocol consistency and preservation only; not E1/E2 validation"}
+        return {"preservation": "PASS" if all(gates.values()) else "FAIL", "research": "NOT_RUN",
+                "computed_by": "protocol_gate.py", "preservation_gates": gates,
+                "research_gates": research_not_run(),
+                "failed_preservation_gates": [name for name, passed in gates.items() if not passed], "b1_n": len(rows),
+                "working_byte_hashes_match_original": {name: hashlib.sha256((root / name).read_bytes()).hexdigest() == expected["digest"] for name, expected in evidence["sha256"].items()},
+                "scope": "Preservation covers integrity, provenance and document consistency. No experiment is evaluated; research is NOT_RUN."}
     except (OSError, KeyError, TypeError, ValueError) as error:
-        return {"status": "FAIL", "computed_by": "protocol_gate.py", "failed_gates": ["required_protocol_evidence"],
-                "error": str(error), "scope": "Missing evidence cannot pass the gate"}
+        return {"preservation": "FAIL", "research": "NOT_RUN", "computed_by": "protocol_gate.py",
+                "preservation_gates": {"required_protocol_evidence": False}, "research_gates": research_not_run(),
+                "failed_preservation_gates": ["required_protocol_evidence"],
+                "error": str(error), "scope": "Missing preservation evidence cannot pass. No research evaluation is run."}
+
+
+def research_not_run() -> dict:
+    """This documentary command has no E1/E2 observation inputs."""
+    return {
+        "E1": {"status": "NOT_RUN", "reason": "No 200-session dataset supplied. The pilot alone cannot justify the conservative rare-prevalence gate."},
+        "E2": {"status": "NOT_RUN", "reason": "The 100 distinct signature-family inventory and paired observations do not exist."},
+    }
 
 
 def main() -> None:
@@ -91,7 +108,8 @@ def main() -> None:
     if args.output:
         args.output.write_text(text, encoding="utf-8")
     print(text, end="")
-    raise SystemExit(0 if report["status"] == "PASS" else 1)
+    # CI checks integrity only; exit zero never means a research gate passed.
+    raise SystemExit(0 if report["preservation"] == "PASS" else 1)
 
 
 if __name__ == "__main__":

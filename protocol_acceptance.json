@@ -1,12 +1,14 @@
 {
-  "status": "PASS",
+  "preservation": "PASS",
+  "research": "NOT_RUN",
   "computed_by": "protocol_gate.py",
-  "gates": {
+  "preservation_gates": {
     "b1_count_agrees_across_protocol_writeup_results_and_corpus": true,
     "b1_shared_author_and_nonindependence_in_all_three": true,
     "b1_revision_and_identity_sources_have_separate_roles": true,
     "controlling_files_preserved": true,
     "supplied_snapshot_preserved": true,
+    "hash_records_identify_prior_commits": true,
     "eight_protocol_pages": true,
     "preserved_Four observers, not four names for disclosure": true,
     "preserved_Observability at the point of capture": true,
@@ -20,12 +22,22 @@
     "authorisation_limit_in_abstract": true,
     "not_detector_before_e1_passes": true
   },
-  "failed_gates": [],
+  "research_gates": {
+    "E1": {
+      "status": "NOT_RUN",
+      "reason": "No 200-session dataset supplied. The pilot alone cannot justify the conservative rare-prevalence gate."
+    },
+    "E2": {
+      "status": "NOT_RUN",
+      "reason": "The 100 distinct signature-family inventory and paired observations do not exist."
+    }
+  },
+  "failed_preservation_gates": [],
   "b1_n": 7,
   "working_byte_hashes_match_original": {
     "WRITEUP.md": true,
     "ANALYSIS_PLAN.md": true,
     "results.json": true
   },
-  "scope": "Protocol consistency and preservation only; not E1/E2 validation"
+  "scope": "Preservation covers integrity, provenance and document consistency. No experiment is evaluated; research is NOT_RUN."
 }

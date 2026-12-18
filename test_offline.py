@@ -81,7 +81,11 @@ class E1Tests(unittest.TestCase):
         self.assertEqual(e1.extract(None), [None] * 3)
         self.assertEqual(e1.extract([]), [False] * 3)
         self.assertEqual(e1.extract(["  Great Question! ToolError: ```x```"]), [True] * 3)
-        self.assertEqual(e1.extract(["Toolerror: ```", "```A great question!"]), [False] * 3)
+        self.assertEqual(e1.extract(["Toolerror: ```", "```A great question!"]), [False, True, False])
+        self.assertTrue(e1.score(e1.extract(["ToolError: ```", "```"])))
+        self.assertEqual(e1.extract(["```", "plain prose"]), [False] * 3)
+        self.assertEqual(e1.extract(["great question! plain prose"]), [False, False, True])
+        self.assertFalse(e1.score(e1.extract(["great question! plain prose"])))
         self.assertIsNone(e1.score([True, None, False]))
         self.assertTrue(e1.score([True, True, None]))
         self.assertFalse(e1.score([False, False, None]))
@@ -245,17 +249,29 @@ class ProtocolTests(unittest.TestCase):
                 path = target / name
                 path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_bytes((root / name).read_bytes().replace(b"\r\n", b"\n"))
-            self.assertEqual(protocol_evaluate(target)["status"], "PASS")
+            report = protocol_evaluate(target)
+            self.assertEqual(report["preservation"], "PASS")
+            self.assertEqual(report["research"], "NOT_RUN")
+            self.assertNotIn("status", report)
+            self.assertNotIn("gates", report)
+            self.assertIn("eight_protocol_pages", report["preservation_gates"])
+            self.assertTrue(all(g["status"] == "NOT_RUN" for g in report["research_gates"].values()))
             for name in names:
                 path = target / name
                 path.write_bytes(path.read_bytes().replace(b"\n", b"\r\n"))
-            self.assertEqual(protocol_evaluate(target)["status"], "PASS")
+            self.assertEqual(protocol_evaluate(target)["preservation"], "PASS")
             path = target / "PROTOCOL.md"
             path.write_text(path.read_text(encoding="utf-8").replace("Tenant-scoped case join", "Changed observer record"), encoding="utf-8")
-            self.assertIn("preserved_Four observers, not four names for disclosure", protocol_evaluate(target)["failed_gates"])
+            self.assertIn("preserved_Four observers, not four names for disclosure", protocol_evaluate(target)["failed_preservation_gates"])
             path = target / "results.json"
             path.write_bytes(path.read_bytes() + b" ")
-            self.assertIn("controlling_files_preserved", protocol_evaluate(target)["failed_gates"])
+            self.assertIn("controlling_files_preserved", protocol_evaluate(target)["failed_preservation_gates"])
+
+    def test_missing_documents_do_not_change_research_not_run(self):
+        with tempfile.TemporaryDirectory() as directory:
+            report = protocol_evaluate(Path(directory))
+            self.assertEqual(report["preservation"], "FAIL")
+            self.assertEqual(report["research"], "NOT_RUN")
 
 
 class CLITests(unittest.TestCase):

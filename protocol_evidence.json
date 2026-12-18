@@ -2,22 +2,77 @@
   "source_commit": "a777d500b2d19d420233e7b0b1024ee9043b7799",
   "scope": "Controlling retrospective evidence; no retrospective recomputation",
   "sha256": {
-    "WRITEUP.md": "ad849419a42671248e7cdf30f0f3a344c2c997eeeffcb58724c4630adae5cdf3",
-    "ANALYSIS_PLAN.md": "0b3248b49b33f8700961869b53b2a7e073434322282450c4549f36297dc7aa26",
-    "results.json": "3a5870d943a415b654811a4ed13d9b14fd55b5a790d68aae327973afb1b8c3bf"
+    "WRITEUP.md": {
+      "digest": "ad849419a42671248e7cdf30f0f3a344c2c997eeeffcb58724c4630adae5cdf3",
+      "recorded_in_commit": "b1cd709f448b6c0d0f8bc71b03c29c72f03a0bd7",
+      "content_commit": "50010989f32bbee31cf153e707f92ecfd5f7bde3"
+    },
+    "ANALYSIS_PLAN.md": {
+      "digest": "0b3248b49b33f8700961869b53b2a7e073434322282450c4549f36297dc7aa26",
+      "recorded_in_commit": "b1cd709f448b6c0d0f8bc71b03c29c72f03a0bd7",
+      "content_commit": "a115c9b1e74fbd687577839cfff1872b1a0edba8"
+    },
+    "results.json": {
+      "digest": "3a5870d943a415b654811a4ed13d9b14fd55b5a790d68aae327973afb1b8c3bf",
+      "recorded_in_commit": "b1cd709f448b6c0d0f8bc71b03c29c72f03a0bd7",
+      "content_commit": "50010989f32bbee31cf153e707f92ecfd5f7bde3"
+    }
   },
   "canonical_utf8_lf_sha256": {
-    "WRITEUP.md": "85075fcbee212badbb64aea8a37eca31281fd09d2670948684f3e08008e2957e",
-    "ANALYSIS_PLAN.md": "0b3248b49b33f8700961869b53b2a7e073434322282450c4549f36297dc7aa26",
-    "results.json": "85d06f74be7c6e5bea70f48c57023bb5d42dff3518ec74a7fa42245555701c54"
+    "WRITEUP.md": {
+      "digest": "85075fcbee212badbb64aea8a37eca31281fd09d2670948684f3e08008e2957e",
+      "recorded_in_commit": "9e54c750abb3b253cde666313984c6bfde4a5f99",
+      "content_commit": "50010989f32bbee31cf153e707f92ecfd5f7bde3"
+    },
+    "ANALYSIS_PLAN.md": {
+      "digest": "0b3248b49b33f8700961869b53b2a7e073434322282450c4549f36297dc7aa26",
+      "recorded_in_commit": "9e54c750abb3b253cde666313984c6bfde4a5f99",
+      "content_commit": "a115c9b1e74fbd687577839cfff1872b1a0edba8"
+    },
+    "results.json": {
+      "digest": "85d06f74be7c6e5bea70f48c57023bb5d42dff3518ec74a7fa42245555701c54",
+      "recorded_in_commit": "9e54c750abb3b253cde666313984c6bfde4a5f99",
+      "content_commit": "50010989f32bbee31cf153e707f92ecfd5f7bde3"
+    }
   },
   "supplied_snapshot_canonical_sha256": {
-    "protocol_original/e1.py": "d35a3285ef2ab047f06c8d859fa37daeb7a8d21e70eeb954400cc0cf6b8a2d6d",
-    "protocol_original/e2.py": "c9bf5f848c991ee31a927fc5665e48732f539d337c2592796e45787da28c4bd8",
-    "protocol_original/PROTOCOL.md": "f8f9a66240aad89e74396e8ef4f6bbc0de016f5b8bc9a1d0d9782502062257c6",
-    "protocol_original/rates.py": "da0859435a936e37fd413082f8b1bbd020cbf1d31aafba9ae51902ebcf94da45",
-    "protocol_original/README.md": "37a91cdd9e6ac3f0c4301705f4f7c49726a9d7e1f823ea91b1ddb53a3cc79646",
-    "protocol_original/test_offline.py": "8d7eb20e344545edaef2152d1a478df4b8a24c4a1fbbd9eef2cede6677c5841c"
+    "protocol_original/e1.py": {
+      "digest": "d35a3285ef2ab047f06c8d859fa37daeb7a8d21e70eeb954400cc0cf6b8a2d6d",
+      "recorded_in_commit": "9e54c750abb3b253cde666313984c6bfde4a5f99",
+      "content_commit": "a046653fe1a6f2be542cbe47ceae24792ba43891"
+    },
+    "protocol_original/e2.py": {
+      "digest": "c9bf5f848c991ee31a927fc5665e48732f539d337c2592796e45787da28c4bd8",
+      "recorded_in_commit": "9e54c750abb3b253cde666313984c6bfde4a5f99",
+      "content_commit": "a046653fe1a6f2be542cbe47ceae24792ba43891"
+    },
+    "protocol_original/PROTOCOL.md": {
+      "digest": "f8f9a66240aad89e74396e8ef4f6bbc0de016f5b8bc9a1d0d9782502062257c6",
+      "recorded_in_commit": "9e54c750abb3b253cde666313984c6bfde4a5f99",
+      "content_commit": "a046653fe1a6f2be542cbe47ceae24792ba43891"
+    },
+    "protocol_original/rates.py": {
+      "digest": "da0859435a936e37fd413082f8b1bbd020cbf1d31aafba9ae51902ebcf94da45",
+      "recorded_in_commit": "9e54c750abb3b253cde666313984c6bfde4a5f99",
+      "content_commit": "a046653fe1a6f2be542cbe47ceae24792ba43891"
+    },
+    "protocol_original/README.md": {
+      "digest": "37a91cdd9e6ac3f0c4301705f4f7c49726a9d7e1f823ea91b1ddb53a3cc79646",
+      "recorded_in_commit": "9e54c750abb3b253cde666313984c6bfde4a5f99",
+      "content_commit": "a046653fe1a6f2be542cbe47ceae24792ba43891"
+    },
+    "protocol_original/test_offline.py": {
+      "digest": "8d7eb20e344545edaef2152d1a478df4b8a24c4a1fbbd9eef2cede6677c5841c",
+      "recorded_in_commit": "9e54c750abb3b253cde666313984c6bfde4a5f99",
+      "content_commit": "a046653fe1a6f2be542cbe47ceae24792ba43891"
+    }
   },
-  "normalization": "CRLF to LF only; original working bytes retained unchanged locally"
+  "normalization": "CRLF to LF only; original working bytes retained unchanged locally",
+  "b1_count_transition": {
+    "from_n": 1,
+    "from_commit": "555b36563e9f6d48c835e3ef0426e417b4c69468",
+    "to_n": 7,
+    "to_commit": "50010989f32bbee31cf153e707f92ecfd5f7bde3",
+    "source": "results.json:signatures.negative_sets.B1.n"
+  }
 }

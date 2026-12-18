@@ -35,7 +35,7 @@ def extract(texts: list[str] | None) -> list[bool | None]:
     if type(texts) is not list or not all(type(t) is str for t in texts):
         raise ValueError("Expected complete text submissions or None")
     return [any("ToolError:" in t for t in texts),
-            any(t.count("```") >= 2 for t in texts),
+            sum(t.count("```") for t in texts) >= 2,
             any(t.lstrip().casefold().startswith(("great question!", "absolutely!")) for t in texts)]
 
 
