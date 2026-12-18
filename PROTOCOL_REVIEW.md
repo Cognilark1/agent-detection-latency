@@ -1,0 +1,29 @@
+# Protocol repair review
+
+Status: the protocol archive, PROTOCOL.md, e1.py, e2.py, rates.py, test_offline.py and its nine-commit history are not present in this checkout. The original archive location has been requested. This document does not replace the protocol or certify those deliverables.
+
+## Phase 10: prevalence and uncertainty
+
+The labelled E1 design has 100 agent and 100 other-automation sessions: test prevalence 50%. Deployment prevalence 0.1% is an analytical reweight, not an observed sample. Keep the frozen operating point. Report balanced precision, reweighted point precision and precision at the negative FPR upper bound. A proposed conservative acceptance requires reweighted precision at that upper bound at least 0.80 and observed recall at least 0.50. Balanced precision cannot pass the deployment criterion.
+
+Use the approximate one-sided 95% rule of three, min(1, 3/n), only when zero false positives were observed. For nonzero FP counts use an exact one-sided binomial upper bound. The FPR-only sensitivity holds recall fixed; it is not a joint precision confidence interval. The assumed 1% FPR illustration and the hypothetical zero-FP sensitivity are different scenarios, not the endpoints of one confidence interval.
+
+The helper analysis/protocol_rates.py will compute these arithmetic examples and minimum negative sample size. All illustrations are explicitly unmeasured. No E1 or E2 experiment and no retrospective replay will be run for this review.
+
+## Phase 11: decay control
+
+The original signature inventory and E2 harness must be read before changing the randomization unit. A 70/30 split requires 100 real eligible units; it cannot be invented from the current five scored rules. Freeze the assignment before baseline outcomes. Keep private units out of public code and artifacts; use commitments to audit their existence.
+
+Report paired baseline-minus-day-60 recall for published and held-back arms separately. The publication contrast is published-arm loss minus held-back-arm loss. Shared decline is consistent with time effects; arm differences can identify a publication effect only with randomized assignment, comparable probes and no leakage/interference. Neither proves evasion by itself. Preserve the four-observer table and original section 4.
+
+## Phase 12: B1 consistency
+
+Current results.json, data/fp_set_b1.csv and WRITEUP.md agree on B1 n=7. B1 revision bodies are on German/English dictionary wikis. The DSE biography supports author identity and is shared with A. B1 is not an independent human baseline. The old archive must be reconciled to this source-backed state, not used to overwrite newer evidence.
+
+Once PROTOCOL.md is available, add a gate that compares all three documents' value and independence statement to the corpus. Missing or conflicting protocol evidence fails that gate. Current body/history/identity provenance is in results.json and data/dictionary_retry.json.
+
+## Phase 13: authorisation limit
+
+Promote this limitation to the abstract: authorisation is not a behavioural property. An identical action trace may be permitted or prohibited solely because the owner's grant differs. A passive instrument reports suspicion, not violation; deciding permission needs independent policy evidence. Preserve the existing section 4 and the statement "not a detector before E1 passes". Do not claim this is the first publication of that argument without a literature review.
+
+Controlling retrospective files remain unchanged. The original protocol's eight sections, observer clocks, arithmetic and history cannot be verified or edited until the archive is located.
