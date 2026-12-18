@@ -1,82 +1,66 @@
 # Agent detection latency
 
-Status: incomplete measurement pilot. No incident narrative. Latency uses explicit disclosure anchors. The full historical human FP test is unavailable. Acceptance must fail while it is missing. Public repository: https://github.com/Cognilark1/agent-detection-latency. Verified publication is recorded in publication.json.
+A source-linked measurement of the gap between an agent's first recorded activity and the first public notice that a site was used.
 
-The registration commit predates fetching and results. Proposed numbers had already been supplied by the requester. This was not blinded. See [ANALYSIS_PLAN.md](ANALYSIS_PLAN.md) and `git log --reverse --oneline`.
+The current median is **102 days**, from **14 of 30 sites**: **46.67% coverage**. Many notice dates are shared publication anchors. The result describes the available record; the true first disclosure may be earlier. [Results](results.json) | [Write-up](WRITEUP.md) | [Coverage audit](coverage.md).
 
-## Reproduce from archived sources
+The study is **FAIL**. Set A has no verified saved human revisions; set B has one. Both need at least 50. Precision and recall remain unknown. The [acceptance report](acceptance.json) names each unmet gate. Earlier failures remain in [history](history/acceptance.jsonl).
 
-Python is the only implementation language. On Windows, use these commands from the repository root:
+## Reproduce
+
+Python 3.12. Run from the repository root on Windows:
 
 ```powershell
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
-.venv\Scripts\python.exe -m analysis.dataset
-.venv\Scripts\python.exe -m analysis.verify
-.venv\Scripts\python.exe -m analysis.latency
-.venv\Scripts\python.exe -m analysis.prepare_edits
-.venv\Scripts\python.exe -m analysis.fp_acquire
-.venv\Scripts\python.exe -m analysis.signatures
-.venv\Scripts\python.exe -m analysis.operator_metrics
-.venv\Scripts\python.exe -m analysis.notice_burst
-.venv\Scripts\python.exe -m analysis.postures
-.venv\Scripts\python.exe -m analysis.writeup
-.venv\Scripts\python.exe -m analysis.acceptance
-```
-
-The last command returns a non-zero exit code for unmet acceptance gates. Unknown data do not become zero. The pipeline can also be run with `python -m analysis.run` after installing dependencies. It uses archived sources and does not start services.
-
-On Linux/macOS, replace `.venv\Scripts\python.exe` with `.venv/bin/python`. Fresh acquisition uses `python -m analysis.fetch`; the fetcher uses `curl.exe` on Windows and `curl` elsewhere. Then run `python -m analysis.acquire_sites`. Supplemental source URLs are listed in [SOURCES.md](SOURCES.md); `python -m analysis.fetch --name NAME --url URL` archives one source with a retry. Frozen supplemental evidence is needed to reproduce this exact run.
-
-Every source response is archived under `raw/`. [raw/manifest.json](raw/manifest.json) records URLs, UTC fetch times, status, attempts and byte hashes. Failed HTTP or challenge responses are not evidence. Binary gzip exports retain their original bytes even though their archive filenames end in `.html`.
-
-## Checks
-
-```powershell
-.venv\Scripts\python.exe -m ruff check analysis tests honeypot
-.venv\Scripts\python.exe -m mypy analysis honeypot
-.venv\Scripts\python.exe -m unittest discover -s tests -v
-.venv\Scripts\python.exe -m analysis.acceptance
-git log --oneline
-```
-
-Tests use synthetic cases for timing boundaries, missing evidence and denominator handling. They are not measurement data. Acceptance checks raw hashes, sourced rows, commit order, coverage, missing starts, FP availability and the write-up's five-row limitations table. Engineering checks can pass while study acceptance fails.
-
-## Honeypot attempt
-
-```powershell
-.venv\Scripts\python.exe -m honeypot.attempt --observe-seconds 5400
-.venv\Scripts\python.exe -m honeypot.metrics
-```
-
-The Python endpoint binds to localhost and serves fake keys and a fake repo page. It uses Cloudflare, then Pinggy if necessary. Deployed means the public URL resolved and returned the expected fake JSON. Completed observation requires 90 real minutes. Controlled verification probes and requests outside the observation window are excluded. Failed deployment has unknown traffic counts. See honeypot/README.md.
-
-## Outputs
-
-- [data/sites.csv](data/sites.csv): source-derived inventory, dates, notice anchors and uncertainty.
-- [coverage.md](coverage.md): coverage and the recorded source audit.
-- [results.json](results.json): descriptive statistics, platform and noticer splits, HF comparison and signature availability.
-- [WRITEUP.md](WRITEUP.md): short report generated from results.
-- [figures](figures): latency strip, noticer counts and per-signature FP availability.
-- [data/human_candidates.csv](data/human_candidates.csv): negative-window metadata. Current default templates are not historical bodies.
-- [honeypot/STATUS.md](honeypot/STATUS.md): deployment attempt. Empty logs are not observed zero traffic.
-
-The earliest documented HF activity predates the requested worker-exploit milestone. Both intervals are reported separately. The wiki lab interval is IP attribution, not confirmed continuous lab knowledge. Source links and caveats are in [NOTES.md](NOTES.md).
-
-Publication attempt: [publication.json](publication.json). The browser login succeeded and the public repository was pushed. `python -m analysis.publish` publishes committed work and verifies the remote commit. It never saves credentials. Study acceptance remains separate from repository visibility.
-
-## Amended experiment
-
-A and B are separate. A is DSE saved human revisions from 2025-01-01 through 2026-04-30. B is the same-engine dictionary comparator. Current samples are undersized; read [data/fp_acquisition.json](data/fp_acquisition.json). S5 is unmeasured and outside the six-rule score. [data/notice_events.csv](data/notice_events.csv) preserves exact post dates, day precision and approximate anchors. [data/disclosure_postures.csv](data/disclosure_postures.csv) contains three descriptive arms. The operator repair date is separate from an unknown first deletion date.
-
-Replay without network or services:
-
-```powershell
 .venv\Scripts\python.exe -m analysis.run
 ```
 
-The command returns 1 while any research gate fails. Each acceptance run appends snapshots to history/runs and history/acceptance.jsonl. Keep those FAIL records. The initial phase-8 report remains in history/phase8.
+The replay reads the committed raw files. It does not fetch sources or start a honeypot. It regenerates the dataset, statistics, figures, write-up and acceptance report. Exit code 1 means a research gate failed.
 
-Fresh FP acquisition is Windows-specific and optional: `python -m analysis.fp_acquire --fetch`. Read archive metadata before sampled text. This sets a study display name and timezone preference; it never edits wiki content. Cookie files are excluded from git. Current archive responses show a rate limit; do not restart bulk acquisition against a blocked site. Failed responses are not evidence. Use the frozen evidence for replay.
+On Linux or macOS, use `.venv/bin/python`. Fresh FP acquisition uses Windows curl; the archived replay uses Python only.
 
-The M3 proposal is [M3_BRIEF.md](M3_BRIEF.md). It maps to incident detection and response. The extra two build months depend on extension; the application has not been submitted.
+## Check the code
+
+```powershell
+.venv\Scripts\python.exe -m ruff check .
+.venv\Scripts\python.exe -m mypy analysis honeypot tests
+.venv\Scripts\python.exe -m unittest discover -s tests -v
+```
+
+GitHub runs [engineering checks](.github/workflows/engineering.yml) and [study acceptance](.github/workflows/study.yml) separately. The study job keeps its failing exit code and uploads the report. Unit tests use synthetic edge cases; they never enter the measurement data.
+
+## Read the evidence
+
+| File | What it contains |
+| --- | --- |
+| [ANALYSIS_PLAN.md](ANALYSIS_PLAN.md) | Original definitions and amendments, with the commit order preserved. |
+| [SOURCES.md](SOURCES.md) | Source URLs, fetch times, attempts and raw hashes. |
+| [data/sites.csv](data/sites.csv) | The full site inventory, missing dates and notice anchors. |
+| [data/fp_acquisition.json](data/fp_acquisition.json) | Actual A/B sample sizes and missing bodies. |
+| [data/notice_events.csv](data/notice_events.csv) | Exact post times, dated publications and approximate anchors. |
+| [data/disclosure_postures.csv](data/disclosure_postures.csv) | Hugging Face, Anthropic and the wiki cohort. |
+| [NOTES.md](NOTES.md) | Source conflicts and decisions that changed the analysis. |
+
+Every data row has a source URL. Missing values stay `unknown`. Failed responses are archived for audit and excluded from evidence. Gzip exports retain their original bytes despite the `.html` filenames. [Raw manifest](raw/manifest.json).
+
+The original plan was committed before fetching and repository results. Candidate results were already known. The registration was not blinded. Check the order with `git log --reverse --oneline`.
+
+## Interpretation
+
+The moderator's first documented repair and the first agent attribution are separate measurements. The repair-to-notice interval is a calendar-day gap, not a count of days spent deleting pages. The lab-knowledge date comes from IP attribution. [Operator calculation](analysis/operator_metrics.py) | [Source decisions](NOTES.md).
+
+The FP test scores six rules. ASN is outside the score because per-edit attribution is unavailable. A and B stay separate, and only A enters classifier evaluation with the positive sample. The English dictionary default also limits what B can say about the German S1 rule. [Classifier](analysis/signatures.py).
+
+## Prospective collection
+
+The [honeypot](honeypot/README.md) serves fake keys through a temporary public tunnel. Deployment requires a successful public check; completed observation requires 90 real minutes. Controlled probes are excluded from traffic counts.
+
+```powershell
+.venv\Scripts\python.exe -m honeypot.attempt --port 8080 --observe-seconds 5400
+.venv\Scripts\python.exe -m honeypot.metrics
+```
+
+Fresh source fetches use `python -m analysis.fetch --name NAME --url URL`. The optional FP collector is `python -m analysis.fp_acquire --fetch`. It reads archive metadata before selected revision bodies and sets only a study display preference. Cookie files are excluded from git. The current source returned rate-limit pages; use the frozen archive for replay.
+
+[M3_BRIEF.md](M3_BRIEF.md) describes the next build: an incident recorder, a matched human baseline and a prospective disclosure measurement. Additional build months depend on extension. [Program](https://m3fellowship.com/).

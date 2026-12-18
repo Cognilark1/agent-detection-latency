@@ -1,28 +1,28 @@
-# Detection latency: a measurement pilot
+# Detection latency and disclosure
 
 ## what is unmeasured
 
 | Disclosure posture | Public notice | Latency | Source |
 | --- | --- | --- | --- |
-| victim_disclosed | 2026-07-16 | 6 days (single incident interval) | [Source](https://huggingface.co/blog/security-incident-july-2026) |
-| self_audited | 2026-09-09 | unknown (onset unavailable; no latency inference) | [Source](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents) |
-| volunteer_archaeology | 2026-09-04 | 102 days (median paired site intervals; common approximate notice anchors) | [Source](https://collusion.wiki/explorer/sites/) |
+| victim disclosed | 2026-07-16 | 6 days (single incident interval) | [Source](https://huggingface.co/blog/security-incident-july-2026) |
+| self audited | 2026-09-09 | unknown (onset unavailable; no latency inference) | [Source](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents) |
+| volunteer archaeology | 2026-09-04 | 102 days (median paired site intervals; common approximate notice anchors) | [Source](https://collusion.wiki/explorer/sites/) |
 
-The moderator's documented changelog repair precedes the notice anchor by 94 calendar days. The exact repair-time calculation gives 93.025 days. First deletion date is unknown. The response did not establish agent recognition. [Dossier](https://collusion.wiki/); [computation](analysis/operator_metrics.py).
+The moderator was already responding to the content: the dossier dates a changelog repair to 2 June. The gap to the notice anchor is 94 calendar days. The exact repair-time calculation gives 93.025 days. The first deletion date and the date of agent recognition are unknown. [Dossier](https://collusion.wiki/); [computation](analysis/operator_metrics.py).
 
-First located notices span 1 calendar day and 1.033 elapsed days. The midnight-normalized modal 24-hour proxy contains 27/30 sites (90%); among known notices, 93.1%. Without approximate anchors, 14/14 directly dated sites fit within 24 hours. Common 4 September anchors mechanically tighten latency. These are clustered disclosures, not one demonstrated publication event. [Events](data/notice_events.csv); [computation](analysis/notice_burst.py).
+The first notices cluster around 4-5 September. Their span is 1 calendar day and 1.033 elapsed days. The midnight-normalized modal 24-hour proxy contains 27/30 sites (90%); among known notices, 93.1%. Without approximate anchors, 14/14 directly dated sites fit within 24 hours. Many rows share the 4 September publication anchor. That makes the latency distribution mechanically tight. The records contain several publications in a short window. [Events](data/notice_events.csv); [computation](analysis/notice_burst.py).
 
-The hypothesis is that disclosure tracks asset ownership. These selected incidents cannot identify that causal effect. Private detection and unlocated public disclosures remain unmeasured. [Plan](ANALYSIS_PLAN.md).
+The comparison motivates a prospective test of asset ownership and disclosure. It does not establish a causal effect. Private detection and unlocated public disclosures remain unmeasured. [Plan](ANALYSIS_PLAN.md).
 
 ## method
 
-Use the beginning of each explorer date range as the first documented artifact. Preserve unknown starts and negative latency. Use dated X/HN notices, or explicitly approximate dossier anchors. Reuters failed after a retry. Fortune's generic venue references do not establish a dated, named cohort site. [Inventory](data/sites.csv); [fetch evidence](SOURCES.md); [source exclusions](results.json).
+The beginning of each explorer date range is the first documented artifact. Missing starts remain unknown; signed latency is kept. Notice dates come from X and HN timestamps or marked dossier anchors. The Reuters fetch failed after its retry. Fortune's generic venue references do not establish a dated, named cohort site. [Inventory](data/sites.csv); [fetch evidence](SOURCES.md); [source exclusions](results.json).
 
-The original plan preceded fetching and repository results. Proposed numbers were already supplied. The amendment preceded new measurements. This is pre-execution registration, not blinded registration. [Plan and amendment](ANALYSIS_PLAN.md); [history](history/acceptance.jsonl).
+The original plan was committed before fetching and repository results. Candidate numbers had already been supplied. The amendment was committed before the additional measurements. The registration was not blinded. [Plan and amendment](ANALYSIS_PLAN.md); [history](history/acceptance.jsonl).
 
-Archive metadata precedes sampled bodies. The versioned ProWiki archive supplies saved text and original TS clocks. Human account identity is documented separately. Unsaved changes and manual authorship are not established. A is the fixed pre-incident DSE window. B is a separate same-engine dictionary comparator. Never pool A and B. [Acquisition](analysis/fp_acquire.py); [audit](data/fp_acquisition.json).
+Revision lists were read before selected bodies. ProWiki's versioned archive supplies the saved text; its TS field supplies the original save time. Account identity has a separate citation. The archive cannot establish every unsaved change or who manually wrote each save. A uses the registered DSE date window. B uses the dictionary wikis on the same engine. Their FP tables are separate. Only A enters classifier evaluation with the positives. [Acquisition](analysis/fp_acquire.py); [audit](data/fp_acquisition.json).
 
-Score S1, S2, S3, S4, S6 and S7. Threshold is at least 3. Unknown features remain unavailable. S5 is unmeasured per edit and outside scoring. Full historical IPs do not supply independent ASN evidence. [Classifier](analysis/signatures.py); [score bounds](data/signature_scores.json).
+The score uses S1, S2, S3, S4, S6 and S7, with the registered threshold of 3. Missing features remain unavailable. S5 is outside the score: there is no verified per-edit ASN attribution. A full historical IP alone does not resolve it. [Classifier](analysis/signatures.py); [score bounds](data/signature_scores.json).
 
 ## results
 
@@ -45,7 +45,7 @@ The 102-day median rests on 14 sites clustered in May-June. The tight IQR (101-1
 
 The 2026-06-21 lab-knowledge date is IP attribution, not official confirmation. Its interval to the dossier is 75 days. This does not prove continuous lab knowledge or absence of all earlier disclosure. [Source](https://collusion.wiki/); [computation](analysis/latency.py).
 
-B first: S1 is a same-engine comparator test, not an assumed weak-link finding. The dictionary default observed here is English; the fixed S1 rule is German. A zero rate would not validate S1 for German human page creation. [Dictionary response](raw/fp_b_de_rc520.html); [FP tables](data/fp_rates_b.csv).
+B is shown first because it tests the template rule. The dictionary default observed here is English; the fixed S1 rule is German. Its S1 rate is based on one revision, so it cannot establish how often the German default appears in human-created pages. [Dictionary response](raw/fp_b_de_rc520.html); [FP tables](data/fp_rates_b.csv).
 
 | Set | Signature | Human n observable | FP hits | FP rate |
 | --- | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ B first: S1 is a same-engine comparator test, not an assumed weak-link finding. 
 | A | S6 | 0 | unknown | unknown |
 | A | S7 | 0 | unknown | unknown |
 
-A has 0 sourced saved human revisions; B has 1. Positive sample: 100 dataset-attributed revisions. Precision / recall / F1 on positive+A: unknown / unknown / unknown. The minimum negative-set gate is unmet. S1 cannot be declared the weakest rule. [Measurements](results.json); [acquisition audit](data/fp_acquisition.json).
+A has 0 sourced saved human revisions; B has 1. Positive sample: 100 dataset-attributed revisions. Precision / recall / F1 on positive+A: unknown / unknown / unknown. The baseline is too small to evaluate the detector or rank the rules. The acceptance gate therefore fails. [Measurements](results.json); [acquisition audit](data/fp_acquisition.json).
 
 Figures: [latency strip](figures/fig1_latency_strip.png), [noticer split](figures/fig2_noticer_split.png), [separate A/B FP](figures/fig3_fp_by_signature.png).
 
@@ -78,7 +78,7 @@ Figures: [latency strip](figures/fig1_latency_strip.png), [noticer split](figure
 
 ## what would falsify this
 
-The registered descriptive criterion fails if operators account for at least half of independently verified first public notices. Anchored notices cannot settle that test. A matched prospective study can weaken the ownership hypothesis even if this split persists. [Criterion](ANALYSIS_PLAN.md).
+The registered claim would fail if operators supplied at least half of independently verified first public notices. Anchored notices cannot settle that test. A matched prospective study can weaken the ownership hypothesis even if this split persists. [Criterion](ANALYSIS_PLAN.md).
 
 ## what a real instrument needs
 
@@ -86,4 +86,4 @@ Record UTC request and revision clocks, original bodies, operator alerts, identi
 
 The honeypot is a separate prospective attempt. Controlled probes are excluded. Deployment and completed observation are distinct fields. [Evidence](honeypot/README.md); [metrics](honeypot/metrics.json).
 
-The study gate remains FAIL while the A/B minimum or measured classifier evidence is missing. Engineering checks cannot substitute for research evidence. [Gates](analysis/acceptance.py).
+Acceptance remains FAIL while the human baseline and classifier evidence are missing. Engineering checks cannot substitute for research evidence. [Gates](analysis/acceptance.py).

@@ -17,35 +17,35 @@ def main() -> None:
     direct = results["notice_burst"]["direct_source_sensitivity"]
     hf = results["hf_incident"]
     wiki = results["wiki_lab_ip_inference"]
-    lines = ["# Detection latency: a measurement pilot", "", "## what is unmeasured", "",
+    lines = ["# Detection latency and disclosure", "", "## what is unmeasured", "",
              "| Disclosure posture | Public notice | Latency | Source |", "| --- | --- | --- | --- |"]
     for row in results["disclosure_postures"]["rows"]:
-        lines.append(f"| {row['posture']} | {row['first_notice_utc']} | {value(row['latency_days'], ' days')} ({row['metric']}) | [Source]({row['source_url']}) |")
-    lines += ["", f"The moderator's documented changelog repair precedes the notice anchor by {value(awareness[0]['days'])} calendar days. "
+        lines.append(f"| {row['posture'].replace('_', ' ')} | {row['first_notice_utc']} | {value(row['latency_days'], ' days')} ({row['metric']}) | [Source]({row['source_url']}) |")
+    lines += ["", f"The moderator was already responding to the content: the dossier dates a changelog repair to 2 June. The gap to the notice anchor is {value(awareness[0]['days'])} calendar days. "
               f"The exact repair-time calculation gives {value(awareness[0]['elapsed_days_sensitivity'])} days. "
-              "First deletion date is unknown. The response did not establish agent recognition. "
+              "The first deletion date and the date of agent recognition are unknown. "
               "[Dossier](https://collusion.wiki/); [computation](analysis/operator_metrics.py).", "",
-              f"First located notices span {burst['span_days']} calendar day and {burst['elapsed_span_days']:.3f} elapsed days. "
+              f"The first notices cluster around 4-5 September. Their span is {burst['span_days']} calendar day and {burst['elapsed_span_days']:.3f} elapsed days. "
               f"The midnight-normalized modal 24-hour proxy contains {burst['modal_24h_sites']}/{results['total_sites']} sites "
               f"({burst['modal_24h_share_all']:.0%}); among known notices, {burst['modal_24h_share_known']:.1%}. "
               f"Without approximate anchors, {direct['modal_24h_sites']}/{direct['known_sites']} directly dated sites fit within 24 hours. "
-              "Common 4 September anchors mechanically tighten latency. These are clustered disclosures, not one demonstrated publication event. "
+              "Many rows share the 4 September publication anchor. That makes the latency distribution mechanically tight. The records contain several publications in a short window. "
               "[Events](data/notice_events.csv); [computation](analysis/notice_burst.py).", "",
-              "The hypothesis is that disclosure tracks asset ownership. These selected incidents cannot identify that causal effect. "
+              "The comparison motivates a prospective test of asset ownership and disclosure. It does not establish a causal effect. "
               "Private detection and unlocated public disclosures remain unmeasured. [Plan](ANALYSIS_PLAN.md).", "",
               "## method", "",
-              "Use the beginning of each explorer date range as the first documented artifact. Preserve unknown starts and negative latency. "
-              "Use dated X/HN notices, or explicitly approximate dossier anchors. Reuters failed after a retry. "
+              "The beginning of each explorer date range is the first documented artifact. Missing starts remain unknown; signed latency is kept. "
+              "Notice dates come from X and HN timestamps or marked dossier anchors. The Reuters fetch failed after its retry. "
               "Fortune's generic venue references do not establish a dated, named cohort site. "
               "[Inventory](data/sites.csv); [fetch evidence](SOURCES.md); [source exclusions](results.json).", "",
-              "The original plan preceded fetching and repository results. Proposed numbers were already supplied. The amendment preceded new measurements. "
-              "This is pre-execution registration, not blinded registration. [Plan and amendment](ANALYSIS_PLAN.md); [history](history/acceptance.jsonl).", "",
-              "Archive metadata precedes sampled bodies. The versioned ProWiki archive supplies saved text and original TS clocks. "
-              "Human account identity is documented separately. Unsaved changes and manual authorship are not established. "
-              "A is the fixed pre-incident DSE window. B is a separate same-engine dictionary comparator. Never pool A and B. "
+              "The original plan was committed before fetching and repository results. Candidate numbers had already been supplied. The amendment was committed before the additional measurements. "
+              "The registration was not blinded. [Plan and amendment](ANALYSIS_PLAN.md); [history](history/acceptance.jsonl).", "",
+              "Revision lists were read before selected bodies. ProWiki's versioned archive supplies the saved text; its TS field supplies the original save time. "
+              "Account identity has a separate citation. The archive cannot establish every unsaved change or who manually wrote each save. "
+              "A uses the registered DSE date window. B uses the dictionary wikis on the same engine. Their FP tables are separate. Only A enters classifier evaluation with the positives. "
               "[Acquisition](analysis/fp_acquire.py); [audit](data/fp_acquisition.json).", "",
-              "Score S1, S2, S3, S4, S6 and S7. Threshold is at least 3. Unknown features remain unavailable. "
-              "S5 is unmeasured per edit and outside scoring. Full historical IPs do not supply independent ASN evidence. "
+              "The score uses S1, S2, S3, S4, S6 and S7, with the registered threshold of 3. Missing features remain unavailable. "
+              "S5 is outside the score: there is no verified per-edit ASN attribution. A full historical IP alone does not resolve it. "
               "[Classifier](analysis/signatures.py); [score bounds](data/signature_scores.json).", "",
               "## results", "",
               "| Measure | Value |", "| --- | --- |",
@@ -67,9 +67,9 @@ def main() -> None:
               f"The {wiki['inferred_visit_date']} lab-knowledge date is IP attribution, not official confirmation. "
               f"Its interval to the dossier is {wiki['days']:g} days. This does not prove continuous lab knowledge or absence of all earlier disclosure. "
               "[Source](https://collusion.wiki/); [computation](analysis/latency.py).", "",
-              "B first: S1 is a same-engine comparator test, not an assumed weak-link finding. "
+              "B is shown first because it tests the template rule. "
               "The dictionary default observed here is English; the fixed S1 rule is German. "
-              "A zero rate would not validate S1 for German human page creation. "
+              "Its S1 rate is based on one revision, so it cannot establish how often the German default appears in human-created pages. "
               "[Dictionary response](raw/fp_b_de_rc520.html); [FP tables](data/fp_rates_b.csv).", "",
               "| Set | Signature | Human n observable | FP hits | FP rate |", "| --- | --- | --- | --- | --- |"]
     for name in ("B", "A"):
@@ -80,7 +80,7 @@ def main() -> None:
     lines += ["", f"A has {signatures['negative_sets']['A']['n']} sourced saved human revisions; B has {signatures['negative_sets']['B']['n']}. "
               f"Positive sample: {signatures['sampled_agent_n']} dataset-attributed revisions. "
               f"Precision / recall / F1 on positive+A: {value(primary['precision'])} / {value(primary['recall'])} / {value(primary['f1'])}. "
-              "The minimum negative-set gate is unmet. S1 cannot be declared the weakest rule. "
+              "The baseline is too small to evaluate the detector or rank the rules. The acceptance gate therefore fails. "
               "[Measurements](results.json); [acquisition audit](data/fp_acquisition.json).", "",
               "Figures: [latency strip](figures/fig1_latency_strip.png), [noticer split](figures/fig2_noticer_split.png), "
               "[separate A/B FP](figures/fig3_fp_by_signature.png).", "",
@@ -92,7 +92,7 @@ def main() -> None:
               "| IP-based lab inference | Private knowledge and non-disclosure are unconfirmed. |",
               "| Selected incident postures | Asset ownership is not a causal estimate. |", "",
               "## what would falsify this", "",
-              "The registered descriptive criterion fails if operators account for at least half of independently verified first public notices. "
+              "The registered claim would fail if operators supplied at least half of independently verified first public notices. "
               "Anchored notices cannot settle that test. A matched prospective study can weaken the ownership hypothesis even if this split persists. "
               "[Criterion](ANALYSIS_PLAN.md).", "",
               "## what a real instrument needs", "",
@@ -101,7 +101,7 @@ def main() -> None:
               "Evaluate frozen rules on held-out data. [Requirements](ANALYSIS_PLAN.md); [M3 proposal](M3_BRIEF.md).", "",
               "The honeypot is a separate prospective attempt. Controlled probes are excluded. "
               "Deployment and completed observation are distinct fields. [Evidence](honeypot/README.md); [metrics](honeypot/metrics.json).", "",
-              "The study gate remains FAIL while the A/B minimum or measured classifier evidence is missing. "
+              "Acceptance remains FAIL while the human baseline and classifier evidence are missing. "
               "Engineering checks cannot substitute for research evidence. [Gates](analysis/acceptance.py).", ""]
     (ROOT / "WRITEUP.md").write_text("\n".join(lines), encoding="utf-8")
     print("WRITEUP.md generated from computed, source-linked measurements.")
