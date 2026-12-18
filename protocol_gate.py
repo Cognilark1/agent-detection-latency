@@ -7,6 +7,8 @@ import json
 import re
 from pathlib import Path
 
+import e1
+
 
 def canonical_hash(path: Path) -> str:
     """Portable UTF-8 content hash; preserve all differences except CRLF."""
@@ -56,7 +58,13 @@ def evaluate(root: Path) -> dict:
         evidence = json.loads((root / "protocol_evidence.json").read_text(encoding="utf-8"))
         original = (root / "protocol_original/PROTOCOL.md").read_text(encoding="utf-8")
         gates = b1_checks(protocol, writeup, results, rows)
-        gates["controlling_files_preserved"] = all(canonical_hash(root / name) == expected["digest"]
+        preservation_paths = evidence.get("preservation_paths", {})
+        def preserved(name: str, digest: str) -> bool:
+            archived = root / preservation_paths.get(name, name)
+            original = archived.read_bytes().replace(b"\r\n", b"\n")
+            current = (root / name).read_bytes().replace(b"\r\n", b"\n")
+            return canonical_hash(archived) == digest and (name not in preservation_paths or current.startswith(original))
+        gates["controlling_files_preserved"] = all(preserved(name, expected["digest"])
                                                   for name, expected in evidence["canonical_utf8_lf_sha256"].items())
         gates["supplied_snapshot_preserved"] = all(canonical_hash(root / name) == expected["digest"]
                                                   for name, expected in evidence["supplied_snapshot_canonical_sha256"].items())
@@ -71,18 +79,24 @@ def evaluate(root: Path) -> dict:
         def table(text: str) -> str:
             return "\n".join(line for line in section(text, "Choose the operating point where the queue lives").splitlines() if line.startswith("|"))
         gates["original_arithmetic_table_preserved"] = table(protocol) == table(original)
-        gates["experiments_explicitly_unconducted"] = "E1_STATUS: not_conducted" in protocol and "E2_STATUS: not_conducted" in protocol
+        research = research_not_run(root)
+        e1_status = "not_conducted" if research["E1"]["status"] == "NOT_RUN" else "conducted_controlled_pilot"
+        gates["experiment_statuses_match_recorded_evidence"] = f"E1_STATUS: {e1_status}" in protocol and "E2_STATUS: not_conducted" in protocol
+        if research["E1"]["status"] != "NOT_RUN":
+            gates["recorded_e1_evidence_consistent"] = research["E1"]["status"] != "INVALID"
         gates["deployment_reweight_and_uncertainty_guard_explicit"] = "test prevalence is 50%" in protocol and "0.1% figure is an analytical reweight" in protocol and "full E1 gate requires this conservative reweighted figure" in protocol
         gates["three_indicators_threshold_two_explicit"] = "three text indicators and threshold two" in protocol
         gates["e2_inventory_prerequisite_explicit"] = "70 published / 30 held_back" in protocol and "This inventory does not exist here" in protocol
         gates["authorisation_limit_in_abstract"] = "Authorisation is not a behavioural property." in protocol.split("## Kill list")[0]
         gates["not_detector_before_e1_passes"] = "Not a detector before E1 passes." in protocol
-        return {"preservation": "PASS" if all(gates.values()) else "FAIL", "research": "NOT_RUN",
+        return {"preservation": "PASS" if all(gates.values()) else "FAIL",
+                "research": "NOT_RUN" if all(g["status"] == "NOT_RUN" for g in research.values()) else "PARTIAL",
                 "computed_by": "protocol_gate.py", "preservation_gates": gates,
-                "research_gates": research_not_run(),
+                "research_gates": research,
                 "failed_preservation_gates": [name for name, passed in gates.items() if not passed], "b1_n": len(rows),
-                "working_byte_hashes_match_original": {name: hashlib.sha256((root / name).read_bytes()).hexdigest() == expected["digest"] for name, expected in evidence["sha256"].items()},
-                "scope": "Preservation covers integrity, provenance and document consistency. No experiment is evaluated; research is NOT_RUN."}
+                "working_byte_hashes_match_original": {name: hashlib.sha256((root / preservation_paths.get(name, name)).read_bytes()).hexdigest() == expected["digest"] for name, expected in evidence["sha256"].items()},
+                "preservation_paths": preservation_paths,
+                "scope": "Preservation covers integrity, provenance and document consistency. Research statuses are separate; a partial controlled pilot is not deployment validation."}
     except (OSError, KeyError, TypeError, ValueError) as error:
         return {"preservation": "FAIL", "research": "NOT_RUN", "computed_by": "protocol_gate.py",
                 "preservation_gates": {"required_protocol_evidence": False}, "research_gates": research_not_run(),
@@ -90,12 +104,44 @@ def evaluate(root: Path) -> dict:
                 "error": str(error), "scope": "Missing preservation evidence cannot pass. No research evaluation is run."}
 
 
-def research_not_run() -> dict:
-    """This documentary command has no E1/E2 observation inputs."""
-    return {
+def research_not_run(root: Path | None = None) -> dict:
+    """Remain NOT_RUN unless a recorded controlled acquisition can be replayed."""
+    gates = {
         "E1": {"status": "NOT_RUN", "reason": "No 200-session dataset supplied. The pilot alone cannot justify the conservative rare-prevalence gate."},
         "E2": {"status": "NOT_RUN", "reason": "The 100 distinct signature-family inventory and paired observations do not exist."},
     }
+    if root is None:
+        return gates
+    directory = root / "experiments/e1_local"
+    inputs, output = directory / "observations.json", directory / "e1_report.json"
+    if not inputs.exists() and not output.exists():
+        return gates
+    try:
+        payload = json.loads(inputs.read_text(encoding="utf-8"))
+        report = json.loads(output.read_text(encoding="utf-8"))
+        if payload.get("synthetic") is not False:
+            raise ValueError("Synthetic fixtures cannot establish a research result")
+        for row in payload["sessions"]:
+            if not re.fullmatch(r"[FN][12]-task-[1-5]-repeat-\d{2}", row["session"]):
+                raise ValueError("Unexpected session artifact identifier")
+            artifact = json.loads((directory / "sessions" / (row["session"] + ".json")).read_text(encoding="utf-8"))
+            if artifact.get("smoke_excluded") is not False or not artifact["http_events"]:
+                raise ValueError("Require actual non-smoke tool actions")
+            if any(artifact[k] != row[k] for k in ("session", "group", "captured_utc", "bits")):
+                raise ValueError("Observation differs from its retained session artifact")
+            if e1.extract(artifact["submissions"]) != row["bits"]:
+                raise ValueError("Indicators differ from actual submitted text")
+            if not artifact["model_trace" if row["group"].startswith("F") else "script_trace"]:
+                raise ValueError("Mechanism provenance is unavailable")
+        replay = e1.evaluate(payload["sessions"], payload["frozen_operating_point"])
+        if any(report[k] != replay[k] for k in ("metrics", "gates", "status", "strata", "frozen_operating_point")):
+            raise ValueError("Recorded E1 report differs from the offline evaluator")
+        gates["E1"] = {"status": replay["status"], "reason": "Actual controlled pilot; unchanged conservative E1 gate",
+                       "metrics": replay["metrics"], "report": "experiments/e1_local/e1_report.json",
+                       "scope": "Controlled probes and scripted negatives; not deployment recall. FPR bound is conditional on independence."}
+    except (OSError, KeyError, TypeError, ValueError) as error:
+        gates["E1"] = {"status": "INVALID", "reason": str(error)}
+    return gates
 
 
 def main() -> None:

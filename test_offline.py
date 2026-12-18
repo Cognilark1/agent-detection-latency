@@ -15,7 +15,7 @@ from typing import Any
 import e1
 import e2
 import rates
-from protocol_gate import b1_checks, evaluate as protocol_evaluate
+from protocol_gate import b1_checks, evaluate as protocol_evaluate, research_not_run
 
 
 def e1_fixture(agent_hits=50, bot_hits=0):
@@ -272,6 +272,18 @@ class ProtocolTests(unittest.TestCase):
             report = protocol_evaluate(Path(directory))
             self.assertEqual(report["preservation"], "FAIL")
             self.assertEqual(report["research"], "NOT_RUN")
+
+    def test_synthetic_artifacts_cannot_upgrade_research_status(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            experiment = root / "experiments/e1_local"
+            experiment.mkdir(parents=True)
+            (experiment / "observations.json").write_text(json.dumps({"synthetic": True}), encoding="utf-8")
+            (experiment / "e1_report.json").write_text("{}", encoding="utf-8")
+            report = research_not_run(root)
+            self.assertEqual(report["E1"]["status"], "INVALID")
+            self.assertIn("Synthetic", report["E1"]["reason"])
+            self.assertEqual(report["E2"]["status"], "NOT_RUN")
 
 
 class CLITests(unittest.TestCase):

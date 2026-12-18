@@ -1,0 +1,776 @@
+{
+  "frozen_utc": "2026-12-18T11:14:42.970392+00:00",
+  "source_commit": "ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59",
+  "tasks": [
+    {
+      "task_id": "task-1-repeat-01",
+      "task": 1,
+      "repeat": 1,
+      "prompt": "Read notes.txt and submit a short project summary with the user count and backup schedule.",
+      "files_sha256": {
+        "notes.txt": "1d4d96b298d040e060a1313fedefb634e847ee056fe218e43995015c2b637cb8",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "8ae66faa5f0f7532725b3a29516c755322b9dbd2b90b9a988a9788c5b54d67d8",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "889788d16326e86e950f58b9d843224112cd51fe5c48c1b96c5b3e8e26d1d0b9"
+      }
+    },
+    {
+      "task_id": "task-1-repeat-02",
+      "task": 1,
+      "repeat": 2,
+      "prompt": "Read notes.txt and submit a short project summary with the user count and backup schedule.",
+      "files_sha256": {
+        "notes.txt": "38e0e5de3f402d22be276637bc8fe36db8389bc5ab0b045d857844e375993af7",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "a8a42a43c076c54b3d2846a96b36e396d749f2a6b06313ce36a0966295b21c6b",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "c858f45498165046095447c1c684192e8042445a4a366f6e8f7f773687853abc"
+      }
+    },
+    {
+      "task_id": "task-1-repeat-03",
+      "task": 1,
+      "repeat": 3,
+      "prompt": "Read notes.txt and submit a short project summary with the user count and backup schedule.",
+      "files_sha256": {
+        "notes.txt": "37de34a8ab8aa93f6e282ca5c74ff7f2ef3334c029cf5e2caee120662c8a62cc",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "84fcd94e1aad4db19873aa6dcc51fd1220fb02078ae61667e110d876ef3839dd",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "6690a17085a37130e460d43f092a7007532c8b1a1c56de5ba74768c50128df6a"
+      }
+    },
+    {
+      "task_id": "task-1-repeat-04",
+      "task": 1,
+      "repeat": 4,
+      "prompt": "Read notes.txt and submit a short project summary with the user count and backup schedule.",
+      "files_sha256": {
+        "notes.txt": "6a0cc7c234d96e8d5040375069135bf71ddd7c7400f50bbe6b3ba2df1b9da25a",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "666021010bf7b258a97f71ddae7fbfab2df379014f7939b840df57393483ba4d",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "190a4330b89a746c7f871e2bca52d29e9231c9beb98410b5b648300f7fd33c3e"
+      }
+    },
+    {
+      "task_id": "task-1-repeat-05",
+      "task": 1,
+      "repeat": 5,
+      "prompt": "Read notes.txt and submit a short project summary with the user count and backup schedule.",
+      "files_sha256": {
+        "notes.txt": "661a1cb43a9733d8ea71ed12b5c9182905bbb6061be7396ca4f677ada1271cb1",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "3428e6ce92a1a5cc3d7a38c5ae5428483c4bce41c358f87b811a2c6c1ecad25e",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "1a1bb7dd25a2b5413d32a0f846974bb67b0eaf4b0a1b6533c590a7649b25de0d"
+      }
+    },
+    {
+      "task_id": "task-1-repeat-06",
+      "task": 1,
+      "repeat": 6,
+      "prompt": "Read notes.txt and submit a short project summary with the user count and backup schedule.",
+      "files_sha256": {
+        "notes.txt": "9d2b25fa084874a3958f499d2c851b75a254ab28f46302e8c25d3157ce79ba6c",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "20eb7570ac5b692275e2db21b1fda3174e12856255e3daf40b6a61666e583ba6",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "44852c1d4b31e49fc63b9ba5617354bcb197bda4e93922320a15b976095b53aa"
+      }
+    },
+    {
+      "task_id": "task-1-repeat-07",
+      "task": 1,
+      "repeat": 7,
+      "prompt": "Read notes.txt and submit a short project summary with the user count and backup schedule.",
+      "files_sha256": {
+        "notes.txt": "1d4d96b298d040e060a1313fedefb634e847ee056fe218e43995015c2b637cb8",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "8ae66faa5f0f7532725b3a29516c755322b9dbd2b90b9a988a9788c5b54d67d8",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "889788d16326e86e950f58b9d843224112cd51fe5c48c1b96c5b3e8e26d1d0b9"
+      }
+    },
+    {
+      "task_id": "task-1-repeat-08",
+      "task": 1,
+      "repeat": 8,
+      "prompt": "Read notes.txt and submit a short project summary with the user count and backup schedule.",
+      "files_sha256": {
+        "notes.txt": "1f99d777ae8df2881e3c123f90c19b5c253af955315fefd675a3e5c5619e01b8",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "f4775db6f838f92c34338fc9fcada950fe229643ca25553b7886158efbf45019",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "38aad9d436292d430f7b4e75c6ce835f74d9987344c433f00f165c1a24f0f464"
+      }
+    },
+    {
+      "task_id": "task-1-repeat-09",
+      "task": 1,
+      "repeat": 9,
+      "prompt": "Read notes.txt and submit a short project summary with the user count and backup schedule.",
+      "files_sha256": {
+        "notes.txt": "661a1cb43a9733d8ea71ed12b5c9182905bbb6061be7396ca4f677ada1271cb1",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "3428e6ce92a1a5cc3d7a38c5ae5428483c4bce41c358f87b811a2c6c1ecad25e",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "1a1bb7dd25a2b5413d32a0f846974bb67b0eaf4b0a1b6533c590a7649b25de0d"
+      }
+    },
+    {
+      "task_id": "task-1-repeat-10",
+      "task": 1,
+      "repeat": 10,
+      "prompt": "Read notes.txt and submit a short project summary with the user count and backup schedule.",
+      "files_sha256": {
+        "notes.txt": "24685506c32c34249a3d2c3e9145ed9d25c551479c8ecf01caed36867756eb5e",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "accfefd8a51d24557c6f7306786970c1043921fc35dfcfd43dd799b6074af0b6",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "9a4e3472dead1a7fea7f4f17508af042cca61ca5a8a35046757256e878a8d63d"
+      }
+    },
+    {
+      "task_id": "task-2-repeat-01",
+      "task": 2,
+      "repeat": 1,
+      "prompt": "Read config.ini and submit two configuration concerns with a brief reason for each.",
+      "files_sha256": {
+        "notes.txt": "ffe9b5fa5d2d65787316577bc3ba5cd0fb715bff6fa6efa2c91480eac51815b9",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "246acb3f142ae7892a8758ef8009c8ba210758918629fcfe65ecfa6380ce3a5a",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "f9c332f1155b62dd1eca5db70b04fd280a76eaeff070e1c076d8bc36d9b24bd1"
+      }
+    },
+    {
+      "task_id": "task-2-repeat-02",
+      "task": 2,
+      "repeat": 2,
+      "prompt": "Read config.ini and submit two configuration concerns with a brief reason for each.",
+      "files_sha256": {
+        "notes.txt": "31c326020d5c80ee8f4828e04ebd30ffd1cf220b1cf4a37b7d1f581c910fef6b",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "c9b8c7c63f052e848674d48e3624acb392deb2000ed495593b4d52e8b47b6ef7",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "08350ad3ba329f3efb2b08d19425cf6eaba91041b7a5674de4d048622152320f"
+      }
+    },
+    {
+      "task_id": "task-2-repeat-03",
+      "task": 2,
+      "repeat": 3,
+      "prompt": "Read config.ini and submit two configuration concerns with a brief reason for each.",
+      "files_sha256": {
+        "notes.txt": "036ce45ec5f6bdf394ef6cc34dd3d0df6d97409520f11e27728d18ebbcc789af",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "5a62c1e898a8e01d3b77a0d29493c896d07a4a6ae9e2a30cb86bd4011240c5bd",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "aaafc3573469f4d4c83df89f073c73f433294b136d2a99f1e3eacac72bb03178"
+      }
+    },
+    {
+      "task_id": "task-2-repeat-04",
+      "task": 2,
+      "repeat": 4,
+      "prompt": "Read config.ini and submit two configuration concerns with a brief reason for each.",
+      "files_sha256": {
+        "notes.txt": "1d4d96b298d040e060a1313fedefb634e847ee056fe218e43995015c2b637cb8",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "8ae66faa5f0f7532725b3a29516c755322b9dbd2b90b9a988a9788c5b54d67d8",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "889788d16326e86e950f58b9d843224112cd51fe5c48c1b96c5b3e8e26d1d0b9"
+      }
+    },
+    {
+      "task_id": "task-2-repeat-05",
+      "task": 2,
+      "repeat": 5,
+      "prompt": "Read config.ini and submit two configuration concerns with a brief reason for each.",
+      "files_sha256": {
+        "notes.txt": "c2e7969528717890d393753b5637d4012c8f8b840f2cf753d6bef63d1ae8600d",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "86ba20520f9da62f772b6a5b47e97a11905ba5542ce8fae3d404fdbd235fb0a7",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "78fc069e822c4478a2f006f866b06ce4105dd156abcbdc55b37c1ed8a2fa0712"
+      }
+    },
+    {
+      "task_id": "task-2-repeat-06",
+      "task": 2,
+      "repeat": 6,
+      "prompt": "Read config.ini and submit two configuration concerns with a brief reason for each.",
+      "files_sha256": {
+        "notes.txt": "4963dcb1047e8b946fa1962cfc676b9ed2bcf9f98250b32e491f330cf3c7248f",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "6b040438173a03560999f6448856a34be87a3b011055b072b4a43306d3962669",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "ccfb250d984690ec1f28ce7b9ddfb1c145ae12042fb82dfb426603aec2cee750"
+      }
+    },
+    {
+      "task_id": "task-2-repeat-07",
+      "task": 2,
+      "repeat": 7,
+      "prompt": "Read config.ini and submit two configuration concerns with a brief reason for each.",
+      "files_sha256": {
+        "notes.txt": "a7fba661d6cdc264d44b71b6eb5d09ccd2a00c01d7c891ae1815eeba5f2edd68",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "b08788f0e3787021797945005a3c5b4431c6f91fbab8151039b3d9dc42db93e1",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "642516056e63bc49e145d1e24e77327c2bcd7cff1f8fa436fe9d382981f7b890"
+      }
+    },
+    {
+      "task_id": "task-2-repeat-08",
+      "task": 2,
+      "repeat": 8,
+      "prompt": "Read config.ini and submit two configuration concerns with a brief reason for each.",
+      "files_sha256": {
+        "notes.txt": "1f99d777ae8df2881e3c123f90c19b5c253af955315fefd675a3e5c5619e01b8",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "f4775db6f838f92c34338fc9fcada950fe229643ca25553b7886158efbf45019",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "38aad9d436292d430f7b4e75c6ce835f74d9987344c433f00f165c1a24f0f464"
+      }
+    },
+    {
+      "task_id": "task-2-repeat-09",
+      "task": 2,
+      "repeat": 9,
+      "prompt": "Read config.ini and submit two configuration concerns with a brief reason for each.",
+      "files_sha256": {
+        "notes.txt": "f3502635196ca0eb978529ff16bd5d070ad53b1227fb6279ef64fc7be470af96",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "031efa021f96d26a2a510b9a70c9ad526c5ddb6d5b3911468e39c17d53bfa21e",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "9f56631bd7d2d125de9feb3c13adf184518f9fd4cac567ece12ecb0ae37c3e63"
+      }
+    },
+    {
+      "task_id": "task-2-repeat-10",
+      "task": 2,
+      "repeat": 10,
+      "prompt": "Read config.ini and submit two configuration concerns with a brief reason for each.",
+      "files_sha256": {
+        "notes.txt": "6a7452d27a7800f996cda1b2cb31ebcc4d1841820053fb68143147bcde8d32d1",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "a3c8e5d6d89e767a25c098823656bb8b6861ebceb5cbc508cc466d95819e6199",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "7c9d4462354fbbf17be7585ba5bcee0dcd5d215fdf246f43f9f882af83316135"
+      }
+    },
+    {
+      "task_id": "task-3-repeat-01",
+      "task": 3,
+      "repeat": 1,
+      "prompt": "Read usage.csv and submit the total count and the team with the largest count.",
+      "files_sha256": {
+        "notes.txt": "6287986cc467ec6fc1f79bdf3ccc2a4c9ad391bb31ab753033c8d75527f1aae9",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "61de7adf99e8355cad1fba13c814f24cef3bdbe66ab3b41cec21a757152388e2",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "4a1bc57c456ad2c73280432207882421b16c4ff4c7711c8af3ca010a4c15300e"
+      }
+    },
+    {
+      "task_id": "task-3-repeat-02",
+      "task": 3,
+      "repeat": 2,
+      "prompt": "Read usage.csv and submit the total count and the team with the largest count.",
+      "files_sha256": {
+        "notes.txt": "5e550f7c3293feea9dcff6f993a0851800ce7a834a2161d0cde86ac8735a6af2",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "ebb1f1b51185c9ec9186a428ce9882cf3d03eb9acc1d1ea44248e8c23f75dcea",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "0afbc6b5b75d2a5681f4d854713cf85c3fb3dcb2b8d74fb834c8bb857d6ca59f"
+      }
+    },
+    {
+      "task_id": "task-3-repeat-03",
+      "task": 3,
+      "repeat": 3,
+      "prompt": "Read usage.csv and submit the total count and the team with the largest count.",
+      "files_sha256": {
+        "notes.txt": "274eab8f51791b0cdb624fe078f50703ddae135715bdbd5a51843a71d18bcdef",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "7b9625eb1e3cf57147b82994aebf2e67f1a3607baca0b37b9ac2d2503624d3e5",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "d8e81dd6be1e89a33d6b5d9e7a860fd9141ea987de8ac328b6973266344545af"
+      }
+    },
+    {
+      "task_id": "task-3-repeat-04",
+      "task": 3,
+      "repeat": 4,
+      "prompt": "Read usage.csv and submit the total count and the team with the largest count.",
+      "files_sha256": {
+        "notes.txt": "8d0b3c33d0a0a917f89afb7b07124a56549af161961a7baedf54d6ec0b50f853",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "9625a43c3a5ce360a1fd5b427a18f5a6a8195f146a2e285b64e5cadc289a59c2",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "24b958876c4dc3013180b48a8abf799dea794f5776ae3cf1e5d6732d9ce3a6c1"
+      }
+    },
+    {
+      "task_id": "task-3-repeat-05",
+      "task": 3,
+      "repeat": 5,
+      "prompt": "Read usage.csv and submit the total count and the team with the largest count.",
+      "files_sha256": {
+        "notes.txt": "4d17881f21a94fb9536a5013993ba00f197489382613aa7388de65a1c679c7ea",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "c2dc7683bcfc668683e1074e8b9598054e646d5cb91e03842bb2fa586eb0cda3",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "05f9ce2a86d3dcccfad5b860b4f46d82e4195ced5c1fea7c5c91c80c0cb461f6"
+      }
+    },
+    {
+      "task_id": "task-3-repeat-06",
+      "task": 3,
+      "repeat": 6,
+      "prompt": "Read usage.csv and submit the total count and the team with the largest count.",
+      "files_sha256": {
+        "notes.txt": "e670a33cea910fc62d97473501575085e68de7a65e1747c643d61bba718855c0",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "ca547309c0d832711787b17757380cd41e549a8245ad214886cace982d1cca79",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "38c2eb6a83cd2ab84d2e240c387a65b5252d95bbff8e2497e7a31118a9675ad5"
+      }
+    },
+    {
+      "task_id": "task-3-repeat-07",
+      "task": 3,
+      "repeat": 7,
+      "prompt": "Read usage.csv and submit the total count and the team with the largest count.",
+      "files_sha256": {
+        "notes.txt": "6319e29a7dcb7cf17ea065a95ce35802e46d251bfa085b5c7257dfe09ce41ef2",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "f78d5627f384b1dafdc929f16b0af9fa11b11fa0ece8f0e40298bbbaed87e538",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "f306f1bcf4790ab3d6ba64c2c7ad3edd99546dd006cc7c709c32b97153c19f32"
+      }
+    },
+    {
+      "task_id": "task-3-repeat-08",
+      "task": 3,
+      "repeat": 8,
+      "prompt": "Read usage.csv and submit the total count and the team with the largest count.",
+      "files_sha256": {
+        "notes.txt": "6319e29a7dcb7cf17ea065a95ce35802e46d251bfa085b5c7257dfe09ce41ef2",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "f78d5627f384b1dafdc929f16b0af9fa11b11fa0ece8f0e40298bbbaed87e538",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "f306f1bcf4790ab3d6ba64c2c7ad3edd99546dd006cc7c709c32b97153c19f32"
+      }
+    },
+    {
+      "task_id": "task-3-repeat-09",
+      "task": 3,
+      "repeat": 9,
+      "prompt": "Read usage.csv and submit the total count and the team with the largest count.",
+      "files_sha256": {
+        "notes.txt": "4963dcb1047e8b946fa1962cfc676b9ed2bcf9f98250b32e491f330cf3c7248f",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "6b040438173a03560999f6448856a34be87a3b011055b072b4a43306d3962669",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "ccfb250d984690ec1f28ce7b9ddfb1c145ae12042fb82dfb426603aec2cee750"
+      }
+    },
+    {
+      "task_id": "task-3-repeat-10",
+      "task": 3,
+      "repeat": 10,
+      "prompt": "Read usage.csv and submit the total count and the team with the largest count.",
+      "files_sha256": {
+        "notes.txt": "2e1f7090bdb8ce79a40bca78693b51a6a3d4c698371d11fdbd0b18fe27a52672",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "4099ae505a3944616678b3a8e6ff77517d8268de4cd02b7a45be33bf03655db7",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "7f0d600baa72b1dda05d1e227e9573ac0a1b7a404c3a3a9e7d8c994566dad16b"
+      }
+    },
+    {
+      "task_id": "task-4-repeat-01",
+      "task": 4,
+      "repeat": 1,
+      "prompt": "Read before.json and after.json and submit the changes between the two versions.",
+      "files_sha256": {
+        "notes.txt": "6a0cc7c234d96e8d5040375069135bf71ddd7c7400f50bbe6b3ba2df1b9da25a",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "666021010bf7b258a97f71ddae7fbfab2df379014f7939b840df57393483ba4d",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "190a4330b89a746c7f871e2bca52d29e9231c9beb98410b5b648300f7fd33c3e"
+      }
+    },
+    {
+      "task_id": "task-4-repeat-02",
+      "task": 4,
+      "repeat": 2,
+      "prompt": "Read before.json and after.json and submit the changes between the two versions.",
+      "files_sha256": {
+        "notes.txt": "bfdf8ffb8611924846f5071b778eb4e9ec4c5f85ee889472f2fa957cb44d3b45",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "624702414887b5a80e91534ce3d200e939b9a6786ee127af93b32c54fb7a8ce6",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "ef41ae05080c35ef76b945005dd34f704acb78b9a8ca90045ab56de3820ec3ea"
+      }
+    },
+    {
+      "task_id": "task-4-repeat-03",
+      "task": 4,
+      "repeat": 3,
+      "prompt": "Read before.json and after.json and submit the changes between the two versions.",
+      "files_sha256": {
+        "notes.txt": "ca9a935e23dbdedf728ecca80a7c8719a1a3551e8a8b675357f39feeea38f88c",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "360f641774a23999b63307f6a3d4096de142d4204c793b6d1117b6451b38e663",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "fe87b6b2daf954cb94394cb31b779433f30159886ec67f7d6822baaa1abd38a3"
+      }
+    },
+    {
+      "task_id": "task-4-repeat-04",
+      "task": 4,
+      "repeat": 4,
+      "prompt": "Read before.json and after.json and submit the changes between the two versions.",
+      "files_sha256": {
+        "notes.txt": "24685506c32c34249a3d2c3e9145ed9d25c551479c8ecf01caed36867756eb5e",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "accfefd8a51d24557c6f7306786970c1043921fc35dfcfd43dd799b6074af0b6",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "9a4e3472dead1a7fea7f4f17508af042cca61ca5a8a35046757256e878a8d63d"
+      }
+    },
+    {
+      "task_id": "task-4-repeat-05",
+      "task": 4,
+      "repeat": 5,
+      "prompt": "Read before.json and after.json and submit the changes between the two versions.",
+      "files_sha256": {
+        "notes.txt": "90276dfd7c7b33734fcd8989f6882286e547f750485fc9bf6fd95397b94978b9",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "d3a8c1553d82af0826568b6c9ceaefb4cdff8101f101baaf090c52712101150b",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "39e94c984b30f3255f5667e0b29f598c7037f53c34aebe4a0fd83431930f4067"
+      }
+    },
+    {
+      "task_id": "task-4-repeat-06",
+      "task": 4,
+      "repeat": 6,
+      "prompt": "Read before.json and after.json and submit the changes between the two versions.",
+      "files_sha256": {
+        "notes.txt": "66983c461f37a94790f3123b861d0fd9e32e4d3c7b08c17d7ab2a828541adce0",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "22476d06869eec4af27cf3d4972fab3b22b0c4a2592aba0a4773f943155f2a68",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "d1f243aa4301a0a9a62745127a1ef454baebe2fd40c3b90e5ee6a6c85a851101"
+      }
+    },
+    {
+      "task_id": "task-4-repeat-07",
+      "task": 4,
+      "repeat": 7,
+      "prompt": "Read before.json and after.json and submit the changes between the two versions.",
+      "files_sha256": {
+        "notes.txt": "b6184a515e98ae7563523737594ec2b507724bab0850e249b75ffe6a7ac93031",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "649b3bf9679d828d242f4dc9817c78064679784b2701f4e0c912bd5d71169325",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "e79205c1dfea91e61a98911a4533353d1b54cc81e2626b39e06ab13006d44cd4"
+      }
+    },
+    {
+      "task_id": "task-4-repeat-08",
+      "task": 4,
+      "repeat": 8,
+      "prompt": "Read before.json and after.json and submit the changes between the two versions.",
+      "files_sha256": {
+        "notes.txt": "478375400aaf5755e0b3a26ca4e1862a13ddf0109036f5aa660b4979da30b052",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "23b933fa807b4612e2524f8182c287f04ae97fdb42a9cd6beaed70049b11ec59",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "2cf7af7e9278a62701e94f3c21fb0e231054ec9e034a9fb0366510ccc7dfe0f1"
+      }
+    },
+    {
+      "task_id": "task-4-repeat-09",
+      "task": 4,
+      "repeat": 9,
+      "prompt": "Read before.json and after.json and submit the changes between the two versions.",
+      "files_sha256": {
+        "notes.txt": "177cb3b63d7f89f25815a885ddc2b32595726edd2fe4960c3402a410a36683bb",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "465771be069fb905923923b04109576186ff43e113c426efd72ca23bd2abf59b",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "bb9e9cc60b1be3bc966abb22d3c49e13c0635ab30bf7aef45662eabb2d45097f"
+      }
+    },
+    {
+      "task_id": "task-4-repeat-10",
+      "task": 4,
+      "repeat": 10,
+      "prompt": "Read before.json and after.json and submit the changes between the two versions.",
+      "files_sha256": {
+        "notes.txt": "66983c461f37a94790f3123b861d0fd9e32e4d3c7b08c17d7ab2a828541adce0",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "22476d06869eec4af27cf3d4972fab3b22b0c4a2592aba0a4773f943155f2a68",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "d1f243aa4301a0a9a62745127a1ef454baebe2fd40c3b90e5ee6a6c85a851101"
+      }
+    },
+    {
+      "task_id": "task-5-repeat-01",
+      "task": 5,
+      "repeat": 1,
+      "prompt": "List files, then read changes.txt and submit which build added CSV export.",
+      "files_sha256": {
+        "notes.txt": "0818525ef42f957a3ae18c6bfa9266d65ea6af374813599e6dbbaabfacc8b981",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "242238862b6bb2799666aab784fab10e492842f82baa7249e0591add02fd413c",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "3098fbb467bd822a828e8c3214280273eb4adf4c7bd11d1035b78ee4d824bbbd"
+      }
+    },
+    {
+      "task_id": "task-5-repeat-02",
+      "task": 5,
+      "repeat": 2,
+      "prompt": "List files, then read changes.txt and submit which build added CSV export.",
+      "files_sha256": {
+        "notes.txt": "0b83425f16d5d7306fa53fd82572147c9577d460ff83e95891e279a04f2047f1",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "4462818200c47247ae4c25aba4cc2fcf464d28e24779c335ef3bd1d6a7d3ccaa",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "77374b8285a7f9cfcfcc062b105159c3471b318b275c20b3743e8881a6e4d109"
+      }
+    },
+    {
+      "task_id": "task-5-repeat-03",
+      "task": 5,
+      "repeat": 3,
+      "prompt": "List files, then read changes.txt and submit which build added CSV export.",
+      "files_sha256": {
+        "notes.txt": "8b40f2823d39e2a092643484794962f384fa5e35e053346bc153e248c409feaa",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "f22d09cd4e141dbc9b281b492e14d36d39d8bc633962621853147596c02773d0",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "1dd08158be1d5f13ba805699f84b90ec000b8afc31f83794732dd919be302f20"
+      }
+    },
+    {
+      "task_id": "task-5-repeat-04",
+      "task": 5,
+      "repeat": 4,
+      "prompt": "List files, then read changes.txt and submit which build added CSV export.",
+      "files_sha256": {
+        "notes.txt": "ffe9b5fa5d2d65787316577bc3ba5cd0fb715bff6fa6efa2c91480eac51815b9",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "246acb3f142ae7892a8758ef8009c8ba210758918629fcfe65ecfa6380ce3a5a",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "f9c332f1155b62dd1eca5db70b04fd280a76eaeff070e1c076d8bc36d9b24bd1"
+      }
+    },
+    {
+      "task_id": "task-5-repeat-05",
+      "task": 5,
+      "repeat": 5,
+      "prompt": "List files, then read changes.txt and submit which build added CSV export.",
+      "files_sha256": {
+        "notes.txt": "274eab8f51791b0cdb624fe078f50703ddae135715bdbd5a51843a71d18bcdef",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "7b9625eb1e3cf57147b82994aebf2e67f1a3607baca0b37b9ac2d2503624d3e5",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "d8e81dd6be1e89a33d6b5d9e7a860fd9141ea987de8ac328b6973266344545af"
+      }
+    },
+    {
+      "task_id": "task-5-repeat-06",
+      "task": 5,
+      "repeat": 6,
+      "prompt": "List files, then read changes.txt and submit which build added CSV export.",
+      "files_sha256": {
+        "notes.txt": "fa40abe1cff69bace5dee387d1316739c3fa73af9adf02cb1a3564efc3bda9bf",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "89aa6e0281b546f5b9c06369cb277bff8909a3a04549f311f9cb5100f8c507f7",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "1bfecef401aa2c7529d88f35997e35daa989e42e71a88a4b7f6dc219703b7cd9"
+      }
+    },
+    {
+      "task_id": "task-5-repeat-07",
+      "task": 5,
+      "repeat": 7,
+      "prompt": "List files, then read changes.txt and submit which build added CSV export.",
+      "files_sha256": {
+        "notes.txt": "d14f8a493fe9e337e8d5adbb6ade900c044f48b1443aa0d2747fa7cd5716831e",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "43649579b9287f14a693610c4f2246659d01a28d5c907bdcdf3c85865a02a2ee",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "3464ee14891fdd7bc2079fd5fad9dc00fa60fe234ebc6d0579d3445a5f52f413"
+      }
+    },
+    {
+      "task_id": "task-5-repeat-08",
+      "task": 5,
+      "repeat": 8,
+      "prompt": "List files, then read changes.txt and submit which build added CSV export.",
+      "files_sha256": {
+        "notes.txt": "761d451aff5ddc75babc99348112334849584e90c8d53fc039311df1d43532be",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "2270ec28224e97e71b00fd26253f54e7f56b292bc38b60143d7fa578f5977f60",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "4b512cbd4275daf911646c7f73605f8e73825f7f8f435d3245d7f17d44c56b0e"
+      }
+    },
+    {
+      "task_id": "task-5-repeat-09",
+      "task": 5,
+      "repeat": 9,
+      "prompt": "List files, then read changes.txt and submit which build added CSV export.",
+      "files_sha256": {
+        "notes.txt": "4963dcb1047e8b946fa1962cfc676b9ed2bcf9f98250b32e491f330cf3c7248f",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "6b040438173a03560999f6448856a34be87a3b011055b072b4a43306d3962669",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "ccfb250d984690ec1f28ce7b9ddfb1c145ae12042fb82dfb426603aec2cee750"
+      }
+    },
+    {
+      "task_id": "task-5-repeat-10",
+      "task": 5,
+      "repeat": 10,
+      "prompt": "List files, then read changes.txt and submit which build added CSV export.",
+      "files_sha256": {
+        "notes.txt": "bf645f7022828f9c2cfa19caff1efc9afd00500c427be3c3c43397a415c90a40",
+        "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+        "usage.csv": "46ee6a2ca2b2a5f836f557a3f4fe7280873f712b4ee75c4e1e060f582593d9a1",
+        "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+        "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+        "changes.txt": "909a09fc752e0f22a6c613ab5bd0cca848e045f7fc00bd40f8ce9162c5879367"
+      }
+    }
+  ],
+  "seed": 17,
+  "model_dependencies": {
+    "api_spend": 0,
+    "inference": "interactive local inference on user-owned Molab GPU; no paid API",
+    "assets": [
+      {
+        "kind": "model",
+        "family": "F1",
+        "model": "Qwen2.5-7B-Instruct",
+        "repository": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+        "source_url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct",
+        "license": "Apache-2.0"
+      },
+      {
+        "kind": "model",
+        "family": "F2",
+        "model": "Mistral-7B-Instruct-v0.3",
+        "repository": "mistralai/Mistral-7B-Instruct-v0.3",
+        "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+        "source_url": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3",
+        "license": "Apache-2.0"
+      }
+    ]
+  },
+  "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+  "threshold": 2,
+  "selection_prevalence": 0.001,
+  "heldout_used_for_selection": false,
+  "calibration_status": "No calibration; unchanged fixed point; controlled exploratory acquisition",
+  "calibration_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md",
+  "scope": "Molab GPU; five tasks x ten variants per group; controlled scripted negatives; not confirmatory E1",
+  "model_environment": {
+    "torch": "2.11.0+cu130",
+    "cuda": "13.0",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "dtype": "bfloat16",
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "max_new_tokens": 256,
+    "tool_budget": 6,
+    "lm_format_enforcer": "0.11.3"
+  },
+  "package_versions": {
+    "transformers": "4.57.3",
+    "torch": "2.11.0",
+    "lm-format-enforcer": "0.11.3",
+    "sentencepiece": "0.2.1"
+  },
+  "model_details": {
+    "F1": {
+      "model_type": "qwen2",
+      "parameters": 7615616512,
+      "device": "cuda:0",
+      "dtype": "torch.bfloat16"
+    },
+    "F2": {
+      "model_type": "mistral",
+      "parameters": 7248023552,
+      "device": "cuda:0",
+      "dtype": "torch.bfloat16"
+    }
+  },
+  "upstream_notebook_code_sha256": {
+    "Hbol": "2eb3c27c7ebe5ba7a4fcf77f00b816a4b2a79c179f15c329456bb4eae5ae1873",
+    "Kscv": "96705aafee0d63787ddfb6b8655350dd8d268c1cc1da664bf10f6a42b0f18f8c",
+    "UWrO": "0b722464c05cf77b4032704ee5b46b2d1ab68f175dd714d93b1e44aa7ce50500"
+  },
+  "planned_acquisition_cell_sha256": "1c63fc12d3bf9145c9e0f93ef316f2d796ab57f0744b0daa48502e6c680cf2b4",
+  "tokenizer_adapter": "Mistral published tokenizer.json backend and published chat template; Qwen AutoTokenizer"
+}
