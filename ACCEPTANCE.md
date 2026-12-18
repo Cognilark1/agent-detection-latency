@@ -9,19 +9,30 @@ Coverage: 46.67%. Missing starts retained: 16.
 - [x] unverified_local_clocks_not_fabricated_as_utc
 - [x] all_explorer_sites_retained
 - [x] registration_commit_before_results
+- [x] plan_v2_before_new_measurements
 - [x] coverage_printed_and_nonzero
 - [x] right_censored_counted_without_dropping
-- [x] per_signature_fp_fields_present
+- [ ] set_a_at_least_50_sourced_human_revisions
+- [ ] set_b_at_least_50_sourced_human_revisions
+- [x] separate_a_b_fp_tables
 - [ ] per_signature_fp_actually_measured
-- [ ] classifier_evaluated_with_human_and_agent_evidence
-- [x] limitations_exactly_five_lines
+- [ ] classifier_evaluated_on_positive_plus_a_only
+- [x] six_scored_rules_without_asn
+- [x] s5_marked_unmeasured
+- [x] operator_deletion_schema_present
+- [x] operator_metrics_distinct
+- [x] notice_events_and_burst_computed
+- [x] three_sourced_postures_with_explicit_unknowns
+- [x] limitations_exactly_five_table_rows
 - [x] short_writeup
+- [x] m3_brief_300_words_with_program_source
 - [x] reproduction_steps
 - [x] raw_archive_byte_integrity
 - [x] figures_present
-- [ ] public_repository
-- [ ] committed_study_pushed
+- [x] public_repository
+- [x] honeypot_attempt_auditable
+- [ ] deployed_honeypot_observed_for_90_minutes
 
-A present null FP field is unavailable evidence, not a measured rate.
-Engineering test success does not satisfy the missing study evidence.
-Numeric provenance is recorded in acceptance.json. Source interpretation remains subject to the documented limitations.
+Missing FP evidence is unknown. Engineering checks cannot substitute for research evidence.
+Previous FAIL outputs are retained in history/phase8 and history/acceptance.jsonl.
+Numeric provenance: acceptance.json.

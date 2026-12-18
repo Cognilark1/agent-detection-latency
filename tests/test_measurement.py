@@ -1,6 +1,7 @@
 """Synthetic regression cases; these never enter the study's results."""
 
 import unittest
+from typing import Any
 
 import pandas as pd
 
@@ -60,9 +61,9 @@ class MeasurementTests(unittest.TestCase):
                "source_ip": "20.172", "asn": "8075", "asn_source_url": "unknown"}
         rules = evaluate(row, (None, False))
         self.assertIsNone(rules["S1"])
-        self.assertIsNone(rules["S5"])
+        self.assertNotIn("S5", rules)
         self.assertTrue(rules["S2"])
-        self.assertEqual(prediction(rules), (2, 6, None))
+        self.assertEqual(prediction(rules), (2, 5, None))
         rules["S3"] = True
         self.assertTrue(prediction(rules)[2])
         row["text"] = "R3 due now; ETA 2"
@@ -74,13 +75,14 @@ class MeasurementTests(unittest.TestCase):
         self.assertFalse(evaluate(row, (None, False))["S7"])
 
     def test_fp_denominators_and_undefined_metrics(self):
-        scored = [{"label": "human", "rules": {f"S{i}": None for i in range(1, 8)}} for _ in range(3)]
+        from analysis.signatures import RULES
+        scored: list[dict[str, Any]] = [{"label": "human", "rules": {rule: None for rule in RULES}} for _ in range(3)]
         scored[0]["rules"]["S1"] = True
         scored[1]["rules"]["S1"] = False
         rates = rule_rates(scored)
         self.assertEqual(rates["S1"]["fp_rate"], 0.5)
         self.assertEqual(rates["S1"]["observable_human_n"], 2)
-        self.assertIsNone(rates["S5"]["fp_rate"])
+        self.assertNotIn("S5", rates)
         self.assertIsNone(metrics([])["precision"])
         self.assertIsNone(metrics([("agent", True)])["precision"])
         result = metrics([("agent", True), ("agent", False), ("human", True), ("human", False)])

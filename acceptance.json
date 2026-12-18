@@ -1,59 +1,82 @@
 {
   "status": "FAIL",
+  "version": 2,
+  "recorded_utc": "2026-12-18T00:15:38.044566+00:00",
   "gates": {
     "exact_schema": true,
     "source_url_every_data_row_or_explicit_unknown": true,
     "unverified_local_clocks_not_fabricated_as_utc": true,
     "all_explorer_sites_retained": true,
     "registration_commit_before_results": true,
+    "plan_v2_before_new_measurements": true,
     "coverage_printed_and_nonzero": true,
     "right_censored_counted_without_dropping": true,
-    "per_signature_fp_fields_present": true,
+    "set_a_at_least_50_sourced_human_revisions": false,
+    "set_b_at_least_50_sourced_human_revisions": false,
+    "separate_a_b_fp_tables": true,
     "per_signature_fp_actually_measured": false,
-    "classifier_evaluated_with_human_and_agent_evidence": false,
-    "limitations_exactly_five_lines": true,
+    "classifier_evaluated_on_positive_plus_a_only": false,
+    "six_scored_rules_without_asn": true,
+    "s5_marked_unmeasured": true,
+    "operator_deletion_schema_present": true,
+    "operator_metrics_distinct": true,
+    "notice_events_and_burst_computed": true,
+    "three_sourced_postures_with_explicit_unknowns": true,
+    "limitations_exactly_five_table_rows": true,
     "short_writeup": true,
+    "m3_brief_300_words_with_program_source": true,
     "reproduction_steps": true,
     "raw_archive_byte_integrity": true,
     "figures_present": true,
-    "public_repository": false,
-    "committed_study_pushed": false
+    "public_repository": true,
+    "honeypot_attempt_auditable": true,
+    "deployed_honeypot_observed_for_90_minutes": false
   },
   "failed_gates": [
+    "set_a_at_least_50_sourced_human_revisions",
+    "set_b_at_least_50_sourced_human_revisions",
     "per_signature_fp_actually_measured",
-    "classifier_evaluated_with_human_and_agent_evidence",
-    "public_repository",
-    "committed_study_pushed"
+    "classifier_evaluated_on_positive_plus_a_only",
+    "deployed_honeypot_observed_for_90_minutes"
   ],
   "raw_hash_failures": [],
   "coverage_pct": 46.666666666666664,
   "right_censored": 16,
+  "fp_set_sizes": {
+    "A": 0,
+    "B": 1
+  },
+  "script": "analysis/acceptance.py",
   "number_provenance": [
     {
-      "field": "wiki_latency",
+      "field": "latency",
       "computed_by": "analysis/latency.py",
       "input": "data/sites.csv"
     },
     {
-      "field": "coverage",
-      "computed_by": "analysis/verify.py",
-      "input": "data/sites.csv"
-    },
-    {
-      "field": "signature_rates",
+      "field": "FP",
       "computed_by": "analysis/signatures.py",
-      "input": "data/edits.csv"
+      "input": "data/fp_set_a.csv and data/fp_set_b.csv"
     },
     {
-      "field": "HF_intervals",
-      "computed_by": "analysis/latency.py",
-      "input": "data/hf_incident.csv"
+      "field": "operator",
+      "computed_by": "analysis/operator_metrics.py",
+      "input": "data/sites.csv"
     },
     {
-      "field": "wiki_IP_interval",
-      "computed_by": "analysis/latency.py",
-      "source_url": "https://collusion.wiki/"
+      "field": "burst",
+      "computed_by": "analysis/notice_burst.py",
+      "input": "data/notice_events.csv"
+    },
+    {
+      "field": "postures",
+      "computed_by": "analysis/postures.py",
+      "input": "data/disclosure_postures.csv"
+    },
+    {
+      "field": "honeypot",
+      "computed_by": "honeypot/metrics_v2.py",
+      "input": "honeypot/log.jsonl"
     }
-  ],
-  "script": "analysis/acceptance.py"
+  ]
 }

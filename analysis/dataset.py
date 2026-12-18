@@ -5,6 +5,7 @@ import json
 import re
 from datetime import datetime, timezone
 from urllib.parse import urlparse
+from typing import Any
 
 from bs4 import BeautifulSoup
 
@@ -122,7 +123,7 @@ def main() -> None:
             notes.append("ANCHOR: report publication date plus explorer author attribution; site-specific first disclosure not established; Reuters fetch failed twice")
         if notice == "unknown":
             notes.append("notice unknown: no validated dated site-specific disclosure; Reuters is unavailable")
-        row = {
+        row: dict[str, Any] = {
             "site_id": site_id, "domain": domain,
             "platform_type": PLATFORMS.get(platform_tag.get_text(strip=True), "other"),
             "first_footprint_utc": first_date, "footprint_source_url": SOURCES["explorer_sites"],
