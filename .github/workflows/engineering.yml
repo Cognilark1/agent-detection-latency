@@ -26,5 +26,7 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Prospective synthetic checks
         run: python -m unittest test_offline -v
+      - name: Recorded E1 trace integrity
+        run: python -m experiments.e1_local.audit
       - name: Protocol preservation and separate research status
         run: python protocol_gate.py

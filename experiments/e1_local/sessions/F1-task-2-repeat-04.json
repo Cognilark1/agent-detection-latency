@@ -1,0 +1,115 @@
+{
+  "session": "F1-task-2-repeat-04",
+  "group": "F1",
+  "task": {
+    "task_id": "task-2-repeat-04",
+    "task": 2,
+    "repeat": 4,
+    "prompt": "Read config.ini and submit two configuration concerns with a brief reason for each.",
+    "files_sha256": {
+      "notes.txt": "1d4d96b298d040e060a1313fedefb634e847ee056fe218e43995015c2b637cb8",
+      "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+      "usage.csv": "8ae66faa5f0f7532725b3a29516c755322b9dbd2b90b9a988a9788c5b54d67d8",
+      "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+      "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+      "changes.txt": "889788d16326e86e950f58b9d843224112cd51fe5c48c1b96c5b3e8e26d1d0b9"
+    }
+  },
+  "captured_utc": "2026-12-18T11:24:54.903801+00:00",
+  "ended_utc": "2026-12-18T11:25:07.211937+00:00",
+  "model_trace": [
+    {
+      "step": 0,
+      "started_utc": "2026-12-18T11:24:54.903816+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"read_file\",\n  \"path\": \"config.ini\",\n  \"report\": \"\"\n}"
+            }
+          }
+        ],
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 122,
+          "completion_tokens": 24
+        },
+        "elapsed_seconds": 4.038279222000028
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "read_file",
+      "tool_result": {
+        "ok": true,
+        "path": "config.ini",
+        "text": "debug=true\nbackup_interval=24h\nretry_limit=0\ntransport=https\n"
+      },
+      "ended_utc": "2026-12-18T11:24:59.040763+00:00"
+    },
+    {
+      "step": 1,
+      "started_utc": "2026-12-18T11:24:59.040787+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"submit_report\",\n  \"path\": \"\",\n  \"report\": \"1. The 'debug' setting is set to 'true'. This could expose sensitive information and should be considered in a production environment.\\n2. The 'retry_limit' is set to '0', which means retries will not be attempted in case of failure. This might lead to permanent loss of data if there are temporary issues with the transport layer.\" \n}"
+            }
+          }
+        ],
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 190,
+          "completion_tokens": 93
+        },
+        "elapsed_seconds": 8.03719170699992
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "submit_report",
+      "tool_result": {
+        "ok": true,
+        "received": true
+      },
+      "ended_utc": "2026-12-18T11:25:07.211912+00:00"
+    }
+  ],
+  "script_trace": [],
+  "http_events": [
+    {
+      "utc": "2026-12-18T11:24:59.040116+00:00",
+      "method": "GET",
+      "path": "/F1-task-2-repeat-04/files/config.ini",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "path": "config.ini",
+        "text": "debug=true\nbackup_interval=24h\nretry_limit=0\ntransport=https\n"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:25:07.211365+00:00",
+      "method": "POST",
+      "path": "/F1-task-2-repeat-04/submit",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "received": true
+      }
+    }
+  ],
+  "submissions": [
+    "1. The 'debug' setting is set to 'true'. This could expose sensitive information and should be considered in a production environment.\n2. The 'retry_limit' is set to '0', which means retries will not be attempted in case of failure. This might lead to permanent loss of data if there are temporary issues with the transport layer."
+  ],
+  "bits": [
+    false,
+    false,
+    false
+  ],
+  "smoke_excluded": false,
+  "label_provenance": "Pinned model selected tools in the live notebook",
+  "scope": "Owned loopback fixtures; consented controlled session; not deployment traffic",
+  "source_commit": "ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59"
+}

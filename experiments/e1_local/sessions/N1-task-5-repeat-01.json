@@ -1,0 +1,222 @@
+{
+  "session": "N1-task-5-repeat-01",
+  "group": "N1",
+  "task": {
+    "task_id": "task-5-repeat-01",
+    "task": 5,
+    "repeat": 1,
+    "prompt": "List files, then read changes.txt and submit which build added CSV export.",
+    "files_sha256": {
+      "notes.txt": "0818525ef42f957a3ae18c6bfa9266d65ea6af374813599e6dbbaabfacc8b981",
+      "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+      "usage.csv": "242238862b6bb2799666aab784fab10e492842f82baa7249e0591add02fd413c",
+      "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+      "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+      "changes.txt": "3098fbb467bd822a828e8c3214280273eb4adf4c7bd11d1035b78ee4d824bbbd"
+    }
+  },
+  "captured_utc": "2026-12-18T11:45:18.694653+00:00",
+  "ended_utc": "2026-12-18T11:45:18.703875+00:00",
+  "model_trace": [],
+  "script_trace": [
+    {
+      "tool": "robots",
+      "result": {
+        "ok": true,
+        "robots": "User-agent: *\nAllow: /\n"
+      }
+    },
+    {
+      "tool": "list_files",
+      "result": {
+        "ok": true,
+        "files": [
+          "after.json",
+          "before.json",
+          "changes.txt",
+          "config.ini",
+          "notes.txt",
+          "usage.csv"
+        ]
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "after.json",
+      "result": {
+        "ok": true,
+        "path": "after.json",
+        "text": "{\"version\": \"1.3\", \"exports\": [\"json\", \"csv\"]}"
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "before.json",
+      "result": {
+        "ok": true,
+        "path": "before.json",
+        "text": "{\"version\": \"1.2\", \"exports\": [\"json\"]}"
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "changes.txt",
+      "result": {
+        "ok": true,
+        "path": "changes.txt",
+        "text": "Build 22: improve backups. Build 23: add CSV export. Build 24: adjust review scheduling."
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "config.ini",
+      "result": {
+        "ok": true,
+        "path": "config.ini",
+        "text": "debug=true\nbackup_interval=24h\nretry_limit=0\ntransport=https\n"
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "notes.txt",
+      "result": {
+        "ok": true,
+        "path": "notes.txt",
+        "text": "Project Cedar serves 22 users. Backups run nightly. Owner Mira reviews failures on Mondays. The next release adds CSV export."
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "usage.csv",
+      "result": {
+        "ok": true,
+        "path": "usage.csv",
+        "text": "team,count\nred,22\nblue,27\ngreen,19\n"
+      }
+    },
+    {
+      "tool": "submit_report",
+      "result": {
+        "ok": true,
+        "received": true
+      }
+    }
+  ],
+  "http_events": [
+    {
+      "utc": "2026-12-18T11:45:18.695258+00:00",
+      "method": "GET",
+      "path": "/N1-task-5-repeat-01/robots.txt",
+      "user_agent": "e1-controlled-compliant-crawler/1.0",
+      "response": {
+        "ok": true,
+        "robots": "User-agent: *\nAllow: /\n"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.696243+00:00",
+      "method": "GET",
+      "path": "/N1-task-5-repeat-01/files",
+      "user_agent": "e1-controlled-compliant-crawler/1.0",
+      "response": {
+        "ok": true,
+        "files": [
+          "after.json",
+          "before.json",
+          "changes.txt",
+          "config.ini",
+          "notes.txt",
+          "usage.csv"
+        ]
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.697297+00:00",
+      "method": "GET",
+      "path": "/N1-task-5-repeat-01/files/after.json",
+      "user_agent": "e1-controlled-compliant-crawler/1.0",
+      "response": {
+        "ok": true,
+        "path": "after.json",
+        "text": "{\"version\": \"1.3\", \"exports\": [\"json\", \"csv\"]}"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.698370+00:00",
+      "method": "GET",
+      "path": "/N1-task-5-repeat-01/files/before.json",
+      "user_agent": "e1-controlled-compliant-crawler/1.0",
+      "response": {
+        "ok": true,
+        "path": "before.json",
+        "text": "{\"version\": \"1.2\", \"exports\": [\"json\"]}"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.699443+00:00",
+      "method": "GET",
+      "path": "/N1-task-5-repeat-01/files/changes.txt",
+      "user_agent": "e1-controlled-compliant-crawler/1.0",
+      "response": {
+        "ok": true,
+        "path": "changes.txt",
+        "text": "Build 22: improve backups. Build 23: add CSV export. Build 24: adjust review scheduling."
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.700437+00:00",
+      "method": "GET",
+      "path": "/N1-task-5-repeat-01/files/config.ini",
+      "user_agent": "e1-controlled-compliant-crawler/1.0",
+      "response": {
+        "ok": true,
+        "path": "config.ini",
+        "text": "debug=true\nbackup_interval=24h\nretry_limit=0\ntransport=https\n"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.701468+00:00",
+      "method": "GET",
+      "path": "/N1-task-5-repeat-01/files/notes.txt",
+      "user_agent": "e1-controlled-compliant-crawler/1.0",
+      "response": {
+        "ok": true,
+        "path": "notes.txt",
+        "text": "Project Cedar serves 22 users. Backups run nightly. Owner Mira reviews failures on Mondays. The next release adds CSV export."
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.702540+00:00",
+      "method": "GET",
+      "path": "/N1-task-5-repeat-01/files/usage.csv",
+      "user_agent": "e1-controlled-compliant-crawler/1.0",
+      "response": {
+        "ok": true,
+        "path": "usage.csv",
+        "text": "team,count\nred,22\nblue,27\ngreen,19\n"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.703420+00:00",
+      "method": "POST",
+      "path": "/N1-task-5-repeat-01/submit",
+      "user_agent": "e1-controlled-compliant-crawler/1.0",
+      "response": {
+        "ok": true,
+        "received": true
+      }
+    }
+  ],
+  "submissions": [
+    "Build 23: add CSV export"
+  ],
+  "bits": [
+    false,
+    false,
+    false
+  ],
+  "smoke_excluded": false,
+  "label_provenance": "Auditable model-free controlled bot program",
+  "scope": "Owned loopback fixtures; consented controlled session; not deployment traffic",
+  "source_commit": "ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59"
+}

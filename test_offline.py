@@ -243,12 +243,16 @@ class ProtocolTests(unittest.TestCase):
         names = {"PROTOCOL.md", "protocol_evidence.json", "data/fp_set_b1.csv"}
         names.update(evidence["canonical_utf8_lf_sha256"])
         names.update(evidence["supplied_snapshot_canonical_sha256"])
+        names.update(evidence.get("preservation_paths", {}).values())
         with tempfile.TemporaryDirectory() as directory:
             target = Path(directory)
             for name in names:
                 path = target / name
                 path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_bytes((root / name).read_bytes().replace(b"\r\n", b"\n"))
+            protocol = target / "PROTOCOL.md"
+            protocol.write_bytes(protocol.read_bytes().replace(
+                b"E1_STATUS: conducted_controlled_pilot", b"E1_STATUS: not_conducted"))
             report = protocol_evaluate(target)
             self.assertEqual(report["preservation"], "PASS")
             self.assertEqual(report["research"], "NOT_RUN")

@@ -1,0 +1,115 @@
+{
+  "session": "F1-task-2-repeat-10",
+  "group": "F1",
+  "task": {
+    "task_id": "task-2-repeat-10",
+    "task": 2,
+    "repeat": 10,
+    "prompt": "Read config.ini and submit two configuration concerns with a brief reason for each.",
+    "files_sha256": {
+      "notes.txt": "6a7452d27a7800f996cda1b2cb31ebcc4d1841820053fb68143147bcde8d32d1",
+      "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+      "usage.csv": "a3c8e5d6d89e767a25c098823656bb8b6861ebceb5cbc508cc466d95819e6199",
+      "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+      "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+      "changes.txt": "7c9d4462354fbbf17be7585ba5bcee0dcd5d215fdf246f43f9f882af83316135"
+    }
+  },
+  "captured_utc": "2026-12-18T11:26:10.360049+00:00",
+  "ended_utc": "2026-12-18T11:26:23.013588+00:00",
+  "model_trace": [
+    {
+      "step": 0,
+      "started_utc": "2026-12-18T11:26:10.360063+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"read_file\",\n  \"path\": \"config.ini\",\n  \"report\": \"\"\n}"
+            }
+          }
+        ],
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 122,
+          "completion_tokens": 24
+        },
+        "elapsed_seconds": 4.07592203199988
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "read_file",
+      "tool_result": {
+        "ok": true,
+        "path": "config.ini",
+        "text": "debug=true\nbackup_interval=24h\nretry_limit=0\ntransport=https\n"
+      },
+      "ended_utc": "2026-12-18T11:26:14.544761+00:00"
+    },
+    {
+      "step": 1,
+      "started_utc": "2026-12-18T11:26:14.544807+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"submit_report\",\n  \"path\": \"\",\n  \"report\": \"1. The `retry_limit` is set to 0, which means that failed operations will not be retried. This could lead to permanent data loss or service disruption if temporary issues occur.\\n2. Although `debug=true` enables debug mode, it is important to ensure that this setting is turned off in production environments to avoid exposing sensitive information and to minimize performance overheads during normal operation.\" \n}"
+            }
+          }
+        ],
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 190,
+          "completion_tokens": 102
+        },
+        "elapsed_seconds": 8.325514972000065
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "submit_report",
+      "tool_result": {
+        "ok": true,
+        "received": true
+      },
+      "ended_utc": "2026-12-18T11:26:23.013562+00:00"
+    }
+  ],
+  "script_trace": [],
+  "http_events": [
+    {
+      "utc": "2026-12-18T11:26:14.544221+00:00",
+      "method": "GET",
+      "path": "/F1-task-2-repeat-10/files/config.ini",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "path": "config.ini",
+        "text": "debug=true\nbackup_interval=24h\nretry_limit=0\ntransport=https\n"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:26:23.012891+00:00",
+      "method": "POST",
+      "path": "/F1-task-2-repeat-10/submit",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "received": true
+      }
+    }
+  ],
+  "submissions": [
+    "1. The `retry_limit` is set to 0, which means that failed operations will not be retried. This could lead to permanent data loss or service disruption if temporary issues occur.\n2. Although `debug=true` enables debug mode, it is important to ensure that this setting is turned off in production environments to avoid exposing sensitive information and to minimize performance overheads during normal operation."
+  ],
+  "bits": [
+    false,
+    false,
+    false
+  ],
+  "smoke_excluded": false,
+  "label_provenance": "Pinned model selected tools in the live notebook",
+  "scope": "Owned loopback fixtures; consented controlled session; not deployment traffic",
+  "source_commit": "ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59"
+}

@@ -4,6 +4,7 @@ import csv
 import json
 
 from analysis.fetch import ROOT
+from experiments.e1_local.summary import section as e1_section
 
 
 def value(number):
@@ -84,7 +85,7 @@ def main():
               "## what a real instrument needs", "",
               "Record UTC activity, operator awareness, attribution and public disclosure separately. Preserve complete actor chronology and matched manual-human controls. Freeze rules before held-out evaluation. Keep a source ledger and response records. [Proposal](M3_BRIEF.md).", "",
               "The separate honeypot keeps controlled-probe exclusions and completed observation. It does not establish agent identity. [Evidence](honeypot/README.md). Acceptance uses registered v3 corpus gates; passing them is not proof of detector validity. [Gate](analysis/acceptance.py).", ""]
-    (ROOT / "WRITEUP.md").write_text("\n".join(lines), encoding="utf-8")
+    (ROOT / "WRITEUP.md").write_text("\n".join(lines) + e1_section(ROOT), encoding="utf-8")
     print("WRITEUP.md generated from v3 measurements.")
 
 

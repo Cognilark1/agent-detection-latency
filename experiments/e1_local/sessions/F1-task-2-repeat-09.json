@@ -1,0 +1,115 @@
+{
+  "session": "F1-task-2-repeat-09",
+  "group": "F1",
+  "task": {
+    "task_id": "task-2-repeat-09",
+    "task": 2,
+    "repeat": 9,
+    "prompt": "Read config.ini and submit two configuration concerns with a brief reason for each.",
+    "files_sha256": {
+      "notes.txt": "f3502635196ca0eb978529ff16bd5d070ad53b1227fb6279ef64fc7be470af96",
+      "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+      "usage.csv": "031efa021f96d26a2a510b9a70c9ad526c5ddb6d5b3911468e39c17d53bfa21e",
+      "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+      "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+      "changes.txt": "9f56631bd7d2d125de9feb3c13adf184518f9fd4cac567ece12ecb0ae37c3e63"
+    }
+  },
+  "captured_utc": "2026-12-18T11:25:57.536413+00:00",
+  "ended_utc": "2026-12-18T11:26:10.358880+00:00",
+  "model_trace": [
+    {
+      "step": 0,
+      "started_utc": "2026-12-18T11:25:57.536426+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"read_file\",\n  \"path\": \"config.ini\",\n  \"report\": \"\"\n}"
+            }
+          }
+        ],
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 122,
+          "completion_tokens": 24
+        },
+        "elapsed_seconds": 4.04394671
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "read_file",
+      "tool_result": {
+        "ok": true,
+        "path": "config.ini",
+        "text": "debug=true\nbackup_interval=24h\nretry_limit=0\ntransport=https\n"
+      },
+      "ended_utc": "2026-12-18T11:26:01.693067+00:00"
+    },
+    {
+      "step": 1,
+      "started_utc": "2026-12-18T11:26:01.693098+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"submit_report\",\n  \"path\": \"\",\n  \"report\": \"- The `retry_limit` is set to 0, which could lead to data loss if there are transient errors.\\n- The `debug` flag is enabled, which might expose sensitive information or log unnecessary details in production environments.\\n\"\n}"
+            }
+          }
+        ],
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 190,
+          "completion_tokens": 69
+        },
+        "elapsed_seconds": 8.54095637499995
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "submit_report",
+      "tool_result": {
+        "ok": true,
+        "received": true
+      },
+      "ended_utc": "2026-12-18T11:26:10.358854+00:00"
+    }
+  ],
+  "script_trace": [],
+  "http_events": [
+    {
+      "utc": "2026-12-18T11:26:01.692632+00:00",
+      "method": "GET",
+      "path": "/F1-task-2-repeat-09/files/config.ini",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "path": "config.ini",
+        "text": "debug=true\nbackup_interval=24h\nretry_limit=0\ntransport=https\n"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:26:10.358151+00:00",
+      "method": "POST",
+      "path": "/F1-task-2-repeat-09/submit",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "received": true
+      }
+    }
+  ],
+  "submissions": [
+    "- The `retry_limit` is set to 0, which could lead to data loss if there are transient errors.\n- The `debug` flag is enabled, which might expose sensitive information or log unnecessary details in production environments.\n"
+  ],
+  "bits": [
+    false,
+    false,
+    false
+  ],
+  "smoke_excluded": false,
+  "label_provenance": "Pinned model selected tools in the live notebook",
+  "scope": "Owned loopback fixtures; consented controlled session; not deployment traffic",
+  "source_commit": "ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59"
+}

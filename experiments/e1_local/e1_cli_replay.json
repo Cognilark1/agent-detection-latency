@@ -1,0 +1,64 @@
+{
+  "experiment": "E1",
+  "input_status": "supplied offline observations; no probes executed by this harness",
+  "computed_by": "e1.py",
+  "frozen_operating_point": {
+    "threshold": 2,
+    "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+    "selection_prevalence": 0.001,
+    "frozen_utc": "2026-12-18T11:14:42.970392+00:00",
+    "calibration_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md",
+    "heldout_used_for_selection": false
+  },
+  "metrics": {
+    "tp": 0,
+    "fn": 100,
+    "fp": 0,
+    "tn": 100,
+    "positive_n": 100,
+    "negative_n": 100,
+    "test_prevalence": 0.5,
+    "test_precision": null,
+    "recall": 0.0,
+    "fpr_point": 0.0,
+    "deployment_prevalence": 0.001,
+    "reweighted_precision_point": null,
+    "fpr_upper_95": 0.03,
+    "fpr_upper_method": "approximate rule of three",
+    "reweighted_precision_at_fpr_upper": 0.0,
+    "uncertainty_scope": "FPR-only sensitivity at point recall; not a joint precision confidence interval",
+    "reweight_scope": "analytical transport under unchanged class-conditional rates; not sampled deployment precision"
+  },
+  "strata": {
+    "F1": {
+      "n": 50,
+      "alerts": 0,
+      "abstentions": 0
+    },
+    "F2": {
+      "n": 50,
+      "alerts": 0,
+      "abstentions": 0
+    },
+    "N1": {
+      "n": 50,
+      "alerts": 0,
+      "abstentions": 0
+    },
+    "N2": {
+      "n": 50,
+      "alerts": 0,
+      "abstentions": 0
+    }
+  },
+  "gates": {
+    "original_roster_50_per_stratum": true,
+    "reweighted_point_precision_at_least_80_percent": false,
+    "recall_at_least_50_percent": false,
+    "reweighted_precision_at_fpr_upper_at_least_80_percent": false
+  },
+  "status": "FAIL",
+  "missing_evidence_scope": "Abstention is no alert, not measured negative evidence. All sessions remain in recall and FPR denominators.",
+  "claim_scope": "Suspicion, not permission or violation. Reweighting assumes transportable class-conditional rates; metadata cannot verify labels or task matching.",
+  "sample_limit": "The 200-session pilot cannot justify 80% precision at 0.1% with the 100-negative FPR upper bound. Additional evidence requires a prospectively amended design."
+}

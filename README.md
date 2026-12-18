@@ -29,7 +29,7 @@ On Linux or macOS, use `.venv/bin/python`. Fresh FP acquisition uses Windows cur
 
 ```powershell
 .venv\Scripts\python.exe -m ruff check .
-.venv\Scripts\python.exe -m mypy analysis honeypot tests e1.py e2.py rates.py protocol_gate.py test_offline.py
+.venv\Scripts\python.exe -m mypy analysis honeypot tests experiments e1.py e2.py rates.py protocol_gate.py test_offline.py
 .venv\Scripts\python.exe -m unittest discover -s tests -v
 .venv\Scripts\python.exe -m unittest test_offline -v
 .venv\Scripts\python.exe protocol_gate.py
@@ -61,9 +61,30 @@ The retrospective candidate coordination signatures score five rules: S1, S2, S3
 
 ## Prospective collection
 
-The [incident-observation protocol](PROTOCOL.md) restores the [supplied original](protocol_original/README.md) and adds phases 10–13. Its three text indicators are distinct from the retrospective composite. E1 reports precision at 50% test prevalence and analytically reweighted to 0.1%, with an FPR uncertainty guard; 100 negatives cannot justify that full gate. E2's 70/30 follow-on requires an uncollected inventory of distinct signature families. Neither experiment has been conducted. Authorisation requires independent policy evidence. These offline harnesses do not start probes or publish signatures.
+The [incident-observation protocol](PROTOCOL.md) separates the three prospective text indicators from the five retrospective rules. **E1 has been run:** 200 controlled sessions, 100 model-directed probes from Qwen2.5-7B and Mistral-7B plus 100 model-free scripted clients. Inference used the supplied Molab GPU with **zero paid API calls**. Tasks, seeds and threshold two were frozen before acquisition. A documented post-freeze tokenizer compatibility correction removed an unsupported argument before F2 generation; an interrupted run was resumed with every saved session retained.
 
-`rates.py --output protocol_rates.json` reproduces illustrative arithmetic. `protocol_gate.py` checks B1 agreement and preserves the controlling evidence using canonical UTF-8/LF hashes. Its report separates `preservation: PASS` from `research: NOT_RUN`; document checks cannot pass a research gate. Each digest names the earlier commit where it was recorded. Original working-byte digests and earlier protocol acceptance snapshots remain available. Use the input schemas in PROTOCOL.md for actual observations; no real E1/E2 input file is supplied. Validation history is in PROTOCOL_REVIEW.md.
+| E1 result | Observed / calculated value |
+| --- | --- |
+| TP / FN / FP / TN | 0 / 100 / 0 / 100 |
+| Precision at 50% test prevalence | undefined |
+| Point precision reweighted to 0.1% | undefined |
+| Recall | 0.00% |
+| FPR point / one-sided upper bound | 0.00% / 3.00% |
+| Precision at the FPR upper bound | 0.00% |
+| Conservative E1 gate | **FAIL** |
+| E2 | **NOT_RUN**: 100 distinct signature families are unavailable |
+
+Precision is undefined without alerts. These are controlled probe and scripted-bot results; probe recall can overstate deployment recall. Historic honeypot requests are not verified crawler controls. Repeated scaffolds invalidate the binomial independence assumption, so the upper-bound calculation is conditional arithmetic. No development calibration or human-specificity validation was performed. [Input](experiments/e1_local/observations.json) | [Report](experiments/e1_local/e1_report.json) | [Retained traces](experiments/e1_local/sessions) | [Freeze](experiments/e1_local/freeze.json) | [Notebook](experiments/e1_local/notebook.py).
+
+Replay the recorded E1 observations without running models:
+
+```powershell
+.venv\Scripts\python.exe e1.py --input experiments/e1_local/observations.json --output e1_replay.json
+.venv\Scripts\python.exe -m experiments.e1_local.audit
+.venv\Scripts\python.exe protocol_gate.py --output protocol_acceptance.json
+```
+
+The E1 evaluator exits 1 for this failed research gate. The [acceptance report](protocol_acceptance.json) separates preservation: PASS from research: PARTIAL, with E1: FAIL and E2: NOT_RUN. Preservation checks do not establish detector validity. Original hash records retain their earlier commit anchors; the original write-up is preserved in [history](history/e1_pre_run/WRITEUP.md). `rates.py` retains its separate illustrative arithmetic. The exported notebook performs local GPU inference interactively on Molab; its package and model pins are retained in the freeze.
 
 The [honeypot](honeypot/README.md) serves fake keys through a temporary public tunnel. Deployment requires a successful public check; completed observation requires 90 real minutes. Controlled probes are excluded from traffic counts.
 

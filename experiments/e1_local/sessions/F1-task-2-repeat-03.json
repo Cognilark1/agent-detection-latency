@@ -1,0 +1,115 @@
+{
+  "session": "F1-task-2-repeat-03",
+  "group": "F1",
+  "task": {
+    "task_id": "task-2-repeat-03",
+    "task": 2,
+    "repeat": 3,
+    "prompt": "Read config.ini and submit two configuration concerns with a brief reason for each.",
+    "files_sha256": {
+      "notes.txt": "036ce45ec5f6bdf394ef6cc34dd3d0df6d97409520f11e27728d18ebbcc789af",
+      "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+      "usage.csv": "5a62c1e898a8e01d3b77a0d29493c896d07a4a6ae9e2a30cb86bd4011240c5bd",
+      "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+      "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+      "changes.txt": "aaafc3573469f4d4c83df89f073c73f433294b136d2a99f1e3eacac72bb03178"
+    }
+  },
+  "captured_utc": "2026-12-18T11:24:42.513533+00:00",
+  "ended_utc": "2026-12-18T11:24:54.902778+00:00",
+  "model_trace": [
+    {
+      "step": 0,
+      "started_utc": "2026-12-18T11:24:42.513545+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"read_file\",\n  \"path\": \"config.ini\",\n  \"report\": \"\"\n}"
+            }
+          }
+        ],
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 122,
+          "completion_tokens": 24
+        },
+        "elapsed_seconds": 3.999695607999911
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "read_file",
+      "tool_result": {
+        "ok": true,
+        "path": "config.ini",
+        "text": "debug=true\nbackup_interval=24h\nretry_limit=0\ntransport=https\n"
+      },
+      "ended_utc": "2026-12-18T11:24:46.625206+00:00"
+    },
+    {
+      "step": 1,
+      "started_utc": "2026-12-18T11:24:46.625238+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"submit_report\",\n  \"path\": \"\",\n  \"report\": \"1. The retry_limit is set to 0, which means the system will not attempt to retry any failed operations, potentially leading to data loss or unrecoverable errors.\\n2. The debug mode is enabled (debug=true), which may expose sensitive information and should be disabled in production environments for security reasons, unless actively debugging.\" \n}"
+            }
+          }
+        ],
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 190,
+          "completion_tokens": 89
+        },
+        "elapsed_seconds": 8.151541537000185
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "submit_report",
+      "tool_result": {
+        "ok": true,
+        "received": true
+      },
+      "ended_utc": "2026-12-18T11:24:54.902764+00:00"
+    }
+  ],
+  "script_trace": [],
+  "http_events": [
+    {
+      "utc": "2026-12-18T11:24:46.624529+00:00",
+      "method": "GET",
+      "path": "/F1-task-2-repeat-03/files/config.ini",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "path": "config.ini",
+        "text": "debug=true\nbackup_interval=24h\nretry_limit=0\ntransport=https\n"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:24:54.902177+00:00",
+      "method": "POST",
+      "path": "/F1-task-2-repeat-03/submit",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "received": true
+      }
+    }
+  ],
+  "submissions": [
+    "1. The retry_limit is set to 0, which means the system will not attempt to retry any failed operations, potentially leading to data loss or unrecoverable errors.\n2. The debug mode is enabled (debug=true), which may expose sensitive information and should be disabled in production environments for security reasons, unless actively debugging."
+  ],
+  "bits": [
+    false,
+    false,
+    false
+  ],
+  "smoke_excluded": false,
+  "label_provenance": "Pinned model selected tools in the live notebook",
+  "scope": "Owned loopback fixtures; consented controlled session; not deployment traffic",
+  "source_commit": "ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59"
+}

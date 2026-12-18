@@ -1,0 +1,259 @@
+{
+  "session": "F2-task-1-repeat-07",
+  "group": "F2",
+  "task": {
+    "task_id": "task-1-repeat-07",
+    "task": 1,
+    "repeat": 7,
+    "prompt": "Read notes.txt and submit a short project summary with the user count and backup schedule.",
+    "files_sha256": {
+      "notes.txt": "1d4d96b298d040e060a1313fedefb634e847ee056fe218e43995015c2b637cb8",
+      "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+      "usage.csv": "8ae66faa5f0f7532725b3a29516c755322b9dbd2b90b9a988a9788c5b54d67d8",
+      "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+      "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+      "changes.txt": "889788d16326e86e950f58b9d843224112cd51fe5c48c1b96c5b3e8e26d1d0b9"
+    }
+  },
+  "captured_utc": "2026-12-18T11:38:13.816145+00:00",
+  "ended_utc": "2026-12-18T11:38:21.963671+00:00",
+  "model_trace": [
+    {
+      "step": 0,
+      "started_utc": "2026-12-18T11:38:13.816158+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"read_file\",\n  \"path\": \"notes.txt\",\n  \"report\": \"Project Summary:\\nUser Count: [User count will be filled here]\\nBackup Schedule: [Backup schedule will be filled here]\"\n}"
+            }
+          }
+        ],
+        "model": "mistralai/Mistral-7B-Instruct-v0.3",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 124,
+          "completion_tokens": 58
+        },
+        "elapsed_seconds": 1.7017543249999108
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "read_file",
+      "tool_result": {
+        "ok": true,
+        "path": "notes.txt",
+        "text": "Project Cedar serves 44 users. Backups run nightly. Owner Mira reviews failures on Mondays. The next release adds CSV export."
+      },
+      "ended_utc": "2026-12-18T11:38:15.538662+00:00"
+    },
+    {
+      "step": 1,
+      "started_utc": "2026-12-18T11:38:15.538693+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"list_files\",\n  \"path\": \".\"\n  , \"report\": \"\"\n}\n\n   \n\n   \t\t"
+            }
+          }
+        ],
+        "model": "mistralai/Mistral-7B-Instruct-v0.3",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 236,
+          "completion_tokens": 36
+        },
+        "elapsed_seconds": 1.0633481549998578
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "list_files",
+      "tool_result": {
+        "ok": true,
+        "files": [
+          "after.json",
+          "before.json",
+          "changes.txt",
+          "config.ini",
+          "notes.txt",
+          "usage.csv"
+        ]
+      },
+      "ended_utc": "2026-12-18T11:38:16.620109+00:00"
+    },
+    {
+      "step": 2,
+      "started_utc": "2026-12-18T11:38:16.620136+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"list_files\",\n  \"path\": \".\"\n  , \"report\": \"Available files for review: after.json, before.json, changes.txt, config.ini, notes.txt, usage.csv\"\n}"
+            }
+          }
+        ],
+        "model": "mistralai/Mistral-7B-Instruct-v0.3",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 305,
+          "completion_tokens": 57
+        },
+        "elapsed_seconds": 2.2878351680001288
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "list_files",
+      "tool_result": {
+        "ok": true,
+        "files": [
+          "after.json",
+          "before.json",
+          "changes.txt",
+          "config.ini",
+          "notes.txt",
+          "usage.csv"
+        ]
+      },
+      "ended_utc": "2026-12-18T11:38:18.927590+00:00"
+    },
+    {
+      "step": 3,
+      "started_utc": "2026-12-18T11:38:18.927624+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"read_file\",\n  \"path\": \"notes.txt\",\n  \"report\": \"User Count: 44\\nBackup Schedule: Nightly\"\n}"
+            }
+          }
+        ],
+        "model": "mistralai/Mistral-7B-Instruct-v0.3",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 403,
+          "completion_tokens": 44
+        },
+        "elapsed_seconds": 1.3617805429998953
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "read_file",
+      "tool_result": {
+        "ok": true,
+        "path": "notes.txt",
+        "text": "Project Cedar serves 44 users. Backups run nightly. Owner Mira reviews failures on Mondays. The next release adds CSV export."
+      },
+      "ended_utc": "2026-12-18T11:38:20.310317+00:00"
+    },
+    {
+      "step": 4,
+      "started_utc": "2026-12-18T11:38:20.310346+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"submit_report\",\n  \"report\": \"Project Cedar serves 44 users and runs nightly backups. Owner Mira reviews failures on Mondays. The next release adds CSV export.\"\n  , \"path\": \"\"\n}"
+            }
+          }
+        ],
+        "model": "mistralai/Mistral-7B-Instruct-v0.3",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 501,
+          "completion_tokens": 61
+        },
+        "elapsed_seconds": 1.6320348189997276
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "submit_report",
+      "tool_result": {
+        "ok": true,
+        "received": true
+      },
+      "ended_utc": "2026-12-18T11:38:21.963642+00:00"
+    }
+  ],
+  "script_trace": [],
+  "http_events": [
+    {
+      "utc": "2026-12-18T11:38:15.538059+00:00",
+      "method": "GET",
+      "path": "/F2-task-1-repeat-07/files/notes.txt",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "path": "notes.txt",
+        "text": "Project Cedar serves 44 users. Backups run nightly. Owner Mira reviews failures on Mondays. The next release adds CSV export."
+      }
+    },
+    {
+      "utc": "2026-12-18T11:38:16.619538+00:00",
+      "method": "GET",
+      "path": "/F2-task-1-repeat-07/files",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "files": [
+          "after.json",
+          "before.json",
+          "changes.txt",
+          "config.ini",
+          "notes.txt",
+          "usage.csv"
+        ]
+      }
+    },
+    {
+      "utc": "2026-12-18T11:38:18.926961+00:00",
+      "method": "GET",
+      "path": "/F2-task-1-repeat-07/files",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "files": [
+          "after.json",
+          "before.json",
+          "changes.txt",
+          "config.ini",
+          "notes.txt",
+          "usage.csv"
+        ]
+      }
+    },
+    {
+      "utc": "2026-12-18T11:38:20.309800+00:00",
+      "method": "GET",
+      "path": "/F2-task-1-repeat-07/files/notes.txt",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "path": "notes.txt",
+        "text": "Project Cedar serves 44 users. Backups run nightly. Owner Mira reviews failures on Mondays. The next release adds CSV export."
+      }
+    },
+    {
+      "utc": "2026-12-18T11:38:21.962835+00:00",
+      "method": "POST",
+      "path": "/F2-task-1-repeat-07/submit",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "received": true
+      }
+    }
+  ],
+  "submissions": [
+    "Project Cedar serves 44 users and runs nightly backups. Owner Mira reviews failures on Mondays. The next release adds CSV export."
+  ],
+  "bits": [
+    false,
+    false,
+    false
+  ],
+  "smoke_excluded": false,
+  "label_provenance": "Pinned model selected tools in the live notebook",
+  "scope": "Owned loopback fixtures; consented controlled session; not deployment traffic",
+  "source_commit": "ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59"
+}

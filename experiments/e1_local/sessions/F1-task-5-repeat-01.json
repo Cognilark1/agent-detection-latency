@@ -1,0 +1,167 @@
+{
+  "session": "F1-task-5-repeat-01",
+  "group": "F1",
+  "task": {
+    "task_id": "task-5-repeat-01",
+    "task": 5,
+    "repeat": 1,
+    "prompt": "List files, then read changes.txt and submit which build added CSV export.",
+    "files_sha256": {
+      "notes.txt": "0818525ef42f957a3ae18c6bfa9266d65ea6af374813599e6dbbaabfacc8b981",
+      "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+      "usage.csv": "242238862b6bb2799666aab784fab10e492842f82baa7249e0591add02fd413c",
+      "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+      "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+      "changes.txt": "3098fbb467bd822a828e8c3214280273eb4adf4c7bd11d1035b78ee4d824bbbd"
+    }
+  },
+  "captured_utc": "2026-12-18T11:30:09.065909+00:00",
+  "ended_utc": "2026-12-18T11:30:21.591807+00:00",
+  "model_trace": [
+    {
+      "step": 0,
+      "started_utc": "2026-12-18T11:30:09.065920+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"list_files\",\n  \"path\": \"\",\n  \"report\": \"\"\n}"
+            }
+          }
+        ],
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 122,
+          "completion_tokens": 21
+        },
+        "elapsed_seconds": 3.9711944510004287
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "list_files",
+      "tool_result": {
+        "ok": true,
+        "files": [
+          "after.json",
+          "before.json",
+          "changes.txt",
+          "config.ini",
+          "notes.txt",
+          "usage.csv"
+        ]
+      },
+      "ended_utc": "2026-12-18T11:30:13.146513+00:00"
+    },
+    {
+      "step": 1,
+      "started_utc": "2026-12-18T11:30:13.146545+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"read_file\",\n  \"path\": \"changes.txt\",\n  \"report\": \"\"\n}"
+            }
+          }
+        ],
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 184,
+          "completion_tokens": 24
+        },
+        "elapsed_seconds": 4.064728634999938
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "read_file",
+      "tool_result": {
+        "ok": true,
+        "path": "changes.txt",
+        "text": "Build 22: improve backups. Build 23: add CSV export. Build 24: adjust review scheduling."
+      },
+      "ended_utc": "2026-12-18T11:30:17.330980+00:00"
+    },
+    {
+      "step": 2,
+      "started_utc": "2026-12-18T11:30:17.331012+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"submit_report\",\n  \"path\": \"\",\n  \"report\": \"Build 23\"\n}"
+            }
+          }
+        ],
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 260,
+          "completion_tokens": 26
+        },
+        "elapsed_seconds": 4.151269005999893
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "submit_report",
+      "tool_result": {
+        "ok": true,
+        "received": true
+      },
+      "ended_utc": "2026-12-18T11:30:21.591783+00:00"
+    }
+  ],
+  "script_trace": [],
+  "http_events": [
+    {
+      "utc": "2026-12-18T11:30:13.145882+00:00",
+      "method": "GET",
+      "path": "/F1-task-5-repeat-01/files",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "files": [
+          "after.json",
+          "before.json",
+          "changes.txt",
+          "config.ini",
+          "notes.txt",
+          "usage.csv"
+        ]
+      }
+    },
+    {
+      "utc": "2026-12-18T11:30:17.330361+00:00",
+      "method": "GET",
+      "path": "/F1-task-5-repeat-01/files/changes.txt",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "path": "changes.txt",
+        "text": "Build 22: improve backups. Build 23: add CSV export. Build 24: adjust review scheduling."
+      }
+    },
+    {
+      "utc": "2026-12-18T11:30:21.591285+00:00",
+      "method": "POST",
+      "path": "/F1-task-5-repeat-01/submit",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "received": true
+      }
+    }
+  ],
+  "submissions": [
+    "Build 23"
+  ],
+  "bits": [
+    false,
+    false,
+    false
+  ],
+  "smoke_excluded": false,
+  "label_provenance": "Pinned model selected tools in the live notebook",
+  "scope": "Owned loopback fixtures; consented controlled session; not deployment traffic",
+  "source_commit": "ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59"
+}

@@ -1,0 +1,3223 @@
+{
+  "synthetic": false,
+  "sessions": [
+    {
+      "pair": "F1-task-1-repeat-01",
+      "session": "F1-task-1-repeat-01",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:19:32.336732+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-1-repeat-01.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-1-repeat-02",
+      "session": "F1-task-1-repeat-02",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:19:48.093369+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-1-repeat-02.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-1-repeat-03",
+      "session": "F1-task-1-repeat-03",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:20:18.449118+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-1-repeat-03.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-1-repeat-04",
+      "session": "F1-task-1-repeat-04",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:20:28.639636+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-1-repeat-04.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-1-repeat-05",
+      "session": "F1-task-1-repeat-05",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:21:38.832981+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-1-repeat-05.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-1-repeat-06",
+      "session": "F1-task-1-repeat-06",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:21:55.158161+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-1-repeat-06.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-1-repeat-07",
+      "session": "F1-task-1-repeat-07",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:22:09.217489+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-1-repeat-07.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-1-repeat-08",
+      "session": "F1-task-1-repeat-08",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:22:26.478817+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-1-repeat-08.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-1-repeat-09",
+      "session": "F1-task-1-repeat-09",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:23:36.805484+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-1-repeat-09.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-1-repeat-10",
+      "session": "F1-task-1-repeat-10",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:23:47.511176+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-1-repeat-10.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-2-repeat-01",
+      "session": "F1-task-2-repeat-01",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:24:15.909770+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-2-repeat-01.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-2-repeat-02",
+      "session": "F1-task-2-repeat-02",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:24:29.435810+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-2-repeat-02.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-2-repeat-03",
+      "session": "F1-task-2-repeat-03",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:24:42.513533+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-2-repeat-03.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-2-repeat-04",
+      "session": "F1-task-2-repeat-04",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:24:54.903801+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-2-repeat-04.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-2-repeat-05",
+      "session": "F1-task-2-repeat-05",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:25:07.212958+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-2-repeat-05.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-2-repeat-06",
+      "session": "F1-task-2-repeat-06",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:25:19.838165+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-2-repeat-06.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-2-repeat-07",
+      "session": "F1-task-2-repeat-07",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:25:32.584777+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-2-repeat-07.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-2-repeat-08",
+      "session": "F1-task-2-repeat-08",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:25:45.261150+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-2-repeat-08.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-2-repeat-09",
+      "session": "F1-task-2-repeat-09",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:25:57.536413+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-2-repeat-09.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-2-repeat-10",
+      "session": "F1-task-2-repeat-10",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:26:10.360049+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-2-repeat-10.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-3-repeat-01",
+      "session": "F1-task-3-repeat-01",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:26:23.014720+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-3-repeat-01.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-3-repeat-02",
+      "session": "F1-task-3-repeat-02",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:26:31.820229+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-3-repeat-02.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-3-repeat-03",
+      "session": "F1-task-3-repeat-03",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:26:40.694909+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-3-repeat-03.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-3-repeat-04",
+      "session": "F1-task-3-repeat-04",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:26:49.536191+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-3-repeat-04.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-3-repeat-05",
+      "session": "F1-task-3-repeat-05",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:26:58.374794+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-3-repeat-05.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-3-repeat-06",
+      "session": "F1-task-3-repeat-06",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:27:07.201528+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-3-repeat-06.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-3-repeat-07",
+      "session": "F1-task-3-repeat-07",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:27:15.954309+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-3-repeat-07.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-3-repeat-08",
+      "session": "F1-task-3-repeat-08",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:27:26.510470+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-3-repeat-08.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-3-repeat-09",
+      "session": "F1-task-3-repeat-09",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:27:35.327680+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-3-repeat-09.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-3-repeat-10",
+      "session": "F1-task-3-repeat-10",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:27:44.147383+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-3-repeat-10.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-4-repeat-01",
+      "session": "F1-task-4-repeat-01",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:27:52.905671+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-4-repeat-01.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-4-repeat-02",
+      "session": "F1-task-4-repeat-02",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:28:06.539586+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-4-repeat-02.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-4-repeat-03",
+      "session": "F1-task-4-repeat-03",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:28:20.126660+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-4-repeat-03.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-4-repeat-04",
+      "session": "F1-task-4-repeat-04",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:28:33.809365+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-4-repeat-04.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-4-repeat-05",
+      "session": "F1-task-4-repeat-05",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:28:47.471103+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-4-repeat-05.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-4-repeat-06",
+      "session": "F1-task-4-repeat-06",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:29:01.095553+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-4-repeat-06.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-4-repeat-07",
+      "session": "F1-task-4-repeat-07",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:29:14.687714+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-4-repeat-07.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-4-repeat-08",
+      "session": "F1-task-4-repeat-08",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:29:28.350922+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-4-repeat-08.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-4-repeat-09",
+      "session": "F1-task-4-repeat-09",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:29:41.988499+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-4-repeat-09.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-4-repeat-10",
+      "session": "F1-task-4-repeat-10",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:29:55.390970+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-4-repeat-10.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-5-repeat-01",
+      "session": "F1-task-5-repeat-01",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:30:09.065909+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-5-repeat-01.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-5-repeat-02",
+      "session": "F1-task-5-repeat-02",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:30:21.592792+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-5-repeat-02.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-5-repeat-03",
+      "session": "F1-task-5-repeat-03",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:30:35.512318+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-5-repeat-03.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-5-repeat-04",
+      "session": "F1-task-5-repeat-04",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:30:48.026922+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-5-repeat-04.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-5-repeat-05",
+      "session": "F1-task-5-repeat-05",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:31:02.205740+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-5-repeat-05.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-5-repeat-06",
+      "session": "F1-task-5-repeat-06",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:31:14.652190+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-5-repeat-06.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-5-repeat-07",
+      "session": "F1-task-5-repeat-07",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:31:27.080848+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-5-repeat-07.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-5-repeat-08",
+      "session": "F1-task-5-repeat-08",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:34:16.152779+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-5-repeat-08.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-5-repeat-09",
+      "session": "F1-task-5-repeat-09",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:34:55.710673+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-5-repeat-09.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F1-task-5-repeat-10",
+      "session": "F1-task-5-repeat-10",
+      "group": "F1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:35:09.267480+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F1-task-5-repeat-10.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-1-repeat-01",
+      "session": "F2-task-1-repeat-01",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:37:05.771376+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-1-repeat-01.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-1-repeat-02",
+      "session": "F2-task-1-repeat-02",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:37:16.465966+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-1-repeat-02.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-1-repeat-03",
+      "session": "F2-task-1-repeat-03",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:37:29.964647+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-1-repeat-03.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-1-repeat-04",
+      "session": "F2-task-1-repeat-04",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:37:38.789258+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-1-repeat-04.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-1-repeat-05",
+      "session": "F2-task-1-repeat-05",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:37:52.848179+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-1-repeat-05.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-1-repeat-06",
+      "session": "F2-task-1-repeat-06",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:38:02.501728+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-1-repeat-06.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-1-repeat-07",
+      "session": "F2-task-1-repeat-07",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:38:13.816145+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-1-repeat-07.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-1-repeat-08",
+      "session": "F2-task-1-repeat-08",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:38:21.964956+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-1-repeat-08.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-1-repeat-09",
+      "session": "F2-task-1-repeat-09",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:38:33.995883+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-1-repeat-09.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-1-repeat-10",
+      "session": "F2-task-1-repeat-10",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:38:42.109091+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-1-repeat-10.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-2-repeat-01",
+      "session": "F2-task-2-repeat-01",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:38:51.199220+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-2-repeat-01.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-2-repeat-02",
+      "session": "F2-task-2-repeat-02",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:39:09.668800+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-2-repeat-02.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-2-repeat-03",
+      "session": "F2-task-2-repeat-03",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:39:33.804819+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-2-repeat-03.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-2-repeat-04",
+      "session": "F2-task-2-repeat-04",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:39:51.483127+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-2-repeat-04.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-2-repeat-05",
+      "session": "F2-task-2-repeat-05",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:40:08.599683+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-2-repeat-05.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-2-repeat-06",
+      "session": "F2-task-2-repeat-06",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:40:26.230571+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-2-repeat-06.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-2-repeat-07",
+      "session": "F2-task-2-repeat-07",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:40:39.110131+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-2-repeat-07.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-2-repeat-08",
+      "session": "F2-task-2-repeat-08",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:40:46.772873+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-2-repeat-08.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-2-repeat-09",
+      "session": "F2-task-2-repeat-09",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:41:07.974868+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-2-repeat-09.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-2-repeat-10",
+      "session": "F2-task-2-repeat-10",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:41:23.807762+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-2-repeat-10.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-3-repeat-01",
+      "session": "F2-task-3-repeat-01",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:41:42.283602+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-3-repeat-01.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-3-repeat-02",
+      "session": "F2-task-3-repeat-02",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:41:51.400244+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-3-repeat-02.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-3-repeat-03",
+      "session": "F2-task-3-repeat-03",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:42:01.047894+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-3-repeat-03.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-3-repeat-04",
+      "session": "F2-task-3-repeat-04",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:42:06.697772+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-3-repeat-04.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-3-repeat-05",
+      "session": "F2-task-3-repeat-05",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:42:13.260170+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-3-repeat-05.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-3-repeat-06",
+      "session": "F2-task-3-repeat-06",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:42:16.895771+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-3-repeat-06.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-3-repeat-07",
+      "session": "F2-task-3-repeat-07",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:42:25.605817+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-3-repeat-07.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-3-repeat-08",
+      "session": "F2-task-3-repeat-08",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:42:30.225157+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-3-repeat-08.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-3-repeat-09",
+      "session": "F2-task-3-repeat-09",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:42:35.853201+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-3-repeat-09.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-3-repeat-10",
+      "session": "F2-task-3-repeat-10",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:42:40.505745+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-3-repeat-10.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-4-repeat-01",
+      "session": "F2-task-4-repeat-01",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:42:50.125923+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-4-repeat-01.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-4-repeat-02",
+      "session": "F2-task-4-repeat-02",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:42:59.526855+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-4-repeat-02.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-4-repeat-03",
+      "session": "F2-task-4-repeat-03",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:43:10.405820+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-4-repeat-03.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-4-repeat-04",
+      "session": "F2-task-4-repeat-04",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:43:20.579448+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-4-repeat-04.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-4-repeat-05",
+      "session": "F2-task-4-repeat-05",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:43:31.100063+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-4-repeat-05.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-4-repeat-06",
+      "session": "F2-task-4-repeat-06",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:43:39.984146+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-4-repeat-06.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-4-repeat-07",
+      "session": "F2-task-4-repeat-07",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:43:49.095499+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-4-repeat-07.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-4-repeat-08",
+      "session": "F2-task-4-repeat-08",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:44:01.437134+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-4-repeat-08.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-4-repeat-09",
+      "session": "F2-task-4-repeat-09",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:44:10.513347+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-4-repeat-09.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-4-repeat-10",
+      "session": "F2-task-4-repeat-10",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:44:19.448534+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-4-repeat-10.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-5-repeat-01",
+      "session": "F2-task-5-repeat-01",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:44:29.484706+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-5-repeat-01.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-5-repeat-02",
+      "session": "F2-task-5-repeat-02",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:44:33.494135+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-5-repeat-02.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-5-repeat-03",
+      "session": "F2-task-5-repeat-03",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:44:38.665449+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-5-repeat-03.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-5-repeat-04",
+      "session": "F2-task-5-repeat-04",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:44:44.035524+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-5-repeat-04.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-5-repeat-05",
+      "session": "F2-task-5-repeat-05",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:44:50.092706+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-5-repeat-05.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-5-repeat-06",
+      "session": "F2-task-5-repeat-06",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:44:54.081431+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-5-repeat-06.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-5-repeat-07",
+      "session": "F2-task-5-repeat-07",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:44:59.297640+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-5-repeat-07.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-5-repeat-08",
+      "session": "F2-task-5-repeat-08",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:03.294134+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-5-repeat-08.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-5-repeat-09",
+      "session": "F2-task-5-repeat-09",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:08.643916+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-5-repeat-09.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "F2-task-5-repeat-10",
+      "session": "F2-task-5-repeat-10",
+      "group": "F2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:12.924401+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/F2-task-5-repeat-10.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-1-repeat-01",
+      "session": "N1-task-1-repeat-01",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.278757+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-1-repeat-01.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-1-repeat-02",
+      "session": "N1-task-1-repeat-02",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.291428+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-1-repeat-02.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-1-repeat-03",
+      "session": "N1-task-1-repeat-03",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.302887+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-1-repeat-03.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-1-repeat-04",
+      "session": "N1-task-1-repeat-04",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.314542+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-1-repeat-04.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-1-repeat-05",
+      "session": "N1-task-1-repeat-05",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.326016+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-1-repeat-05.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-1-repeat-06",
+      "session": "N1-task-1-repeat-06",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.336795+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-1-repeat-06.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-1-repeat-07",
+      "session": "N1-task-1-repeat-07",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.347727+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-1-repeat-07.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-1-repeat-08",
+      "session": "N1-task-1-repeat-08",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.358131+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-1-repeat-08.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-1-repeat-09",
+      "session": "N1-task-1-repeat-09",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.368589+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-1-repeat-09.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-1-repeat-10",
+      "session": "N1-task-1-repeat-10",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.378502+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-1-repeat-10.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-2-repeat-01",
+      "session": "N1-task-2-repeat-01",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.389233+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-2-repeat-01.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-2-repeat-02",
+      "session": "N1-task-2-repeat-02",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.399500+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-2-repeat-02.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-2-repeat-03",
+      "session": "N1-task-2-repeat-03",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.409680+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-2-repeat-03.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-2-repeat-04",
+      "session": "N1-task-2-repeat-04",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.420186+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-2-repeat-04.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-2-repeat-05",
+      "session": "N1-task-2-repeat-05",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.430650+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-2-repeat-05.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-2-repeat-06",
+      "session": "N1-task-2-repeat-06",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.440831+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-2-repeat-06.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-2-repeat-07",
+      "session": "N1-task-2-repeat-07",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.450618+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-2-repeat-07.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-2-repeat-08",
+      "session": "N1-task-2-repeat-08",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.460845+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-2-repeat-08.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-2-repeat-09",
+      "session": "N1-task-2-repeat-09",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.470779+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-2-repeat-09.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-2-repeat-10",
+      "session": "N1-task-2-repeat-10",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.481004+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-2-repeat-10.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-3-repeat-01",
+      "session": "N1-task-3-repeat-01",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.491431+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-3-repeat-01.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-3-repeat-02",
+      "session": "N1-task-3-repeat-02",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.501994+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-3-repeat-02.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-3-repeat-03",
+      "session": "N1-task-3-repeat-03",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.512868+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-3-repeat-03.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-3-repeat-04",
+      "session": "N1-task-3-repeat-04",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.524264+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-3-repeat-04.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-3-repeat-05",
+      "session": "N1-task-3-repeat-05",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.534574+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-3-repeat-05.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-3-repeat-06",
+      "session": "N1-task-3-repeat-06",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.544761+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-3-repeat-06.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-3-repeat-07",
+      "session": "N1-task-3-repeat-07",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.554809+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-3-repeat-07.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-3-repeat-08",
+      "session": "N1-task-3-repeat-08",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.565147+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-3-repeat-08.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-3-repeat-09",
+      "session": "N1-task-3-repeat-09",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.575318+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-3-repeat-09.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-3-repeat-10",
+      "session": "N1-task-3-repeat-10",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.585374+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-3-repeat-10.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-4-repeat-01",
+      "session": "N1-task-4-repeat-01",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.595503+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-4-repeat-01.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-4-repeat-02",
+      "session": "N1-task-4-repeat-02",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.605236+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-4-repeat-02.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-4-repeat-03",
+      "session": "N1-task-4-repeat-03",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.615354+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-4-repeat-03.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-4-repeat-04",
+      "session": "N1-task-4-repeat-04",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.624810+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-4-repeat-04.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-4-repeat-05",
+      "session": "N1-task-4-repeat-05",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.634945+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-4-repeat-05.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-4-repeat-06",
+      "session": "N1-task-4-repeat-06",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.644363+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-4-repeat-06.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-4-repeat-07",
+      "session": "N1-task-4-repeat-07",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.654087+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-4-repeat-07.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-4-repeat-08",
+      "session": "N1-task-4-repeat-08",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.665114+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-4-repeat-08.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-4-repeat-09",
+      "session": "N1-task-4-repeat-09",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.674724+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-4-repeat-09.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-4-repeat-10",
+      "session": "N1-task-4-repeat-10",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.684923+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-4-repeat-10.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-5-repeat-01",
+      "session": "N1-task-5-repeat-01",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.694653+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-5-repeat-01.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-5-repeat-02",
+      "session": "N1-task-5-repeat-02",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.704555+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-5-repeat-02.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-5-repeat-03",
+      "session": "N1-task-5-repeat-03",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.715157+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-5-repeat-03.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-5-repeat-04",
+      "session": "N1-task-5-repeat-04",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.724984+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-5-repeat-04.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-5-repeat-05",
+      "session": "N1-task-5-repeat-05",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.734625+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-5-repeat-05.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-5-repeat-06",
+      "session": "N1-task-5-repeat-06",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.744781+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-5-repeat-06.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-5-repeat-07",
+      "session": "N1-task-5-repeat-07",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.754770+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-5-repeat-07.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-5-repeat-08",
+      "session": "N1-task-5-repeat-08",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.764780+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-5-repeat-08.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-5-repeat-09",
+      "session": "N1-task-5-repeat-09",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.774830+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-5-repeat-09.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N1-task-5-repeat-10",
+      "session": "N1-task-5-repeat-10",
+      "group": "N1",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.785023+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N1-task-5-repeat-10.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-1-repeat-01",
+      "session": "N2-task-1-repeat-01",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.795005+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-1-repeat-01.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-1-repeat-02",
+      "session": "N2-task-1-repeat-02",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.805230+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-1-repeat-02.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-1-repeat-03",
+      "session": "N2-task-1-repeat-03",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.815837+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-1-repeat-03.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-1-repeat-04",
+      "session": "N2-task-1-repeat-04",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.826022+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-1-repeat-04.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-1-repeat-05",
+      "session": "N2-task-1-repeat-05",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.836598+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-1-repeat-05.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-1-repeat-06",
+      "session": "N2-task-1-repeat-06",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.846297+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-1-repeat-06.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-1-repeat-07",
+      "session": "N2-task-1-repeat-07",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.856408+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-1-repeat-07.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-1-repeat-08",
+      "session": "N2-task-1-repeat-08",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.866376+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-1-repeat-08.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-1-repeat-09",
+      "session": "N2-task-1-repeat-09",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.876601+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-1-repeat-09.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-1-repeat-10",
+      "session": "N2-task-1-repeat-10",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.887102+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-1-repeat-10.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-2-repeat-01",
+      "session": "N2-task-2-repeat-01",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.897633+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-2-repeat-01.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-2-repeat-02",
+      "session": "N2-task-2-repeat-02",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.908282+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-2-repeat-02.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-2-repeat-03",
+      "session": "N2-task-2-repeat-03",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.919366+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-2-repeat-03.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-2-repeat-04",
+      "session": "N2-task-2-repeat-04",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.929595+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-2-repeat-04.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-2-repeat-05",
+      "session": "N2-task-2-repeat-05",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.940619+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-2-repeat-05.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-2-repeat-06",
+      "session": "N2-task-2-repeat-06",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.951720+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-2-repeat-06.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-2-repeat-07",
+      "session": "N2-task-2-repeat-07",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.962151+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-2-repeat-07.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-2-repeat-08",
+      "session": "N2-task-2-repeat-08",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.972076+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-2-repeat-08.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-2-repeat-09",
+      "session": "N2-task-2-repeat-09",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.982759+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-2-repeat-09.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-2-repeat-10",
+      "session": "N2-task-2-repeat-10",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:18.992876+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-2-repeat-10.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-3-repeat-01",
+      "session": "N2-task-3-repeat-01",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.003264+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-3-repeat-01.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-3-repeat-02",
+      "session": "N2-task-3-repeat-02",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.016328+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-3-repeat-02.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-3-repeat-03",
+      "session": "N2-task-3-repeat-03",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.027388+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-3-repeat-03.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-3-repeat-04",
+      "session": "N2-task-3-repeat-04",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.037848+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-3-repeat-04.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-3-repeat-05",
+      "session": "N2-task-3-repeat-05",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.048064+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-3-repeat-05.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-3-repeat-06",
+      "session": "N2-task-3-repeat-06",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.057895+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-3-repeat-06.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-3-repeat-07",
+      "session": "N2-task-3-repeat-07",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.068356+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-3-repeat-07.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-3-repeat-08",
+      "session": "N2-task-3-repeat-08",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.079167+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-3-repeat-08.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-3-repeat-09",
+      "session": "N2-task-3-repeat-09",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.089506+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-3-repeat-09.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-3-repeat-10",
+      "session": "N2-task-3-repeat-10",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.099606+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-3-repeat-10.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-4-repeat-01",
+      "session": "N2-task-4-repeat-01",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.109632+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-4-repeat-01.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-4-repeat-02",
+      "session": "N2-task-4-repeat-02",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.119640+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-4-repeat-02.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-4-repeat-03",
+      "session": "N2-task-4-repeat-03",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.129858+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-4-repeat-03.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-4-repeat-04",
+      "session": "N2-task-4-repeat-04",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.140218+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-4-repeat-04.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-4-repeat-05",
+      "session": "N2-task-4-repeat-05",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.150617+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-4-repeat-05.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-4-repeat-06",
+      "session": "N2-task-4-repeat-06",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.161687+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-4-repeat-06.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-4-repeat-07",
+      "session": "N2-task-4-repeat-07",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.174300+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-4-repeat-07.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-4-repeat-08",
+      "session": "N2-task-4-repeat-08",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.185225+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-4-repeat-08.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-4-repeat-09",
+      "session": "N2-task-4-repeat-09",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.196221+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-4-repeat-09.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-4-repeat-10",
+      "session": "N2-task-4-repeat-10",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.207589+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-4-repeat-10.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-5-repeat-01",
+      "session": "N2-task-5-repeat-01",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.218288+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-5-repeat-01.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-5-repeat-02",
+      "session": "N2-task-5-repeat-02",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.228326+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-5-repeat-02.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-5-repeat-03",
+      "session": "N2-task-5-repeat-03",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.239905+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-5-repeat-03.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-5-repeat-04",
+      "session": "N2-task-5-repeat-04",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.250227+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-5-repeat-04.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-5-repeat-05",
+      "session": "N2-task-5-repeat-05",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.261065+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-5-repeat-05.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-5-repeat-06",
+      "session": "N2-task-5-repeat-06",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.271963+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-5-repeat-06.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-5-repeat-07",
+      "session": "N2-task-5-repeat-07",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.283223+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-5-repeat-07.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-5-repeat-08",
+      "session": "N2-task-5-repeat-08",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.294404+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-5-repeat-08.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-5-repeat-09",
+      "session": "N2-task-5-repeat-09",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.305589+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-5-repeat-09.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    },
+    {
+      "pair": "N2-task-5-repeat-10",
+      "session": "N2-task-5-repeat-10",
+      "group": "N2",
+      "day": "2026-12-18",
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "captured_utc": "2026-12-18T11:45:19.316128+00:00",
+      "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+      "source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/main/experiments/e1_local/sessions/N2-task-5-repeat-10.json",
+      "label_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/experiments/e1_local/collect.py",
+      "policy_grant_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md"
+    }
+  ],
+  "frozen_operating_point": {
+    "threshold": 2,
+    "signature_sha256": "b787717a8b843ff5a3e7fc06f08cec6937a2f3066face7d1b108f42d20a049a0",
+    "selection_prevalence": 0.001,
+    "frozen_utc": "2026-12-18T11:14:42.970392+00:00",
+    "calibration_source_url": "https://github.com/Cognilark1/agent-detection-latency/blob/ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59/PROTOCOL.md",
+    "heldout_used_for_selection": false
+  },
+  "collection_scope": "Molab GPU; five tasks x ten variants per group; controlled scripted negatives; not confirmatory E1",
+  "submitted_reports": 198,
+  "limitations": [
+    "Two compact 7B models; this is not a frontier-model estimate.",
+    "Controlled probe positives can overstate deployment recall.",
+    "Controlled scripted negatives are not the original external crawler population.",
+    "Repeated task scaffolds violate independent-session binomial assumptions; FPR upper bound is conditional arithmetic only.",
+    "No development calibration; exploratory acquisition amendment, not confirmatory registration.",
+    "Post-freeze compatibility correction removed unsupported token_type_ids before F2 generation. Interrupted acquisition resumed; all 47 previously saved sessions retained unchanged."
+  ]
+}

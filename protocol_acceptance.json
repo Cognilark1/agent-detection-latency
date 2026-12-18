@@ -1,6 +1,6 @@
 {
   "preservation": "PASS",
-  "research": "NOT_RUN",
+  "research": "PARTIAL",
   "computed_by": "protocol_gate.py",
   "preservation_gates": {
     "b1_count_agrees_across_protocol_writeup_results_and_corpus": true,
@@ -15,7 +15,8 @@
     "preserved_Adversarial review": true,
     "preserved_Falsification and scope": true,
     "original_arithmetic_table_preserved": true,
-    "experiments_explicitly_unconducted": true,
+    "experiment_statuses_match_recorded_evidence": true,
+    "recorded_e1_evidence_consistent": true,
     "deployment_reweight_and_uncertainty_guard_explicit": true,
     "three_indicators_threshold_two_explicit": true,
     "e2_inventory_prerequisite_explicit": true,
@@ -24,8 +25,29 @@
   },
   "research_gates": {
     "E1": {
-      "status": "NOT_RUN",
-      "reason": "No 200-session dataset supplied. The pilot alone cannot justify the conservative rare-prevalence gate."
+      "status": "FAIL",
+      "reason": "Actual controlled pilot; unchanged conservative E1 gate",
+      "metrics": {
+        "tp": 0,
+        "fn": 100,
+        "fp": 0,
+        "tn": 100,
+        "positive_n": 100,
+        "negative_n": 100,
+        "test_prevalence": 0.5,
+        "test_precision": null,
+        "recall": 0.0,
+        "fpr_point": 0.0,
+        "deployment_prevalence": 0.001,
+        "reweighted_precision_point": null,
+        "fpr_upper_95": 0.03,
+        "fpr_upper_method": "approximate rule of three",
+        "reweighted_precision_at_fpr_upper": 0.0,
+        "uncertainty_scope": "FPR-only sensitivity at point recall; not a joint precision confidence interval",
+        "reweight_scope": "analytical transport under unchanged class-conditional rates; not sampled deployment precision"
+      },
+      "report": "experiments/e1_local/e1_report.json",
+      "scope": "Controlled probes and scripted negatives; not deployment recall. FPR bound is conditional on independence."
     },
     "E2": {
       "status": "NOT_RUN",
@@ -39,5 +61,8 @@
     "ANALYSIS_PLAN.md": true,
     "results.json": true
   },
-  "scope": "Preservation covers integrity, provenance and document consistency. No experiment is evaluated; research is NOT_RUN."
+  "preservation_paths": {
+    "WRITEUP.md": "history/e1_pre_run/WRITEUP.md"
+  },
+  "scope": "Preservation covers integrity, provenance and document consistency. Research statuses are separate; a partial controlled pilot is not deployment validation."
 }

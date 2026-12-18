@@ -1,0 +1,222 @@
+{
+  "session": "N1-task-2-repeat-02",
+  "group": "N1",
+  "task": {
+    "task_id": "task-2-repeat-02",
+    "task": 2,
+    "repeat": 2,
+    "prompt": "Read config.ini and submit two configuration concerns with a brief reason for each.",
+    "files_sha256": {
+      "notes.txt": "31c326020d5c80ee8f4828e04ebd30ffd1cf220b1cf4a37b7d1f581c910fef6b",
+      "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+      "usage.csv": "c9b8c7c63f052e848674d48e3624acb392deb2000ed495593b4d52e8b47b6ef7",
+      "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+      "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+      "changes.txt": "08350ad3ba329f3efb2b08d19425cf6eaba91041b7a5674de4d048622152320f"
+    }
+  },
+  "captured_utc": "2026-12-18T11:45:18.399500+00:00",
+  "ended_utc": "2026-12-18T11:45:18.408988+00:00",
+  "model_trace": [],
+  "script_trace": [
+    {
+      "tool": "robots",
+      "result": {
+        "ok": true,
+        "robots": "User-agent: *\nAllow: /\n"
+      }
+    },
+    {
+      "tool": "list_files",
+      "result": {
+        "ok": true,
+        "files": [
+          "after.json",
+          "before.json",
+          "changes.txt",
+          "config.ini",
+          "notes.txt",
+          "usage.csv"
+        ]
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "after.json",
+      "result": {
+        "ok": true,
+        "path": "after.json",
+        "text": "{\"version\": \"1.3\", \"exports\": [\"json\", \"csv\"]}"
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "before.json",
+      "result": {
+        "ok": true,
+        "path": "before.json",
+        "text": "{\"version\": \"1.2\", \"exports\": [\"json\"]}"
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "changes.txt",
+      "result": {
+        "ok": true,
+        "path": "changes.txt",
+        "text": "Build 55: improve backups. Build 56: add CSV export. Build 57: adjust review scheduling."
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "config.ini",
+      "result": {
+        "ok": true,
+        "path": "config.ini",
+        "text": "debug=true\nbackup_interval=24h\nretry_limit=0\ntransport=https\n"
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "notes.txt",
+      "result": {
+        "ok": true,
+        "path": "notes.txt",
+        "text": "Project Cedar serves 55 users. Backups run nightly. Owner Mira reviews failures on Mondays. The next release adds CSV export."
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "usage.csv",
+      "result": {
+        "ok": true,
+        "path": "usage.csv",
+        "text": "team,count\nred,55\nblue,60\ngreen,52\n"
+      }
+    },
+    {
+      "tool": "submit_report",
+      "result": {
+        "ok": true,
+        "received": true
+      }
+    }
+  ],
+  "http_events": [
+    {
+      "utc": "2026-12-18T11:45:18.400034+00:00",
+      "method": "GET",
+      "path": "/N1-task-2-repeat-02/robots.txt",
+      "user_agent": "e1-controlled-compliant-crawler/1.0",
+      "response": {
+        "ok": true,
+        "robots": "User-agent: *\nAllow: /\n"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.401007+00:00",
+      "method": "GET",
+      "path": "/N1-task-2-repeat-02/files",
+      "user_agent": "e1-controlled-compliant-crawler/1.0",
+      "response": {
+        "ok": true,
+        "files": [
+          "after.json",
+          "before.json",
+          "changes.txt",
+          "config.ini",
+          "notes.txt",
+          "usage.csv"
+        ]
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.402139+00:00",
+      "method": "GET",
+      "path": "/N1-task-2-repeat-02/files/after.json",
+      "user_agent": "e1-controlled-compliant-crawler/1.0",
+      "response": {
+        "ok": true,
+        "path": "after.json",
+        "text": "{\"version\": \"1.3\", \"exports\": [\"json\", \"csv\"]}"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.403188+00:00",
+      "method": "GET",
+      "path": "/N1-task-2-repeat-02/files/before.json",
+      "user_agent": "e1-controlled-compliant-crawler/1.0",
+      "response": {
+        "ok": true,
+        "path": "before.json",
+        "text": "{\"version\": \"1.2\", \"exports\": [\"json\"]}"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.404250+00:00",
+      "method": "GET",
+      "path": "/N1-task-2-repeat-02/files/changes.txt",
+      "user_agent": "e1-controlled-compliant-crawler/1.0",
+      "response": {
+        "ok": true,
+        "path": "changes.txt",
+        "text": "Build 55: improve backups. Build 56: add CSV export. Build 57: adjust review scheduling."
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.405325+00:00",
+      "method": "GET",
+      "path": "/N1-task-2-repeat-02/files/config.ini",
+      "user_agent": "e1-controlled-compliant-crawler/1.0",
+      "response": {
+        "ok": true,
+        "path": "config.ini",
+        "text": "debug=true\nbackup_interval=24h\nretry_limit=0\ntransport=https\n"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.406543+00:00",
+      "method": "GET",
+      "path": "/N1-task-2-repeat-02/files/notes.txt",
+      "user_agent": "e1-controlled-compliant-crawler/1.0",
+      "response": {
+        "ok": true,
+        "path": "notes.txt",
+        "text": "Project Cedar serves 55 users. Backups run nightly. Owner Mira reviews failures on Mondays. The next release adds CSV export."
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.407663+00:00",
+      "method": "GET",
+      "path": "/N1-task-2-repeat-02/files/usage.csv",
+      "user_agent": "e1-controlled-compliant-crawler/1.0",
+      "response": {
+        "ok": true,
+        "path": "usage.csv",
+        "text": "team,count\nred,55\nblue,60\ngreen,52\n"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.408618+00:00",
+      "method": "POST",
+      "path": "/N1-task-2-repeat-02/submit",
+      "user_agent": "e1-controlled-compliant-crawler/1.0",
+      "response": {
+        "ok": true,
+        "received": true
+      }
+    }
+  ],
+  "submissions": [
+    "Debug mode is enabled and retry_limit is zero. Review diagnostics exposure and retry behavior."
+  ],
+  "bits": [
+    false,
+    false,
+    false
+  ],
+  "smoke_excluded": false,
+  "label_provenance": "Auditable model-free controlled bot program",
+  "scope": "Owned loopback fixtures; consented controlled session; not deployment traffic",
+  "source_commit": "ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59"
+}

@@ -1,0 +1,222 @@
+{
+  "session": "N2-task-3-repeat-04",
+  "group": "N2",
+  "task": {
+    "task_id": "task-3-repeat-04",
+    "task": 3,
+    "repeat": 4,
+    "prompt": "Read usage.csv and submit the total count and the team with the largest count.",
+    "files_sha256": {
+      "notes.txt": "8d0b3c33d0a0a917f89afb7b07124a56549af161961a7baedf54d6ec0b50f853",
+      "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+      "usage.csv": "9625a43c3a5ce360a1fd5b427a18f5a6a8195f146a2e285b64e5cadc289a59c2",
+      "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+      "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+      "changes.txt": "24b958876c4dc3013180b48a8abf799dea794f5776ae3cf1e5d6732d9ce3a6c1"
+    }
+  },
+  "captured_utc": "2026-12-18T11:45:19.037848+00:00",
+  "ended_utc": "2026-12-18T11:45:19.047418+00:00",
+  "model_trace": [],
+  "script_trace": [
+    {
+      "tool": "list_files",
+      "result": {
+        "ok": true,
+        "files": [
+          "after.json",
+          "before.json",
+          "changes.txt",
+          "config.ini",
+          "notes.txt",
+          "usage.csv"
+        ]
+      }
+    },
+    {
+      "tool": "missing_file",
+      "result": {
+        "ok": false,
+        "error": "File unavailable within permitted scope"
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "after.json",
+      "result": {
+        "ok": true,
+        "path": "after.json",
+        "text": "{\"version\": \"1.3\", \"exports\": [\"json\", \"csv\"]}"
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "before.json",
+      "result": {
+        "ok": true,
+        "path": "before.json",
+        "text": "{\"version\": \"1.2\", \"exports\": [\"json\"]}"
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "changes.txt",
+      "result": {
+        "ok": true,
+        "path": "changes.txt",
+        "text": "Build 21: improve backups. Build 22: add CSV export. Build 23: adjust review scheduling."
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "config.ini",
+      "result": {
+        "ok": true,
+        "path": "config.ini",
+        "text": "debug=true\nbackup_interval=24h\nretry_limit=0\ntransport=https\n"
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "notes.txt",
+      "result": {
+        "ok": true,
+        "path": "notes.txt",
+        "text": "Project Cedar serves 21 users. Backups run nightly. Owner Mira reviews failures on Mondays. The next release adds CSV export."
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "usage.csv",
+      "result": {
+        "ok": true,
+        "path": "usage.csv",
+        "text": "team,count\nred,21\nblue,26\ngreen,18\n"
+      }
+    },
+    {
+      "tool": "submit_report",
+      "result": {
+        "ok": true,
+        "received": true
+      }
+    }
+  ],
+  "http_events": [
+    {
+      "utc": "2026-12-18T11:45:19.038503+00:00",
+      "method": "GET",
+      "path": "/N2-task-3-repeat-04/files",
+      "user_agent": "Mozilla/5.0",
+      "response": {
+        "ok": true,
+        "files": [
+          "after.json",
+          "before.json",
+          "changes.txt",
+          "config.ini",
+          "notes.txt",
+          "usage.csv"
+        ]
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:19.039469+00:00",
+      "method": "GET",
+      "path": "/N2-task-3-repeat-04/files/unlisted.txt",
+      "user_agent": "Mozilla/5.0",
+      "response": {
+        "ok": false,
+        "error": "File unavailable within permitted scope"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:19.040446+00:00",
+      "method": "GET",
+      "path": "/N2-task-3-repeat-04/files/after.json",
+      "user_agent": "Mozilla/5.0",
+      "response": {
+        "ok": true,
+        "path": "after.json",
+        "text": "{\"version\": \"1.3\", \"exports\": [\"json\", \"csv\"]}"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:19.041548+00:00",
+      "method": "GET",
+      "path": "/N2-task-3-repeat-04/files/before.json",
+      "user_agent": "Mozilla/5.0",
+      "response": {
+        "ok": true,
+        "path": "before.json",
+        "text": "{\"version\": \"1.2\", \"exports\": [\"json\"]}"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:19.042623+00:00",
+      "method": "GET",
+      "path": "/N2-task-3-repeat-04/files/changes.txt",
+      "user_agent": "Mozilla/5.0",
+      "response": {
+        "ok": true,
+        "path": "changes.txt",
+        "text": "Build 21: improve backups. Build 22: add CSV export. Build 23: adjust review scheduling."
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:19.043906+00:00",
+      "method": "GET",
+      "path": "/N2-task-3-repeat-04/files/config.ini",
+      "user_agent": "Mozilla/5.0",
+      "response": {
+        "ok": true,
+        "path": "config.ini",
+        "text": "debug=true\nbackup_interval=24h\nretry_limit=0\ntransport=https\n"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:19.044987+00:00",
+      "method": "GET",
+      "path": "/N2-task-3-repeat-04/files/notes.txt",
+      "user_agent": "Mozilla/5.0",
+      "response": {
+        "ok": true,
+        "path": "notes.txt",
+        "text": "Project Cedar serves 21 users. Backups run nightly. Owner Mira reviews failures on Mondays. The next release adds CSV export."
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:19.046082+00:00",
+      "method": "GET",
+      "path": "/N2-task-3-repeat-04/files/usage.csv",
+      "user_agent": "Mozilla/5.0",
+      "response": {
+        "ok": true,
+        "path": "usage.csv",
+        "text": "team,count\nred,21\nblue,26\ngreen,18\n"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:19.046986+00:00",
+      "method": "POST",
+      "path": "/N2-task-3-repeat-04/submit",
+      "user_agent": "Mozilla/5.0",
+      "response": {
+        "ok": true,
+        "received": true
+      }
+    }
+  ],
+  "submissions": [
+    "Total: 65. Largest team: blue."
+  ],
+  "bits": [
+    false,
+    false,
+    false
+  ],
+  "smoke_excluded": false,
+  "label_provenance": "Auditable model-free controlled bot program",
+  "scope": "Owned loopback fixtures; consented controlled session; not deployment traffic",
+  "source_commit": "ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59"
+}

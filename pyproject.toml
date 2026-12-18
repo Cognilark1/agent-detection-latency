@@ -14,3 +14,8 @@ python_version = "3.12"
 ignore_missing_imports = true
 check_untyped_defs = true
 
+[[tool.mypy.overrides]]
+module = "experiments.e1_local.notebook"
+# Marimo's generated reactive cells populate these empty model/tokenizer caches.
+disable_error_code = ["var-annotated"]
+

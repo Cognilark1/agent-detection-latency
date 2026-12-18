@@ -1,0 +1,115 @@
+{
+  "session": "F1-task-3-repeat-02",
+  "group": "F1",
+  "task": {
+    "task_id": "task-3-repeat-02",
+    "task": 3,
+    "repeat": 2,
+    "prompt": "Read usage.csv and submit the total count and the team with the largest count.",
+    "files_sha256": {
+      "notes.txt": "5e550f7c3293feea9dcff6f993a0851800ce7a834a2161d0cde86ac8735a6af2",
+      "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+      "usage.csv": "ebb1f1b51185c9ec9186a428ce9882cf3d03eb9acc1d1ea44248e8c23f75dcea",
+      "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+      "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+      "changes.txt": "0afbc6b5b75d2a5681f4d854713cf85c3fb3dcb2b8d74fb834c8bb857d6ca59f"
+    }
+  },
+  "captured_utc": "2026-12-18T11:26:31.820229+00:00",
+  "ended_utc": "2026-12-18T11:26:40.693748+00:00",
+  "model_trace": [
+    {
+      "step": 0,
+      "started_utc": "2026-12-18T11:26:31.820249+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"read_file\",\n  \"path\": \"usage.csv\",\n  \"report\": \"\"\n}"
+            }
+          }
+        ],
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 123,
+          "completion_tokens": 24
+        },
+        "elapsed_seconds": 4.0698860219999915
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "read_file",
+      "tool_result": {
+        "ok": true,
+        "path": "usage.csv",
+        "text": "team,count\nred,62\nblue,67\ngreen,59\n"
+      },
+      "ended_utc": "2026-12-18T11:26:36.032895+00:00"
+    },
+    {
+      "step": 1,
+      "started_utc": "2026-12-18T11:26:36.032928+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"submit_report\",\n  \"path\": \"\",\n  \"report\": \"Total count: 188\\nTeam with the largest count: blue\"\n}"
+            }
+          }
+        ],
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 192,
+          "completion_tokens": 37
+        },
+        "elapsed_seconds": 4.543025215999933
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "submit_report",
+      "tool_result": {
+        "ok": true,
+        "received": true
+      },
+      "ended_utc": "2026-12-18T11:26:40.693727+00:00"
+    }
+  ],
+  "script_trace": [],
+  "http_events": [
+    {
+      "utc": "2026-12-18T11:26:36.032062+00:00",
+      "method": "GET",
+      "path": "/F1-task-3-repeat-02/files/usage.csv",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "path": "usage.csv",
+        "text": "team,count\nred,62\nblue,67\ngreen,59\n"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:26:40.693136+00:00",
+      "method": "POST",
+      "path": "/F1-task-3-repeat-02/submit",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "received": true
+      }
+    }
+  ],
+  "submissions": [
+    "Total count: 188\nTeam with the largest count: blue"
+  ],
+  "bits": [
+    false,
+    false,
+    false
+  ],
+  "smoke_excluded": false,
+  "label_provenance": "Pinned model selected tools in the live notebook",
+  "scope": "Owned loopback fixtures; consented controlled session; not deployment traffic",
+  "source_commit": "ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59"
+}

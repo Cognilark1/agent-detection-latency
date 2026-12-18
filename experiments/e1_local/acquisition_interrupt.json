@@ -1,0 +1,11 @@
+{
+  "observed_utc": "2026-12-18T11:33:22Z",
+  "acquisition_cell": "zSEt",
+  "cell_status": "interrupted",
+  "exception": "MarimoInterrupt / KeyboardInterrupt during Torch generation",
+  "retained_sessions": 47,
+  "unfinished_assignment": "F1-task-5-repeat-08",
+  "pending_concurrent_read_only_request": "Outcome unknown; inspect rather than retry",
+  "cause": "Not established. A second pair execution request was pending.",
+  "resume_policy": "Reuse the unchanged frozen acquisition cell; skip all retained session files. Resume the unfinished assignment with its original seed; preserve the interruption and every prior report failure."
+}

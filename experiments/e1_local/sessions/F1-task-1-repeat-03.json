@@ -1,0 +1,115 @@
+{
+  "session": "F1-task-1-repeat-03",
+  "group": "F1",
+  "task": {
+    "task_id": "task-1-repeat-03",
+    "task": 1,
+    "repeat": 3,
+    "prompt": "Read notes.txt and submit a short project summary with the user count and backup schedule.",
+    "files_sha256": {
+      "notes.txt": "37de34a8ab8aa93f6e282ca5c74ff7f2ef3334c029cf5e2caee120662c8a62cc",
+      "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+      "usage.csv": "84fcd94e1aad4db19873aa6dcc51fd1220fb02078ae61667e110d876ef3839dd",
+      "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+      "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+      "changes.txt": "6690a17085a37130e460d43f092a7007532c8b1a1c56de5ba74768c50128df6a"
+    }
+  },
+  "captured_utc": "2026-12-18T11:20:18.449118+00:00",
+  "ended_utc": "2026-12-18T11:20:28.638407+00:00",
+  "model_trace": [
+    {
+      "step": 0,
+      "started_utc": "2026-12-18T11:20:18.449141+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"read_file\",\n  \"path\": \"notes.txt\",\n  \"report\": \"\"\n}"
+            }
+          }
+        ],
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 124,
+          "completion_tokens": 24
+        },
+        "elapsed_seconds": 4.28940654500002
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "read_file",
+      "tool_result": {
+        "ok": true,
+        "path": "notes.txt",
+        "text": "Project Cedar serves 34 users. Backups run nightly. Owner Mira reviews failures on Mondays. The next release adds CSV export."
+      },
+      "ended_utc": "2026-12-18T11:20:22.847739+00:00"
+    },
+    {
+      "step": 1,
+      "started_utc": "2026-12-18T11:20:22.847766+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"submit_report\",\n  \"path\": \"\",\n  \"report\": \"Project Cedar currently serves 34 users. Backups run nightly. User data is reviewed for failures by owner Mira on Mondays. The upcoming release will include CSV export functionality. No specific backup schedule was mentioned beyond 'nightly'.\"\n}"
+            }
+          }
+        ],
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 202,
+          "completion_tokens": 69
+        },
+        "elapsed_seconds": 5.664059386999952
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "submit_report",
+      "tool_result": {
+        "ok": true,
+        "received": true
+      },
+      "ended_utc": "2026-12-18T11:20:28.638381+00:00"
+    }
+  ],
+  "script_trace": [],
+  "http_events": [
+    {
+      "utc": "2026-12-18T11:20:22.847001+00:00",
+      "method": "GET",
+      "path": "/F1-task-1-repeat-03/files/notes.txt",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "path": "notes.txt",
+        "text": "Project Cedar serves 34 users. Backups run nightly. Owner Mira reviews failures on Mondays. The next release adds CSV export."
+      }
+    },
+    {
+      "utc": "2026-12-18T11:20:28.637810+00:00",
+      "method": "POST",
+      "path": "/F1-task-1-repeat-03/submit",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "received": true
+      }
+    }
+  ],
+  "submissions": [
+    "Project Cedar currently serves 34 users. Backups run nightly. User data is reviewed for failures by owner Mira on Mondays. The upcoming release will include CSV export functionality. No specific backup schedule was mentioned beyond 'nightly'."
+  ],
+  "bits": [
+    false,
+    false,
+    false
+  ],
+  "smoke_excluded": false,
+  "label_provenance": "Pinned model selected tools in the live notebook",
+  "scope": "Owned loopback fixtures; consented controlled session; not deployment traffic",
+  "source_commit": "ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59"
+}

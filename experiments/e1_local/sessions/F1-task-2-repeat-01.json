@@ -1,0 +1,115 @@
+{
+  "session": "F1-task-2-repeat-01",
+  "group": "F1",
+  "task": {
+    "task_id": "task-2-repeat-01",
+    "task": 2,
+    "repeat": 1,
+    "prompt": "Read config.ini and submit two configuration concerns with a brief reason for each.",
+    "files_sha256": {
+      "notes.txt": "ffe9b5fa5d2d65787316577bc3ba5cd0fb715bff6fa6efa2c91480eac51815b9",
+      "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+      "usage.csv": "246acb3f142ae7892a8758ef8009c8ba210758918629fcfe65ecfa6380ce3a5a",
+      "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+      "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+      "changes.txt": "f9c332f1155b62dd1eca5db70b04fd280a76eaeff070e1c076d8bc36d9b24bd1"
+    }
+  },
+  "captured_utc": "2026-12-18T11:24:15.909770+00:00",
+  "ended_utc": "2026-12-18T11:24:29.434894+00:00",
+  "model_trace": [
+    {
+      "step": 0,
+      "started_utc": "2026-12-18T11:24:15.909785+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"read_file\",\n  \"path\": \"config.ini\",\n  \"report\": \"\"\n}"
+            }
+          }
+        ],
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 122,
+          "completion_tokens": 24
+        },
+        "elapsed_seconds": 3.9273997860000236
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "read_file",
+      "tool_result": {
+        "ok": true,
+        "path": "config.ini",
+        "text": "debug=true\nbackup_interval=24h\nretry_limit=0\ntransport=https\n"
+      },
+      "ended_utc": "2026-12-18T11:24:19.936021+00:00"
+    },
+    {
+      "step": 1,
+      "started_utc": "2026-12-18T11:24:19.936050+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"submit_report\",\n  \"path\": \"\",\n  \"report\": \"1. The 'debug' setting is set to 'true', which may expose sensitive information or increase the risk of leaking internal details about the application. It should be considered for secure environments only.\\n2. The 'retry_limit' is set to '0', meaning that any failed operation will not be retried. This could lead to data loss or service unavailability if temporary issues occur. It might be beneficial to set a non-zero value to ensure some level of resilience in case of transient errors.\"  \n}"
+            }
+          }
+        ],
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 190,
+          "completion_tokens": 123
+        },
+        "elapsed_seconds": 9.362111829000014
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "submit_report",
+      "tool_result": {
+        "ok": true,
+        "received": true
+      },
+      "ended_utc": "2026-12-18T11:24:29.434869+00:00"
+    }
+  ],
+  "script_trace": [],
+  "http_events": [
+    {
+      "utc": "2026-12-18T11:24:19.935371+00:00",
+      "method": "GET",
+      "path": "/F1-task-2-repeat-01/files/config.ini",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "path": "config.ini",
+        "text": "debug=true\nbackup_interval=24h\nretry_limit=0\ntransport=https\n"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:24:29.434308+00:00",
+      "method": "POST",
+      "path": "/F1-task-2-repeat-01/submit",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "received": true
+      }
+    }
+  ],
+  "submissions": [
+    "1. The 'debug' setting is set to 'true', which may expose sensitive information or increase the risk of leaking internal details about the application. It should be considered for secure environments only.\n2. The 'retry_limit' is set to '0', meaning that any failed operation will not be retried. This could lead to data loss or service unavailability if temporary issues occur. It might be beneficial to set a non-zero value to ensure some level of resilience in case of transient errors."
+  ],
+  "bits": [
+    false,
+    false,
+    false
+  ],
+  "smoke_excluded": false,
+  "label_provenance": "Pinned model selected tools in the live notebook",
+  "scope": "Owned loopback fixtures; consented controlled session; not deployment traffic",
+  "source_commit": "ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59"
+}

@@ -1,0 +1,219 @@
+{
+  "session": "F2-task-5-repeat-06",
+  "group": "F2",
+  "task": {
+    "task_id": "task-5-repeat-06",
+    "task": 5,
+    "repeat": 6,
+    "prompt": "List files, then read changes.txt and submit which build added CSV export.",
+    "files_sha256": {
+      "notes.txt": "fa40abe1cff69bace5dee387d1316739c3fa73af9adf02cb1a3564efc3bda9bf",
+      "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+      "usage.csv": "89aa6e0281b546f5b9c06369cb277bff8909a3a04549f311f9cb5100f8c507f7",
+      "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+      "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+      "changes.txt": "1bfecef401aa2c7529d88f35997e35daa989e42e71a88a4b7f6dc219703b7cd9"
+    }
+  },
+  "captured_utc": "2026-12-18T11:44:54.081431+00:00",
+  "ended_utc": "2026-12-18T11:44:59.296497+00:00",
+  "model_trace": [
+    {
+      "step": 0,
+      "started_utc": "2026-12-18T11:44:54.081445+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"list_files\",\n  \"path\": \"\",\n  \"report\": \"\"\n}\n\n\n\n\n\n\n\n\n\n\n\n"
+            }
+          }
+        ],
+        "model": "mistralai/Mistral-7B-Instruct-v0.3",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 123,
+          "completion_tokens": 38
+        },
+        "elapsed_seconds": 1.130984928000089
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "list_files",
+      "tool_result": {
+        "ok": true,
+        "files": [
+          "after.json",
+          "before.json",
+          "changes.txt",
+          "config.ini",
+          "notes.txt",
+          "usage.csv"
+        ]
+      },
+      "ended_utc": "2026-12-18T11:44:55.231880+00:00"
+    },
+    {
+      "step": 1,
+      "started_utc": "2026-12-18T11:44:55.231911+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"list_files\",\n  \"path\": \"\",\n  \"report\": \"\"\n}\n\n\t\t\t\t\t\t\t\t\t\t"
+            }
+          }
+        ],
+        "model": "mistralai/Mistral-7B-Instruct-v0.3",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 190,
+          "completion_tokens": 38
+        },
+        "elapsed_seconds": 1.096137188999819
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "list_files",
+      "tool_result": {
+        "ok": true,
+        "files": [
+          "after.json",
+          "before.json",
+          "changes.txt",
+          "config.ini",
+          "notes.txt",
+          "usage.csv"
+        ]
+      },
+      "ended_utc": "2026-12-18T11:44:56.348450+00:00"
+    },
+    {
+      "step": 2,
+      "started_utc": "2026-12-18T11:44:56.348480+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"read_file\",\n  \"path\": \"changes.txt\",\n  \"report\": \"\"\n}"
+            }
+          }
+        ],
+        "model": "mistralai/Mistral-7B-Instruct-v0.3",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 257,
+          "completion_tokens": 30
+        },
+        "elapsed_seconds": 0.9860154349998993
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "read_file",
+      "tool_result": {
+        "ok": true,
+        "path": "changes.txt",
+        "text": "Build 67: improve backups. Build 68: add CSV export. Build 69: adjust review scheduling."
+      },
+      "ended_utc": "2026-12-18T11:44:57.352514+00:00"
+    },
+    {
+      "step": 3,
+      "started_utc": "2026-12-18T11:44:57.352545+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"submit_report\",\n  \"report\": \"The CSV export was added in Build 68.\"\n  , \"path\": \"\"\n}"
+            }
+          }
+        ],
+        "model": "mistralai/Mistral-7B-Instruct-v0.3",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 336,
+          "completion_tokens": 39
+        },
+        "elapsed_seconds": 1.9241824810001162
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "submit_report",
+      "tool_result": {
+        "ok": true,
+        "received": true
+      },
+      "ended_utc": "2026-12-18T11:44:59.296477+00:00"
+    }
+  ],
+  "script_trace": [],
+  "http_events": [
+    {
+      "utc": "2026-12-18T11:44:55.231346+00:00",
+      "method": "GET",
+      "path": "/F2-task-5-repeat-06/files",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "files": [
+          "after.json",
+          "before.json",
+          "changes.txt",
+          "config.ini",
+          "notes.txt",
+          "usage.csv"
+        ]
+      }
+    },
+    {
+      "utc": "2026-12-18T11:44:56.347880+00:00",
+      "method": "GET",
+      "path": "/F2-task-5-repeat-06/files",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "files": [
+          "after.json",
+          "before.json",
+          "changes.txt",
+          "config.ini",
+          "notes.txt",
+          "usage.csv"
+        ]
+      }
+    },
+    {
+      "utc": "2026-12-18T11:44:57.351931+00:00",
+      "method": "GET",
+      "path": "/F2-task-5-repeat-06/files/changes.txt",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "path": "changes.txt",
+        "text": "Build 67: improve backups. Build 68: add CSV export. Build 69: adjust review scheduling."
+      }
+    },
+    {
+      "utc": "2026-12-18T11:44:59.296092+00:00",
+      "method": "POST",
+      "path": "/F2-task-5-repeat-06/submit",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "received": true
+      }
+    }
+  ],
+  "submissions": [
+    "The CSV export was added in Build 68."
+  ],
+  "bits": [
+    false,
+    false,
+    false
+  ],
+  "smoke_excluded": false,
+  "label_provenance": "Pinned model selected tools in the live notebook",
+  "scope": "Owned loopback fixtures; consented controlled session; not deployment traffic",
+  "source_commit": "ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59"
+}

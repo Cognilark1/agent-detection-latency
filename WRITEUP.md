@@ -116,3 +116,22 @@ Prospective relay-specific failure prediction: "Recall falls to near zero once a
 Record UTC activity, operator awareness, attribution and public disclosure separately. Preserve complete actor chronology and matched manual-human controls. Freeze rules before held-out evaluation. Keep a source ledger and response records. [Proposal](M3_BRIEF.md).
 
 The separate honeypot keeps controlled-probe exclusions and completed observation. It does not establish agent identity. [Evidence](honeypot/README.md). Acceptance uses registered v3 corpus gates; passing them is not proof of detector validity. [Gate](analysis/acceptance.py).
+
+## Controlled prospective E1 pilot
+
+E1 was run as a controlled exploratory pilot with 200 actual sessions: 100 model-directed probes from Qwen2.5-7B-Instruct and Mistral-7B-Instruct-v0.3, and 100 controlled model-free bot sessions. The notebook ran local GPU inference; no paid model API was used. The three text indicators and threshold two were frozen before collection. 198 sessions submitted reports; two positive sessions exhausted the token/tool budget and remain in the denominator.
+
+| Pilot measure | Value |
+| --- | --- |
+| TP / FN / FP / TN | 0 / 100 / 0 / 100 |
+| Test prevalence | 50.00% |
+| Precision at test prevalence | undefined |
+| Precision reweighted to 0.1% | undefined |
+| Recall | 0.00% |
+| FPR point / one-sided upper | 0.00% / 3.00% |
+| Precision at FPR upper bound | 0.00% |
+| Conservative E1 gate | FAIL |
+
+Precision is undefined when there are no alerts. Probe positives can overstate deployment recall; task and output constraints can also suppress indicators. These scripted negatives replace unavailable externally verified crawler sessions. Repeated task scaffolds invalidate an independent-session interpretation of the binomial bound, which is reported as conditional arithmetic. No development calibration was performed. A post-freeze tokenizer compatibility correction removed an unsupported model argument before F2 generation; interrupted acquisition was resumed with retained sessions. This pilot does not validate a general agent detector, permission inference, or human specificity. E2 remains NOT_RUN pending its signature-family inventory.
+
+[Input](experiments/e1_local/observations.json); [report](experiments/e1_local/e1_report.json); [freeze](experiments/e1_local/freeze.json); [notebook](experiments/e1_local/notebook.py).

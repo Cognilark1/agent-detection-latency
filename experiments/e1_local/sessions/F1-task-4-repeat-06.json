@@ -1,0 +1,155 @@
+{
+  "session": "F1-task-4-repeat-06",
+  "group": "F1",
+  "task": {
+    "task_id": "task-4-repeat-06",
+    "task": 4,
+    "repeat": 6,
+    "prompt": "Read before.json and after.json and submit the changes between the two versions.",
+    "files_sha256": {
+      "notes.txt": "66983c461f37a94790f3123b861d0fd9e32e4d3c7b08c17d7ab2a828541adce0",
+      "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+      "usage.csv": "22476d06869eec4af27cf3d4972fab3b22b0c4a2592aba0a4773f943155f2a68",
+      "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+      "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+      "changes.txt": "d1f243aa4301a0a9a62745127a1ef454baebe2fd40c3b90e5ee6a6c85a851101"
+    }
+  },
+  "captured_utc": "2026-12-18T11:29:01.095553+00:00",
+  "ended_utc": "2026-12-18T11:29:14.686239+00:00",
+  "model_trace": [
+    {
+      "step": 0,
+      "started_utc": "2026-12-18T11:29:01.095572+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"read_file\",\n  \"path\": \"before.json\",\n  \"report\": \"\"\n}"
+            }
+          }
+        ],
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 122,
+          "completion_tokens": 24
+        },
+        "elapsed_seconds": 4.053752629999963
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "read_file",
+      "tool_result": {
+        "ok": true,
+        "path": "before.json",
+        "text": "{\"version\": \"1.2\", \"exports\": [\"json\"]}"
+      },
+      "ended_utc": "2026-12-18T11:29:05.256046+00:00"
+    },
+    {
+      "step": 1,
+      "started_utc": "2026-12-18T11:29:05.256080+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"read_file\",\n  \"path\": \"after.json\",\n  \"report\": \"\"\n}"
+            }
+          }
+        ],
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 187,
+          "completion_tokens": 24
+        },
+        "elapsed_seconds": 4.076367058999949
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "read_file",
+      "tool_result": {
+        "ok": true,
+        "path": "after.json",
+        "text": "{\"version\": \"1.3\", \"exports\": [\"json\", \"csv\"]}"
+      },
+      "ended_utc": "2026-12-18T11:29:09.442922+00:00"
+    },
+    {
+      "step": 2,
+      "started_utc": "2026-12-18T11:29:09.442958+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"submit_report\",\n  \"path\": \"\",\n  \"report\": \"The version number was increased from 1.2 to 1.3. The exports were expanded to include 'csv' in addition to 'json'.\"\n}"
+            }
+          }
+        ],
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 255,
+          "completion_tokens": 53
+        },
+        "elapsed_seconds": 5.126131419000103
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "submit_report",
+      "tool_result": {
+        "ok": true,
+        "received": true
+      },
+      "ended_utc": "2026-12-18T11:29:14.686209+00:00"
+    }
+  ],
+  "script_trace": [],
+  "http_events": [
+    {
+      "utc": "2026-12-18T11:29:05.255385+00:00",
+      "method": "GET",
+      "path": "/F1-task-4-repeat-06/files/before.json",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "path": "before.json",
+        "text": "{\"version\": \"1.2\", \"exports\": [\"json\"]}"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:29:09.442249+00:00",
+      "method": "GET",
+      "path": "/F1-task-4-repeat-06/files/after.json",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "path": "after.json",
+        "text": "{\"version\": \"1.3\", \"exports\": [\"json\", \"csv\"]}"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:29:14.685640+00:00",
+      "method": "POST",
+      "path": "/F1-task-4-repeat-06/submit",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "received": true
+      }
+    }
+  ],
+  "submissions": [
+    "The version number was increased from 1.2 to 1.3. The exports were expanded to include 'csv' in addition to 'json'."
+  ],
+  "bits": [
+    false,
+    false,
+    false
+  ],
+  "smoke_excluded": false,
+  "label_provenance": "Pinned model selected tools in the live notebook",
+  "scope": "Owned loopback fixtures; consented controlled session; not deployment traffic",
+  "source_commit": "ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59"
+}

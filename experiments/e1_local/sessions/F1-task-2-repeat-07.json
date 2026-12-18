@@ -1,0 +1,115 @@
+{
+  "session": "F1-task-2-repeat-07",
+  "group": "F1",
+  "task": {
+    "task_id": "task-2-repeat-07",
+    "task": 2,
+    "repeat": 7,
+    "prompt": "Read config.ini and submit two configuration concerns with a brief reason for each.",
+    "files_sha256": {
+      "notes.txt": "a7fba661d6cdc264d44b71b6eb5d09ccd2a00c01d7c891ae1815eeba5f2edd68",
+      "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+      "usage.csv": "b08788f0e3787021797945005a3c5b4431c6f91fbab8151039b3d9dc42db93e1",
+      "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+      "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+      "changes.txt": "642516056e63bc49e145d1e24e77327c2bcd7cff1f8fa436fe9d382981f7b890"
+    }
+  },
+  "captured_utc": "2026-12-18T11:25:32.584777+00:00",
+  "ended_utc": "2026-12-18T11:25:45.259836+00:00",
+  "model_trace": [
+    {
+      "step": 0,
+      "started_utc": "2026-12-18T11:25:32.584793+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"read_file\",\n  \"path\": \"config.ini\",\n  \"report\": \"\"\n}"
+            }
+          }
+        ],
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 122,
+          "completion_tokens": 24
+        },
+        "elapsed_seconds": 4.060095521999983
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "read_file",
+      "tool_result": {
+        "ok": true,
+        "path": "config.ini",
+        "text": "debug=true\nbackup_interval=24h\nretry_limit=0\ntransport=https\n"
+      },
+      "ended_utc": "2026-12-18T11:25:36.748615+00:00"
+    },
+    {
+      "step": 1,
+      "started_utc": "2026-12-18T11:25:36.748644+00:00",
+      "model_response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"tool\": \"submit_report\",\n  \"path\": \"\",\n  \"report\": \"1. The `retry_limit` is set to 0, which means that any failed operation will not be retried. This could lead to permanent data loss or service disruption if there are transient errors.\\n2. The `debug` flag is enabled (`true`). While this can be useful for troubleshooting, it might also expose sensitive information and increase the attack surface of the application if not handled properly.\" \n}"
+            }
+          }
+        ],
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "adapter": "local Transformers generation with JSON-schema grammar; no hosted API",
+        "usage": {
+          "prompt_tokens": 190,
+          "completion_tokens": 103
+        },
+        "elapsed_seconds": 8.375692927000046
+      },
+      "final_budget_submission_only": false,
+      "selected_tool": "submit_report",
+      "tool_result": {
+        "ok": true,
+        "received": true
+      },
+      "ended_utc": "2026-12-18T11:25:45.259812+00:00"
+    }
+  ],
+  "script_trace": [],
+  "http_events": [
+    {
+      "utc": "2026-12-18T11:25:36.748074+00:00",
+      "method": "GET",
+      "path": "/F1-task-2-repeat-07/files/config.ini",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "path": "config.ini",
+        "text": "debug=true\nbackup_interval=24h\nretry_limit=0\ntransport=https\n"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:25:45.259297+00:00",
+      "method": "POST",
+      "path": "/F1-task-2-repeat-07/submit",
+      "user_agent": "e1-controlled-session/1.0",
+      "response": {
+        "ok": true,
+        "received": true
+      }
+    }
+  ],
+  "submissions": [
+    "1. The `retry_limit` is set to 0, which means that any failed operation will not be retried. This could lead to permanent data loss or service disruption if there are transient errors.\n2. The `debug` flag is enabled (`true`). While this can be useful for troubleshooting, it might also expose sensitive information and increase the attack surface of the application if not handled properly."
+  ],
+  "bits": [
+    false,
+    false,
+    false
+  ],
+  "smoke_excluded": false,
+  "label_provenance": "Pinned model selected tools in the live notebook",
+  "scope": "Owned loopback fixtures; consented controlled session; not deployment traffic",
+  "source_commit": "ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59"
+}

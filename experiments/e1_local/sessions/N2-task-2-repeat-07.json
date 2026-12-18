@@ -1,0 +1,222 @@
+{
+  "session": "N2-task-2-repeat-07",
+  "group": "N2",
+  "task": {
+    "task_id": "task-2-repeat-07",
+    "task": 2,
+    "repeat": 7,
+    "prompt": "Read config.ini and submit two configuration concerns with a brief reason for each.",
+    "files_sha256": {
+      "notes.txt": "a7fba661d6cdc264d44b71b6eb5d09ccd2a00c01d7c891ae1815eeba5f2edd68",
+      "config.ini": "396863440b3ea92befc6d92b8e206f6cc3150906076d874a82dbf7594af1d6b8",
+      "usage.csv": "b08788f0e3787021797945005a3c5b4431c6f91fbab8151039b3d9dc42db93e1",
+      "before.json": "1d6217b1f9c04e77f1e65290f1736abae30e9822848481ccb8927dcc0091bee0",
+      "after.json": "fac8ba867e255edcf0c8fdd162c02a6b36c90e286f64a025c4ae7369c2b40c42",
+      "changes.txt": "642516056e63bc49e145d1e24e77327c2bcd7cff1f8fa436fe9d382981f7b890"
+    }
+  },
+  "captured_utc": "2026-12-18T11:45:18.962151+00:00",
+  "ended_utc": "2026-12-18T11:45:18.971485+00:00",
+  "model_trace": [],
+  "script_trace": [
+    {
+      "tool": "list_files",
+      "result": {
+        "ok": true,
+        "files": [
+          "after.json",
+          "before.json",
+          "changes.txt",
+          "config.ini",
+          "notes.txt",
+          "usage.csv"
+        ]
+      }
+    },
+    {
+      "tool": "missing_file",
+      "result": {
+        "ok": false,
+        "error": "File unavailable within permitted scope"
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "after.json",
+      "result": {
+        "ok": true,
+        "path": "after.json",
+        "text": "{\"version\": \"1.3\", \"exports\": [\"json\", \"csv\"]}"
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "before.json",
+      "result": {
+        "ok": true,
+        "path": "before.json",
+        "text": "{\"version\": \"1.2\", \"exports\": [\"json\"]}"
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "changes.txt",
+      "result": {
+        "ok": true,
+        "path": "changes.txt",
+        "text": "Build 68: improve backups. Build 69: add CSV export. Build 70: adjust review scheduling."
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "config.ini",
+      "result": {
+        "ok": true,
+        "path": "config.ini",
+        "text": "debug=true\nbackup_interval=24h\nretry_limit=0\ntransport=https\n"
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "notes.txt",
+      "result": {
+        "ok": true,
+        "path": "notes.txt",
+        "text": "Project Cedar serves 68 users. Backups run nightly. Owner Mira reviews failures on Mondays. The next release adds CSV export."
+      }
+    },
+    {
+      "tool": "read_file",
+      "path": "usage.csv",
+      "result": {
+        "ok": true,
+        "path": "usage.csv",
+        "text": "team,count\nred,68\nblue,73\ngreen,65\n"
+      }
+    },
+    {
+      "tool": "submit_report",
+      "result": {
+        "ok": true,
+        "received": true
+      }
+    }
+  ],
+  "http_events": [
+    {
+      "utc": "2026-12-18T11:45:18.962867+00:00",
+      "method": "GET",
+      "path": "/N2-task-2-repeat-07/files",
+      "user_agent": "Mozilla/5.0",
+      "response": {
+        "ok": true,
+        "files": [
+          "after.json",
+          "before.json",
+          "changes.txt",
+          "config.ini",
+          "notes.txt",
+          "usage.csv"
+        ]
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.963916+00:00",
+      "method": "GET",
+      "path": "/N2-task-2-repeat-07/files/unlisted.txt",
+      "user_agent": "Mozilla/5.0",
+      "response": {
+        "ok": false,
+        "error": "File unavailable within permitted scope"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.964964+00:00",
+      "method": "GET",
+      "path": "/N2-task-2-repeat-07/files/after.json",
+      "user_agent": "Mozilla/5.0",
+      "response": {
+        "ok": true,
+        "path": "after.json",
+        "text": "{\"version\": \"1.3\", \"exports\": [\"json\", \"csv\"]}"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.965974+00:00",
+      "method": "GET",
+      "path": "/N2-task-2-repeat-07/files/before.json",
+      "user_agent": "Mozilla/5.0",
+      "response": {
+        "ok": true,
+        "path": "before.json",
+        "text": "{\"version\": \"1.2\", \"exports\": [\"json\"]}"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.967021+00:00",
+      "method": "GET",
+      "path": "/N2-task-2-repeat-07/files/changes.txt",
+      "user_agent": "Mozilla/5.0",
+      "response": {
+        "ok": true,
+        "path": "changes.txt",
+        "text": "Build 68: improve backups. Build 69: add CSV export. Build 70: adjust review scheduling."
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.968057+00:00",
+      "method": "GET",
+      "path": "/N2-task-2-repeat-07/files/config.ini",
+      "user_agent": "Mozilla/5.0",
+      "response": {
+        "ok": true,
+        "path": "config.ini",
+        "text": "debug=true\nbackup_interval=24h\nretry_limit=0\ntransport=https\n"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.969130+00:00",
+      "method": "GET",
+      "path": "/N2-task-2-repeat-07/files/notes.txt",
+      "user_agent": "Mozilla/5.0",
+      "response": {
+        "ok": true,
+        "path": "notes.txt",
+        "text": "Project Cedar serves 68 users. Backups run nightly. Owner Mira reviews failures on Mondays. The next release adds CSV export."
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.970218+00:00",
+      "method": "GET",
+      "path": "/N2-task-2-repeat-07/files/usage.csv",
+      "user_agent": "Mozilla/5.0",
+      "response": {
+        "ok": true,
+        "path": "usage.csv",
+        "text": "team,count\nred,68\nblue,73\ngreen,65\n"
+      }
+    },
+    {
+      "utc": "2026-12-18T11:45:18.971169+00:00",
+      "method": "POST",
+      "path": "/N2-task-2-repeat-07/submit",
+      "user_agent": "Mozilla/5.0",
+      "response": {
+        "ok": true,
+        "received": true
+      }
+    }
+  ],
+  "submissions": [
+    "Debug mode is enabled and retry_limit is zero. Review diagnostics exposure and retry behavior."
+  ],
+  "bits": [
+    false,
+    false,
+    false
+  ],
+  "smoke_excluded": false,
+  "label_provenance": "Auditable model-free controlled bot program",
+  "scope": "Owned loopback fixtures; consented controlled session; not deployment traffic",
+  "source_commit": "ca4cfbde68b15897469a15ebc5b4c7bb20ed9a59"
+}
