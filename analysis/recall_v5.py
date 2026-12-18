@@ -63,7 +63,7 @@ def evaluate(rows: list[dict], scored_rules: list[str]) -> list[dict]:
         primary = [r for r in scored if r["set"] in ("positive", "A")]
         output.append({"operating_point": operating_point, "scored_rules": list(active), "metrics": metrics(primary),
                        "controls": {name: metrics([r for r in scored if r["set"] == name]) for name in ("A", "B1", "B2")},
-                       "observable_distribution": dict(Counter(r["observable"] for r in primary)), "scores": scored})
+                       "observable_distribution": {str(k): v for k, v in Counter(r["observable"] for r in primary).items()}, "scores": scored})
     return output
 
 

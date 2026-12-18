@@ -1,0 +1,220 @@
+command: D:\code\agent-detection-latency\.venv\Scripts\python.exe -m ruff check .
+cwd: D:\code\agent-detection-latency
+All checks passed!
+
+exit: 0
+
+command: D:\code\agent-detection-latency\.venv\Scripts\python.exe -m mypy analysis
+cwd: D:\code\agent-detection-latency
+Success: no issues found in 28 source files
+
+exit: 0
+
+command: D:\code\agent-detection-latency\.venv\Scripts\python.exe -m unittest discover -s tests -v
+cwd: D:\code\agent-detection-latency
+test_error_field_presence_and_script_results (test_capability.CapabilityTests.test_error_field_presence_and_script_results) ... ok
+test_positive_and_negative_controls_pass (test_capability.CapabilityTests.test_positive_and_negative_controls_pass) ... ok
+test_structured_error_does_not_require_a_literal_marker (test_capability.CapabilityTests.test_structured_error_does_not_require_a_literal_marker) ... ok
+test_wrong_positive_control_fails (test_capability.CapabilityTests.test_wrong_positive_control_fails) ... ok
+test_expanded_focal_links_and_duplicate_ssr_copies (test_deep_audit.DeepAuditTests.test_expanded_focal_links_and_duplicate_ssr_copies) ... ok
+test_gate_rejects_impossible_and_naive_revision_clocks (test_deep_audit.DeepAuditTests.test_gate_rejects_impossible_and_naive_revision_clocks) ... ok
+test_operator_attribution_is_not_just_first_noticer (test_deep_audit.DeepAuditTests.test_operator_attribution_is_not_just_first_noticer) ... ok
+test_reply_marker_is_not_bound_to_focal_timestamp (test_deep_audit.DeepAuditTests.test_reply_marker_is_not_bound_to_focal_timestamp) ... ok
+test_tied_burst_does_not_depend_on_revision_id_order (test_deep_audit.DeepAuditTests.test_tied_burst_does_not_depend_on_revision_id_order) ... ok
+test_unknown_page_keeps_minute_burst_indeterminate (test_deep_audit.DeepAuditTests.test_unknown_page_keeps_minute_burst_indeterminate) ... ok
+test_unverified_pointer_does_not_exclude_confirmed_section (test_deep_audit.DeepAuditTests.test_unverified_pointer_does_not_exclude_confirmed_section) ... ok
+test_equal_replay_preserves_crlf_bytes_and_rejects_differences (test_frozen_replay.FrozenReplayTests.test_equal_replay_preserves_crlf_bytes_and_rejects_differences) ... ok
+test_variance_identity_and_resolution (test_identifiability.IdentificationTests.test_variance_identity_and_resolution) ... ok
+test_burst_boundary_and_username_site_isolation (test_measurement.MeasurementTests.test_burst_boundary_and_username_site_isolation) ... ok
+test_fp_denominators_and_undefined_metrics (test_measurement.MeasurementTests.test_fp_denominators_and_undefined_metrics) ... ok
+test_minute_rounding_cannot_prove_cadence (test_measurement.MeasurementTests.test_minute_rounding_cannot_prove_cadence) ... ok
+test_missing_context_is_not_a_measured_negative (test_measurement.MeasurementTests.test_missing_context_is_not_a_measured_negative) ... ok
+test_rule_evidence_and_bounds (test_measurement.MeasurementTests.test_rule_evidence_and_bounds) ... ok
+test_signed_and_missing_latency (test_measurement.MeasurementTests.test_signed_and_missing_latency) ... ok
+test_timing_uses_full_context_and_strict_cadence (test_measurement.MeasurementTests.test_timing_uses_full_context_and_strict_cadence) ... ok
+test_boolean_inputs_and_unique_membership_required (test_recall_v5.ProportionalTests.test_boolean_inputs_and_unique_membership_required) ... ok
+test_missing_rules_leave_the_denominator (test_recall_v5.ProportionalTests.test_missing_rules_leave_the_denominator) ... ok
+test_post_hoc_artifacts_replay_without_replacing_session_e1 (test_recall_v5.ProportionalTests.test_post_hoc_artifacts_replay_without_replacing_session_e1) ... FAIL
+test_s6_does_not_increase_the_four_rule_score (test_recall_v5.ProportionalTests.test_s6_does_not_increase_the_four_rule_score) ... ok
+test_two_is_a_floor_and_insufficient_observation_abstains (test_recall_v5.ProportionalTests.test_two_is_a_floor_and_insufficient_observation_abstains) ... ok
+test_content_clock_ignores_role_event_and_errors_remain_counted (test_runtime.RuntimeTests.test_content_clock_ignores_role_event_and_errors_remain_counted) ... ok
+test_engine_missing_is_distinct_from_zero_and_needs_provenance (test_runtime.RuntimeTests.test_engine_missing_is_distinct_from_zero_and_needs_provenance) ... ok
+test_export_failure_is_retained_and_recorder_drains (test_runtime.RuntimeTests.test_export_failure_is_retained_and_recorder_drains) ... ok
+test_goodput_requires_quality_and_counts_failed_requests (test_runtime.RuntimeTests.test_goodput_requires_quality_and_counts_failed_requests) ... ok
+test_metrics_keep_failures_and_missing_is_not_zero (test_runtime.RuntimeTests.test_metrics_keep_failures_and_missing_is_not_zero) ... ok
+test_otlp_fanout_keeps_identical_trace_ids (test_runtime.RuntimeTests.test_otlp_fanout_keeps_identical_trace_ids) ... ok
+test_replay_rejects_inconsistent_fixture_and_preserves_output (test_runtime.RuntimeTests.test_replay_rejects_inconsistent_fixture_and_preserves_output) ... ok
+test_timeline_counts_parallel_overlap_once (test_runtime.RuntimeTests.test_timeline_counts_parallel_overlap_once) ... ok
+test_all_byte_split_positions_preserve_utf8_bom_and_crlf_events (test_runtime_adversarial.AdversarialRuntimeTests.test_all_byte_split_positions_preserve_utf8_bom_and_crlf_events) ... ok
+test_attribute_values_must_be_valid_otlp_scalars (test_runtime_adversarial.AdversarialRuntimeTests.test_attribute_values_must_be_valid_otlp_scalars) ... ok
+test_benchmark_retains_unexpected_failed_primary_attempts (test_runtime_adversarial.AdversarialRuntimeTests.test_benchmark_retains_unexpected_failed_primary_attempts) ... ok
+test_close_is_idempotent_without_hanging (test_runtime_adversarial.AdversarialRuntimeTests.test_close_is_idempotent_without_hanging) ... ok
+test_duplicate_span_ids_and_reversed_intervals_are_rejected (test_runtime_adversarial.AdversarialRuntimeTests.test_duplicate_span_ids_and_reversed_intervals_are_rejected) ... ok
+test_engine_conversion_must_not_overflow (test_runtime_adversarial.AdversarialRuntimeTests.test_engine_conversion_must_not_overflow) ... ok
+test_eof_without_terminal_marker_is_not_complete (test_runtime_adversarial.AdversarialRuntimeTests.test_eof_without_terminal_marker_is_not_complete) ... ok
+test_http_incomplete_read_is_a_retained_failure (test_runtime_adversarial.AdversarialRuntimeTests.test_http_incomplete_read_is_a_retained_failure) ... ok
+test_invalid_collector_ack_is_accounted_without_crashing (test_runtime_adversarial.AdversarialRuntimeTests.test_invalid_collector_ack_is_accounted_without_crashing) ... ok
+test_live_bare_cr_delimiters_dispatch_before_eof (test_runtime_adversarial.AdversarialRuntimeTests.test_live_bare_cr_delimiters_dispatch_before_eof) ... ok
+test_metrics_reject_negative_or_nonfinite_durations (test_runtime_adversarial.AdversarialRuntimeTests.test_metrics_reject_negative_or_nonfinite_durations) ... ok
+test_multiline_event_is_joined_before_json_decoding (test_runtime_adversarial.AdversarialRuntimeTests.test_multiline_event_is_joined_before_json_decoding) ... ok
+test_new_spans_after_close_are_rejected (test_runtime_adversarial.AdversarialRuntimeTests.test_new_spans_after_close_are_rejected) ... ok
+test_nonpositive_capacity_is_rejected (test_runtime_adversarial.AdversarialRuntimeTests.test_nonpositive_capacity_is_rejected) ... ok
+test_orphan_trace_is_rejected (test_runtime_adversarial.AdversarialRuntimeTests.test_orphan_trace_is_rejected) ... ok
+test_parallel_branches_at_different_depths_overlap (test_runtime_adversarial.AdversarialRuntimeTests.test_parallel_branches_at_different_depths_overlap) ... ok
+test_terminal_marker_stops_content_consumption (test_runtime_adversarial.AdversarialRuntimeTests.test_terminal_marker_stops_content_consumption) ... ok
+test_writer_flush_failure_is_reported_and_close_finishes (test_runtime_adversarial.AdversarialRuntimeTests.test_writer_flush_failure_is_reported_and_close_finishes) ... ok
+test_km_no_median_and_negative_duration (test_uncertainty.UncertaintyTests.test_km_no_median_and_negative_duration) ... ok
+test_km_tied_events_use_risk_before_censoring (test_uncertainty.UncertaintyTests.test_km_tied_events_use_risk_before_censoring) ... ok
+test_wilson_exposes_small_perfect_sample_and_absent_precision (test_uncertainty.UncertaintyTests.test_wilson_exposes_small_perfect_sample_and_absent_precision) ... ok
+test_archive_clock_is_original_ts_not_rcs_checkout_date (test_v2.V2Tests.test_archive_clock_is_original_ts_not_rcs_checkout_date) ... ok
+test_asn_cannot_change_six_rule_score (test_v2.V2Tests.test_asn_cannot_change_six_rule_score) ... ok
+test_fp_sets_are_not_pooled_and_unknown_not_zero (test_v2.V2Tests.test_fp_sets_are_not_pooled_and_unknown_not_zero) ... ok
+test_gate_rejects_undersized_or_unsourced_human_sets (test_v2.V2Tests.test_gate_rejects_undersized_or_unsourced_human_sets) ... ok
+test_initial_revision_uses_description_metadata (test_v2.V2Tests.test_initial_revision_uses_description_metadata) ... ok
+test_modal_window_is_half_open_and_deduplicates_sites (test_v2.V2Tests.test_modal_window_is_half_open_and_deduplicates_sites) ... ok
+test_probes_and_other_attempts_do_not_enter_traffic_metrics (test_v2.V2Tests.test_probes_and_other_attempts_do_not_enter_traffic_metrics) ... ok
+test_descriptive_burst_cannot_change_five_rule_prediction (test_v3.V3Tests.test_descriptive_burst_cannot_change_five_rule_prediction) ... ok
+test_missing_footprint_does_not_exclude_operator_attribution (test_v3.V3Tests.test_missing_footprint_does_not_exclude_operator_attribution) ... ok
+test_nonexistent_version_caption_does_not_supply_revision (test_v3.V3Tests.test_nonexistent_version_caption_does_not_supply_revision) ... ok
+test_per_rule_recall_keeps_unknowns_and_excludes_humans (test_v3.V3Tests.test_per_rule_recall_keeps_unknowns_and_excludes_humans) ... ok
+test_population_fp_is_unknown_when_cadence_missing (test_v3.V3Tests.test_population_fp_is_unknown_when_cadence_missing) ... ok
+test_v3_corpus_rejects_forged_body_and_wrong_engine (test_v3.V3Tests.test_v3_corpus_rejects_forged_body_and_wrong_engine) ... ok
+
+======================================================================
+FAIL: test_post_hoc_artifacts_replay_without_replacing_session_e1 (test_recall_v5.ProportionalTests.test_post_hoc_artifacts_replay_without_replacing_session_e1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\code\agent-detection-latency\tests\test_recall_v5.py", line 35, in test_post_hoc_artifacts_replay_without_replacing_session_e1
+    self.assertEqual(json.loads((ROOT / "data/e1b_revisions.json").read_text()), report)
+AssertionError: {'ana[3537 chars]n': {'4': 83, '3': 117}, 'scores': [{'edit_id'[144035 chars]ds'}} != {'ana[3537 chars]n': {4: 83, 3: 117}, 'scores': [{'edit_id': 'd[144023 chars]ds'}}
+Diff is 394799 characters long. Set self.maxDiff to None to see it.
+
+----------------------------------------------------------------------
+Ran 67 tests in 4.952s
+
+FAILED (failures=1)
+
+exit: 1
+
+command: D:\code\agent-detection-latency\.venv\Scripts\python.exe -m ruff check .
+cwd: D:\code\agent-detection-latency
+All checks passed!
+
+exit: 0
+
+command: D:\code\agent-detection-latency\.venv\Scripts\python.exe -m mypy analysis
+cwd: D:\code\agent-detection-latency
+Success: no issues found in 28 source files
+
+exit: 0
+
+command: D:\code\agent-detection-latency\.venv\Scripts\python.exe -m unittest discover -s tests -v
+cwd: D:\code\agent-detection-latency
+test_error_field_presence_and_script_results (test_capability.CapabilityTests.test_error_field_presence_and_script_results) ... ok
+test_positive_and_negative_controls_pass (test_capability.CapabilityTests.test_positive_and_negative_controls_pass) ... ok
+test_structured_error_does_not_require_a_literal_marker (test_capability.CapabilityTests.test_structured_error_does_not_require_a_literal_marker) ... ok
+test_wrong_positive_control_fails (test_capability.CapabilityTests.test_wrong_positive_control_fails) ... ok
+test_expanded_focal_links_and_duplicate_ssr_copies (test_deep_audit.DeepAuditTests.test_expanded_focal_links_and_duplicate_ssr_copies) ... ok
+test_gate_rejects_impossible_and_naive_revision_clocks (test_deep_audit.DeepAuditTests.test_gate_rejects_impossible_and_naive_revision_clocks) ... ok
+test_operator_attribution_is_not_just_first_noticer (test_deep_audit.DeepAuditTests.test_operator_attribution_is_not_just_first_noticer) ... ok
+test_reply_marker_is_not_bound_to_focal_timestamp (test_deep_audit.DeepAuditTests.test_reply_marker_is_not_bound_to_focal_timestamp) ... ok
+test_tied_burst_does_not_depend_on_revision_id_order (test_deep_audit.DeepAuditTests.test_tied_burst_does_not_depend_on_revision_id_order) ... ok
+test_unknown_page_keeps_minute_burst_indeterminate (test_deep_audit.DeepAuditTests.test_unknown_page_keeps_minute_burst_indeterminate) ... ok
+test_unverified_pointer_does_not_exclude_confirmed_section (test_deep_audit.DeepAuditTests.test_unverified_pointer_does_not_exclude_confirmed_section) ... ok
+test_equal_replay_preserves_crlf_bytes_and_rejects_differences (test_frozen_replay.FrozenReplayTests.test_equal_replay_preserves_crlf_bytes_and_rejects_differences) ... ok
+test_variance_identity_and_resolution (test_identifiability.IdentificationTests.test_variance_identity_and_resolution) ... ok
+test_burst_boundary_and_username_site_isolation (test_measurement.MeasurementTests.test_burst_boundary_and_username_site_isolation) ... ok
+test_fp_denominators_and_undefined_metrics (test_measurement.MeasurementTests.test_fp_denominators_and_undefined_metrics) ... ok
+test_minute_rounding_cannot_prove_cadence (test_measurement.MeasurementTests.test_minute_rounding_cannot_prove_cadence) ... ok
+test_missing_context_is_not_a_measured_negative (test_measurement.MeasurementTests.test_missing_context_is_not_a_measured_negative) ... ok
+test_rule_evidence_and_bounds (test_measurement.MeasurementTests.test_rule_evidence_and_bounds) ... ok
+test_signed_and_missing_latency (test_measurement.MeasurementTests.test_signed_and_missing_latency) ... ok
+test_timing_uses_full_context_and_strict_cadence (test_measurement.MeasurementTests.test_timing_uses_full_context_and_strict_cadence) ... ok
+test_boolean_inputs_and_unique_membership_required (test_recall_v5.ProportionalTests.test_boolean_inputs_and_unique_membership_required) ... ok
+test_missing_rules_leave_the_denominator (test_recall_v5.ProportionalTests.test_missing_rules_leave_the_denominator) ... ok
+test_post_hoc_artifacts_replay_without_replacing_session_e1 (test_recall_v5.ProportionalTests.test_post_hoc_artifacts_replay_without_replacing_session_e1) ... ok
+test_s6_does_not_increase_the_four_rule_score (test_recall_v5.ProportionalTests.test_s6_does_not_increase_the_four_rule_score) ... ok
+test_two_is_a_floor_and_insufficient_observation_abstains (test_recall_v5.ProportionalTests.test_two_is_a_floor_and_insufficient_observation_abstains) ... ok
+test_content_clock_ignores_role_event_and_errors_remain_counted (test_runtime.RuntimeTests.test_content_clock_ignores_role_event_and_errors_remain_counted) ... ok
+test_engine_missing_is_distinct_from_zero_and_needs_provenance (test_runtime.RuntimeTests.test_engine_missing_is_distinct_from_zero_and_needs_provenance) ... ok
+test_export_failure_is_retained_and_recorder_drains (test_runtime.RuntimeTests.test_export_failure_is_retained_and_recorder_drains) ... ok
+test_goodput_requires_quality_and_counts_failed_requests (test_runtime.RuntimeTests.test_goodput_requires_quality_and_counts_failed_requests) ... ok
+test_metrics_keep_failures_and_missing_is_not_zero (test_runtime.RuntimeTests.test_metrics_keep_failures_and_missing_is_not_zero) ... ok
+test_otlp_fanout_keeps_identical_trace_ids (test_runtime.RuntimeTests.test_otlp_fanout_keeps_identical_trace_ids) ... ok
+test_replay_rejects_inconsistent_fixture_and_preserves_output (test_runtime.RuntimeTests.test_replay_rejects_inconsistent_fixture_and_preserves_output) ... ok
+test_timeline_counts_parallel_overlap_once (test_runtime.RuntimeTests.test_timeline_counts_parallel_overlap_once) ... ok
+test_all_byte_split_positions_preserve_utf8_bom_and_crlf_events (test_runtime_adversarial.AdversarialRuntimeTests.test_all_byte_split_positions_preserve_utf8_bom_and_crlf_events) ... ok
+test_attribute_values_must_be_valid_otlp_scalars (test_runtime_adversarial.AdversarialRuntimeTests.test_attribute_values_must_be_valid_otlp_scalars) ... ok
+test_benchmark_retains_unexpected_failed_primary_attempts (test_runtime_adversarial.AdversarialRuntimeTests.test_benchmark_retains_unexpected_failed_primary_attempts) ... ok
+test_close_is_idempotent_without_hanging (test_runtime_adversarial.AdversarialRuntimeTests.test_close_is_idempotent_without_hanging) ... ok
+test_duplicate_span_ids_and_reversed_intervals_are_rejected (test_runtime_adversarial.AdversarialRuntimeTests.test_duplicate_span_ids_and_reversed_intervals_are_rejected) ... ok
+test_engine_conversion_must_not_overflow (test_runtime_adversarial.AdversarialRuntimeTests.test_engine_conversion_must_not_overflow) ... ok
+test_eof_without_terminal_marker_is_not_complete (test_runtime_adversarial.AdversarialRuntimeTests.test_eof_without_terminal_marker_is_not_complete) ... ok
+test_http_incomplete_read_is_a_retained_failure (test_runtime_adversarial.AdversarialRuntimeTests.test_http_incomplete_read_is_a_retained_failure) ... ok
+test_invalid_collector_ack_is_accounted_without_crashing (test_runtime_adversarial.AdversarialRuntimeTests.test_invalid_collector_ack_is_accounted_without_crashing) ... ok
+test_live_bare_cr_delimiters_dispatch_before_eof (test_runtime_adversarial.AdversarialRuntimeTests.test_live_bare_cr_delimiters_dispatch_before_eof) ... ok
+test_metrics_reject_negative_or_nonfinite_durations (test_runtime_adversarial.AdversarialRuntimeTests.test_metrics_reject_negative_or_nonfinite_durations) ... ok
+test_multiline_event_is_joined_before_json_decoding (test_runtime_adversarial.AdversarialRuntimeTests.test_multiline_event_is_joined_before_json_decoding) ... ok
+test_new_spans_after_close_are_rejected (test_runtime_adversarial.AdversarialRuntimeTests.test_new_spans_after_close_are_rejected) ... ok
+test_nonpositive_capacity_is_rejected (test_runtime_adversarial.AdversarialRuntimeTests.test_nonpositive_capacity_is_rejected) ... ok
+test_orphan_trace_is_rejected (test_runtime_adversarial.AdversarialRuntimeTests.test_orphan_trace_is_rejected) ... ok
+test_parallel_branches_at_different_depths_overlap (test_runtime_adversarial.AdversarialRuntimeTests.test_parallel_branches_at_different_depths_overlap) ... ok
+test_terminal_marker_stops_content_consumption (test_runtime_adversarial.AdversarialRuntimeTests.test_terminal_marker_stops_content_consumption) ... ok
+test_writer_flush_failure_is_reported_and_close_finishes (test_runtime_adversarial.AdversarialRuntimeTests.test_writer_flush_failure_is_reported_and_close_finishes) ... ok
+test_km_no_median_and_negative_duration (test_uncertainty.UncertaintyTests.test_km_no_median_and_negative_duration) ... ok
+test_km_tied_events_use_risk_before_censoring (test_uncertainty.UncertaintyTests.test_km_tied_events_use_risk_before_censoring) ... ok
+test_wilson_exposes_small_perfect_sample_and_absent_precision (test_uncertainty.UncertaintyTests.test_wilson_exposes_small_perfect_sample_and_absent_precision) ... ok
+test_archive_clock_is_original_ts_not_rcs_checkout_date (test_v2.V2Tests.test_archive_clock_is_original_ts_not_rcs_checkout_date) ... ok
+test_asn_cannot_change_six_rule_score (test_v2.V2Tests.test_asn_cannot_change_six_rule_score) ... ok
+test_fp_sets_are_not_pooled_and_unknown_not_zero (test_v2.V2Tests.test_fp_sets_are_not_pooled_and_unknown_not_zero) ... ok
+test_gate_rejects_undersized_or_unsourced_human_sets (test_v2.V2Tests.test_gate_rejects_undersized_or_unsourced_human_sets) ... ok
+test_initial_revision_uses_description_metadata (test_v2.V2Tests.test_initial_revision_uses_description_metadata) ... ok
+test_modal_window_is_half_open_and_deduplicates_sites (test_v2.V2Tests.test_modal_window_is_half_open_and_deduplicates_sites) ... ok
+test_probes_and_other_attempts_do_not_enter_traffic_metrics (test_v2.V2Tests.test_probes_and_other_attempts_do_not_enter_traffic_metrics) ... ok
+test_descriptive_burst_cannot_change_five_rule_prediction (test_v3.V3Tests.test_descriptive_burst_cannot_change_five_rule_prediction) ... ok
+test_missing_footprint_does_not_exclude_operator_attribution (test_v3.V3Tests.test_missing_footprint_does_not_exclude_operator_attribution) ... ok
+test_nonexistent_version_caption_does_not_supply_revision (test_v3.V3Tests.test_nonexistent_version_caption_does_not_supply_revision) ... ok
+test_per_rule_recall_keeps_unknowns_and_excludes_humans (test_v3.V3Tests.test_per_rule_recall_keeps_unknowns_and_excludes_humans) ... ok
+test_population_fp_is_unknown_when_cadence_missing (test_v3.V3Tests.test_population_fp_is_unknown_when_cadence_missing) ... ok
+test_v3_corpus_rejects_forged_body_and_wrong_engine (test_v3.V3Tests.test_v3_corpus_rejects_forged_body_and_wrong_engine) ... ok
+
+----------------------------------------------------------------------
+Ran 67 tests in 3.971s
+
+OK
+
+exit: 0
+
+command: D:\code\agent-detection-latency\.venv\Scripts\python.exe -m unittest test_offline -v
+cwd: D:\code\agent-detection-latency
+test_synthetic_e1_cli_writes_failure_with_both_precision_views (test_offline.CLITests.test_synthetic_e1_cli_writes_failure_with_both_precision_views) ... ok
+test_synthetic_e2_cli_reports_two_arms (test_offline.CLITests.test_synthetic_e2_cli_reports_two_arms) ... ok
+test_abstention_stays_in_denominators_and_reports_stratum (test_offline.E1Tests.test_abstention_stays_in_denominators_and_reports_stratum) ... ok
+test_balanced_precision_does_not_pass_deployment_gate (test_offline.E1Tests.test_balanced_precision_does_not_pass_deployment_gate) ... ok
+test_frozen_point_and_duplicate_or_missing_evidence (test_offline.E1Tests.test_frozen_point_and_duplicate_or_missing_evidence) ... ok
+test_incomplete_roster_cannot_pass_and_dates_are_checked (test_offline.E1Tests.test_incomplete_roster_cannot_pass_and_dates_are_checked) ... ok
+test_original_extractor_and_unknown_evidence (test_offline.E1Tests.test_original_extractor_and_unknown_evidence) ... ok
+test_zero_observed_fp_cannot_certify_low_base_rate_precision (test_offline.E1Tests.test_zero_observed_fp_cannot_certify_low_base_rate_precision) ... ok
+test_changed_task_and_reused_session_cannot_masquerade_as_pair (test_offline.E2Tests.test_changed_task_and_reused_session_cannot_masquerade_as_pair) ... ok
+test_equal_time_decay_does_not_establish_publication_decay (test_offline.E2Tests.test_equal_time_decay_does_not_establish_publication_decay) ... ok
+test_leakage_missing_pairs_and_changed_signatures_fail (test_offline.E2Tests.test_leakage_missing_pairs_and_changed_signatures_fail) ... ok
+test_randomization_is_deterministic_seventy_thirty (test_offline.E2Tests.test_randomization_is_deterministic_seventy_thirty) ... ok
+test_twenty_point_boundary_uses_exact_paired_fractions (test_offline.E2Tests.test_twenty_point_boundary_uses_exact_paired_fractions) ... ok
+test_missing_documents_do_not_change_research_not_run (test_offline.ProtocolTests.test_missing_documents_do_not_change_research_not_run) ... ok
+test_old_one_row_archive_or_independence_claim_fails (test_offline.ProtocolTests.test_old_one_row_archive_or_independence_claim_fails) ... ok
+test_protocol_gate_portable_line_endings_and_preservation (test_offline.ProtocolTests.test_protocol_gate_portable_line_endings_and_preservation) ... ok
+test_synthetic_artifacts_cannot_upgrade_research_status (test_offline.ProtocolTests.test_synthetic_artifacts_cannot_upgrade_research_status) ... ok
+test_exact_minimum_avoids_float_ceiling_off_by_one (test_offline.RateTests.test_exact_minimum_avoids_float_ceiling_off_by_one) ... ok
+test_given_base_rate_arithmetic (test_offline.RateTests.test_given_base_rate_arithmetic) ... ok
+test_invalid_counts_and_undefined_precision (test_offline.RateTests.test_invalid_counts_and_undefined_precision) ... ok
+test_nonzero_fp_uses_exact_binomial_not_rule_of_three (test_offline.RateTests.test_nonzero_fp_uses_exact_binomial_not_rule_of_three) ... ok
+test_zero_fp_bound_and_distinct_precision_scenario (test_offline.RateTests.test_zero_fp_bound_and_distinct_precision_scenario) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 1.131s
+
+OK
+
+exit: 0
+
+frozen_evidence_and_existing_results_unchanged: true

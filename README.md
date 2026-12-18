@@ -76,6 +76,8 @@ The 102-day interval measures a documented footprint's distance to public disclo
 
 The retrospective composite scores five rules, threshold three. A/B1/B2 contain **100/7/100** revisions, reported separately; A/B1 share author evidence and B2 has weaker manual labels. Only positives+A enter classifier metrics. S3 has low observability as stated above; [without-S3 sensitivity](data/uncertainty.json) retains the frozen threshold.
 
+The [E1b post-hoc revision analysis](data/e1b_revisions.json) scores S1/S2/S3/S7, keeps S6 descriptive, and uses `max(2, ceil(0.5 * observable))`. Its sensitivity table compares 0.5, 0.6 and the original five-rule fixed-3 score bounds. These are revision source-label recovery rates on reused data. **E1 remains the separate frozen three-indicator session pilot, FAIL with recall 0.0**; E1b is not a re-run or deployment validation. A/B1/B2 remain separate, and S3's missing evidence is reported alongside the scores.
+
 Known-origin Kaplan?Meier uses **14** disclosed sites with zero conventional censoring. Its median **101 days** is the first survival crossing; the complete-case median **102 days** averages the middle pair. The full-inventory survival curve is unidentified because **16** origins are missing. [Conditional uncertainty](data/uncertainty.json) retains both estimates.
 
 ## Prospective collection

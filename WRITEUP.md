@@ -178,3 +178,20 @@ Post-hoc audit, not a re-run. All implementations pass positive and negative con
 Precision is undefined without alerts. Scripted controls replace unavailable verified crawlers; repeated tasks make binomial intervals conditional. No development calibration or human-specificity validation was performed. A post-freeze tokenizer correction preceded F2 generation; saved sessions survived interruption. E2 remains NOT_RUN pending its signature-family inventory.
 
 [Input](experiments/e1_local/observations.json); [report](experiments/e1_local/e1_report.json); [freeze](experiments/e1_local/freeze.json); [notebook](experiments/e1_local/notebook.py).
+
+## Post-hoc revision indicator sensitivity
+
+E1b uses four revision rules S1/S2/S3/S7, with S6 retained as descriptive. It does not re-run the three-indicator session E1. Missing rules leave the proportional denominator; fewer than two observable rules cause abstention. S3 remains low-observability in A 94/100 and B2 100/100.
+
+| Variant / unit | TP / FN / FP / TN | Recall | Precision | Status |
+| --- | --- | --- | --- | --- |
+| E1 (frozen session pilot) | 0 / 100 / 0 / 100 | 0.0 | None | FAIL |
+| E1b (post-hoc four-rule revision sensitivity) | 29 / 71 / 0 / 100 | 0.29 | 1.0 | POST_HOC_NOT_VALIDATED |
+
+| Revision operating point | Scored rules | TP / agent n | Recall (determinate) | FP / A n | Abstained agents |
+| --- | --- | --- | --- | --- | --- |
+| 0.5 | 4 | 29/100 | 0.29 | 0/100 | 0 |
+| 0.6 | 4 | 10/100 | 0.1 | 0/100 | 0 |
+| fixed-3 | 5 | 5/100 | 0.05263157894736842 | 0/100 | 5 |
+
+The fixed-3 row keeps the frozen five-rule score bounds; it is not a threshold-only comparison with the four-rule variants. A, B1 and B2 remain separate. B1 is a single-author control, not a population. These are same-data source-label recovery rates, not deployment recall or validation of agent identity. [Replay and full scores](data/e1b_revisions.json).
