@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "purpose": "Agent runtime performance, separate from disclosure intervals and agent identity",
+  "registration_scope": "Pre-execution design for new local performance runs; historical E1 timing is a post-hoc audit",
+  "pairs": 100,
+  "seed": 20261218,
+  "warmup_pairs": 5,
+  "optional_local_model": {"pairs": 5, "warmup_requests": 1, "max_tokens": 8, "temperature": 0, "expected_text": "OK", "reduced": true},
+  "percentiles": [50, 95, 99],
+  "client_slo_ms": {"first_content": 250, "total": 500},
+  "ci_gates": {"minimum_successful_pairs": 100, "max_p95_fixture_total_ms": 500, "max_export_drops": 0, "required_failure_cases": 2},
+  "scenarios": ["stream", "empty_stream", "http_error", "independent_tools_serial", "independent_tools_parallel"],
+  "rules": [
+    "Use monotonic elapsed clocks and UTC timestamps; archive source commits, contract hashes, raw turns and environment.",
+    "Never replace absent engine queue, prefill, decode, TTFT or TPOT evidence with zero or a client-derived estimate.",
+    "Measure request-to-first-nonempty-content separately from first SSE event; metadata-only events do not end the clock.",
+    "Include errors, timeouts, empty output and missing timestamps in counts; report latency on explicit success/failure cohorts.",
+    "Compare enabled and disabled instrumentation in seeded alternating order on identical owned fixtures.",
+    "Compute per-request content-goodput; token-goodput remains unavailable without trustworthy token clocks.",
+    "Only independent read-only tools may run concurrently; no speculative side-effecting tools.",
+    "All third-party integrations remain optional. No paid API calls, model downloads or remote telemetry are enabled by default.",
+    "The local fixture gate checks regression and implementation capability, not model serving quality or world-leading performance."
+  ]
+}
