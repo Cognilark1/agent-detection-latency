@@ -10,4 +10,6 @@ experiments/runtime/results/** -text
 # Native verification output is preserved verbatim.
 verification/v5/*.txt -text whitespace=cr-at-eol,-trailing-space,-blank-at-eof
 evidence/v6/** -text
+reports/v6/** -text
+reports/v6/*.pdf binary
 verification/v6/*.txt -text whitespace=cr-at-eol,-trailing-space,-blank-at-eof

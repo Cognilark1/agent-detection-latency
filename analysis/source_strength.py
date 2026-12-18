@@ -1,6 +1,7 @@
 """Count independent corroboration of necessary components, not URLs."""
 
 import json
+import argparse
 
 from analysis.fetch import ROOT
 from analysis.v5_report import B1_NOTE
@@ -11,6 +12,13 @@ def display_value(value):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--tiers-only", action="store_true")
+    args = parser.parse_args()
+    if args.tiers_only:
+        from analysis.source_tiers_v6 import write
+        write(ROOT)
+        return
     results = json.loads((ROOT / "results.json").read_text(encoding="utf-8"))
     dossier = "https://collusion.wiki/"
     explorer = "https://collusion.wiki/explorer/sites/"
@@ -57,6 +65,9 @@ def main():
     if (ROOT / "data/b1_control_v5.json").exists():
         lines += ["", B1_NOTE, ""]
     (ROOT / "SOURCE_STRENGTH.md").write_text("\n".join(lines), encoding="utf-8")
+    if (ROOT / "plan_v6.json").exists():
+        from analysis.source_tiers_v6 import write
+        write(ROOT)
     print(json.dumps(output))
 
 

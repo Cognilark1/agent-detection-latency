@@ -20,6 +20,8 @@ Validated: the archived corpus passes its registered evidence and reproduction c
 
 [Findings](results.json) | [Resolution](data/identifiability.json) | [Capability](experiments/e1_local/instrument_capability.json) | [Write-up](WRITEUP.md).
 
+[Four-page PDF](reports/v6/WRITEUP.pdf) retains all published numbers and adds the name-ablation table. Native-browser page count and source hashes are recorded in [report_layout_v6.json](data/report_layout_v6.json).
+
 **Limitations:** the source-selected inventory has **46.67%** paired coverage (**14/30**); headline estimates depend on one source family for necessary components. Shared anchors are public publication clocks. Registration was not blinded. S3 is unavailable in **94/100** of A and **100/100** of B2, so complete-evidence classifier rates select a small cohort. Human labels and probe tasks have additional selection bias.
 
 The repo name and "latency" are legacy labels. The measured quantity is the **footprint-to-disclosure interval (exposure_days)**, with a complete-case median of **102 days**, rather than private detection latency.
@@ -53,6 +55,7 @@ $env:PYTHONIOENCODING='utf-8'
 .venv/Scripts/python.exe -m experiments.e1_local.summary --self-test
 .venv/Scripts/python.exe -m experiments.e1_local.audit
 .venv/Scripts/python.exe -m analysis.v5_gate
+.venv/Scripts/python.exe -m analysis.v6_gate
 ```
 
 Synthetic checks verify implementation only; fixture records never enter the measured corpus. [Engineering workflow](.github/workflows/engineering.yml) and [study workflow](.github/workflows/study.yml) separate successful reproduction from a failed research gate.
