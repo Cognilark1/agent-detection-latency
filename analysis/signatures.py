@@ -5,6 +5,7 @@ import json
 import re
 from collections import defaultdict, deque
 from datetime import datetime
+from itertools import groupby
 
 import matplotlib
 
@@ -50,7 +51,8 @@ def timing(context: list[dict]) -> dict[str, tuple[bool | None, bool | None]]:
         group.sort(key=lambda item: (item[0], item[1]["edit_id"]))
         window: deque[tuple[datetime, str]] = deque()
         previous: datetime | None = None
-        for stamp, row in group:
+        for stamp, tied in groupby(group, key=lambda item: item[0]):
+            batch = list(tied)
             cadence: bool | None = None
             if previous is not None:
                 delta = (stamp - previous).total_seconds()
@@ -60,13 +62,18 @@ def timing(context: list[dict]) -> dict[str, tuple[bool | None, bool | None]]:
                     # Minute-rounded times give a conservative delta interval.
                     lower, upper = max(0, delta - 59), delta + 59
                     cadence = True if upper < 90 else False if lower >= 90 else None
+            if len(batch) > 1 and cadence is not True:
+                # A tied clock does not establish which edit came first.
+                cadence = None
             previous = stamp
             # Keep possible members for minute-precision data, then derive bounds.
             horizon = 119 if precision == "minute_local_unverified" else 60
             while window and (stamp - window[0][0]).total_seconds() > horizon:
                 window.popleft()
-            window.append((stamp, row["page_name"]))
-            if row["page_name"] in UNKNOWN or precision == "unknown":
+            # Every co-timestamped edit belongs to the inclusive window.
+            # Do not let lexical revision IDs decide which one sees a burst.
+            window.extend((when, row["page_name"]) for when, row in batch)
+            if precision == "unknown":
                 burst = None
             elif precision == "second":
                 known_pages = {page for _, page in window if page not in UNKNOWN}
@@ -74,12 +81,14 @@ def timing(context: list[dict]) -> dict[str, tuple[bool | None, bool | None]]:
                 burst = True if len(known_pages) >= 3 else None if len(known_pages) + unknown_pages >= 3 else False
             else:
                 possible = {page for _, page in window if page not in UNKNOWN}
+                unknown_pages = sum(page in UNKNOWN for _, page in window)
                 guaranteed = {page for when, page in window if (stamp - when).total_seconds() + 59 <= 60 and page not in UNKNOWN}
-                burst = True if len(guaranteed) >= 3 else False if len(possible) < 3 else None
+                burst = True if len(guaranteed) >= 3 else False if len(possible) + unknown_pages < 3 else None
             if (site, username) in missing_context:
                 cadence = None if cadence is False else cadence
                 burst = None if burst is False else burst
-            output[row["edit_id"]] = (cadence, burst)
+            for _, row in batch:
+                output[row["edit_id"]] = (cadence, burst)
     return output
 
 
@@ -153,6 +162,8 @@ def main() -> None:
     rates = {name: rule_rates([r for r in scored if r["set"] == name]) for name in ("B", "A")}
     result = {"version": 2, "status": "measured comparator; insufficient A" if len(sets["A"]) < 50 else "descriptive signature study",
               "script": "analysis/signatures.py", "scored_rules": RULES, "threshold": 3,
+              "positive_population": "DSE stored revision export only; source-attributed weak labels, not a cross-platform validation set",
+              "timing_scope": "Nominal saved-revision clocks. Equal clocks have no assumed ID order. Source timestamp uncertainty is audited separately.",
               "sampled_agent_n": len(positives), "negative_sets": {n: {"n": len(sets[n]), "per_signature_fp": rates[n]} for n in ("B", "A")},
               "evaluation_scope": "positive + A only; never pool B", "primary_complete_evidence": metrics(complete),
               "determinate_score_bounds": metrics(bounded), "indeterminate_n": sum(r["prediction"] == "unknown" for r in evaluation),

@@ -29,6 +29,7 @@ DOMAIN_ALIASES = {
 # These are manually inspected source mappings, not the requester's CSV.
 NOTICE_MAP = {
     "tmcleod.org_apchem": ("notice_tmcleod", "tmcleod.org", "community"),
+    "texteditors.org": ("notice_tmcleod", "texteditors.org", "community"),
     "rmn.re": ("notice_rmn", "rmn.re/admin", "community"),
     "vanderbi.lt": ("notice_rmn", "vanderbi.lt", "community"),
     "wikiservice.at_user_milk": ("notice_milk", "wikiservice.at/user/milk", "community"),
@@ -42,6 +43,7 @@ NOTICE_MAP = {
     "is.gd": ("notice_uoft", "is.gd", "community"),
 }
 HN_MAP = {"paste.linuxiarz.pl": ("hn_paste_notice", "paste.linuxiarz.pl"),
+          "ludism.org": ("hn_paste_notice", "ludism.org"),
           "prowiki.org_wiki4d": ("hn_wiki4d_notice", "prowiki.org")}
 
 
@@ -54,6 +56,35 @@ def source_text(name: str) -> str:
     for tag in soup(["script", "style"]):
         tag.decompose()
     return " ".join(soup.get_text(" ", strip=True).split())
+
+
+def x_notice(soup: BeautifulSoup, expected_url: str, marker: str) -> tuple[str, str] | None:
+    """Bind the focal post's text and expanded links to its own timestamp."""
+    canonical = soup.select_one('meta[property="og:url"]')
+    published = soup.select_one('meta[property="article:published_time"]')
+    if canonical is None or published is None or canonical.get("content") != expected_url:
+        return None
+    try:
+        stamp = datetime.fromisoformat(str(published["content"]).replace("Z", "+00:00"))
+    except (ValueError, KeyError):
+        return None
+    if stamp.tzinfo is None:
+        return None
+    for tag in soup(["script", "style"]):
+        tag.decompose()
+    # This archived X layout uses text-lead only for the focal post. Replies
+    # and quoted posts use smaller text. Duplicate SSR copies must agree.
+    quotes = set()
+    for block in soup.select('div.text-lead[dir="auto"][lang]'):
+        text = " ".join(block.get_text(" ", strip=True).split())
+        links = " ".join(str(a["title"]) for a in block.select("a[title]"))
+        quotes.add(text + " | expanded links: " + links)
+    if len(quotes) != 1:
+        return None
+    quote = quotes.pop()
+    if marker not in quote:
+        return None
+    return stamp.astimezone(timezone.utc).isoformat(), quote
 
 
 def write_csv(path, fields: list[str], rows: list[dict]) -> None:
@@ -104,15 +135,15 @@ def main() -> None:
                 notes.append(f"official HN API timestamp {item['time']}; notice normalized to UTC day; raw {name}.html")
         elif site_id in NOTICE_MAP:
             name, marker, category = NOTICE_MAP[site_id]
-            text = source_text(name)
-            meta = soup_for(name).select_one('meta[property="article:published_time"]')
-            published = str(meta["content"]) if meta else "unknown"
-            if manifest[name]["success"] and marker in text and published.endswith("Z"):
-                notice = datetime.fromisoformat(published.replace("Z", "+00:00")).date().isoformat()
+            post = x_notice(soup_for(name), manifest[name]["url"], marker)
+            if manifest[name]["success"] and post is not None:
+                published, notice_quote = post
+                notice = datetime.fromisoformat(published).date().isoformat()
                 notice_url = manifest[name]["url"]
                 noticer = category
-                notice_quote = marker + "; " + published
-                notes.append(f"X article:published_time UTC {published}; normalized to UTC day")
+                notes.append(f"X focal post and article:published_time UTC {published}; normalized to UTC day")
+                if "not verified by me" in notice_quote and site_id == "bitily.in_MYLABI":
+                    notes.append("Public pointer explicitly unverified by its author; not independently confirmed attribution")
         elif "report authors" in credit:
             # The current explorer attributes this site to the original authors.
             # Preserve the requested day anchor, explicitly as an approximation.

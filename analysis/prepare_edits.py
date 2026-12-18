@@ -76,7 +76,7 @@ def main() -> None:
                        "source_ip": "unknown", "asn": "unknown", "asn_source_url": "unknown", "source_url": export_url,
                        "label_source_url": "https://collusion.wiki/explorer/download",
                        "context_source_url": export_url,
-                       "notes": f"Dataset-attributed positive; weak label, not independently confirmed. Raw IP prefix {record['ip16']} is insufficient for per-edit ASN. Timing grade {record['time_grade']}."})
+                       "notes": f"Dataset-attributed positive; weak label, not independently confirmed. Raw IP prefix {record['ip16']} is insufficient for per-edit ASN. Timing grade {record['time_grade']}; source timestamp uncertainty {record['uncertainty_seconds']} seconds. Nominal log times are scored."})
     candidates = human_candidates()
     write_csv(ROOT / "data/human_candidates.csv", EDIT_FIELDS + ["revision_view_url", "raw_quote"], candidates)
     human = [{key: r[key] for key in EDIT_FIELDS} for r in candidates if r["label"] == "human"][:100]

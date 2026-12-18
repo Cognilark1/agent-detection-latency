@@ -4,7 +4,7 @@ import csv
 import json
 from datetime import datetime, timedelta, timezone
 
-from analysis.dataset import HN_MAP, NOTICE_MAP, soup_for, write_csv
+from analysis.dataset import HN_MAP, NOTICE_MAP, soup_for, write_csv, x_notice
 from analysis.fetch import ROOT
 
 FIELDS = ["notice_date", "site_id", "noticer", "source_url", "precision"]
@@ -49,10 +49,9 @@ def events_from_archive() -> tuple[list[dict], list[dict]]:
             precision = "second"
         elif site in NOTICE_MAP:
             name, marker, _ = NOTICE_MAP[site]
-            soup = soup_for(name)
-            meta = soup.select_one('meta[property="article:published_time"]')
-            assert manifest[name]["success"] and marker in soup.get_text(" ", strip=True) and meta is not None
-            stamp, precision = str(meta["content"]), "second"
+            post = x_notice(soup_for(name), manifest[name]["url"], marker)
+            assert manifest[name]["success"] and post is not None
+            stamp, precision = post[0], "second"
         events.append({"notice_date": stamp, "site_id": site, "noticer": row["noticer"],
                        "source_url": row["notice_source_url"], "precision": precision})
     # Later dated dossier sections supply follow-up events only for explicitly linked venues.

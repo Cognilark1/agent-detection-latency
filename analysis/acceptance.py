@@ -5,6 +5,7 @@ import hashlib
 import json
 import re
 import subprocess
+from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -79,10 +80,19 @@ def plan_v2_order() -> bool:
 
 
 def human_set_valid(rows: list[dict], name: str) -> bool:
+    def eligible_time(row: dict) -> bool:
+        try:
+            stamp = datetime.fromisoformat(row["timestamp_utc"].replace("Z", "+00:00"))
+        except (KeyError, ValueError):
+            return False
+        if stamp.tzinfo is None:
+            return False
+        stamp = stamp.astimezone(timezone.utc)
+        return name != "A" or datetime(2025, 1, 1, tzinfo=timezone.utc) <= stamp < datetime(2026, 5, 1, tzinfo=timezone.utc)
+
     return len(rows) >= 50 and len({r["edit_id"] for r in rows}) == len(rows) and all(
         r["label"] == "human" and r["text"] != "unknown" and url(r["source_url"]) and url(r["label_source_url"])
-        and r["timestamp_utc"] != "unknown" and
-        (name != "A" or (r["site_id"] == "dse" and "2025-01-01" <= r["timestamp_utc"] < "2026-05-01")) for r in rows)
+        and eligible_time(r) and (name != "A" or r["site_id"] == "dse") for r in rows)
 
 
 def main() -> None:

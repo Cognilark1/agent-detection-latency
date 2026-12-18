@@ -2,19 +2,43 @@
 
 import csv
 import json
+from datetime import datetime, timezone
 
 from analysis.fetch import ROOT
 from analysis.latency import interval
+
+
+def attribution(rows: list[dict], events: list[dict]) -> dict:
+    """Count located operator disclosures, including ones after a third party."""
+    paired = {r["site_id"] for r in rows if r["first_footprint_utc"] != "unknown" and r["first_notice_utc"] != "unknown"}
+    cutoff = datetime(2026, 9, 4, tzinfo=timezone.utc)
+    before, same_day = set(), set()
+    candidates = events + [{"site_id": r["site_id"], "noticer": r["noticer"], "notice_date": r["first_notice_utc"]}
+                           for r in rows if r["first_notice_utc"] != "unknown"]
+    for event in candidates:
+        if event["noticer"] != "operator":
+            continue
+        stamp = datetime.fromisoformat(event["notice_date"].replace("Z", "+00:00"))
+        if stamp.tzinfo is None:
+            stamp = stamp.replace(tzinfo=timezone.utc)
+        if stamp < cutoff:
+            before.add(event["site_id"])
+        elif stamp.astimezone(timezone.utc).date() == cutoff.date():
+            same_day.add(event["site_id"])
+    return {"count": len(before & paired), "inventory_count": len(before),
+            "first_public_operator_count": sum(r["noticer"] == "operator" for r in rows if r["site_id"] in paired),
+            "paired_denominator": len(paired), "inventory_denominator": len(rows),
+            "same_day_uncertain_sites": sorted(same_day - before), "dossier_day_source_url": "https://collusion.wiki/",
+            "script": "analysis/operator_metrics.py", "input": "data/sites.csv and data/notice_events.csv",
+            "scope": "Located public operator attribution before the dossier publication day, regardless of who disclosed first. Same-day order and private knowledge are unmeasured."}
 
 
 def main() -> None:
     rows = list(csv.DictReader((ROOT / "data/sites.csv").open(encoding="utf-8")))
     results = json.loads((ROOT / "results.json").read_text())
     paired = [r for r in rows if r["first_footprint_utc"] != "unknown" and r["first_notice_utc"] != "unknown"]
-    results["operator_attribution"] = {"count": sum(r["noticer"] == "operator" for r in paired),
-                                      "paired_denominator": len(paired), "inventory_denominator": len(rows),
-                                      "script": "analysis/operator_metrics.py", "input": "data/sites.csv",
-                                      "scope": "located public operator attribution before dossier; not proof that private attribution was absent"}
+    events = list(csv.DictReader((ROOT / "data/notice_events.csv").open(encoding="utf-8")))
+    results["operator_attribution"] = attribution(rows, events)
     awareness = []
     for row in rows:
         if row["operator_awareness_start"] == "unknown":
