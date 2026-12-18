@@ -111,5 +111,5 @@ Append acceptance and result snapshots rather than erasing previous FAIL evidenc
 
 ### Source correction before operator computation
 
-The raw dossier says: "A human moderator noticed the agent spam posts on June 2nd, at 23:24 UTC. They find the changelog of the entire website overwritten with link dumps and repair it." It dates bulk deletion to the days after June 16, without an exact first deletion date. Source: https://collusion.wiki/#operator-response
+The raw dossier says: "A human moderator noticed the agent spam posts on June 2nd, at 23:24 UTC. They find the changelog of the entire website overwritten with link dumps and repair it." It dates bulk deletion to the days after June 16, without an exact first deletion date. Source: https://collusion.wiki/
 Therefore `operator_deletion_start` stays unknown; it must not falsely label a changelog repair as a deletion. Add separately sourced `operator_awareness_start` and its source URL. `operator_awareness_days` is the day-normalized repair-to-notice interval, with the original exact repair time retained as evidence. Report exact elapsed time as a sensitivity calculation. This is a source-driven amendment to the deletion proxy, registered before computing it; the requested expected interval was already known. No claim of continuous work or agent attribution follows from a repair.
