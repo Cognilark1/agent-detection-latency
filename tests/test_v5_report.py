@@ -2,6 +2,7 @@ import unittest
 
 from analysis.fetch import ROOT
 from analysis.v5_report import B1_NOTE, augment, b1_evidence, hf_evidence, hf_paragraph
+from analysis.v5_report import SELF_FAILURE_NOTE
 
 
 class ReportTests(unittest.TestCase):
@@ -27,3 +28,10 @@ class ReportTests(unittest.TestCase):
         self.assertIn("Artifactory", paragraph)
         self.assertIn("undocumented lab awareness", paragraph)
         self.assertIn("single-source", paragraph)
+
+    def test_negative_spec_example_is_front_page_and_later_interpretation(self):
+        new = augment("# Study\n\n## Results\nMedian 102 days.", ROOT)
+        self.assertLess(new.index(SELF_FAILURE_NOTE), new.index("## Results"))
+        self.assertIn("later interpretation", new)
+        self.assertIn("d_anchor_inference", new)
+        self.assertIn("d_mean_only", new)

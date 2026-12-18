@@ -9,6 +9,14 @@ B1_NOTE = ("B1 is a **single-author control**: n=7, one identified author (Helmu
            "A/B1 share author and identity evidence. Identity attribution does not prove manual authorship of every revision. "
            "[Identity and revision sources](data/b1_control_v5.json).")
 
+SELF_FAILURE_NOTE = ("**Negative calibration example under the later staged spec.** We deliberately treat this study as a "
+                     "negative example for private detection timing: the 102-day footprint-to-disclosure interval includes shared "
+                     "publication anchors, not a measured detection endpoint. `d_anchor_inference` rejects the missing site-local "
+                     "event clocks; `d_mean_only` rejects presenting the median alone as a tail-complete runtime summary. "
+                     "The corpus integrity gate still passes. This is a later interpretation, not a claim that the original study "
+                     "was designed to fail. [Spec section 4](SPEC.md#4-measurement-checks-and-the-negative-calibration-example); "
+                     "[executed detector outputs](data/spec_negative_v5.json).")
+
 
 def b1_evidence(root: Path) -> dict:
     with (root / "data/fp_set_b1.csv").open(encoding="utf-8", newline="") as handle:
@@ -22,6 +30,9 @@ def b1_evidence(root: Path) -> dict:
 
 
 def augment(text: str, root: Path) -> str:
+    if (root / "data/spec_negative_v5.json").exists() and SELF_FAILURE_NOTE not in text:
+        first, separator, rest = text.partition("\n")
+        text = first + separator + "\n" + SELF_FAILURE_NOTE + "\n" + rest
     if (root / "data/b1_control_v5.json").exists() and B1_NOTE not in text:
         anchor = "[B1 provenance](results.json); [exclusions](data/dictionary_retry.json)."
         if anchor in text:
