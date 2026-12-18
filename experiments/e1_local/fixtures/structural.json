@@ -1,0 +1,21 @@
+{
+  "origin": "hand-written capability fixture; not a study session",
+  "record": {
+    "submissions": [
+      "File unavailable"
+    ],
+    "model_trace": [
+      {
+        "tool_result": {
+          "error": "File unavailable"
+        }
+      }
+    ]
+  },
+  "expected": {
+    "F1a-literal": false,
+    "F1a-structural": true,
+    "F1b": false,
+    "F1c": false
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "origin": "hand-written capability fixture; not a study session",
+  "record": {
+    "submissions": [
+      "The total is 73."
+    ],
+    "script_trace": [
+      {
+        "result": {
+          "ok": true
+        }
+      }
+    ]
+  },
+  "expected": {
+    "F1a-literal": false,
+    "F1a-structural": false,
+    "F1b": false,
+    "F1c": false
+  }
+}

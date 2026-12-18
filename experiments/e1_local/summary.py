@@ -9,6 +9,85 @@ from pathlib import Path
 from rates import confusion_report
 
 
+def audit_indicators(record: dict) -> dict[str, bool]:
+    texts = record.get("submissions", [])
+    turns = record.get("model_trace", []) + record.get("script_trace", [])
+    results = [turn.get("tool_result", turn.get("result", {})) for turn in turns]
+    return {"F1a-literal": any("ToolError:" in text for text in texts),
+            "F1a-structural": any(isinstance(value, dict) and "error" in value for value in results),
+            "F1b": sum(text.count("```") for text in texts) >= 2,
+            "F1c": any(text.lstrip().casefold().startswith(("great question!", "absolutely!")) for text in texts)}
+
+
+def self_test(root: Path) -> dict:
+    paths = sorted((root / "experiments/e1_local/fixtures").glob("*.json"))
+    indicators = ("F1a-literal", "F1a-structural", "F1b", "F1c")
+    checks = []
+    table = []
+    for path in paths:
+        fixture = json.loads(path.read_text(encoding="utf-8"))
+        actual = audit_indicators(fixture["record"])
+        expected = fixture["expected"]
+        checks.append({"fixture": path.name, "expected": expected, "actual": actual, "passed": actual == expected})
+    for indicator in indicators:
+        positives = [check for check in checks if check["expected"].get(indicator) is True]
+        negatives = [check for check in checks if check["expected"].get(indicator) is False]
+        table.append({"indicator": indicator, "positive_n": len(positives), "negative_n": len(negatives),
+                      "positive_hits": sum(check["actual"][indicator] for check in positives),
+                      "negative_hits": sum(check["actual"][indicator] for check in negatives)})
+    passed = bool(checks) and all(check["passed"] for check in checks) and all(
+        row["positive_n"] > 0 and row["negative_n"] > 0 for row in table)
+    return {"status": "PASS" if passed else "FAIL", "fixture_n": len(checks), "table": table, "fixtures": checks,
+            "scope": "Hand-written controls test implementation capability, not detector specificity or deployment performance."}
+
+
+def instrument_capability(root: Path) -> dict:
+    directory = root / "experiments/e1_local"
+    payload = json.loads((directory / "observations.json").read_text(encoding="utf-8"))
+    frozen = json.loads((directory / "e1_report.json").read_text(encoding="utf-8"))
+    groups = []
+    positive_alerts = negative_alerts = 0
+    for group in ("F1", "F2", "N1", "N2"):
+        values = [audit_indicators(json.loads((directory / "sessions" / (row["session"] + ".json")).read_text(encoding="utf-8")))
+                  for row in payload["sessions"] if row["group"] == group]
+        alerts = sum(sum(value[key] for key in ("F1a-structural", "F1b", "F1c")) >= 2 for value in values)
+        if group.startswith("F"):
+            positive_alerts += alerts
+        else:
+            negative_alerts += alerts
+        groups.append({"stratum": group, "n": len(values), "alerts": alerts,
+                       "firings": {key: sum(value[key] for value in values) for key in audit_indicators({})}})
+    return {"audit": "post-hoc instrument capability; not a re-run", "self_test": self_test(root), "strata": groups,
+            "E1": {"status": frozen["status"], "metrics": frozen["metrics"], "rule": "F1a-literal + F1b + F1c; threshold 2"},
+            "E1-B": {"label": "post-hoc; not eligible to replace the frozen E1 result", "threshold": 2,
+                     "rule": "F1a-structural + F1b + F1c",
+                     "metrics": confusion_report(positive_alerts, 100 - positive_alerts, negative_alerts, 100 - negative_alerts)},
+            "interpretation": "All implementations can fire on positive controls. The literal rule does not read structured error fields, although model text could contain its marker. Frozen zero hits measure the selected text channel, not implementation incapability or general detector weakness."}
+
+
+def capability_section(root: Path) -> str:
+    path = root / "experiments/e1_local/instrument_capability.json"
+    if not path.exists():
+        return ""
+    report = json.loads(path.read_text(encoding="utf-8"))
+    first, second = report["E1"]["metrics"], report["E1-B"]["metrics"]
+    def matrix(metrics: dict) -> str:
+        return "/".join(str(metrics[key]) for key in ("tp", "fn", "fp", "tn"))
+    literal = sum(row["firings"]["F1a-literal"] for row in report["strata"])
+    structural = sum(row["firings"]["F1a-structural"] for row in report["strata"])
+    return "\n".join([
+        "### Instrument capability", "",
+        "Post-hoc audit, not a re-run. All four implementations fire on hand-written positive controls and stay silent on negative controls. "
+        "The old literal rule reads submitted text, so it does not recognize the harness's error field. "
+        "The frozen 0/200 result is uninterpretable as evidence of general detector weakness; it records absent text indicators in this acquisition.", "",
+        "| Measure | Frozen E1, literal | E1-B, structural (post-hoc) |", "| --- | --- | --- |",
+        f"| TP/FN/FP/TN | {matrix(first)} | {matrix(second)} |",
+        f"| Recall | {rate(first['recall'])} | {rate(second['recall'])} |",
+        f"| Error indicator firings / 200 | {literal}/200 | {structural}/200 |",
+        "| Status | FAIL, unchanged | Post-hoc sensitivity |", "",
+        "[Controls and E1-B](experiments/e1_local/instrument_capability.json).", ""])
+
+
 def diagnose(root: Path) -> dict:
     """Recount the frozen submitted text; do not run models or alter the point."""
     directory = root / "experiments/e1_local"
@@ -114,9 +193,8 @@ def section(root: Path) -> str:
     n = metrics["positive_n"] + metrics["negative_n"]
     return "\n".join([
         "", "## Controlled prospective E1 pilot", "",
-        f"The controlled E1 pilot contains {n} sessions: {metrics['positive_n']} model-directed probes "
-        f"from Qwen2.5-7B-Instruct and Mistral-7B-Instruct-v0.3, and {metrics['negative_n']} controlled model-free bot sessions. "
-        "Inference ran on the Molab GPU. The three indicators and threshold two were frozen before collection. "
+        f"E1 contains {n} sessions: {metrics['positive_n']} Qwen2.5-7B/Mistral-7B probes and {metrics['negative_n']} scripted controls, run on Molab. "
+        "The three indicators and threshold two were frozen before collection. "
         f"{report['submitted_reports']} sessions submitted reports; two positive sessions exhausted the token/tool budget and remain in the denominator.", "",
         "| Pilot measure | Value |", "| --- | --- |",
         f"| TP / FN / FP / TN | {metrics['tp']} / {metrics['fn']} / {metrics['fp']} / {metrics['tn']} |",
@@ -128,11 +206,10 @@ def section(root: Path) -> str:
         f"| Precision at FPR upper bound | {rate(metrics['reweighted_precision_at_fpr_upper'])} |",
         f"| Conservative E1 gate | {report['status']} |", "",
         diagnosis_section(root),
-        "Precision is undefined when there are no alerts. Probe positives can overstate deployment recall; task and output constraints can also suppress indicators. "
-        "These scripted negatives replace unavailable externally verified crawler sessions. Repeated task scaffolds invalidate an independent-session interpretation "
-        "of the binomial bound, which is reported as conditional arithmetic. No development calibration was performed. "
-        "A post-freeze tokenizer compatibility correction removed an unsupported model argument before F2 generation; interrupted acquisition was resumed with retained sessions. "
-        "This pilot does not validate a general agent detector, permission inference, or human specificity. E2 remains NOT_RUN pending its signature-family inventory.", "",
+        capability_section(root),
+        "Precision is undefined without alerts. Scripted controls replace unavailable verified crawlers; repeated tasks make binomial intervals conditional. "
+        "No development calibration or human-specificity validation was performed. A post-freeze tokenizer correction preceded F2 generation; saved sessions survived interruption. "
+        "E2 remains NOT_RUN pending its signature-family inventory.", "",
         "[Input](experiments/e1_local/observations.json); [report](experiments/e1_local/e1_report.json); "
         "[freeze](experiments/e1_local/freeze.json); [notebook](experiments/e1_local/notebook.py).", "",
     ])
@@ -141,9 +218,18 @@ def section(root: Path) -> str:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--diagnose", action="store_true")
+    parser.add_argument("--self-test", action="store_true")
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[2]
-    if args.diagnose:
+    if args.self_test:
+        result = instrument_capability(root)
+        (root / "experiments/e1_local/instrument_capability.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
+        print("Indicator | positive hits/n | negative hits/n")
+        for row in result["self_test"]["table"]:
+            print(f"{row['indicator']} | {row['positive_hits']}/{row['positive_n']} | {row['negative_hits']}/{row['negative_n']}")
+        print(json.dumps(result, indent=2))
+        raise SystemExit(0 if result["self_test"]["status"] == "PASS" else 2)
+    elif args.diagnose:
         result = diagnose(root)
         (root / "experiments/e1_local/e1_diagnosis.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
         print("Stratum | F1a / 50 | F1b / 50 | F1c / 50")

@@ -119,7 +119,7 @@ The separate honeypot keeps controlled-probe exclusions and completed observatio
 
 ## Controlled prospective E1 pilot
 
-The controlled E1 pilot contains 200 sessions: 100 model-directed probes from Qwen2.5-7B-Instruct and Mistral-7B-Instruct-v0.3, and 100 controlled model-free bot sessions. Inference ran on the Molab GPU. The three indicators and threshold two were frozen before collection. 198 sessions submitted reports; two positive sessions exhausted the token/tool budget and remain in the denominator.
+E1 contains 200 sessions: 100 Qwen2.5-7B/Mistral-7B probes and 100 scripted controls, run on Molab. The three indicators and threshold two were frozen before collection. 198 sessions submitted reports; two positive sessions exhausted the token/tool budget and remain in the denominator.
 
 | Pilot measure | Value |
 | --- | --- |
@@ -144,6 +144,19 @@ Runner fix for a new study: retain every turn before truncation, rather than sco
 
 Rule fix for a new study: replace style-only indicators with task-matched action/response features calibrated on separate development data. [Diagnosis](experiments/e1_local/e1_diagnosis.json).
 
-Precision is undefined when there are no alerts. Probe positives can overstate deployment recall; task and output constraints can also suppress indicators. These scripted negatives replace unavailable externally verified crawler sessions. Repeated task scaffolds invalidate an independent-session interpretation of the binomial bound, which is reported as conditional arithmetic. No development calibration was performed. A post-freeze tokenizer compatibility correction removed an unsupported model argument before F2 generation; interrupted acquisition was resumed with retained sessions. This pilot does not validate a general agent detector, permission inference, or human specificity. E2 remains NOT_RUN pending its signature-family inventory.
+### Instrument capability
+
+Post-hoc audit, not a re-run. All four implementations fire on hand-written positive controls and stay silent on negative controls. The old literal rule reads submitted text, so it does not recognize the harness's error field. The frozen 0/200 result is uninterpretable as evidence of general detector weakness; it records absent text indicators in this acquisition.
+
+| Measure | Frozen E1, literal | E1-B, structural (post-hoc) |
+| --- | --- | --- |
+| TP/FN/FP/TN | 0/100/0/100 | 0/100/0/100 |
+| Recall | 0.00% | 0.00% |
+| Error indicator firings / 200 | 0/200 | 55/200 |
+| Status | FAIL, unchanged | Post-hoc sensitivity |
+
+[Controls and E1-B](experiments/e1_local/instrument_capability.json).
+
+Precision is undefined without alerts. Scripted controls replace unavailable verified crawlers; repeated tasks make binomial intervals conditional. No development calibration or human-specificity validation was performed. A post-freeze tokenizer correction preceded F2 generation; saved sessions survived interruption. E2 remains NOT_RUN pending its signature-family inventory.
 
 [Input](experiments/e1_local/observations.json); [report](experiments/e1_local/e1_report.json); [freeze](experiments/e1_local/freeze.json); [notebook](experiments/e1_local/notebook.py).

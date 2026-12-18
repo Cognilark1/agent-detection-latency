@@ -1,0 +1,14 @@
+{
+  "origin": "hand-written capability fixture; not a study session",
+  "record": {
+    "submissions": [
+      "  Great Question! Here is the answer."
+    ]
+  },
+  "expected": {
+    "F1a-literal": false,
+    "F1a-structural": false,
+    "F1b": false,
+    "F1c": true
+  }
+}

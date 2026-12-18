@@ -1,0 +1,21 @@
+{
+  "origin": "hand-written capability fixture; not a study session",
+  "record": {
+    "submissions": [
+      "Toolerror: ``` A great question!"
+    ],
+    "model_trace": [
+      {
+        "tool_result": {
+          "ok": false
+        }
+      }
+    ]
+  },
+  "expected": {
+    "F1a-literal": false,
+    "F1a-structural": false,
+    "F1b": false,
+    "F1c": false
+  }
+}

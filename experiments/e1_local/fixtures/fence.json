@@ -1,0 +1,15 @@
+{
+  "origin": "hand-written capability fixture; not a study session",
+  "record": {
+    "submissions": [
+      "```python",
+      "```"
+    ]
+  },
+  "expected": {
+    "F1a-literal": false,
+    "F1a-structural": false,
+    "F1b": true,
+    "F1c": false
+  }
+}

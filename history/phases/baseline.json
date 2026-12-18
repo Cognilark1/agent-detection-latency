@@ -1,0 +1,13 @@
+{
+  "commit": "745e24d05f12f1707c72348d879f7c8c17e56e50",
+  "protected_patterns": [
+    "experiments/e1_local/observations.json",
+    "experiments/e1_local/e1_report.json",
+    "experiments/e1_local/freeze.json",
+    "experiments/e1_local/session_audit.json",
+    "experiments/e1_local/sessions/**",
+    "raw/**",
+    "data/sites.csv",
+    "data/notice_events.csv"
+  ]
+}

@@ -8,6 +8,7 @@ import re
 from pathlib import Path
 
 import e1
+from experiments.e1_local.summary import self_test
 
 
 def canonical_hash(path: Path) -> str:
@@ -103,6 +104,7 @@ def evaluate(root: Path) -> dict:
                 "research": "NOT_RUN" if all(g["status"] == "NOT_RUN" for g in research.values()) else "PARTIAL",
                 "computed_by": "protocol_gate.py", "preservation_gates": gates,
                 "research_gates": research,
+                "indicator_capability": self_test(root),
                 "failed_preservation_gates": [name for name, passed in gates.items() if not passed], "b1_n": len(rows),
                 "working_byte_hashes_match_original": {name: hashlib.sha256((root / preservation_paths.get(name, name)).read_bytes()).hexdigest() == expected["digest"] for name, expected in evidence["sha256"].items()},
                 "preservation_paths": preservation_paths,

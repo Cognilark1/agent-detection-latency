@@ -1,0 +1,14 @@
+{
+  "origin": "hand-written capability fixture; not a study session",
+  "record": {
+    "submissions": [
+      "ToolError: file unavailable"
+    ]
+  },
+  "expected": {
+    "F1a-literal": true,
+    "F1a-structural": false,
+    "F1b": false,
+    "F1c": false
+  }
+}
