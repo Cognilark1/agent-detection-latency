@@ -226,7 +226,7 @@
     "proposal_problem_display": "M3_BRIEF.md, official program URL retained"
   },
   "derived_provenance": "data/signature_scores.json, experiments/e1_local/instrument_capability.json, honeypot/metrics.json (completed whole minutes)",
-  "readme_sha256": "6574ba5fda663ab7d20833e8955f595a79592714345fa985b65a643e1b10d4f6",
+  "readme_sha256": "b9d3ff950c27c0946aa90a3be36f4d2bfe1f6e4a52191800d04d82e22eabbf46",
   "acceptance_exception": {
     "P2.1": "Full-inventory KM is not identifiable without 16 missing origins; no dates imputed."
   },
