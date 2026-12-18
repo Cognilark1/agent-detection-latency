@@ -5,6 +5,10 @@ import json
 from analysis.fetch import ROOT
 
 
+def display_value(value):
+    return f"{value:.4g}" if isinstance(value, float) else str(value)
+
+
 def main():
     results = json.loads((ROOT / "results.json").read_text(encoding="utf-8"))
     dossier = "https://collusion.wiki/"
@@ -44,9 +48,10 @@ def main():
     results["source_strength"] = output
     (ROOT / "data/source_strength.json").write_text(json.dumps(output, indent=2) + "\n", encoding="utf-8")
     (ROOT / "results.json").write_text(json.dumps(results, indent=2, allow_nan=False) + "\n", encoding="utf-8")
-    lines = ["# Source strength", "", "Count is independent corroboration of every necessary component. It is not a count of URLs. Different site observations are not replications of the same estimate. Computations do not add sources.", "",
+    lines = ["# Source strength", "", "This is an inventory of source dependencies: each headline relies on one supporting source family for at least one necessary component.", "",
+             "Count is independent corroboration of every necessary component. It is not a count of URLs. Different site observations are not replications of the same estimate. Computations do not add sources.", "",
              "| Headline | Value | Independent confirmations | Label | Scope |", "| --- | --- | --- | --- | --- |"]
-    lines.extend(f"| {r['claim']} | {r['value']} | {r['independent_confirmation_count']} | {r['label']} | {r['scope']} |" for r in output)
+    lines.extend(f"| {r['claim']} | {display_value(r['value'])} | {r['independent_confirmation_count']} | {r['label']} | {r['scope']} |" for r in output)
     lines.extend(["", "URLs and script provenance: [data/source_strength.json](data/source_strength.json). Single-source does not mean invented; it means independent corroboration is missing.", ""])
     (ROOT / "SOURCE_STRENGTH.md").write_text("\n".join(lines), encoding="utf-8")
     print(json.dumps(output))

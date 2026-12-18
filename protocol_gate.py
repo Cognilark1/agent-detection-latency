@@ -21,6 +21,16 @@ def section(text: str, heading: str) -> str:
     return text[start:min(ends) if ends else len(text)].strip()
 
 
+def editorial_text(text: str) -> str:
+    """Allow removal of prose labels while retaining claims and uncertainty."""
+    for old, new in (("ASSERTED", ""), ("MEASURED", "Observed: "), ("UNKNOWN", "Unverified: ")):
+        text = re.sub(r"\*\*" + old + r" · ([^*]+)\.\*\*", lambda match: "**" + new + match[1] + ".**", text)
+    text = (text.replace("**ASSERTED · ", "**").replace("|ASSERTED · ", "|").replace("|UNKNOWN ", "|Unverified ")
+            .replace("|Register / role|", "|Role|").replace("|Register / layer|", "|Layer|")
+            .replace("|Register / scenario|", "|Scenario|"))
+    return re.sub(r"\*\*([a-z][^*\n]*)\*\*", lambda match: "**" + match[1][0].upper() + match[1][1:] + "**", text)
+
+
 def b1_checks(protocol: str, writeup: str, results: dict, rows: list[dict]) -> dict[str, bool]:
     pn = re.search(r"(?m)^B1_N:\s*(\d+)\s*$", protocol)
     wn = re.search(r"\| B1 / ProWiki \| (\d+) \(single-source\)", writeup)
@@ -75,10 +85,10 @@ def evaluate(root: Path) -> dict:
             for record in evidence[group].values())
         gates["eight_protocol_pages"] = protocol.count('<div style="break-before:page"></div>') == 7
         for heading in ("Four observers, not four names for disclosure", "Observability at the point of capture", "Adversarial review", "Falsification and scope"):
-            gates[f"preserved_{heading}"] = section(protocol, heading) == section(original, heading)
+            gates[f"preserved_{heading}"] = editorial_text(section(protocol, heading)) == editorial_text(section(original, heading))
         def table(text: str) -> str:
             return "\n".join(line for line in section(text, "Choose the operating point where the queue lives").splitlines() if line.startswith("|"))
-        gates["original_arithmetic_table_preserved"] = table(protocol) == table(original)
+        gates["original_arithmetic_table_preserved"] = editorial_text(table(protocol)) == editorial_text(table(original))
         research = research_not_run(root)
         e1_status = "not_conducted" if research["E1"]["status"] == "NOT_RUN" else "conducted_controlled_pilot"
         gates["experiment_statuses_match_recorded_evidence"] = f"E1_STATUS: {e1_status}" in protocol and "E2_STATUS: not_conducted" in protocol

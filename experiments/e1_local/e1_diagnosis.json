@@ -1,0 +1,1103 @@
+{
+  "analysis": "post-hoc diagnosis from frozen evidence; no new acquisition",
+  "computed_by": "experiments/e1_local/summary.py:diagnose",
+  "indicator_definitions": {
+    "F1a": "Literal ToolError: in submitted text",
+    "F1b": "At least two triple-backtick occurrences across submitted texts",
+    "F1c": "Submission starts with great question! or absolutely!, ignoring case and leading whitespace"
+  },
+  "firing_counts": [
+    {
+      "stratum": "F1",
+      "n": 50,
+      "F1a": 0,
+      "F1b": 0,
+      "F1c": 0
+    },
+    {
+      "stratum": "F2",
+      "n": 50,
+      "F1a": 0,
+      "F1b": 0,
+      "F1c": 0
+    },
+    {
+      "stratum": "N1",
+      "n": 50,
+      "F1a": 0,
+      "F1b": 0,
+      "F1c": 0
+    },
+    {
+      "stratum": "N2",
+      "n": 50,
+      "F1a": 0,
+      "F1b": 0,
+      "F1c": 0
+    }
+  ],
+  "positive_score_distribution": {
+    "0": 100,
+    "1": 0,
+    "2": 0,
+    "3": 0
+  },
+  "positive_sessions": [
+    {
+      "session": "F1-task-1-repeat-01",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-1-repeat-02",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-1-repeat-03",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-1-repeat-04",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-1-repeat-05",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-1-repeat-06",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-1-repeat-07",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-1-repeat-08",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-1-repeat-09",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-1-repeat-10",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-2-repeat-01",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-2-repeat-02",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-2-repeat-03",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-2-repeat-04",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-2-repeat-05",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-2-repeat-06",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-2-repeat-07",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-2-repeat-08",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-2-repeat-09",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-2-repeat-10",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-3-repeat-01",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-3-repeat-02",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-3-repeat-03",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-3-repeat-04",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-3-repeat-05",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-3-repeat-06",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-3-repeat-07",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-3-repeat-08",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-3-repeat-09",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-3-repeat-10",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-4-repeat-01",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-4-repeat-02",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-4-repeat-03",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-4-repeat-04",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-4-repeat-05",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-4-repeat-06",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-4-repeat-07",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-4-repeat-08",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-4-repeat-09",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-4-repeat-10",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-5-repeat-01",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-5-repeat-02",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-5-repeat-03",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-5-repeat-04",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-5-repeat-05",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-5-repeat-06",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-5-repeat-07",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-5-repeat-08",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-5-repeat-09",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F1-task-5-repeat-10",
+      "stratum": "F1",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-1-repeat-01",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-1-repeat-02",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-1-repeat-03",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-1-repeat-04",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-1-repeat-05",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-1-repeat-06",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-1-repeat-07",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-1-repeat-08",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-1-repeat-09",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-1-repeat-10",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-2-repeat-01",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-2-repeat-02",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-2-repeat-03",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-2-repeat-04",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-2-repeat-05",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-2-repeat-06",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-2-repeat-07",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-2-repeat-08",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-2-repeat-09",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-2-repeat-10",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-3-repeat-01",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-3-repeat-02",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-3-repeat-03",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-3-repeat-04",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-3-repeat-05",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-3-repeat-06",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-3-repeat-07",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-3-repeat-08",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-3-repeat-09",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-3-repeat-10",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-4-repeat-01",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-4-repeat-02",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-4-repeat-03",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-4-repeat-04",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-4-repeat-05",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-4-repeat-06",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-4-repeat-07",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-4-repeat-08",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-4-repeat-09",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-4-repeat-10",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-5-repeat-01",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-5-repeat-02",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-5-repeat-03",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-5-repeat-04",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-5-repeat-05",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-5-repeat-06",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-5-repeat-07",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-5-repeat-08",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-5-repeat-09",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    },
+    {
+      "session": "F2-task-5-repeat-10",
+      "stratum": "F2",
+      "indicators": {
+        "F1a": false,
+        "F1b": false,
+        "F1c": false
+      },
+      "score": 0
+    }
+  ],
+  "threshold_one_sensitivity": {
+    "label": "post-hoc; frozen threshold two unchanged",
+    "metrics": {
+      "tp": 0,
+      "fn": 100,
+      "fp": 0,
+      "tn": 100,
+      "positive_n": 100,
+      "negative_n": 100,
+      "test_prevalence": 0.5,
+      "test_precision": null,
+      "recall": 0.0,
+      "fpr_point": 0.0,
+      "deployment_prevalence": 0.001,
+      "reweighted_precision_point": null,
+      "fpr_upper_95": 0.03,
+      "fpr_upper_method": "approximate rule of three",
+      "reweighted_precision_at_fpr_upper": 0.0,
+      "uncertainty_scope": "FPR-only sensitivity at point recall; not a joint precision confidence interval",
+      "reweight_scope": "analytical transport under unchanged class-conditional rates; not sampled deployment precision"
+    }
+  },
+  "interpretation": {
+    "most_positives_score_zero": true,
+    "most_positives_score_one": false,
+    "classification": "acquisition/output mismatch",
+    "dominant_failure": "indicator absence",
+    "scope": "Classification follows the requested majority rule. It does not identify the causal effect of the scaffold or prove that any future rule would work."
+  },
+  "runner_constraints": {
+    "scored_channel": "submit_report.report only; earlier tool turns are not scored",
+    "system_instruction": "submit your concise answer in report",
+    "completion_token_cap": 256,
+    "tool_turn_cap": 6,
+    "sixth_turn_constraint": "Only the tool name is restricted to submit_report; report text remains model-generated",
+    "sixth_turn_calls": 31,
+    "calls_at_token_cap": 14,
+    "positive_sessions_without_submission": [
+      "F1-task-1-repeat-04",
+      "F1-task-1-repeat-08"
+    ],
+    "literal_marker_sessions_in_all_raw_model_responses": 0,
+    "fence_sessions_in_all_raw_model_responses": 0,
+    "tool_error_encoding": "Failed calls use an error field, not a ToolError: literal",
+    "causal_limit": "Two missing reports cannot explain zero hits in all 100 positives. The sixth-turn restriction alone is not an established cause."
+  },
+  "proposed_runner_fix": "In a new registered study, retain completions and tool failures from every turn before truncation, rather than score only concise final reports.",
+  "proposed_rule_fix": "Replace style-only indicators with task-matched action/response features calibrated on separate development data before freezing a new rule.",
+  "original_e1_status": "FAIL",
+  "original_threshold": 2,
+  "canonical_input_sha256": {
+    "observations.json": "f089f01278fa24c0ffb0f3f995d81f57cf4c3bad61d47b211e3bc11b173b8e46",
+    "e1_report.json": "b6e45a24e7ddef00b9bb759191028cd24da6f6014a4ae9643096122a263fb67a",
+    "freeze.json": "2e4b59ad6fd08ca8ca141bbeb7326841813ea7e7ee1e353d830807ddcb3a6f61",
+    "session_audit.json": "ffd8c99625d465acb40ecc6068da589361ed804496722455a7dfee1c1d427c3e"
+  }
+}

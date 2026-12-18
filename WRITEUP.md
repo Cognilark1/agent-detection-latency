@@ -119,7 +119,7 @@ The separate honeypot keeps controlled-probe exclusions and completed observatio
 
 ## Controlled prospective E1 pilot
 
-E1 was run as a controlled exploratory pilot with 200 actual sessions: 100 model-directed probes from Qwen2.5-7B-Instruct and Mistral-7B-Instruct-v0.3, and 100 controlled model-free bot sessions. The notebook ran local GPU inference; no paid model API was used. The three text indicators and threshold two were frozen before collection. 198 sessions submitted reports; two positive sessions exhausted the token/tool budget and remain in the denominator.
+The controlled E1 pilot contains 200 sessions: 100 model-directed probes from Qwen2.5-7B-Instruct and Mistral-7B-Instruct-v0.3, and 100 controlled model-free bot sessions. Inference ran on the Molab GPU. The three indicators and threshold two were frozen before collection. 198 sessions submitted reports; two positive sessions exhausted the token/tool budget and remain in the denominator.
 
 | Pilot measure | Value |
 | --- | --- |
@@ -131,6 +131,18 @@ E1 was run as a controlled exploratory pilot with 200 actual sessions: 100 model
 | FPR point / one-sided upper | 0.00% / 3.00% |
 | Precision at FPR upper bound | 0.00% |
 | Conservative E1 gate | FAIL |
+
+### E1 diagnosis
+
+F1a (tool-error marker), F1b (fences), F1c (opener): F1 0/50, 0/50, 0/50; F2 0/50, 0/50, 0/50.
+
+Positive scores 0/1/2/3: 100/0/0/0; negative firings: N1 0/50, 0/50, 0/50; N2 0/50, 0/50, 0/50.
+
+Indicator absence dominates: acquisition/output mismatch. Post-hoc threshold 1 gives TP/FN/FP/TN 0/100/0/100; the frozen threshold and FAIL remain unchanged.
+
+Runner fix for a new study: retain every turn before truncation, rather than score only concise final reports; two reports hit the budget, but the sixth-turn constraint alone does not explain the zero result.
+
+Rule fix for a new study: replace style-only indicators with task-matched action/response features calibrated on separate development data. [Diagnosis](experiments/e1_local/e1_diagnosis.json).
 
 Precision is undefined when there are no alerts. Probe positives can overstate deployment recall; task and output constraints can also suppress indicators. These scripted negatives replace unavailable externally verified crawler sessions. Repeated task scaffolds invalidate an independent-session interpretation of the binomial bound, which is reported as conditional arithmetic. No development calibration was performed. A post-freeze tokenizer compatibility correction removed an unsupported model argument before F2 generation; interrupted acquisition was resumed with retained sessions. This pilot does not validate a general agent detector, permission inference, or human specificity. E2 remains NOT_RUN pending its signature-family inventory.
 

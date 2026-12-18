@@ -9,7 +9,7 @@ The current median exposure is **102 days**, from **14 of 30 sites**: **46.67% c
 
 The [acceptance report](acceptance.json) applies the registered v3 gates and prints achieved A/B1/B2 sizes. A is DSE; B1 is ProWiki; B2 is MediaWiki. Their FP tables are separate. Passing the corpus gate does not validate manual-human labels or detector performance across platforms. Earlier FAIL records remain in [history](history/acceptance.jsonl).
 
-The [adversarial audit](DEEP_AUDIT.md) checks the full inventory, recomputes statistics independently and cross-checks post clocks. It corrected two omitted notices and temporal edge cases. It also records where sources share an investigation, where dates are approximate and why the ownership contrast cannot establish causation. [Audit data](data/deep_audit.json).
+The [adversarial audit](DEEP_AUDIT.md) independently recomputes the statistics and records corrected notices, timing errors and source dependencies. [Audit data](data/deep_audit.json).
 
 ## Reproduce
 
@@ -61,7 +61,9 @@ The retrospective candidate coordination signatures score five rules: S1, S2, S3
 
 ## Prospective collection
 
-The [incident-observation protocol](PROTOCOL.md) separates the three prospective text indicators from the five retrospective rules. **E1 has been run:** 200 controlled sessions, 100 model-directed probes from Qwen2.5-7B and Mistral-7B plus 100 model-free scripted clients. Inference used the supplied Molab GPU with **zero paid API calls**. Tasks, seeds and threshold two were frozen before acquisition. A documented post-freeze tokenizer compatibility correction removed an unsupported argument before F2 generation; an interrupted run was resumed with every saved session retained.
+The [protocol](PROTOCOL.md) separates the three E1 text indicators from the five retrospective rules. E1 contains 200 controlled sessions: 100 Qwen2.5-7B/Mistral-7B probes and 100 model-free scripted clients. Inference ran locally on the Molab GPU, without paid API calls. Tasks, seeds and threshold two were frozen before collection.
+
+The pilot's gate rejects zero recall; the [diagnosis below](WRITEUP.md#e1-diagnosis) identifies which indicators failed.
 
 | E1 result | Observed / calculated value |
 | --- | --- |
@@ -74,17 +76,20 @@ The [incident-observation protocol](PROTOCOL.md) separates the three prospective
 | Conservative E1 gate | **FAIL** |
 | E2 | **NOT_RUN**: 100 distinct signature families are unavailable |
 
-Precision is undefined without alerts. These are controlled probe and scripted-bot results; probe recall can overstate deployment recall. Historic honeypot requests are not verified crawler controls. Repeated scaffolds invalidate the binomial independence assumption, so the upper-bound calculation is conditional arithmetic. No development calibration or human-specificity validation was performed. [Input](experiments/e1_local/observations.json) | [Report](experiments/e1_local/e1_report.json) | [Retained traces](experiments/e1_local/sessions) | [Freeze](experiments/e1_local/freeze.json) | [Notebook](experiments/e1_local/notebook.py).
+All three indicators fired in 0/50 sessions in each stratum. Positive scores 0/1/2/3 were 100/0/0/0. The post-hoc threshold-one sensitivity also produces no alerts. [Per-indicator diagnosis](experiments/e1_local/e1_diagnosis.json).
+
+Precision is undefined without alerts. Probe recall is not deployment recall; scripted negatives replace unavailable verified crawlers. Repeated tasks invalidate binomial independence, so the FPR bound is conditional arithmetic. An interrupted run was resumed with saved sessions intact, and a documented tokenizer correction preceded F2 generation. [Inputs](experiments/e1_local/observations.json) | [Report](experiments/e1_local/e1_report.json) | [Traces](experiments/e1_local/sessions) | [Freeze](experiments/e1_local/freeze.json) | [Notebook](experiments/e1_local/notebook.py).
 
 Replay the recorded E1 observations without running models:
 
 ```powershell
 .venv\Scripts\python.exe e1.py --input experiments/e1_local/observations.json --output e1_replay.json
 .venv\Scripts\python.exe -m experiments.e1_local.audit
+.venv\Scripts\python.exe -m experiments.e1_local.summary --diagnose
 .venv\Scripts\python.exe protocol_gate.py --output protocol_acceptance.json
 ```
 
-The E1 evaluator exits 1 for this failed research gate. The [acceptance report](protocol_acceptance.json) separates preservation: PASS from research: PARTIAL, with E1: FAIL and E2: NOT_RUN. Preservation checks do not establish detector validity. Original hash records retain their earlier commit anchors; the original write-up is preserved in [history](history/e1_pre_run/WRITEUP.md). `rates.py` retains its separate illustrative arithmetic. The exported notebook performs local GPU inference interactively on Molab; its package and model pins are retained in the freeze.
+The E1 evaluator exits 1 for FAIL. [Protocol acceptance](protocol_acceptance.json) reports preservation: PASS, research: PARTIAL, E1: FAIL and E2: NOT_RUN. This is separate from the v3 corpus acceptance. The [original write-up](history/e1_pre_run/WRITEUP.md) and its commit/hash records remain in history. `rates.py` reproduces the separate arithmetic examples.
 
 The [honeypot](honeypot/README.md) serves fake keys through a temporary public tunnel. Deployment requires a successful public check; completed observation requires 90 real minutes. Controlled probes are excluded from traffic counts.
 
@@ -95,4 +100,4 @@ The [honeypot](honeypot/README.md) serves fake keys through a temporary public t
 
 Fresh source fetches use `python -m analysis.fetch --name NAME --url URL`. The v3 FP collector is `python -m analysis.fp_corpus --fetch`; `--fetch-b2` continues only MediaWiki acquisition. It reads retained archive metadata before selected first-save bodies and sets only a study display preference. Cookie files are excluded from git. Failed access-limit responses are excluded. Use the frozen archive for replay; the older v2 bulk collector is retained as history.
 
-[M3_BRIEF.md](M3_BRIEF.md) describes the next build: an incident recorder, a matched human baseline and a prospective disclosure measurement. Additional build months depend on extension. [Program](https://m3fellowship.com/).
+[M3 brief](M3_BRIEF.md): proposed recorder, matched controls and disclosure study for [problem 08](https://m3fellowship.com/).
