@@ -77,9 +77,9 @@ def capability_section(root: Path) -> str:
     structural = sum(row["firings"]["F1a-structural"] for row in report["strata"])
     return "\n".join([
         "### Instrument capability", "",
-        "Post-hoc audit, not a re-run. All four implementations fire on hand-written positive controls and stay silent on negative controls. "
-        "The old literal rule reads submitted text, so it does not recognize the harness's error field. "
-        "The frozen 0/200 result is uninterpretable as evidence of general detector weakness; it records absent text indicators in this acquisition.", "",
+        "Post-hoc audit, not a re-run. All implementations pass positive and negative controls. "
+        "F1a-literal ignores structured error fields. Frozen 0/200 measures absent text indicators; "
+        "general detector weakness is uninterpretable from this result.", "",
         "| Measure | Frozen E1, literal | E1-B, structural (post-hoc) |", "| --- | --- | --- |",
         f"| TP/FN/FP/TN | {matrix(first)} | {matrix(second)} |",
         f"| Recall | {rate(first['recall'])} | {rate(second['recall'])} |",

@@ -1,0 +1,159 @@
+{
+  "analysis": "post-hoc conditional uncertainty; frozen estimates unchanged",
+  "computed_by": "analysis/uncertainty.py",
+  "km": {
+    "observation_close": "2026-09-09",
+    "close_basis": "latest retained public event; not proof of continuous monitoring",
+    "known_origin_n": 14,
+    "disclosures": 14,
+    "conventional_censored_n": 0,
+    "missing_origin_n": 16,
+    "known_origin_median": 101.0,
+    "full_inventory_median": null,
+    "full_inventory_status": "NOT_IDENTIFIABLE",
+    "reason": "16 missing starts are not ordinary right-censoring; no elapsed risk time exists. All 14 known-origin sites disclosed. KM median is the first time survival reaches 0.5 (101); complete-case median averages the middle two order statistics (102)."
+  },
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 20261218,
+    "method": "percentile 95%; independent site resampling",
+    "median_days": {
+      "estimate": 102.0,
+      "lower": 101.0,
+      "upper": 103.0
+    },
+    "coverage": {
+      "estimate": 0.4666666666666667,
+      "lower": 0.3,
+      "upper": 0.6333333333333333
+    }
+  },
+  "composites": {
+    "with_s3_complete": {
+      "rules": [
+        "S1",
+        "S2",
+        "S3",
+        "S6",
+        "S7"
+      ],
+      "threshold": 3,
+      "tp": 5,
+      "fp": 0,
+      "fn": 72,
+      "tn": 6,
+      "precision": {
+        "hits": 5,
+        "n": 5,
+        "estimate": 1.0,
+        "lower": 0.5655175352168254,
+        "upper": 1.0,
+        "method": "two-sided 95% Wilson"
+      },
+      "recall": {
+        "hits": 5,
+        "n": 77,
+        "estimate": 0.06493506493506493,
+        "lower": 0.028053080447716178,
+        "upper": 0.14316425064219396,
+        "method": "two-sided 95% Wilson"
+      },
+      "s3_observability": "low: unavailable in A 94/100 and B2 100/100; B2 excluded from classifier"
+    },
+    "without_s3_same_cohort": {
+      "rules": [
+        "S1",
+        "S2",
+        "S6",
+        "S7"
+      ],
+      "threshold": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 74,
+      "tn": 6,
+      "precision": {
+        "hits": 3,
+        "n": 3,
+        "estimate": 1.0,
+        "lower": 0.4385029682449546,
+        "upper": 1.0,
+        "method": "two-sided 95% Wilson"
+      },
+      "recall": {
+        "hits": 3,
+        "n": 77,
+        "estimate": 0.03896103896103896,
+        "lower": 0.013337950040590948,
+        "upper": 0.10839981872632876,
+        "method": "two-sided 95% Wilson"
+      },
+      "s3_observability": "low: unavailable in A 94/100 and B2 100/100; B2 excluded from classifier"
+    },
+    "without_s3_four_rule_observable": {
+      "rules": [
+        "S1",
+        "S2",
+        "S6",
+        "S7"
+      ],
+      "threshold": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 97,
+      "tn": 100,
+      "precision": {
+        "hits": 3,
+        "n": 3,
+        "estimate": 1.0,
+        "lower": 0.4385029682449546,
+        "upper": 1.0,
+        "method": "two-sided 95% Wilson"
+      },
+      "recall": {
+        "hits": 3,
+        "n": 100,
+        "estimate": 0.03,
+        "lower": 0.010254524024038925,
+        "upper": 0.08451936429052759,
+        "method": "two-sided 95% Wilson"
+      },
+      "s3_observability": "low: unavailable in A 94/100 and B2 100/100; B2 excluded from classifier"
+    }
+  },
+  "e1_intervals": {
+    "precision": {
+      "hits": 0,
+      "n": 0,
+      "estimate": null,
+      "lower": null,
+      "upper": null
+    },
+    "recall": {
+      "hits": 0,
+      "n": 100,
+      "estimate": 0.0,
+      "lower": 0.0,
+      "upper": 0.03699349820698566,
+      "method": "two-sided 95% Wilson"
+    },
+    "fpr": {
+      "hits": 0,
+      "n": 100,
+      "estimate": 0.0,
+      "lower": 0.0,
+      "upper": 0.03699349820698566,
+      "method": "two-sided 95% Wilson"
+    },
+    "specificity": {
+      "hits": 100,
+      "n": 100,
+      "estimate": 1.0,
+      "lower": 0.9630065017930143,
+      "upper": 1.0,
+      "method": "two-sided 95% Wilson"
+    },
+    "original_one_sided_fpr_upper": 0.03
+  },
+  "scope": "Intervals condition on selected sites/labels and independence. Shared anchors, campaigns and repeated task scaffolds violate independence; bounds do not include source or label error or establish deployment rates."
+}

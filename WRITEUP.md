@@ -2,7 +2,7 @@
 
 ## what is unmeasured
 
-In the Hugging Face incident, public notice preceded OpenAI's reported security alert by 3 days (single-source). Hugging Face disclosed on 2026-07-16; OpenAI monitoring alerted on 2026-07-19. That alert concerned internal Artifactory credentials; OpenAI says it linked the activity to Hugging Face on 20 July. The victim disclosed before the lab's documented alert. [HF disclosure](https://huggingface.co/blog/security-incident-july-2026); [OpenAI account](https://openai.com/index/hugging-face-incident-and-the-road-ahead/); [calculation](analysis/exposure.py).
+In the Hugging Face incident, public notice preceded OpenAI's reported security alert by 3 days (single-source). Hugging Face disclosed on 2026-07-16; OpenAI monitoring alerted on 2026-07-19. The alert concerned Artifactory credentials; Hugging Face linkage followed on 20 July. [HF disclosure](https://huggingface.co/blog/security-incident-july-2026); [OpenAI account](https://openai.com/index/hugging-face-incident-and-the-road-ahead/); [calculation](analysis/exposure.py).
 
 | Disclosure posture | Public notice | Footprint-to-disclosure interval | Source |
 | --- | --- | --- | --- |
@@ -12,21 +12,21 @@ In the Hugging Face incident, public notice preceded OpenAI's reported security 
 
 DSE awareness_to_disclosure_days is 94 calendar days (single-source). The dossier dates a changelog repair to 2 June, not first deletion or agent attribution. Exact repair-to-midnight-anchor sensitivity is 93.025 days. [Source](https://collusion.wiki/); [script](analysis/operator_metrics.py).
 
-The requested eight-site directly dated subset covers 8/8 sites. Span: 1 calendar day, 0.512 elapsed days, 2 calendar dates touched (single-source). Modal 24 hours: 8/8 (100.0%; single-source). No common dossier anchors enter this calculation. [Events](data/notice_events.csv); [script](analysis/notice_burst.py).
+The directly dated subset covers 8/8 sites. Span: 1 calendar day, 0.512 elapsed days, 2 calendar dates touched (single-source). Modal 24 hours: 8/8 (100.0%; single-source). No common dossier anchors enter this calculation. [Events](data/notice_events.csv); [script](analysis/notice_burst.py).
 
 Ownership causation and private detection are unidentified; per-site detection clocks are absent. [Plan](ANALYSIS_PLAN.md).
 
 ## method
 
-exposure_days = (t_notice - t_first)/86400. The explorer range start is a documented artifact date. Notices are located publications or approximate dossier anchors. The headline retains date-only normalization. Negative intervals remain. [Data](data/sites.csv); [script](analysis/exposure.py).
+exposure_days = (t_notice - t_first)/86400. Starts are documented artifacts; notices include approximate anchors. Dates normalize to UTC days; signed intervals remain. [Data](data/sites.csv); [script](analysis/exposure.py).
 
-The full record contains 18 directly dated sites; eight form the requested primary subset (single-source). Eight is not the total evidence count. HN epoch 1788525032 is 4 September 2026 12:30:32 UTC; 1788528253 is 4 September 13:24:13 UTC. The first item names DSE, fractal and probier. Ludism occurs in the second. [HN 49563657](https://hacker-news.firebaseio.com/v0/item/49563657.json); [HN 49564286](https://hacker-news.firebaseio.com/v0/item/49564286.json).
+The inventory has 18 directly dated sites; eight form the requested primary subset (single-source). Eight is the primary subset. HN epoch 1788525032 is 4 September 2026 12:30:32 UTC; 1788528253 is 4 September 13:24:13 UTC. The first item names DSE, fractal and probier. Ludism occurs in the second. [HN 49563657](https://hacker-news.firebaseio.com/v0/item/49563657.json); [HN 49564286](https://hacker-news.firebaseio.com/v0/item/49564286.json).
 
-browse revision=1 and oldid=1 returned current content. The RCS fallback recovered listed version 1.1 bodies; empty versions were excluded. A uses DSE first saves. B1 revisions come from ProWiki dictionaries; their DSE biography URL supports author identity, not revision venue. A/B1 share author and identity evidence. B2 uses MediaWiki saves with weaker non-bot proxies. Manual authorship is unverified. [Methods](data/fp_corpus_acquisition.json); [dictionary retry](data/dictionary_retry.json).
+browse revision=1 and oldid=1 returned current content. The RCS fallback recovered listed version 1.1 bodies; empty versions were excluded. A uses DSE first saves. B1 revisions come from ProWiki dictionaries; their DSE biography identifies the author. A/B1 share author and identity evidence. B2 uses MediaWiki saves with weaker non-bot proxies. Manual authorship remains unverified. [Methods](data/fp_corpus_acquisition.json); [dictionary retry](data/dictionary_retry.json).
 
-These are candidate coordination signatures, not an agent detector. The rules cover templates, names, cadence and relay-like content. Five scored rules: S1, S2, S3, S6, S7; threshold 3. S4 is descriptive and unmeasured in controls; S5 stays unscored. Sparse chronology leaves S3 unknown. A/B1/B2 stay separate. Precision/recall use positives+A only. Independent relay/non-relay labels do not exist; coordination specificity is unvalidated. [Signature analysis](analysis/signatures.py).
+Candidate signatures recover source labels; agent identity remains unvalidated. Five scored rules: S1, S2, S3, S6, S7; threshold 3. S4 is descriptive and unmeasured in controls; S5 stays unscored. Sparse chronology leaves S3 unknown. A/B1/B2 stay separate. Precision/recall use positives+A only. Relay specificity is unvalidated. [Signature analysis](analysis/signatures.py).
 
-The original plan preceded repository results; candidate numbers were known. Plan v3 preceded the new method. Earlier FAIL snapshots remain. [Registration](ANALYSIS_PLAN.md); [history](history/acceptance.jsonl).
+Registration preceded repository results, with candidate numbers known. Prior FAILs remain. [Registration](ANALYSIS_PLAN.md); [history](history/acceptance.jsonl).
 
 ## results
 
@@ -41,17 +41,17 @@ The original plan preceded repository results; candidate numbers were known. Pla
 | Paired community / report authors | 10/4 (single-source) |
 | HF notice minus lab detection | -3 days (single-source) |
 
-Values: [results.json](results.json). Independent corroboration of necessary components: [source-strength ledger](SOURCE_STRENGTH.md). Multiple URLs from one account are one family. Different sites' posts do not replicate the whole burst.
+[Results](results.json); [source dependencies](SOURCE_STRENGTH.md). One account's URLs form one source family.
 
-The 102-day footprint-to-disclosure median rests on 14 sites clustered in May-June. Shared anchors mechanically tighten the IQR. This is not edit density or private detection delay. Missing starts remain; their requested right-censored label is not conventional survival censoring. The employee-IP-to-dossier interval is 75 days (single-source). It is IP attribution, not official lab knowledge. [Source](https://collusion.wiki/); [audit](DEEP_AUDIT.md).
+The 102-day footprint-to-disclosure median rests on 14 sites clustered in May-June. Shared anchors constrain interpretation; missing origins are not conventional censoring. The employee-IP-to-dossier interval is 75 days (single-source). It is IP attribution, not official lab knowledge. [Source](https://collusion.wiki/); [audit](DEEP_AUDIT.md).
 
 | Set / engine | n | Why this n |
 | --- | --- | --- |
 | A / ProWiki | 100 (single-source) | target reached |
-| B1 / ProWiki | 7 (single-source) | Dictionary revisions; same wiki family and author/identity evidence as A, not independent. Indexes exhausted; see retry log. |
+| B1 / ProWiki | 7 (single-source) | Dictionary revisions; shared author/identity evidence with A, not independent; indexes exhausted. |
 | B2 / MediaWiki | 100 (single-source) | target reached |
 
-B1 provenance: [results](results.json); [recheck and exclusions](data/dictionary_retry.json).
+[B1 provenance](results.json); [exclusions](data/dictionary_retry.json).
 
 | Rule | Complete-positive hits / n | Recall, complete | Full-sample hits / observable n | Recall, full population |
 | --- | --- | --- | --- | --- |
@@ -61,7 +61,7 @@ B1 provenance: [results](results.json); [recheck and exclusions](data/dictionary
 | S6 | 1/77 | 1.30% | 1/100 | 1.00% |
 | S7 | 12/77 | 15.58% | 18/100 | 18.00% |
 
-Full positive sample n=100 (single-source). Each rule keeps its own observable denominator. Missing evidence makes population recall unknown; bounds are in [signature_recall.csv](data/signature_recall.csv). These are source-label recovery rates, not a general agent or coordination validation.
+Full positive sample n=100 (single-source). Denominators are rule-specific; missingness leaves population recall unknown. [Bounds](data/signature_recall.csv). These measure source-label recovery.
 
 | Set | Rule | FP hits / total n | Observable n | Population FP |
 | --- | --- | --- | --- | --- |
@@ -81,7 +81,7 @@ Full positive sample n=100 (single-source). Each rule keeps its own observable d
 | A | S6 | 0/100 | 100 | 0.0% (single-source) |
 | A | S7 | 0/100 | 100 | 0.0% (single-source) |
 
-The composite recovers 5/77 complete-evidence positives and misses 72 (single-source). Positive+A: precision 1, recall 0.06494, F1 0.122; only 6 human controls are complete. Determinate score bounds: precision 1, recall 0.05263, F1 0.1 (single-source). High precision does not offset missed positives. Missing cadence selects the complete subset. [Scores](data/signature_scores.json); [rates](results.json).
+The composite recovers 5/77 complete-evidence positives and misses 72 (single-source). Positive+A: precision 1, recall 0.06494, F1 0.122; only 6 human controls are complete. Determinate score bounds: precision 1, recall 0.05263, F1 0.1 (single-source). S3 is low-observability: unavailable in A 94/100 and B2 100/100; completeness selects the cohort. [Scores](data/signature_scores.json); [rates](results.json).
 
 Figures: [exposure](figures/fig1_exposure_strip.png), [noticers](figures/fig2_noticer_split.png), [separate FP sets](figures/fig3_fp_by_signature.png).
 
@@ -107,19 +107,33 @@ These are prospective comparisons. [Plan](ANALYSIS_PLAN.md).
 
 ## what would falsify this
 
-The descriptive noticer claim fails if operators supply at least half of independently verified first public notices. A matched prospective comparison can contradict ownership even if this selected split persists. [Criterion](ANALYSIS_PLAN.md).
+Operator-majority independently verified notices would falsify the noticer claim; matched comparisons test ownership. [Criterion](ANALYSIS_PLAN.md).
 
-Prospective relay-specific failure prediction: "Recall falls to near zero once agents stop relaying; the signatures detect the relay, not the agent." This has not been measured here. Independent relay/non-relay labels are required to test it. [Review plan](ANALYSIS_PLAN.md).
+Prospective relay-specific failure prediction: "Recall falls to near zero once agents stop relaying; the signatures detect the relay, not the agent." Testing requires independent relay/non-relay labels. [Review plan](ANALYSIS_PLAN.md).
 
 ## what a real instrument needs
 
-Record UTC activity, operator awareness, attribution and public disclosure separately. Preserve complete actor chronology and matched manual-human controls. Freeze rules before held-out evaluation. Keep a source ledger and response records. [Proposal](M3_BRIEF.md).
+Record distinct UTC clocks, complete chronology and matched manual controls; freeze rules before held-out evaluation. [Proposal](M3_BRIEF.md).
 
 The separate honeypot keeps controlled-probe exclusions and completed observation. It does not establish agent identity. [Evidence](honeypot/README.md). Acceptance uses registered v3 corpus gates; passing them is not proof of detector validity. [Gate](analysis/acceptance.py).
 
 ## What this metric can and cannot identify
 
 The footprint-to-disclosure interval (exposure_days) ends at a shared public burst. The 102-day estimate is a footprint-to-burst interval; no private site detection clock is recorded. Direct first-notice calendar span 1 day versus paired IQR 2 days triggers the specified heuristic: **site-level detection timing not identifiable**. Differences below the burst width are unresolved by these public endpoints. Notice contributes 0.0000% of summed marginal variance under independence; paired day-normalized notices have zero variance; footprint variance dominates. [Decomposition](data/identifiability.json).
+
+## Statistical uncertainty
+
+Known-origin KM median: 101 days versus complete-case 102: first survival crossing versus middle-pair average. All 14 disclosed; zero conventional censoring. Full-inventory KM is unidentified: 16 origins are missing, not elapsed right-censoring. [Curve](data/km_curve.csv).
+
+Seeded percentile bootstrap (10000, seed 20261218): median 95% bounds 101.0000–103.0000 days; coverage 0.3000–0.6333. Wilson E1 recall/FPR: 0.0000–0.0370; specificity 0.9630–1.0000. E1 precision is undefined; original one-sided FPR upper 0.03 remains alongside.
+
+| Composite, threshold 3 | TP/FN/FP/TN | Precision 95% | Recall 95% | S3 observability |
+| --- | --- | --- | --- | --- |
+| with_s3_complete | 5/72/0/6 | 0.5655–1.0000 | 0.0281–0.1432 | Low: A 94/100, B2 100/100 missing |
+| without_s3_same_cohort | 3/74/0/6 | 0.4385–1.0000 | 0.0133–0.1084 | Low: A 94/100, B2 100/100 missing |
+| without_s3_four_rule_observable | 3/97/0/100 | 0.4385–1.0000 | 0.0103–0.0845 | Low: A 94/100, B2 100/100 missing |
+
+Without-S3 results are post-hoc; the frozen threshold remains. Intervals are conditional: repeated task scaffolds, shared anchors and selected labels violate independence. [Analysis](data/uncertainty.json).
 
 ## Controlled prospective E1 pilot
 
@@ -150,7 +164,7 @@ Rule fix for a new study: replace style-only indicators with task-matched action
 
 ### Instrument capability
 
-Post-hoc audit, not a re-run. All four implementations fire on hand-written positive controls and stay silent on negative controls. The old literal rule reads submitted text, so it does not recognize the harness's error field. The frozen 0/200 result is uninterpretable as evidence of general detector weakness; it records absent text indicators in this acquisition.
+Post-hoc audit, not a re-run. All implementations pass positive and negative controls. F1a-literal ignores structured error fields. Frozen 0/200 measures absent text indicators; general detector weakness is uninterpretable from this result.
 
 | Measure | Frozen E1, literal | E1-B, structural (post-hoc) |
 | --- | --- | --- |
