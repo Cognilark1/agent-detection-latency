@@ -1,0 +1,50 @@
+{
+  "computed_by": "rates.py",
+  "status": "illustrative assumptions; no experiment conducted",
+  "assumed_recall": 0.5,
+  "assumed_fpr": 0.01,
+  "scenarios": [
+    {
+      "scenario": "balanced evaluation",
+      "assumed_prevalence": 0.5,
+      "precision": 0.9803921568627451
+    },
+    {
+      "scenario": "quiet personal wiki",
+      "assumed_prevalence": 0.0001,
+      "precision": 0.004975619464623346
+    },
+    {
+      "scenario": "mid-size registry",
+      "assumed_prevalence": 0.001,
+      "precision": 0.047664442326024785
+    },
+    {
+      "scenario": "package index",
+      "assumed_prevalence": 0.01,
+      "precision": 0.33557046979865773
+    }
+  ],
+  "prevalence_for_precision_80": 0.07407407407407408,
+  "zero_fp_sensitivity": {
+    "status": "hypothetical; not an observed negative sample",
+    "negative_n": 100,
+    "fp": 0,
+    "fpr_upper_95": 0.03,
+    "fixed_recall": 0.5,
+    "precision_at_upper": 0.016409583196586808,
+    "note": "Distinct from the assumed 1% FPR scenario; these are not one confidence interval"
+  },
+  "sample_size": {
+    "labelled_pilot_n": 200,
+    "agent_n": 100,
+    "other_automation_n": 100,
+    "test_prevalence": 0.5,
+    "analytical_deployment_prevalence": 0.001,
+    "target_precision": 0.8,
+    "fixed_recall": 0.5,
+    "required_fpr_max": 0.00012512512512512512,
+    "zero_fp_rule_of_three_min_negatives": 23976,
+    "scope": "Conditional precision justification, not a power calculation or guaranteed achievable FPR"
+  }
+}

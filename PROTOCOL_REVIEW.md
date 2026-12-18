@@ -10,7 +10,7 @@ The labelled E1 design has 100 agent and 100 other-automation sessions: test pre
 
 Use the approximate one-sided 95% rule of three, min(1, 3/n), only when zero false positives were observed. For nonzero FP counts use an exact one-sided binomial upper bound. The FPR-only sensitivity holds recall fixed; it is not a joint precision confidence interval. The assumed 1% FPR illustration and the hypothetical zero-FP sensitivity are different scenarios, not the endpoints of one confidence interval.
 
-The helper analysis/protocol_rates.py will compute these arithmetic examples and minimum negative sample size. All illustrations are explicitly unmeasured. No E1 or E2 experiment and no retrospective replay will be run for this review.
+The helper rates.py will compute these arithmetic examples and minimum negative sample size. All illustrations are explicitly unmeasured. No E1 or E2 experiment and no retrospective replay will be run locally for this review.
 
 ## Phase 11: decay control
 
