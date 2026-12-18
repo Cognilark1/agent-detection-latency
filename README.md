@@ -29,8 +29,10 @@ On Linux or macOS, use `.venv/bin/python`. Fresh FP acquisition uses Windows cur
 
 ```powershell
 .venv\Scripts\python.exe -m ruff check .
-.venv\Scripts\python.exe -m mypy analysis honeypot tests
+.venv\Scripts\python.exe -m mypy analysis honeypot tests e1.py e2.py rates.py protocol_gate.py test_offline.py
 .venv\Scripts\python.exe -m unittest discover -s tests -v
+.venv\Scripts\python.exe -m unittest test_offline -v
+.venv\Scripts\python.exe protocol_gate.py
 ```
 
 GitHub runs [engineering checks](.github/workflows/engineering.yml) and [study acceptance](.github/workflows/study.yml) separately. The study job keeps its failing exit code and uploads the report. Unit tests use synthetic edge cases; they never enter the measurement data.
@@ -58,6 +60,10 @@ The moderator's first documented repair and the first agent attribution are sepa
 The candidate coordination signatures score S1, S2, S3, S6 and S7. They are not a general agent detector. [Per-rule recall](data/signature_recall.csv) reports positive-label recovery and missing evidence. S4 and ASN stay unscored. Only positives+A enter composite evaluation. B1 contains dictionary revisions, with the same author/identity evidence as A; it is not an independent human baseline. [Dictionary retry](data/dictionary_retry.json) records achieved n and exclusions. [Signature analysis](analysis/signatures.py).
 
 ## Prospective collection
+
+The [incident-observation protocol](PROTOCOL.md) restores the [supplied original](protocol_original/README.md) and adds phases 10–13. Its three text indicators are distinct from the retrospective composite. E1 reports precision at 50% test prevalence and analytically reweighted to 0.1%, with an FPR uncertainty guard; 100 negatives cannot justify that full gate. E2's 70/30 follow-on requires an uncollected inventory of distinct signature families. Neither experiment has been conducted. Authorisation requires independent policy evidence. These offline harnesses do not start probes or publish signatures.
+
+`rates.py --output protocol_rates.json` reproduces illustrative arithmetic. `protocol_gate.py` checks B1 agreement and preserves the controlling evidence using canonical UTF-8/LF hashes. Its PASS is documentary consistency, not experiment success. Original working-byte digests and earlier protocol acceptance snapshots remain available. Use the input schemas in PROTOCOL.md for actual observations; no real E1/E2 input file is supplied.
 
 The [honeypot](honeypot/README.md) serves fake keys through a temporary public tunnel. Deployment requires a successful public check; completed observation requires 90 real minutes. Controlled probes are excluded from traffic counts.
 

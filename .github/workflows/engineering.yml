@@ -21,6 +21,10 @@ jobs:
       - name: Lint
         run: python -m ruff check .
       - name: Type check
-        run: python -m mypy analysis honeypot tests
+        run: python -m mypy analysis honeypot tests e1.py e2.py rates.py protocol_gate.py test_offline.py
       - name: Regression tests
         run: python -m unittest discover -s tests -v
+      - name: Prospective synthetic checks
+        run: python -m unittest test_offline -v
+      - name: Protocol consistency
+        run: python protocol_gate.py

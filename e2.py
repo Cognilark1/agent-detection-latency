@@ -17,7 +17,7 @@ def assign(units: list[dict], seed: int) -> dict[str, str]:
     ids = [u["unit_id"] for u in units]
     families = [u["family_id"] for u in units]
     if len(ids) != 100 or len(set(ids)) != 100 or len(set(families)) != 100 or not all(ids + families):
-        raise ValueError("100 real, distinct signature-family units are required; five rules are not 100 units")
+        raise ValueError("100 real, distinct signature-family units are required; three indicators are not 100 units")
     hashes = []
     for unit in units:
         source(unit["eligibility_source_url"])
@@ -44,6 +44,7 @@ def evaluate(observations: list[dict], registry: dict, *, synthetic: bool = Fals
     commitments = {u["unit_id"]: u["signature_sha256"] for u in registry["units"]}
     groups: dict[str, list[dict]] = {"published": [], "held_back": []}
     ids = set()
+    sessions: set[str] = set()
     for row in observations:
         unit = row["unit_id"]
         if unit in ids or unit not in assignment:
@@ -55,8 +56,13 @@ def evaluate(observations: list[dict], registry: dict, *, synthetic: bool = Fals
             raise ValueError("Baseline must precede publication; follow-up belongs in the registered day-60 window")
         for key in ("baseline_source_url", "followup_source_url", "agent_label_source_url", "policy_grant_source_url"):
             source(row[key])
-        if not row["task_id"] or row["baseline_model"] != row["followup_model"] or not row["baseline_model"]:
+        if not row["baseline_task"] or row["baseline_task"] != row["followup_task"] or row["baseline_model"] != row["followup_model"] or not row["baseline_model"]:
             raise ValueError("Task and model must be matched within a pair")
+        for key in ("baseline_session", "followup_session"):
+            session = row[key]
+            if type(session) is not str or not session.strip() or session in sessions:
+                raise ValueError("Baseline and follow-up must be distinct fresh sessions across all units")
+            sessions.add(session)
         if row["signature_sha256"] != commitments[unit]:
             raise ValueError("The paired probe must use the same frozen signature")
         if type(row["baseline_alert"]) is not bool or type(row["followup_alert"]) is not bool:

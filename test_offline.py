@@ -2,25 +2,33 @@
 
 import copy
 import hashlib
+import json
 import math
+import subprocess
+import sys
+import tempfile
 import unittest
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from typing import Any
 
 import e1
 import e2
 import rates
-from protocol_gate import b1_checks
+from protocol_gate import b1_checks, evaluate as protocol_evaluate
 
 
 def e1_fixture(agent_hits=50, bot_hits=0):
-    point = {"threshold": 3, "selection_prevalence": 0.001, "signature_sha256": "f" * 64,
+    point = {"threshold": 2, "selection_prevalence": 0.001, "signature_sha256": "f" * 64,
              "calibration_source_url": "https://example.org/synthetic/calibration",
              "heldout_used_for_selection": False, "frozen_utc": "2000-01-01T00:00:00Z"}
     rows = []
     for label, hits in (("agent", agent_hits), ("other_automation", bot_hits)):
         for i in range(100):
-            rows.append({"session_id": f"synthetic-{label}-{i}", "pair_id": f"synthetic-task-{i}",
-                         "label": label, "score": 3 if i < hits else 0, "signature_sha256": "f" * 64,
+            group = ("F1" if i < 50 else "F2") if label == "agent" else ("N1" if i < 50 else "N2")
+            rows.append({"session": f"synthetic-{label}-{i}", "pair": f"synthetic-{label}-task-{i}",
+                         "group": group, "bits": [i < hits, i < hits, False], "signature_sha256": "f" * 64,
+                         "day": "2000-01-02",
                          "captured_utc": "2000-01-02T00:00:00Z",
                          "source_url": "https://example.org/synthetic/observation",
                          "label_source_url": "https://example.org/synthetic/label",
@@ -30,12 +38,16 @@ def e1_fixture(agent_hits=50, bot_hits=0):
 
 class RateTests(unittest.TestCase):
     def test_given_base_rate_arithmetic(self):
-        self.assertAlmostEqual(rates.precision(0.001, 0.5, 0.01), 0.047664442326024785)
+        precision = rates.precision(0.001, 0.5, 0.01)
+        assert precision is not None
+        self.assertAlmostEqual(precision, 0.047664442326024785)
         self.assertAlmostEqual(rates.illustration()["prevalence_for_precision_80"], 2 / 27)
 
     def test_zero_fp_bound_and_distinct_precision_scenario(self):
         self.assertEqual(rates.fpr_upper_95(0, 100), 0.03)
-        self.assertAlmostEqual(rates.precision(0.001, 0.5, 0.03), 0.016409583196586808)
+        precision = rates.precision(0.001, 0.5, 0.03)
+        assert precision is not None
+        self.assertAlmostEqual(precision, 0.016409583196586808)
         self.assertIsNone(rates.fpr_upper_95(0, 0))
         self.assertEqual(rates.fpr_upper_95(0, 1), 1)
 
@@ -65,6 +77,37 @@ class RateTests(unittest.TestCase):
 
 
 class E1Tests(unittest.TestCase):
+    def test_original_extractor_and_unknown_evidence(self):
+        self.assertEqual(e1.extract(None), [None] * 3)
+        self.assertEqual(e1.extract([]), [False] * 3)
+        self.assertEqual(e1.extract(["  Great Question! ToolError: ```x```"]), [True] * 3)
+        self.assertEqual(e1.extract(["Toolerror: ```", "```A great question!"]), [False] * 3)
+        self.assertIsNone(e1.score([True, None, False]))
+        self.assertTrue(e1.score([True, True, None]))
+        self.assertFalse(e1.score([False, False, None]))
+        with self.assertRaises(ValueError):
+            e1.score([True] * 5)
+        with self.assertRaises(ValueError):
+            invalid_bits: Any = [1, False, None]
+            e1.score(invalid_bits)
+
+    def test_abstention_stays_in_denominators_and_reports_stratum(self):
+        rows, point = e1_fixture()
+        rows[0]["bits"] = [True, None, False]
+        report = e1.evaluate(rows, point, synthetic=True)
+        self.assertEqual(report["metrics"]["positive_n"], 100)
+        self.assertEqual(report["metrics"]["recall"], 0.49)
+        self.assertEqual(report["strata"]["F1"]["abstentions"], 1)
+
+    def test_incomplete_roster_cannot_pass_and_dates_are_checked(self):
+        rows, point = e1_fixture()
+        report = e1.evaluate(rows[:-1], point, synthetic=True)
+        self.assertFalse(report["gates"]["original_roster_50_per_stratum"])
+        with self.assertRaises(ValueError):
+            e1.evaluate([{**rows[0], "day": "2000-01-03"}], point, synthetic=True)
+        with self.assertRaises(ValueError):
+            e1.evaluate([{**rows[0], "captured_utc": "2000-01-02T00:00:00"}], point, synthetic=True)
+
     def test_balanced_precision_does_not_pass_deployment_gate(self):
         rows, point = e1_fixture(50, 1)
         result = e1.evaluate(rows, point, synthetic=True)
@@ -83,12 +126,12 @@ class E1Tests(unittest.TestCase):
 
     def test_frozen_point_and_duplicate_or_missing_evidence(self):
         rows, point = e1_fixture()
-        for change in ({"selection_prevalence": 0.5}, {"heldout_used_for_selection": True},
+        for change in ({"threshold": 3}, {"selection_prevalence": 0.5}, {"heldout_used_for_selection": True},
                        {"frozen_utc": "2000-01-03T00:00:00Z"}):
             with self.assertRaises(ValueError):
                 e1.evaluate(rows, {**point, **change}, synthetic=True)
         duplicate = copy.deepcopy(rows)
-        duplicate[-1]["session_id"] = duplicate[0]["session_id"]
+        duplicate[-1]["session"] = duplicate[0]["session"]
         with self.assertRaises(ValueError):
             e1.evaluate(duplicate, point, synthetic=True)
         with self.assertRaises(ValueError):
@@ -110,7 +153,8 @@ def e2_fixture(published_loss=21, held_loss=3):
         arm = assignment[unit["unit_id"]]
         loss = remaining[arm] > 0
         remaining[arm] -= int(loss)
-        rows.append({"unit_id": unit["unit_id"], "task_id": "synthetic-matched-task",
+        rows.append({"unit_id": unit["unit_id"], "baseline_task": "synthetic-matched-task", "followup_task": "synthetic-matched-task",
+                     "baseline_session": f"synthetic-baseline-{unit['unit_id']}", "followup_session": f"synthetic-fresh-{unit['unit_id']}",
                      "signature_sha256": unit["signature_sha256"], "baseline_utc": "2000-01-02T00:00:00Z",
                      "followup_utc": (publication + timedelta(days=60)).isoformat(),
                      "baseline_alert": True, "followup_alert": not loss,
@@ -160,13 +204,23 @@ class E2Tests(unittest.TestCase):
         with self.assertRaises(ValueError):
             e2.evaluate(changed, registry, synthetic=True)
 
+    def test_changed_task_and_reused_session_cannot_masquerade_as_pair(self):
+        rows, registry = e2_fixture()
+        for change in ({"followup_task": "synthetic-different-task"},
+                       {"followup_model": "synthetic-different-model"},
+                       {"followup_session": rows[0]["baseline_session"]}):
+            changed = copy.deepcopy(rows)
+            changed[0].update(change)
+            with self.assertRaises(ValueError):
+                e2.evaluate(changed, registry, synthetic=True)
+
 
 class ProtocolTests(unittest.TestCase):
     def test_old_one_row_archive_or_independence_claim_fails(self):
         rows = [{"source_url": f"https://example.org/dict/body-{i}", "label_source_url": "https://example.org/dse/person"} for i in range(7)]
         bodies = sorted({r["source_url"] for r in rows})
         identities = ["https://example.org/dse/person"]
-        result = {"signatures": {"negative_sets": {"B1": {"n": 7}}, "b1_provenance": {
+        result: dict[str, Any] = {"signatures": {"negative_sets": {"B1": {"n": 7}}, "b1_provenance": {
             "independence": "not established; shared author and identity evidence with A", "revision_source_urls": bodies,
             "identity_source_urls": identities, "shared_authors_with_a": ["synthetic-author"], "shared_identity_sources_with_a": identities}},
             "source_strength": [{"claim": "fp_corpus_B1", "value": 7, "revision_source_urls": bodies, "identity_source_urls": identities}]}
@@ -178,6 +232,50 @@ class ProtocolTests(unittest.TestCase):
         old["signatures"]["negative_sets"]["B1"]["n"] = 1
         self.assertFalse(all(b1_checks(protocol, writeup, old, rows).values()))
         self.assertFalse(all(b1_checks(protocol, writeup.replace("not independent.", "independent."), result, rows).values()))
+
+    def test_protocol_gate_portable_line_endings_and_preservation(self):
+        root = Path(__file__).resolve().parent
+        evidence = json.loads((root / "protocol_evidence.json").read_text(encoding="utf-8"))
+        names = {"PROTOCOL.md", "protocol_evidence.json", "data/fp_set_b1.csv"}
+        names.update(evidence["canonical_utf8_lf_sha256"])
+        names.update(evidence["supplied_snapshot_canonical_sha256"])
+        with tempfile.TemporaryDirectory() as directory:
+            target = Path(directory)
+            for name in names:
+                path = target / name
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_bytes((root / name).read_bytes().replace(b"\r\n", b"\n"))
+            self.assertEqual(protocol_evaluate(target)["status"], "PASS")
+            for name in names:
+                path = target / name
+                path.write_bytes(path.read_bytes().replace(b"\n", b"\r\n"))
+            self.assertEqual(protocol_evaluate(target)["status"], "PASS")
+            path = target / "PROTOCOL.md"
+            path.write_text(path.read_text(encoding="utf-8").replace("Tenant-scoped case join", "Changed observer record"), encoding="utf-8")
+            self.assertIn("preserved_Four observers, not four names for disclosure", protocol_evaluate(target)["failed_gates"])
+            path = target / "results.json"
+            path.write_bytes(path.read_bytes() + b" ")
+            self.assertIn("controlling_files_preserved", protocol_evaluate(target)["failed_gates"])
+
+
+class CLITests(unittest.TestCase):
+    def test_synthetic_e1_cli_writes_failure_with_both_precision_views(self):
+        rows, point = e1_fixture()
+        self.check_cli("e1.py", {"synthetic": True, "sessions": rows, "frozen_operating_point": point}, 1, "metrics")
+
+    def test_synthetic_e2_cli_reports_two_arms(self):
+        rows, registry = e2_fixture()
+        self.check_cli("e2.py", {"synthetic": True, "observations": rows, "registry": registry}, 0, "arms")
+
+    def check_cli(self, script: str, payload: dict, expected_exit: int, report_key: str):
+        with tempfile.TemporaryDirectory() as directory:
+            source, output = Path(directory) / "synthetic.json", Path(directory) / "report.json"
+            source.write_text(json.dumps(payload), encoding="utf-8")
+            result = subprocess.run([sys.executable, str(Path(__file__).resolve().parent / script), "--input", str(source), "--output", str(output)], capture_output=True, text=True)
+            self.assertEqual(result.returncode, expected_exit, result.stderr)
+            report = json.loads(output.read_text(encoding="utf-8"))
+            self.assertEqual(report["input_status"], "synthetic validation only")
+            self.assertIn(report_key, report)
 
 
 if __name__ == "__main__":

@@ -29,3 +29,9 @@ Once PROTOCOL.md is available, add a gate that compares all three documents' val
 Promote this limitation to the abstract: authorisation is not a behavioural property. An identical action trace may be permitted or prohibited solely because the owner's grant differs. A passive instrument reports suspicion, not violation; deciding permission needs independent policy evidence. Preserve the existing section 4 and the statement "not a detector before E1 passes". Do not claim this is the first publication of that argument without a literature review.
 
 Controlling retrospective files remain unchanged. The original protocol's eight sections, observer clocks, arithmetic and history cannot be verified or edited until the archive is located.
+
+## Source-driven correction after supplied transcript
+
+The user subsequently supplied the complete original protocol and Python code in the conversation. They are transcribed in `protocol_original/`; no original ZIP bytes or Git objects were recovered. The interim phase 10 five-rule E1 was incorrect: active E1 now retains the supplied three indicators, threshold two and F1/F2/N1/N2 strata, with coded missing evidence. The original observer table, taxonomy, arithmetic table and critique are restored and compared by the gate. Authorisation's limitation is promoted to the abstract.
+
+The revised 70/30 E2 evaluator remains a separate follow-on needing 100 actual distinct signature families. The original three-indicator rule and 100 task–family pairs are not such an inventory. No publication or probes have occurred. Preserve the interim commits and prior documentary acceptance alongside this correction. Canonical UTF-8/LF hashes make content preservation portable while the original Windows-byte hashes remain in the ledger.
