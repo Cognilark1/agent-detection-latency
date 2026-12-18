@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "checks": {
+    "fixture_gate": true,
+    "raw_attempts": true,
+    "success_and_error_cohorts": true,
+    "percentiles_match_raw": true,
+    "trace_count": true,
+    "bounded_burst_accounting": true,
+    "local_smoke": true,
+    "no_invented_engine_clocks": true,
+    "cache_log_preserved": true,
+    "timeline_no_double_count": true,
+    "timeline_archive_matches": true,
+    "fixture_replay": true,
+    "fixture_code_pinned": true,
+    "fixture_contract_pinned": true,
+    "model_code_pinned": true,
+    "model_contract_pinned": true,
+    "source_snapshots": true,
+    "metrics_include_all_attempts": true
+  },
+  "scope": "Archive reconciliation, not model quality or deployment qualification."
+}

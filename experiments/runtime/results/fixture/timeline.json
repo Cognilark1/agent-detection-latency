@@ -1,0 +1,17 @@
+{
+  "root_n": 127,
+  "root_elapsed_ms": 3008.0206,
+  "partition_ms": {
+    "runtime.fixture_stream": 5.815,
+    "http.stream": 2359.4251,
+    "sse.parse": 6.9145,
+    "response.validate": 0.3301,
+    "runtime.tools": 7.3904,
+    "runtime.execute_tool a": 280.0707,
+    "runtime.execute_tool b": 243.7424,
+    "parallel overlap": 104.3324
+  },
+  "partition_sum_ms": 3008.0206,
+  "clock_anomalies": 0,
+  "scope": "Observed wall-time partition; overlapping sibling work is counted once. It does not infer causal critical paths or engine phases."
+}

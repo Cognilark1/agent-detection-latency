@@ -1,0 +1,65 @@
+{
+  "scope": "post-hoc server-log audit; no new inference",
+  "server_log_sha256": "b1b8800e605a3e14274d871d97c12fd444379166b0babe09a9c72bab5af5768e",
+  "lcp_slot_selections": 10,
+  "prompt_evaluations": [
+    {
+      "task": 0,
+      "prompt_eval_ms": 219.34,
+      "evaluated_prompt_tokens": 42
+    },
+    {
+      "task": 3,
+      "prompt_eval_ms": 20.68,
+      "evaluated_prompt_tokens": 1
+    },
+    {
+      "task": 6,
+      "prompt_eval_ms": 19.6,
+      "evaluated_prompt_tokens": 1
+    },
+    {
+      "task": 9,
+      "prompt_eval_ms": 18.25,
+      "evaluated_prompt_tokens": 1
+    },
+    {
+      "task": 12,
+      "prompt_eval_ms": 19.82,
+      "evaluated_prompt_tokens": 1
+    },
+    {
+      "task": 15,
+      "prompt_eval_ms": 19.26,
+      "evaluated_prompt_tokens": 1
+    },
+    {
+      "task": 18,
+      "prompt_eval_ms": 18.64,
+      "evaluated_prompt_tokens": 1
+    },
+    {
+      "task": 21,
+      "prompt_eval_ms": 16.81,
+      "evaluated_prompt_tokens": 1
+    },
+    {
+      "task": 24,
+      "prompt_eval_ms": 16.65,
+      "evaluated_prompt_tokens": 1
+    },
+    {
+      "task": 27,
+      "prompt_eval_ms": 17.24,
+      "evaluated_prompt_tokens": 1
+    },
+    {
+      "task": 30,
+      "prompt_eval_ms": 17.89,
+      "evaluated_prompt_tokens": 1
+    }
+  ],
+  "request_join": null,
+  "request_join_reason": "Task IDs are not explicitly joined to HTTP request IDs; do not attach task clocks to client rows.",
+  "interpretation": "Repeated-prompt prefix reuse is visible in the server log. The measured smoke cohort is warm, not a cold-prefill comparison. The original summary did not parse these cache diagnostics."
+}

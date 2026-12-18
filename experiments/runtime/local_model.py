@@ -17,6 +17,8 @@ from experiments.runtime.telemetry import Recorder
 
 
 def run(binary: Path, model: Path, output: Path) -> dict:
+    if output.exists():
+        raise FileExistsError("choose a new output directory to preserve earlier measurements")
     contract = json.loads((DIRECTORY / "contract.json").read_text(encoding="utf-8"))
     options = contract["optional_local_model"]
     if not binary.is_file() or not model.is_file():

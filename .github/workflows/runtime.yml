@@ -1,0 +1,37 @@
+name: Runtime fixture regression
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fixture:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Owned fixture output, latency and export gates
+        run: python -m experiments.runtime.benchmark --output runtime-ci
+      - name: Preserve original failed research pilot
+        run: python -m analysis.release_check
+      - name: Upload every attempt and trace, including failure controls
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: runtime-fixture-${{ matrix.os }}
+          if-no-files-found: error
+          path: runtime-ci/

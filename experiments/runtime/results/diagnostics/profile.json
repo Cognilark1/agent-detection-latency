@@ -1,0 +1,129 @@
+{
+  "n": 1000,
+  "unprofiled_ms": 165.9001,
+  "profiled_ms": 193.9108,
+  "additional_ms": 28.010699999999986,
+  "functions": [
+    {
+      "name": "replay",
+      "calls": 1,
+      "total_seconds": 0.1911876,
+      "inline_seconds": 0.0011227000000000001
+    },
+    {
+      "name": "get",
+      "calls": 1000,
+      "total_seconds": 0.14817450000000001,
+      "inline_seconds": 0.0014717
+    },
+    {
+      "name": "<method 'execute' of 'sqlite3.Connection' objects>",
+      "calls": 1000,
+      "total_seconds": 0.1425413,
+      "inline_seconds": 0.1425413
+    },
+    {
+      "name": "replay_stream",
+      "calls": 1000,
+      "total_seconds": 0.0418904,
+      "inline_seconds": 0.0103756
+    },
+    {
+      "name": "loads",
+      "calls": 3000,
+      "total_seconds": 0.0243854,
+      "inline_seconds": 0.0042856000000000005
+    },
+    {
+      "name": "decode",
+      "calls": 3000,
+      "total_seconds": 0.0125479,
+      "inline_seconds": 0.004407100000000001
+    },
+    {
+      "name": "detect_encoding",
+      "calls": 3000,
+      "total_seconds": 0.0057269,
+      "inline_seconds": 0.0032205000000000003
+    },
+    {
+      "name": "<method 'startswith' of 'bytes' objects>",
+      "calls": 17000,
+      "total_seconds": 0.0043379000000000004,
+      "inline_seconds": 0.0043379000000000004
+    },
+    {
+      "name": "<method 'fetchone' of 'sqlite3.Cursor' objects>",
+      "calls": 1000,
+      "total_seconds": 0.0041615,
+      "inline_seconds": 0.0041615
+    },
+    {
+      "name": "raw_decode",
+      "calls": 3000,
+      "total_seconds": 0.0035704,
+      "inline_seconds": 0.0035704
+    },
+    {
+      "name": "<method 'match' of 're.Pattern' objects>",
+      "calls": 6000,
+      "total_seconds": 0.0031030000000000003,
+      "inline_seconds": 0.0031030000000000003
+    },
+    {
+      "name": "<method 'get' of 'dict' objects>",
+      "calls": 9000,
+      "total_seconds": 0.0018217,
+      "inline_seconds": 0.0018217
+    },
+    {
+      "name": "<built-in method builtins.isinstance>",
+      "calls": 9000,
+      "total_seconds": 0.0015006000000000002,
+      "inline_seconds": 0.0015006000000000002
+    },
+    {
+      "name": "<method 'end' of 're.Match' objects>",
+      "calls": 6000,
+      "total_seconds": 0.0010237,
+      "inline_seconds": 0.0010237
+    },
+    {
+      "name": "<built-in method builtins.len>",
+      "calls": 6000,
+      "total_seconds": 0.0009268000000000001,
+      "inline_seconds": 0.0009268000000000001
+    },
+    {
+      "name": "<method 'strip' of 'bytes' objects>",
+      "calls": 4000,
+      "total_seconds": 0.0008378000000000001,
+      "inline_seconds": 0.0008378000000000001
+    },
+    {
+      "name": "<method 'decode' of 'bytes' objects>",
+      "calls": 3000,
+      "total_seconds": 0.0008298,
+      "inline_seconds": 0.0008298
+    },
+    {
+      "name": "<method 'splitlines' of 'bytes' objects>",
+      "calls": 1000,
+      "total_seconds": 0.0007790000000000001,
+      "inline_seconds": 0.0007790000000000001
+    },
+    {
+      "name": "<method 'append' of 'list' objects>",
+      "calls": 2000,
+      "total_seconds": 0.00047860000000000003,
+      "inline_seconds": 0.00047860000000000003
+    },
+    {
+      "name": "<method 'join' of 'str' objects>",
+      "calls": 1000,
+      "total_seconds": 0.00039230000000000005,
+      "inline_seconds": 0.00039230000000000005
+    }
+  ],
+  "scope": "Offline SQLite/SSE replay profiler capability; one sequential pair, conditional on cache and ordering. No GPU diagnosis."
+}

@@ -109,6 +109,8 @@ def paired_overhead(rows: list[dict], seed: int) -> dict:
 
 
 def run(output: Path, pairs: int | None = None, endpoints: list[str] | None = None, metrics_endpoints: list[str] | None = None) -> dict:
+    if output.exists():
+        raise FileExistsError("choose a new output directory to preserve earlier measurements")
     contract_path = DIRECTORY / "contract.json"
     contract = json.loads(contract_path.read_text(encoding="utf-8"))
     count = contract["pairs"] if pairs is None else pairs

@@ -1,8 +1,8 @@
 """Timeline partition, bounded-load capability and explicit offline profiler cost."""
 
 import cProfile
+import argparse
 import json
-import tempfile
 import time
 from collections import defaultdict
 from pathlib import Path
@@ -86,8 +86,20 @@ def profile_replay(database: Path, output: Path, request_key: str, count: int = 
 
 
 def main() -> None:
-    with tempfile.TemporaryDirectory() as directory:
-        print(json.dumps(stress(Path(directory) / "load.jsonl"), indent=2))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path, default=Path("runtime-diagnostics-local"))
+    parser.add_argument("--fixture", type=Path, default=Path("experiments/runtime/results/fixture"))
+    args = parser.parse_args()
+    if args.output.exists():
+        parser.error("choose a new output directory to preserve earlier measurements")
+    args.output.mkdir(parents=True)
+    spans = [json.loads(line) for line in (args.fixture / "spans.jsonl").read_text(encoding="utf-8").splitlines()]
+    partition = timeline(spans)
+    (args.output / "timeline.json").write_text(json.dumps(partition, indent=2) + "\n", encoding="utf-8")
+    load = stress(args.output / "stress_spans.jsonl")
+    (args.output / "stress.json").write_text(json.dumps(load, indent=2) + "\n", encoding="utf-8")
+    profile = profile_replay(args.fixture / "fixtures.sqlite", args.output / "profile.json", "stream-0")
+    print(json.dumps({"timeline": partition, "stress": load, "profile": profile}, indent=2))
 
 
 if __name__ == "__main__":

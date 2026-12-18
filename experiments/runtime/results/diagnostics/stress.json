@@ -1,0 +1,13 @@
+{
+  "written": 478,
+  "dropped": 9522,
+  "export_errors": 0,
+  "capacity": 256,
+  "memory_preview_n": 256,
+  "external_export": false,
+  "attempted": 10000,
+  "producer_seconds": 0.081066,
+  "producer_rate": 123356.27760096712,
+  "accounted": true,
+  "scope": "Synthetic burst exercises bounded queue/drop accounting, not sustainable 10k traces/s or remote collector throughput."
+}

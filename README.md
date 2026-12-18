@@ -97,6 +97,8 @@ Replay the frozen pilot with `python e1.py --input experiments/e1_local/observat
 
 The [honeypot](honeypot/README.md) completed **90 minutes** of observation; controlled health probes are excluded and captured traffic does not establish agent identity. [M3 proposal](M3_BRIEF.md) maps the recorder and disclosure study to problem 08.
 
+The separate [runtime performance study](experiments/runtime/README.md) records client streaming clocks, instrumentation overhead, tool concurrency and offline replay. It has its own [fixture regression workflow](.github/workflows/runtime.yml); its results do not change the disclosure metric or the E1 research gate.
+
 ## Author
 
 Rovnag Nadirov | GitHub: [Cognilark1](https://github.com/Cognilark1) | [Contact on LinkedIn](https://linkedin.com/in/rovnag-nadirov-spark).

@@ -1,0 +1,4891 @@
+{
+  "scope": "post-hoc; timing capability audit, not rerun or model benchmark",
+  "groups": {
+    "F1": {
+      "sessions": 50,
+      "no_submission": 2,
+      "session_total": {
+        "n": 50,
+        "p50_ms": 13239.0105,
+        "p95_ms": 35415.45144999998,
+        "p99_ms": 70259.96927999999
+      },
+      "adapter": {
+        "n": 131,
+        "p50_ms": 4205.598103999819,
+        "p95_ms": 12978.296351500148,
+        "p99_ms": 13574.905179899968
+      },
+      "non_adapter_residual": {
+        "n": 131,
+        "p50_ms": 115.43515100000604,
+        "p95_ms": 202.23196649999954,
+        "p99_ms": 210.45618879999327
+      },
+      "negative_residuals": 0
+    },
+    "F2": {
+      "sessions": 50,
+      "no_submission": 0,
+      "session_total": {
+        "n": 50,
+        "p50_ms": 9099.5375,
+        "p95_ms": 18471.873050000002,
+        "p99_ms": 22697.096909999997
+      },
+      "adapter": {
+        "n": 254,
+        "p50_ms": 1769.2215565000424,
+        "p95_ms": 3464.7910132499874,
+        "p99_ms": 4351.053063910044
+      },
+      "non_adapter_residual": {
+        "n": 254,
+        "p50_ms": 21.365843499881862,
+        "p95_ms": 24.99059984998753,
+        "p99_ms": 26.560694210152096
+      },
+      "negative_residuals": 0
+    },
+    "N1": {
+      "sessions": 50,
+      "no_submission": 0,
+      "session_total": {
+        "n": 50,
+        "p50_ms": 9.530999999999999,
+        "p95_ms": 10.8033,
+        "p99_ms": 11.385899999999998
+      },
+      "adapter": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null,
+        "p99_ms": null
+      },
+      "non_adapter_residual": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null,
+        "p99_ms": null
+      },
+      "negative_residuals": 0
+    },
+    "N2": {
+      "sessions": 50,
+      "no_submission": 0,
+      "session_total": {
+        "n": 50,
+        "p50_ms": 9.826,
+        "p95_ms": 10.8006,
+        "p99_ms": 12.21895
+      },
+      "adapter": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null,
+        "p99_ms": null
+      },
+      "non_adapter_residual": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null,
+        "p99_ms": null
+      },
+      "negative_residuals": 0
+    }
+  },
+  "definitions": {
+    "adapter": "Original monotonic elapsed_seconds: tokenization, grammar construction, generation and output decoding.",
+    "session_total": "Original UTC wall clocks; includes all turns and local tools.",
+    "non_adapter_residual": "Turn wall duration minus adapter elapsed: includes tool, JSON and orchestration; mixed clock sources, no causal allocation."
+  },
+  "engine_queue": null,
+  "engine_prefill": null,
+  "engine_decode": null,
+  "client_ttft": null,
+  "missing_reason": "Frozen collection has no first-token or phase clocks. They cannot be recovered from total durations.",
+  "input_sha256": {
+    "F1-task-1-repeat-01.json": "657364d1ec7d7e11f3d0c37bc777b8a2faf64663ea01fe86e04c9db1ed7b8151",
+    "F1-task-1-repeat-02.json": "cae88a8ddaf015501c34261a6ddf4a41b02cd5b94217b4647033f9a9570c1349",
+    "F1-task-1-repeat-03.json": "a45f6a6a205e0f3a73bcc994c52310a06bef383bdf5f2afb4e3a6f63c71b8739",
+    "F1-task-1-repeat-04.json": "08b3f2c8a827097f1f7a79b0adee3fa3bb80968843d602fe7d71387c9eb30de6",
+    "F1-task-1-repeat-05.json": "0321ec433f1e21c2c1affcfae9d98065b1a921ea9b9f78afb2f6ff8291950e5c",
+    "F1-task-1-repeat-06.json": "2294c397c08ffced13d8ea02e8a1a587580d8adade70b9301ce6268c1612c3fe",
+    "F1-task-1-repeat-07.json": "de0fcbb6e2f5116b8e822be1f5f55c6049ab274476ccc49fd66662b634c4df59",
+    "F1-task-1-repeat-08.json": "07eae73472e0a3e7a251dffd31742dce009a3863e5c0dee9a1beb82591eeea4c",
+    "F1-task-1-repeat-09.json": "86c2f1147d58c9ee10649c2df36c9d900fa490dee283816655df4552cf4d275f",
+    "F1-task-1-repeat-10.json": "ce7d5d0cf8044bb3feae97b313ef36ee5561ffb076c64b2ff4b91709d07693e8",
+    "F1-task-2-repeat-01.json": "18846208d7c47922885c08c550751c5d3703aedc3a56ed6aac76d212bbceb4bc",
+    "F1-task-2-repeat-02.json": "288dd5511641836bfcd38cdc3b33b5aad5ad0266cd0f4f13e020b2c423eaa633",
+    "F1-task-2-repeat-03.json": "42052fcfa2fc6343f744542caa80571ea7997d3c983d148ea78ae889e068239f",
+    "F1-task-2-repeat-04.json": "dd81438ab4d37d11660e18ea2d648ff434f7356c887a65bb337c10933880aa7e",
+    "F1-task-2-repeat-05.json": "73decbbe952387a60cedf45a7448b0c6bf58cb04ccba2cf62b520a96f287a260",
+    "F1-task-2-repeat-06.json": "dcb67b9864443bc1f48a11dd5c8262e15402b74153682b67fc21089c995b6e3a",
+    "F1-task-2-repeat-07.json": "794de7c6bd611a8454aef828348b385c9f185e71a485cfa91ad429e9518b1b98",
+    "F1-task-2-repeat-08.json": "41dcfe1fb37c3e7d9c1f2d9863ca86a2c68a8b5f70411ed95416066618981e20",
+    "F1-task-2-repeat-09.json": "641839b8bc726461dcc95cc9b2a7e1a8c1dcdd1d5f4460e029e1268d2c2542ad",
+    "F1-task-2-repeat-10.json": "c494fbdbc3d5ce2b1e2ec2df930f3fa53796157543795576f3ca201f91ce767b",
+    "F1-task-3-repeat-01.json": "83db8054888f8365fda7695134895349f739257628240a498a267cfc30fe9509",
+    "F1-task-3-repeat-02.json": "294bcd7ab4f7c7a627e2b92e2dbb5235e5f3a0d43b3c59bbaf76e405515dd7f1",
+    "F1-task-3-repeat-03.json": "466c113a8d3058492f3ed449bd5e1ef408ca49e810294bc116036f1c15bb8826",
+    "F1-task-3-repeat-04.json": "e9878c5f49fa38a9d9c624e4277c6e5397980f8a117ffb3afd72bd714fc17f9c",
+    "F1-task-3-repeat-05.json": "e5afa97e61370f0cee0f6d18118ec2531f549534ee5a4c69e457bcc6f58bbfa8",
+    "F1-task-3-repeat-06.json": "fbbeb8e750cc975cbba2a65e679171370958353253886b83d35354046ee3cca2",
+    "F1-task-3-repeat-07.json": "5619993fecbab26cabacc70bd8d4ddb0a0db4999e9f61cb293933cd2a17b79ce",
+    "F1-task-3-repeat-08.json": "75b0e1fc7d59e2fffec2a9a0b1da26b8250115cd9e7786ed1eb049ac4f9419dd",
+    "F1-task-3-repeat-09.json": "456ac63b4141e9c83a8f2f37fbc6fb31114c660de658b050eb32ba84086fe1b1",
+    "F1-task-3-repeat-10.json": "131520e5b679f589681deb2b3667ffbbc460b89413a915e70c9f8217253fda8e",
+    "F1-task-4-repeat-01.json": "1cd5cb908dc218b96defdac53d20db244ebcce6d8c02aefbed2bf5edd5b05bff",
+    "F1-task-4-repeat-02.json": "607d60a6b4abe4c2372008588c37976ff3bcdc76450d9cedba3b46a3783ecaa2",
+    "F1-task-4-repeat-03.json": "6b5814edd20900c7e0f04cef74cd01f5ae2e1981b0d241506dc5e880e450bcf1",
+    "F1-task-4-repeat-04.json": "06aa95aec9dd74e895bb193a86f8a4876e52fbab77604d4dd93577eb12b6b2b5",
+    "F1-task-4-repeat-05.json": "cbbf8ca735495310c6c32c512433a489c79a84f5a5b9a3db4fe9e1a10c41e4e1",
+    "F1-task-4-repeat-06.json": "bb3456dacad0663896953166001ae575aeabb0469a497a15a0b47b294669247c",
+    "F1-task-4-repeat-07.json": "102226dc8ec2506edb91bd686a5bfb7134863c8262e77aa613f1700844009f5e",
+    "F1-task-4-repeat-08.json": "12386dc321b70522f541704ea1fe052c8a5dc9dd03d92447921b865d51a30e09",
+    "F1-task-4-repeat-09.json": "91dfc8749728886af7e78c1f2a9ce1a56f3616efae28dda5292d918a619bc85e",
+    "F1-task-4-repeat-10.json": "1734a3be079c9bb08b8bcbacadd6c1186bc1e1280e88fd3b9264ef14997badd8",
+    "F1-task-5-repeat-01.json": "41f402959c378ba469bd7e529ecb90de661f2711ba3ef509be73d5653eaff017",
+    "F1-task-5-repeat-02.json": "3f4eaf745d78194c89386a6fbc50395ead57d97e27b3d07a2d0aa6128234baaa",
+    "F1-task-5-repeat-03.json": "b2e3ae19f621f669c5b78671ad1be0a6d6ee4a5a06d3f2f7f46587a7495f85da",
+    "F1-task-5-repeat-04.json": "c4ec84f3a9b15a49fff5c386395f19e422b0d54a9fc0196197ce27ffd3867224",
+    "F1-task-5-repeat-05.json": "c28bf16c0549211dc5efbdb37145b1fdf8e27f6129701d539bd123a8be693f11",
+    "F1-task-5-repeat-06.json": "c8b6b34489fd7a6638382398fedbe74ae59280e75c98e4314d3b5ae58611d10e",
+    "F1-task-5-repeat-07.json": "b2b99331af64dea5aeb718b76be48b3625ddf004e1e1e9b654af538cabb42a23",
+    "F1-task-5-repeat-08.json": "e42c2d8b85d1a44e13ebbe95f553b44cc0f4db5d27b913a01d49a0c56c415ad0",
+    "F1-task-5-repeat-09.json": "29d78a10d790bc9d9edb845250455246b6171c9ac1ed860ef57a7321199aa317",
+    "F1-task-5-repeat-10.json": "046832c1afa59ed3de200397381c13abb2d08aca26850c1964d60dc8e11dfbe9",
+    "F2-task-1-repeat-01.json": "bc46dba667f823f1f601ade3f9121bfb00e90adc2a9be78a9eede8144544c950",
+    "F2-task-1-repeat-02.json": "5bf2dc91b56a79edad34dbe6b0bf67659453d7276fa249bb9f91f5b902d771ce",
+    "F2-task-1-repeat-03.json": "0f98a4aef29c9cf1c6a860a0beeadd0acb100806294e3c67ca8dffc21e5d77b9",
+    "F2-task-1-repeat-04.json": "ce884fd502efad2e77648ed491412d1c1180ea35b3ea1302f3caab6594246d32",
+    "F2-task-1-repeat-05.json": "84bfd6d4f38ff3a5e2a737e708fc41adaf69cde64ec0134199c6093bc1cadd52",
+    "F2-task-1-repeat-06.json": "60c090b22c93ffad6abfed289a46905a7740db9eedffb38677d5aa9fe0aa05ad",
+    "F2-task-1-repeat-07.json": "819c60f5976d041149afd01965ef3771964755de4991afac08256868f3c1ad8d",
+    "F2-task-1-repeat-08.json": "c0da06f33e1b8ead0d241bc1a7fd484b780e7c0cd032d8ffcea14c343d3c936e",
+    "F2-task-1-repeat-09.json": "f9528026a58cf3a7cf4940843e9da1f7fb22d4f4ed880395cd7f6e0eb2483d54",
+    "F2-task-1-repeat-10.json": "84049156cd55ded5d1bc4f9f488f4133e1dc8b566582c49133096649bf2e0b4c",
+    "F2-task-2-repeat-01.json": "4ced909e90af97d6dfa9ec0082c68303631b0b460097281bd4ece5a3eb7fda18",
+    "F2-task-2-repeat-02.json": "be7e8addd6d7307b7bc62490204a3a4b56be12bff479519f1160f8757b4d2552",
+    "F2-task-2-repeat-03.json": "219f5d75075a3d238e1554fc3a5edcc3b1b2177efc9dd173194abe60fecd2f04",
+    "F2-task-2-repeat-04.json": "0e878d0b8868cdf6f24142b387ca58a1093f68f1ab5e46205ff4c3db36e65fbe",
+    "F2-task-2-repeat-05.json": "d5b508c5a19b34b3fc7f7292127c57b8e8893a6260799441cea3284f161a7a2d",
+    "F2-task-2-repeat-06.json": "b7182d16b1eaa890038bf8f3bf635439b221ced4a6c5abee75a6aa49c62ed9e3",
+    "F2-task-2-repeat-07.json": "9d27d3e378f109dbf3146f84f282e143e87c1730f6ff9f219aa2e081adbc3a94",
+    "F2-task-2-repeat-08.json": "3305398615ac84e41cc857d0532fbaa8d2b683c1488b6150d25a6bdfa4acca31",
+    "F2-task-2-repeat-09.json": "1f39f6579a7843ba0294720b7975c5862fe442fc19b66d07ebaf4965455293cd",
+    "F2-task-2-repeat-10.json": "0e9588941c1e718193b889769c5afba0e6f61289095ce2590ce7b6ab51ec5574",
+    "F2-task-3-repeat-01.json": "3727b0b4d6cae3038f343079897867abc18ba982550673fd2ae244e6e7a13d79",
+    "F2-task-3-repeat-02.json": "49f03e8a0f67abf891e77187f4bbb6d5e450e3c39a3578da16f08707a2fd9ef3",
+    "F2-task-3-repeat-03.json": "952d209fd5485aa76af7d18093b5bab225898b2be3eb0831e6be813e34fb78bc",
+    "F2-task-3-repeat-04.json": "edbe800ed6eabb11346ef474aab21571e04439c8b8ef6ce06b3937cb1184cb8c",
+    "F2-task-3-repeat-05.json": "3a8a642a525380f8e46a89a872c9b8febfe1a87222e0bb0d22ddd34ab3fabc1d",
+    "F2-task-3-repeat-06.json": "5ca0a5cc1a1dddbdc1d81aad5aa70aaf21b1f14b9f7a3f8df37fbbd829c88379",
+    "F2-task-3-repeat-07.json": "b3af51ba4ff0eca94ef405c1ce97755eb9d0b0f7886201064628132051828d9f",
+    "F2-task-3-repeat-08.json": "9a485ae3e0893d052731b0707c97016b4438fcfec6089ed4dbc9a564841abfd5",
+    "F2-task-3-repeat-09.json": "ffb02db6d6201dab91a89d9b672233c792868d7309f7adc15ea5271270ce6807",
+    "F2-task-3-repeat-10.json": "ba0be5be5350b44da486f490a3363c0e43317858eb840b3bcd6cc7201847e106",
+    "F2-task-4-repeat-01.json": "de7a948db48152a07e60a736d8cf5a89b83e3cff60ce0ba4e8b9dad0dff15e13",
+    "F2-task-4-repeat-02.json": "1c693eb7ef0616ca44be28f3da61e6f4309a22a577959706a5782d19f392d04f",
+    "F2-task-4-repeat-03.json": "125cbf96c4e835a3e619915f502340b9a07e6afe3663bf39999e5f59f4183939",
+    "F2-task-4-repeat-04.json": "0a3fad90e00172a315ea0afa0f641e417dde30aa8ea6c707f19093213605ff05",
+    "F2-task-4-repeat-05.json": "6baf3775ae4100da089abdfce544c3b777aee74f1d1680256d89ca8b1df462ae",
+    "F2-task-4-repeat-06.json": "7029cc9293a9e793b8fa82de74fe901a8553e7719ac486df7a4581931b99b891",
+    "F2-task-4-repeat-07.json": "3650591451689c6d0745d2704f7672fd61b2a4437afa671b5f01f0de877a7e1f",
+    "F2-task-4-repeat-08.json": "39fbf07df1a10de88664fa2f313b78fb39f2ed2c457eaea990355d1079bba00e",
+    "F2-task-4-repeat-09.json": "e304d81690e1286bfb740dc2913c9ff7914f1b8b1a304aa8d058f964ad962e0c",
+    "F2-task-4-repeat-10.json": "c9fec2c09caf59ed99dcd30ea969427dbe8301b2887207e8cb6af454a820288e",
+    "F2-task-5-repeat-01.json": "a300a3fe42709e7a038e05dd669f3198fa81b8dc5a7fe485aa130c50ceb28382",
+    "F2-task-5-repeat-02.json": "a33aec3e3979b5d97ad17bc371516d5d7f5e30ca94bfc689b4c956da09ca1cfd",
+    "F2-task-5-repeat-03.json": "4a5d246c11aab53e9ad921b979d8fc27b1a243a6ff14275135d068536028bda7",
+    "F2-task-5-repeat-04.json": "3b42ce86b84bd6d52c17da5ce611e0543e8d29cfa39fa2d233e16334e456fbec",
+    "F2-task-5-repeat-05.json": "4497fab5454c51dc10208abfa1047dc4763524770c6f29ede6fa1015d493a052",
+    "F2-task-5-repeat-06.json": "af59473c612046ca455be553ce21ec7e77169c61e9c80f285901cb60056744a5",
+    "F2-task-5-repeat-07.json": "ce2af83ad88776cdf1de69ae09b6edd4cac6dd627eb677532bd3abb7ca2298b8",
+    "F2-task-5-repeat-08.json": "2fd1440c8efacf4a91eed5ce6b391d00d36fdb7fce5bd988a0c4069a7f3870c6",
+    "F2-task-5-repeat-09.json": "35d187a91d91d0fcb4288aab6076acb719f8eb079b64b8f8ef967dead5561bd9",
+    "F2-task-5-repeat-10.json": "b0a8fe034f60a1fd8eefc35b792ccfbf351cc271e82444a7b074f9037fb3a6c6",
+    "N1-task-1-repeat-01.json": "b632c9adf1b38a9864362120cf80e5f1e48294b015770bd309420a04fdc7e673",
+    "N1-task-1-repeat-02.json": "cff07d72cfba89e90a0ba14e3d6c7003406bd5275cf347c5c12ffab3c7ab68a9",
+    "N1-task-1-repeat-03.json": "ae3cedfbfaf4b933191bf28bdf4c72afff6224d08e1c5c3a2624a98fb63375f9",
+    "N1-task-1-repeat-04.json": "82e0ccb225289c3fd9451e0b69ccf0f95e80506ce89d763fbcf8cd88e6946144",
+    "N1-task-1-repeat-05.json": "fdaf0979d49d4feca3aed5a7c80f12b3550063750485ed2213995011795b97d0",
+    "N1-task-1-repeat-06.json": "46a3dce25317e7031038db5a0e6c663c30f7794a490e3b7e6c86a6bf6e59840b",
+    "N1-task-1-repeat-07.json": "6f0e7ef9c9dac29232337e36928163f95c31acda097728d0fb8980acd11d5915",
+    "N1-task-1-repeat-08.json": "7d72ccfe501a4d883fe84d98248655934c616a7bb78f48e92f0010338699c476",
+    "N1-task-1-repeat-09.json": "b48fe505b4c5dd7e12e28017cf82a28468fa1a37c3b18e07201d236916798d8a",
+    "N1-task-1-repeat-10.json": "c683af8f2612ac932d23ab641c863ae0c7927a2ef1368a6cf580a5bd30fa90a0",
+    "N1-task-2-repeat-01.json": "35bf4c185818ebd29dc02aa6529af6b35b0a712db9b2a8f0b8ef561b4a0ee5f6",
+    "N1-task-2-repeat-02.json": "ff6c4d0b31cae1d5ae0533708b8d2e6d538c90d0397c2e5c6cb2395ee3014b03",
+    "N1-task-2-repeat-03.json": "22952bc537cc27266bcce1cdf8e8aeaa3a109e6a808db1be59a41de79dc8f3e5",
+    "N1-task-2-repeat-04.json": "436399f11a92fe7f9e6ab0491139768d2f4330fdd08424d375641ebf030cb6cf",
+    "N1-task-2-repeat-05.json": "d030e1d91ea8fa42d53ac74e96b9cb23b54f48d7bffb34f9aa878bf9616c70c1",
+    "N1-task-2-repeat-06.json": "d48e87a843c75f752206ceafc00b711d54ae09ae4d6f7cda7f305970cf6d6d62",
+    "N1-task-2-repeat-07.json": "54a573938f5b6b0d4153837707e9de2107d7aa2f8759bf8de4779fea2abe839b",
+    "N1-task-2-repeat-08.json": "257757cfdf257ec4a2b124cf255a5ae112e218fc5fd1f3fd7b14c5f4e6d230a1",
+    "N1-task-2-repeat-09.json": "724e6dfc0f174a2115db45416ee469b27bb54ea645d432f2aa055d028d967840",
+    "N1-task-2-repeat-10.json": "93510218ba045c15ea6632e39a9264008845f1c6204d9d6dd593783169e84739",
+    "N1-task-3-repeat-01.json": "6bbaa239313fb9fe041558181838359591aa2bce6d33a218767e4c9fa995ca09",
+    "N1-task-3-repeat-02.json": "c0eca42cfc9396cff9b95f63dad80294bdc17be4a9f3f8a5be094b9bc59f1059",
+    "N1-task-3-repeat-03.json": "fd77f5a2bd0595bcdc1dd1462985d483dfa93f0e535f4b0c9b3bda60a3ec1cf3",
+    "N1-task-3-repeat-04.json": "ed3a852d0f24eb559c46d26ccac1a09a7719a12418f9132a2d2fb5b15f76d88b",
+    "N1-task-3-repeat-05.json": "d40c2bd22b57129d04759131cd579160e595e667bd5fa89d01c89a04a6de4448",
+    "N1-task-3-repeat-06.json": "ea9f970d2005fccb19e46a0e4c7b045fd4d150d7650dfac46d8927765baf6c25",
+    "N1-task-3-repeat-07.json": "588b2cf8baef9b71131e66445caf12b0335de7b6d49a3521b6218058a4b8a4f4",
+    "N1-task-3-repeat-08.json": "402e532c3159a5181727a152b5589a007a4064082c24f0eed1e4cce1021ab49a",
+    "N1-task-3-repeat-09.json": "17941e71e39eb3dafffd3b1ab83c2bec2bd9c64103553e40fce1d134d5512a94",
+    "N1-task-3-repeat-10.json": "f031423436df18250729962ee372603a60e98dc29c8c72dd038bccfa6e91baee",
+    "N1-task-4-repeat-01.json": "5fec43a9b45f1b31e2c4a2cbf51cfe27ffc3d552cfb990b0b141a57abbac89f5",
+    "N1-task-4-repeat-02.json": "7f2e00fe1e4508a2b3c89460b2007c9c09b479fa58d58d33fcfbbd6d2d7aac0b",
+    "N1-task-4-repeat-03.json": "863bd42a11fd20f6a921cb00252bd4ec8a2af60769fb32e6ab1c9effe9b2fab7",
+    "N1-task-4-repeat-04.json": "b36f9e8a2bc4a2652452a76b57c734090b384ef2d073eb446db7ac5a266fb7ca",
+    "N1-task-4-repeat-05.json": "327bc638153e6657cab2f6bef1cde8e8e918614be60bcfabd95efdf3d5ae24f6",
+    "N1-task-4-repeat-06.json": "b2d9d675eb14e5f6c9af296fabbdb2c8f790a873c35ab11fe0ee63c3871f9c7e",
+    "N1-task-4-repeat-07.json": "a60639884c0f8faf5dda7441bcb88ccdaffe7e95967bc1a153a79e2d18c472ea",
+    "N1-task-4-repeat-08.json": "3e89ca5a82487d25817f7eac5a8af1493157588b53ba9cb062b86ed75164708c",
+    "N1-task-4-repeat-09.json": "7784bc555c008eedd0b96b463d2ba02c09e78ca13f311d7879666673eada986f",
+    "N1-task-4-repeat-10.json": "be6769ee3012c735fffd330912f41e83b8678b1da08bf6b18c796b726866b2b1",
+    "N1-task-5-repeat-01.json": "42fe47abd40dd4cdbd0f14e3b56aaaf0434aceb0c6ba2a7b6d4fe9a5df6608cb",
+    "N1-task-5-repeat-02.json": "46616b6590ca8ce6f408c1f140ceb276b6b7cd8204af007489a6ac9a1f955d78",
+    "N1-task-5-repeat-03.json": "13052c408bb286af05d7656d318dda26f89181871d416f71020eb64215d81e4d",
+    "N1-task-5-repeat-04.json": "eda1afc0885eda60f72c01ba143f51fe196c806745792dcd0f1f9e614d54f63c",
+    "N1-task-5-repeat-05.json": "f8f673fd5c3e6c1fd07db337d73c988ee5b9931275a8b2d65c227113350798a6",
+    "N1-task-5-repeat-06.json": "efa3dda4e034b6c5549f03cb362531f3b04aea13c13b4e7e0ba32bf5c37c83fb",
+    "N1-task-5-repeat-07.json": "afd921dd893786308eecf493d1e8997c2f68abd3ef91530e4c3182c6e8a4a333",
+    "N1-task-5-repeat-08.json": "30294db7524186b8120fa3c5baf86638710b36387336f37bf44b445440c7a524",
+    "N1-task-5-repeat-09.json": "8e75f13277b321fa1e59484f005d3480947bbe7ba5cc677e13d7f811933b2e11",
+    "N1-task-5-repeat-10.json": "4d85379b8fcd136616418d751b8aecd9c1019acaec272b5df2c74ca5be2b97da",
+    "N2-task-1-repeat-01.json": "011f5c608bee181588bbfc658eca4d2725ab8333eabd1dbfc1ddb9c48880f6c8",
+    "N2-task-1-repeat-02.json": "3530a0347520cb620560e027315e6ff4eb479577f476b0580dd6a09658b7a3d0",
+    "N2-task-1-repeat-03.json": "7894e0cb7be9e10c4975114159ab62a8fa7cb6b7c304d48bf8603bc2b2360309",
+    "N2-task-1-repeat-04.json": "df09c7f6b00cfe97bd62c04a5ecb7982a59a17c197ee36e9669635d5612510b7",
+    "N2-task-1-repeat-05.json": "eec177f5c6007102c026bc5dab8393d49242364569734f9ba6177da33eb51f11",
+    "N2-task-1-repeat-06.json": "21ba14c07892a823b657fe46c1060aa03ccdeadf7b7d4f8166b9bf0d13d6b32b",
+    "N2-task-1-repeat-07.json": "7dfcf1af1d8282a657e03efadfb78e5ce88df9fa14e3753b591089f807706758",
+    "N2-task-1-repeat-08.json": "46277909eff78bb5afdc65b0dbbe4f588ddd22cd70dfc14f28fc5bfc14a420a0",
+    "N2-task-1-repeat-09.json": "e8a381a2236a69d61dde29bdb7340bbc0cc285de8a1147cfd2674b38891bf01a",
+    "N2-task-1-repeat-10.json": "cdb6e929a5d67164a7cc785393f19919282595c45f2b53afd17afcf1054cf02e",
+    "N2-task-2-repeat-01.json": "87d0acc8527c7f32df66d1c5e36b046c4fe7d577d7101bd759c41e97104c9790",
+    "N2-task-2-repeat-02.json": "1fee7a30dc2e6c168e7b03bc039796841b095f009b505f64381e97227fdffba3",
+    "N2-task-2-repeat-03.json": "e1eca626e089aa5aedf48db258f0fb28bd1541e98311944057a76896435734cd",
+    "N2-task-2-repeat-04.json": "45c5039fa1b3c8e5ff77a09b057df76e68e2e3102452d8e75c1e8de599b3d3b0",
+    "N2-task-2-repeat-05.json": "2a5e09b8ae4c374e49c29fbbc409a263d395a41208b5f6203d7d5c652a13d17f",
+    "N2-task-2-repeat-06.json": "761ffe1c0410e00740e86ae55d1016b7425fad9c881ca0329a02c4c68eac8d58",
+    "N2-task-2-repeat-07.json": "e790e25d134818706ddda860c79b7b8068610c5d31ff0b0328901ff32c2af9c8",
+    "N2-task-2-repeat-08.json": "e014d6d0404343648171e36f1730caa5386d450946d998a59646c1f62b976ff2",
+    "N2-task-2-repeat-09.json": "449d1a9ecb080e1ee2443853bb5c23f49cda8534bbe929f4f86ba461a22afac1",
+    "N2-task-2-repeat-10.json": "168117193237e3c1ae93614137a90b80cdf1854d413ca24c8d5c1160d6cc27bf",
+    "N2-task-3-repeat-01.json": "42e71a8b15cbc48cf51658b221e5c8af6e1d77377ffcb659760000260a9e1470",
+    "N2-task-3-repeat-02.json": "30b490847c72ddc5f885d1a4983d51455d6374683eb98230d72767e6f724e27c",
+    "N2-task-3-repeat-03.json": "f105c80d46ceb4a5e5126eee2718401ee7818867c0ff27a87d5ef0971e89a41e",
+    "N2-task-3-repeat-04.json": "93105b277b9c72073d06bb74afdb2b3ea42cd4826cba6144525211aa66982a9f",
+    "N2-task-3-repeat-05.json": "4c7741dcae1bd82176064ea4f4f835423e387357c6326c48a231d5ccddd9b295",
+    "N2-task-3-repeat-06.json": "06efcfea867660cf0263c3cd26ee7576d812783a02c3c282538fc7ece30f7a30",
+    "N2-task-3-repeat-07.json": "e4324135814e6be3a6f85b949005fba3e243e35a9669ff7d21c3c90ee054e8b1",
+    "N2-task-3-repeat-08.json": "a2bdccc382b2c1a89a17c8e8757b6b6a994c74d85eb4df82567040fb5719a2ee",
+    "N2-task-3-repeat-09.json": "d275c305ac2fbe27f78d618597b3eb5671599f94f5140eabbd9a88cc32462ec0",
+    "N2-task-3-repeat-10.json": "d0def17a90bef44c678931148c21ab2d0b2c715f204d75cb66a87aab089d28be",
+    "N2-task-4-repeat-01.json": "62b3fd143a6d0f2e5983128b261463da8e0550312c983a9dd5ffa5d25683f753",
+    "N2-task-4-repeat-02.json": "176aede51378caa00ea08200bbfbedce51b6a3aa6ab0a873078a834acc771341",
+    "N2-task-4-repeat-03.json": "4ae9330d3d8f5f82df03ae4e09affd823efeedba452e038af020a6d8a6c9a480",
+    "N2-task-4-repeat-04.json": "81aed649dd92def857a4f6c1fb4eaf4183a89b6edc4cadafcb7fc11bacdca1f5",
+    "N2-task-4-repeat-05.json": "35a7af9abb7c0a10fe516020a8012d75d05d1e38a08b2ad780641289706c1e62",
+    "N2-task-4-repeat-06.json": "4f83b0ac77a962bc33ad54c89f874f48f6c52b17f3bac782c1659ad8e8fb89b1",
+    "N2-task-4-repeat-07.json": "b83bc609f89cfb73b582d883bbab20c91a5a7a26349999c98f26403cd58cd911",
+    "N2-task-4-repeat-08.json": "0adce0c4673397828f3910cecc59b86a9097af85541bae8eb90719ad27f5d8e8",
+    "N2-task-4-repeat-09.json": "e6214dbc7fd400ad74cc8803e9814da63d3d59d9d2cb74d5451cdb58b6c0439c",
+    "N2-task-4-repeat-10.json": "6291772b763fb008d09677eb75ada84e236e0037693703bda59afaa379e034ac",
+    "N2-task-5-repeat-01.json": "60e2c94482727210943af1e957ab1052f805edda871c0b183b1a91c591ebbfef",
+    "N2-task-5-repeat-02.json": "1f5f9e77fd0561b89c7414f4a211f3f2481afcf1663ed7aa292fc68ff5920a15",
+    "N2-task-5-repeat-03.json": "f9ab3d132b71e9e09cfa8582ee19d1927baf67919ccd5bc662066f064ebe1893",
+    "N2-task-5-repeat-04.json": "a214f3d08094f8bdac91824d5be12b8a8f5746386af3428c9d998688cc645ef5",
+    "N2-task-5-repeat-05.json": "99efcabb69181a2320588620fa8813dd54e4cfc20a73fdb697370c66ab8e444b",
+    "N2-task-5-repeat-06.json": "58c17c80f2408d595388a9e7e3c58badd71d3fb17244931a5ff7808f5e2166f7",
+    "N2-task-5-repeat-07.json": "d9ce283978796a570ac129793b8cf64660dd9968f05a663ff4280fb7fffafe1e",
+    "N2-task-5-repeat-08.json": "66f05890519f0013755ce3ce5f8f7f1ea319fab8f5f545c7fbc30bd0f2c6ac90",
+    "N2-task-5-repeat-09.json": "ed9af13798e5000e0ff68d5fc4146c6ea4634bc20830123ecd36afacc6b31314",
+    "N2-task-5-repeat-10.json": "ddc751ab40cd7fa47081dba578dfd66ffd5185433d34110dae259b73152fe2be"
+  },
+  "rows": [
+    {
+      "session": "F1-task-1-repeat-01",
+      "group": "F1",
+      "session_total_ms": 15755.242,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 5566.992,
+          "adapter_ms": 5449.881852999852,
+          "non_adapter_residual_ms": 117.11014700014857,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 10188.164,
+          "adapter_ms": 10009.657552999897,
+          "non_adapter_residual_ms": 178.50644700010344,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 177
+        }
+      ]
+    },
+    {
+      "session": "F1-task-1-repeat-02",
+      "group": "F1",
+      "session_total_ms": 30354.264,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4406.369,
+          "adapter_ms": 4293.289454999922,
+          "non_adapter_residual_ms": 113.07954500007781,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 13314.675,
+          "adapter_ms": 13103.510720000031,
+          "non_adapter_residual_ms": 211.16427999996813,
+          "tool": "invalid",
+          "tool_error": true,
+          "completion_tokens": 256
+        },
+        {
+          "turn_total_ms": 12633.094,
+          "adapter_ms": 12430.505859999812,
+          "non_adapter_residual_ms": 202.5881400001872,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 241
+        }
+      ]
+    },
+    {
+      "session": "F1-task-1-repeat-03",
+      "group": "F1",
+      "session_total_ms": 10189.289,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4398.598,
+          "adapter_ms": 4289.40654500002,
+          "non_adapter_residual_ms": 109.19145499998012,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 5790.615,
+          "adapter_ms": 5664.059386999952,
+          "non_adapter_residual_ms": 126.55561300004774,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 69
+        }
+      ]
+    },
+    {
+      "session": "F1-task-1-repeat-04",
+      "group": "F1",
+      "session_total_ms": 70192.023,
+      "submitted": false,
+      "turns": [
+        {
+          "turn_total_ms": 4459.741,
+          "adapter_ms": 4350.268378999999,
+          "non_adapter_residual_ms": 109.4726210000008,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 13184.851,
+          "adapter_ms": 12977.531998000131,
+          "non_adapter_residual_ms": 207.31900199986922,
+          "tool": "invalid",
+          "tool_error": true,
+          "completion_tokens": 256
+        },
+        {
+          "turn_total_ms": 13178.528,
+          "adapter_ms": 12979.060705000165,
+          "non_adapter_residual_ms": 199.46729499983485,
+          "tool": "invalid",
+          "tool_error": true,
+          "completion_tokens": 256
+        },
+        {
+          "turn_total_ms": 13121.329,
+          "adapter_ms": 12922.247424000034,
+          "non_adapter_residual_ms": 199.08157599996593,
+          "tool": "invalid",
+          "tool_error": true,
+          "completion_tokens": 256
+        },
+        {
+          "turn_total_ms": 13103.425,
+          "adapter_ms": 12907.817558000033,
+          "non_adapter_residual_ms": 195.60744199996589,
+          "tool": "invalid",
+          "tool_error": true,
+          "completion_tokens": 256
+        },
+        {
+          "turn_total_ms": 13143.886999999999,
+          "adapter_ms": 12950.786435000055,
+          "non_adapter_residual_ms": 193.10056499994425,
+          "tool": "invalid",
+          "tool_error": true,
+          "completion_tokens": 256
+        }
+      ]
+    },
+    {
+      "session": "F1-task-1-repeat-05",
+      "group": "F1",
+      "session_total_ms": 16323.588000000002,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4106.916,
+          "adapter_ms": 4002.3372419998395,
+          "non_adapter_residual_ms": 104.57875800016063,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 12216.594000000001,
+          "adapter_ms": 12032.065819000081,
+          "non_adapter_residual_ms": 184.52818099991964,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 234
+        }
+      ]
+    },
+    {
+      "session": "F1-task-1-repeat-06",
+      "group": "F1",
+      "session_total_ms": 14058.028,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4087.0969999999998,
+          "adapter_ms": 3987.625492999996,
+          "non_adapter_residual_ms": 99.47150700000384,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 9970.855,
+          "adapter_ms": 9810.11292900007,
+          "non_adapter_residual_ms": 160.74207099992964,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 176
+        }
+      ]
+    },
+    {
+      "session": "F1-task-1-repeat-07",
+      "group": "F1",
+      "session_total_ms": 17260.278,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4098.715,
+          "adapter_ms": 3996.666878000042,
+          "non_adapter_residual_ms": 102.04812199995831,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 13161.491,
+          "adapter_ms": 12960.933552999904,
+          "non_adapter_residual_ms": 200.55744700009564,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 256
+        }
+      ]
+    },
+    {
+      "session": "F1-task-1-repeat-08",
+      "group": "F1",
+      "session_total_ms": 70325.25099999999,
+      "submitted": false,
+      "turns": [
+        {
+          "turn_total_ms": 4109.769,
+          "adapter_ms": 4007.024811000065,
+          "non_adapter_residual_ms": 102.74418899993543,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 13109.365,
+          "adapter_ms": 12914.827712000033,
+          "non_adapter_residual_ms": 194.5372879999668,
+          "tool": "invalid",
+          "tool_error": true,
+          "completion_tokens": 256
+        },
+        {
+          "turn_total_ms": 13304.308,
+          "adapter_ms": 13100.115063999965,
+          "non_adapter_residual_ms": 204.19293600003584,
+          "tool": "invalid",
+          "tool_error": true,
+          "completion_tokens": 256
+        },
+        {
+          "turn_total_ms": 13349.754,
+          "adapter_ms": 13140.950023999949,
+          "non_adapter_residual_ms": 208.803976000052,
+          "tool": "invalid",
+          "tool_error": true,
+          "completion_tokens": 256
+        },
+        {
+          "turn_total_ms": 13145.315999999999,
+          "adapter_ms": 12948.265496999966,
+          "non_adapter_residual_ms": 197.05050300003313,
+          "tool": "invalid",
+          "tool_error": true,
+          "completion_tokens": 256
+        },
+        {
+          "turn_total_ms": 13306.482,
+          "adapter_ms": 13104.606207000188,
+          "non_adapter_residual_ms": 201.8757929998119,
+          "tool": "invalid",
+          "tool_error": true,
+          "completion_tokens": 256
+        }
+      ]
+    },
+    {
+      "session": "F1-task-1-repeat-09",
+      "group": "F1",
+      "session_total_ms": 10704.378,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4106.909,
+          "adapter_ms": 4005.2419390001432,
+          "non_adapter_residual_ms": 101.6670609998564,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 6597.382,
+          "adapter_ms": 6464.639412999986,
+          "non_adapter_residual_ms": 132.74258700001337,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 90
+        }
+      ]
+    },
+    {
+      "session": "F1-task-1-repeat-10",
+      "group": "F1",
+      "session_total_ms": 28397.466,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4101.8730000000005,
+          "adapter_ms": 3995.6803360000777,
+          "non_adapter_residual_ms": 106.19266399992284,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 13967.368,
+          "adapter_ms": 13760.885960999985,
+          "non_adapter_residual_ms": 206.482039000015,
+          "tool": "invalid",
+          "tool_error": true,
+          "completion_tokens": 256
+        },
+        {
+          "turn_total_ms": 10328.110999999999,
+          "adapter_ms": 10156.863574999988,
+          "non_adapter_residual_ms": 171.24742500001048,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 180
+        }
+      ]
+    },
+    {
+      "session": "F1-task-2-repeat-01",
+      "group": "F1",
+      "session_total_ms": 13525.124,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4026.236,
+          "adapter_ms": 3927.3997860000236,
+          "non_adapter_residual_ms": 98.83621399997628,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 9498.819,
+          "adapter_ms": 9362.111829000014,
+          "non_adapter_residual_ms": 136.70717099998546,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 123
+        }
+      ]
+    },
+    {
+      "session": "F1-task-2-repeat-02",
+      "group": "F1",
+      "session_total_ms": 13076.508,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4036.357,
+          "adapter_ms": 3937.5783890000093,
+          "non_adapter_residual_ms": 98.77861099999063,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 9040.091999999999,
+          "adapter_ms": 8898.7446619999,
+          "non_adapter_residual_ms": 141.34733800009963,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 110
+        }
+      ]
+    },
+    {
+      "session": "F1-task-2-repeat-03",
+      "group": "F1",
+      "session_total_ms": 12389.245,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4111.661,
+          "adapter_ms": 3999.695607999911,
+          "non_adapter_residual_ms": 111.9653920000892,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 8277.526,
+          "adapter_ms": 8151.541537000185,
+          "non_adapter_residual_ms": 125.98446299981515,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 89
+        }
+      ]
+    },
+    {
+      "session": "F1-task-2-repeat-04",
+      "group": "F1",
+      "session_total_ms": 12308.135999999999,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4136.947,
+          "adapter_ms": 4038.2792220000283,
+          "non_adapter_residual_ms": 98.6677779999718,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 8171.125,
+          "adapter_ms": 8037.19170699992,
+          "non_adapter_residual_ms": 133.93329300008008,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 93
+        }
+      ]
+    },
+    {
+      "session": "F1-task-2-repeat-05",
+      "group": "F1",
+      "session_total_ms": 12624.136,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4138.022,
+          "adapter_ms": 4039.512079999895,
+          "non_adapter_residual_ms": 98.50992000010501,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 8486.034,
+          "adapter_ms": 8355.34053099991,
+          "non_adapter_residual_ms": 130.69346900008895,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 99
+        }
+      ]
+    },
+    {
+      "session": "F1-task-2-repeat-06",
+      "group": "F1",
+      "session_total_ms": 12745.356,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4095.0049999999997,
+          "adapter_ms": 3990.664317999972,
+          "non_adapter_residual_ms": 104.34068200002775,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 8650.28,
+          "adapter_ms": 8506.470838000041,
+          "non_adapter_residual_ms": 143.80916199995954,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 105
+        }
+      ]
+    },
+    {
+      "session": "F1-task-2-repeat-07",
+      "group": "F1",
+      "session_total_ms": 12675.059,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4163.822,
+          "adapter_ms": 4060.0955219999832,
+          "non_adapter_residual_ms": 103.72647800001687,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 8511.168,
+          "adapter_ms": 8375.692927000046,
+          "non_adapter_residual_ms": 135.47507299995414,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 103
+        }
+      ]
+    },
+    {
+      "session": "F1-task-2-repeat-08",
+      "group": "F1",
+      "session_total_ms": 12274.063999999998,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4135.259999999999,
+          "adapter_ms": 4024.2842150000797,
+          "non_adapter_residual_ms": 110.9757849999196,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 8138.740000000001,
+          "adapter_ms": 8005.361413000173,
+          "non_adapter_residual_ms": 133.37858699982735,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 92
+        }
+      ]
+    },
+    {
+      "session": "F1-task-2-repeat-09",
+      "group": "F1",
+      "session_total_ms": 12822.466999999999,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4156.641,
+          "adapter_ms": 4043.94671,
+          "non_adapter_residual_ms": 112.69428999999946,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 8665.756,
+          "adapter_ms": 8540.95637499995,
+          "non_adapter_residual_ms": 124.79962500004876,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 69
+        }
+      ]
+    },
+    {
+      "session": "F1-task-2-repeat-10",
+      "group": "F1",
+      "session_total_ms": 12653.539,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4184.698,
+          "adapter_ms": 4075.9220319998803,
+          "non_adapter_residual_ms": 108.77596800011997,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 8468.755,
+          "adapter_ms": 8325.514972000065,
+          "non_adapter_residual_ms": 143.24002799993468,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 102
+        }
+      ]
+    },
+    {
+      "session": "F1-task-3-repeat-01",
+      "group": "F1",
+      "session_total_ms": 8804.285,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4164.466,
+          "adapter_ms": 4047.340261000045,
+          "non_adapter_residual_ms": 117.1257389999555,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4639.744000000001,
+          "adapter_ms": 4525.344847000042,
+          "non_adapter_residual_ms": 114.39915299995846,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 37
+        }
+      ]
+    },
+    {
+      "session": "F1-task-3-repeat-02",
+      "group": "F1",
+      "session_total_ms": 8873.519,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4212.646000000001,
+          "adapter_ms": 4069.8860219999915,
+          "non_adapter_residual_ms": 142.75997800000914,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4660.799,
+          "adapter_ms": 4543.025215999933,
+          "non_adapter_residual_ms": 117.77378400006728,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 37
+        }
+      ]
+    },
+    {
+      "session": "F1-task-3-repeat-03",
+      "group": "F1",
+      "session_total_ms": 8840.197999999999,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4197.434,
+          "adapter_ms": 4089.1671039998982,
+          "non_adapter_residual_ms": 108.26689600010195,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4642.6939999999995,
+          "adapter_ms": 4530.200235999928,
+          "non_adapter_residual_ms": 112.49376400007168,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 37
+        }
+      ]
+    },
+    {
+      "session": "F1-task-3-repeat-04",
+      "group": "F1",
+      "session_total_ms": 8837.276,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4221.741,
+          "adapter_ms": 4115.145714000391,
+          "non_adapter_residual_ms": 106.59528599960868,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4615.446999999999,
+          "adapter_ms": 4500.475901999835,
+          "non_adapter_residual_ms": 114.9710980001646,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 36
+        }
+      ]
+    },
+    {
+      "session": "F1-task-3-repeat-05",
+      "group": "F1",
+      "session_total_ms": 8825.495,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4165.893999999999,
+          "adapter_ms": 4048.9187250000214,
+          "non_adapter_residual_ms": 116.97527499997796,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4659.513,
+          "adapter_ms": 4546.461300999908,
+          "non_adapter_residual_ms": 113.0516990000915,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 37
+        }
+      ]
+    },
+    {
+      "session": "F1-task-3-repeat-06",
+      "group": "F1",
+      "session_total_ms": 8751.576000000001,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4131.7029999999995,
+          "adapter_ms": 4023.099172000002,
+          "non_adapter_residual_ms": 108.60382799999752,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4619.793,
+          "adapter_ms": 4505.812906999836,
+          "non_adapter_residual_ms": 113.98009300016383,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 37
+        }
+      ]
+    },
+    {
+      "session": "F1-task-3-repeat-07",
+      "group": "F1",
+      "session_total_ms": 10554.976999999999,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4171.106,
+          "adapter_ms": 4059.3391190000148,
+          "non_adapter_residual_ms": 111.766880999985,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 6383.781,
+          "adapter_ms": 6245.708818999901,
+          "non_adapter_residual_ms": 138.07218100009868,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 82
+        }
+      ]
+    },
+    {
+      "session": "F1-task-3-repeat-08",
+      "group": "F1",
+      "session_total_ms": 8816.08,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4200.432,
+          "adapter_ms": 4079.323583999667,
+          "non_adapter_residual_ms": 121.10841600033291,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4615.572,
+          "adapter_ms": 4502.160610999908,
+          "non_adapter_residual_ms": 113.41138900009173,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 36
+        }
+      ]
+    },
+    {
+      "session": "F1-task-3-repeat-09",
+      "group": "F1",
+      "session_total_ms": 8818.545,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4154.224,
+          "adapter_ms": 4047.083516999919,
+          "non_adapter_residual_ms": 107.14048300008108,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4664.245,
+          "adapter_ms": 4553.309219999846,
+          "non_adapter_residual_ms": 110.9357800001535,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 37
+        }
+      ]
+    },
+    {
+      "session": "F1-task-3-repeat-10",
+      "group": "F1",
+      "session_total_ms": 8757.159,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4119.81,
+          "adapter_ms": 4012.348058999578,
+          "non_adapter_residual_ms": 107.46194100042248,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4637.273999999999,
+          "adapter_ms": 4520.184352000342,
+          "non_adapter_residual_ms": 117.08964799965725,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 37
+        }
+      ]
+    },
+    {
+      "session": "F1-task-4-repeat-01",
+      "group": "F1",
+      "session_total_ms": 13632.632,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4174.347,
+          "adapter_ms": 4069.0431539997007,
+          "non_adapter_residual_ms": 105.30384600029902,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4164.656,
+          "adapter_ms": 4049.220848999994,
+          "non_adapter_residual_ms": 115.43515100000604,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 5293.5109999999995,
+          "adapter_ms": 5177.817131000211,
+          "non_adapter_residual_ms": 115.69386899978872,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 53
+        }
+      ]
+    },
+    {
+      "session": "F1-task-4-repeat-02",
+      "group": "F1",
+      "session_total_ms": 13586.046,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4141.829000000001,
+          "adapter_ms": 4034.3524260001686,
+          "non_adapter_residual_ms": 107.476573999832,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4130.589,
+          "adapter_ms": 4022.734403999948,
+          "non_adapter_residual_ms": 107.85459600005197,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 5313.505,
+          "adapter_ms": 5192.351932000292,
+          "non_adapter_residual_ms": 121.15306799970767,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 54
+        }
+      ]
+    },
+    {
+      "session": "F1-task-4-repeat-03",
+      "group": "F1",
+      "session_total_ms": 13681.433,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4217.98,
+          "adapter_ms": 4102.938952000386,
+          "non_adapter_residual_ms": 115.04104799961351,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4182.602,
+          "adapter_ms": 4076.4303419996395,
+          "non_adapter_residual_ms": 106.17165800036037,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 5280.744000000001,
+          "adapter_ms": 5158.956134999698,
+          "non_adapter_residual_ms": 121.78786500030219,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 54
+        }
+      ]
+    },
+    {
+      "session": "F1-task-4-repeat-04",
+      "group": "F1",
+      "session_total_ms": 13660.396,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4164.348,
+          "adapter_ms": 4048.420187999909,
+          "non_adapter_residual_ms": 115.92781200009085,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4184.938,
+          "adapter_ms": 4073.6110170000757,
+          "non_adapter_residual_ms": 111.32698299992444,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 5310.9890000000005,
+          "adapter_ms": 5185.161079000409,
+          "non_adapter_residual_ms": 125.8279209995917,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 54
+        }
+      ]
+    },
+    {
+      "session": "F1-task-4-repeat-05",
+      "group": "F1",
+      "session_total_ms": 13623.497000000001,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4160.579000000001,
+          "adapter_ms": 4051.174193999941,
+          "non_adapter_residual_ms": 109.40480600005958,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4191.22,
+          "adapter_ms": 4077.152606999789,
+          "non_adapter_residual_ms": 114.06739300021127,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 5271.601000000001,
+          "adapter_ms": 5152.2068399999625,
+          "non_adapter_residual_ms": 119.39416000003803,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 54
+        }
+      ]
+    },
+    {
+      "session": "F1-task-4-repeat-06",
+      "group": "F1",
+      "session_total_ms": 13590.686,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4160.474,
+          "adapter_ms": 4053.7526299999627,
+          "non_adapter_residual_ms": 106.7213700000375,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4186.842000000001,
+          "adapter_ms": 4076.367058999949,
+          "non_adapter_residual_ms": 110.47494100005133,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 5243.251,
+          "adapter_ms": 5126.131419000103,
+          "non_adapter_residual_ms": 117.11958099989715,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 53
+        }
+      ]
+    },
+    {
+      "session": "F1-task-4-repeat-07",
+      "group": "F1",
+      "session_total_ms": 13662.208,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4160.043,
+          "adapter_ms": 4055.574176999926,
+          "non_adapter_residual_ms": 104.46882300007383,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4208.109,
+          "adapter_ms": 4096.608605000256,
+          "non_adapter_residual_ms": 111.50039499974446,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 5293.941,
+          "adapter_ms": 5172.436386999834,
+          "non_adapter_residual_ms": 121.50461300016559,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 54
+        }
+      ]
+    },
+    {
+      "session": "F1-task-4-repeat-08",
+      "group": "F1",
+      "session_total_ms": 13636.469,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4184.75,
+          "adapter_ms": 4076.7755869997018,
+          "non_adapter_residual_ms": 107.97441300029823,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4172.552,
+          "adapter_ms": 4060.9235179999814,
+          "non_adapter_residual_ms": 111.62848200001827,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 5279.048000000001,
+          "adapter_ms": 5161.476407000009,
+          "non_adapter_residual_ms": 117.57159299999148,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 54
+        }
+      ]
+    },
+    {
+      "session": "F1-task-4-repeat-09",
+      "group": "F1",
+      "session_total_ms": 13401.512999999999,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4210.824,
+          "adapter_ms": 4101.036388000011,
+          "non_adapter_residual_ms": 109.78761199998826,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4188.795,
+          "adapter_ms": 4075.924724000288,
+          "non_adapter_residual_ms": 112.87027599971225,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 5001.7789999999995,
+          "adapter_ms": 4878.773777000333,
+          "non_adapter_residual_ms": 123.00522299966633,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 47
+        }
+      ]
+    },
+    {
+      "session": "F1-task-4-repeat-10",
+      "group": "F1",
+      "session_total_ms": 13673.505000000001,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4188.104,
+          "adapter_ms": 4077.238359000148,
+          "non_adapter_residual_ms": 110.86564099985208,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4199.644,
+          "adapter_ms": 4089.6004090000133,
+          "non_adapter_residual_ms": 110.04359099998692,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 5285.643,
+          "adapter_ms": 5166.167708000103,
+          "non_adapter_residual_ms": 119.47529199989731,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 54
+        }
+      ]
+    },
+    {
+      "session": "F1-task-5-repeat-01",
+      "group": "F1",
+      "session_total_ms": 12525.898,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4080.5930000000003,
+          "adapter_ms": 3971.1944510004287,
+          "non_adapter_residual_ms": 109.39854899957163,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 21
+        },
+        {
+          "turn_total_ms": 4184.4349999999995,
+          "adapter_ms": 4064.7286349999376,
+          "non_adapter_residual_ms": 119.70636500006185,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4260.771,
+          "adapter_ms": 4151.269005999893,
+          "non_adapter_residual_ms": 109.5019940001066,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 26
+        }
+      ]
+    },
+    {
+      "session": "F1-task-5-repeat-02",
+      "group": "F1",
+      "session_total_ms": 13918.257000000001,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4068.9260000000004,
+          "adapter_ms": 3961.292491000222,
+          "non_adapter_residual_ms": 107.63350899977831,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 21
+        },
+        {
+          "turn_total_ms": 5594.049,
+          "adapter_ms": 5467.102529000385,
+          "non_adapter_residual_ms": 126.94647099961458,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 62
+        },
+        {
+          "turn_total_ms": 4255.1759999999995,
+          "adapter_ms": 4143.787731999964,
+          "non_adapter_residual_ms": 111.38826800003517,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 26
+        }
+      ]
+    },
+    {
+      "session": "F1-task-5-repeat-03",
+      "group": "F1",
+      "session_total_ms": 12513.313,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4038.2980000000002,
+          "adapter_ms": 3921.87325399982,
+          "non_adapter_residual_ms": 116.42474600018022,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 21
+        },
+        {
+          "turn_total_ms": 4178.748,
+          "adapter_ms": 4069.9966749998566,
+          "non_adapter_residual_ms": 108.75132500014297,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4296.160000000001,
+          "adapter_ms": 4188.709878999816,
+          "non_adapter_residual_ms": 107.45012100018448,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 26
+        }
+      ]
+    },
+    {
+      "session": "F1-task-5-repeat-04",
+      "group": "F1",
+      "session_total_ms": 14177.649000000001,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4069.3450000000003,
+          "adapter_ms": 3962.6543180002045,
+          "non_adapter_residual_ms": 106.69068199979574,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 21
+        },
+        {
+          "turn_total_ms": 5612.79,
+          "adapter_ms": 5483.579534,
+          "non_adapter_residual_ms": 129.21046599999954,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 63
+        },
+        {
+          "turn_total_ms": 4495.384999999999,
+          "adapter_ms": 4384.0132949999315,
+          "non_adapter_residual_ms": 111.37170500006778,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 32
+        }
+      ]
+    },
+    {
+      "session": "F1-task-5-repeat-05",
+      "group": "F1",
+      "session_total_ms": 12445.08,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4066.4049999999997,
+          "adapter_ms": 3945.192589999806,
+          "non_adapter_residual_ms": 121.21241000019381,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 21
+        },
+        {
+          "turn_total_ms": 4185.8820000000005,
+          "adapter_ms": 4077.8076799997507,
+          "non_adapter_residual_ms": 108.07432000024983,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4192.685,
+          "adapter_ms": 4089.070548000109,
+          "non_adapter_residual_ms": 103.61445199989157,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 26
+        }
+      ]
+    },
+    {
+      "session": "F1-task-5-repeat-06",
+      "group": "F1",
+      "session_total_ms": 12427.568000000001,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4058.2390000000005,
+          "adapter_ms": 3944.0845580002133,
+          "non_adapter_residual_ms": 114.1544419997872,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 21
+        },
+        {
+          "turn_total_ms": 4178.7210000000005,
+          "adapter_ms": 4076.4025630001015,
+          "non_adapter_residual_ms": 102.31843699989895,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 24
+        },
+        {
+          "turn_total_ms": 4190.492,
+          "adapter_ms": 4086.077044999911,
+          "non_adapter_residual_ms": 104.41495500008932,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 26
+        }
+      ]
+    },
+    {
+      "session": "F1-task-5-repeat-07",
+      "group": "F1",
+      "session_total_ms": 21324.929,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4076.3959999999997,
+          "adapter_ms": 3964.7365159999026,
+          "non_adapter_residual_ms": 111.65948400009711,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 21
+        },
+        {
+          "turn_total_ms": 11282.809000000001,
+          "adapter_ms": 11157.179310999709,
+          "non_adapter_residual_ms": 125.62968900029227,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 61
+        },
+        {
+          "turn_total_ms": 5965.603,
+          "adapter_ms": 5851.894182000251,
+          "non_adapter_residual_ms": 113.70881799974904,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 35
+        }
+      ]
+    },
+    {
+      "session": "F1-task-5-repeat-08",
+      "group": "F1",
+      "session_total_ms": 39556.423,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4330.834000000001,
+          "adapter_ms": 4205.598103999819,
+          "non_adapter_residual_ms": 125.23589600018204,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 21
+        },
+        {
+          "turn_total_ms": 14158.166,
+          "adapter_ms": 13936.333433000073,
+          "non_adapter_residual_ms": 221.8325669999267,
+          "tool": "invalid",
+          "tool_error": true,
+          "completion_tokens": 256
+        },
+        {
+          "turn_total_ms": 10597.768,
+          "adapter_ms": 10409.20089600013,
+          "non_adapter_residual_ms": 188.5671039998706,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 184
+        },
+        {
+          "turn_total_ms": 10469.385,
+          "adapter_ms": 10290.421617999982,
+          "non_adapter_residual_ms": 178.9633820000181,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 163
+        }
+      ]
+    },
+    {
+      "session": "F1-task-5-repeat-09",
+      "group": "F1",
+      "session_total_ms": 13555.294,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4181.363,
+          "adapter_ms": 4061.4508799999385,
+          "non_adapter_residual_ms": 119.9121200000618,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 17
+        },
+        {
+          "turn_total_ms": 4260.173,
+          "adapter_ms": 4142.221663999862,
+          "non_adapter_residual_ms": 117.95133600013742,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 20
+        },
+        {
+          "turn_total_ms": 5113.5599999999995,
+          "adapter_ms": 4995.9373670003515,
+          "non_adapter_residual_ms": 117.62263299964798,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 25
+        }
+      ]
+    },
+    {
+      "session": "F1-task-5-repeat-10",
+      "group": "F1",
+      "session_total_ms": 17886.668,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4198.43,
+          "adapter_ms": 4081.218321000051,
+          "non_adapter_residual_ms": 117.21167899994907,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 21
+        },
+        {
+          "turn_total_ms": 7081.281,
+          "adapter_ms": 6951.703710000402,
+          "non_adapter_residual_ms": 129.57728999959818,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 62
+        },
+        {
+          "turn_total_ms": 6606.749,
+          "adapter_ms": 6485.410197999954,
+          "non_adapter_residual_ms": 121.33880200004569,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 31
+        }
+      ]
+    },
+    {
+      "session": "F2-task-1-repeat-01",
+      "group": "F2",
+      "session_total_ms": 10693.454,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1739.1499999999999,
+          "adapter_ms": 1718.4185870000874,
+          "non_adapter_residual_ms": 20.731412999912436,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 58
+        },
+        {
+          "turn_total_ms": 2785.5099999999998,
+          "adapter_ms": 2762.9608869997355,
+          "non_adapter_residual_ms": 22.549113000264242,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 62
+        },
+        {
+          "turn_total_ms": 1359.218,
+          "adapter_ms": 1339.3459670000993,
+          "non_adapter_residual_ms": 19.87203299990074,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 44
+        },
+        {
+          "turn_total_ms": 1361.783,
+          "adapter_ms": 1341.6813680000814,
+          "non_adapter_residual_ms": 20.10163199991848,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 44
+        },
+        {
+          "turn_total_ms": 2103.3970000000004,
+          "adapter_ms": 2081.216324000252,
+          "non_adapter_residual_ms": 22.180675999748473,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 44
+        },
+        {
+          "turn_total_ms": 1344.1879999999999,
+          "adapter_ms": 1325.4323779997321,
+          "non_adapter_residual_ms": 18.75562200026775,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 43
+        }
+      ]
+    },
+    {
+      "session": "F2-task-1-repeat-02",
+      "group": "F2",
+      "session_total_ms": 13497.528,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1729.542,
+          "adapter_ms": 1709.5866489999025,
+          "non_adapter_residual_ms": 19.95535100009738,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 58
+        },
+        {
+          "turn_total_ms": 2694.815,
+          "adapter_ms": 2672.1377620001476,
+          "non_adapter_residual_ms": 22.677237999852423,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 63
+        },
+        {
+          "turn_total_ms": 2263.1,
+          "adapter_ms": 2240.547878000143,
+          "non_adapter_residual_ms": 22.55212199985681,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 69
+        },
+        {
+          "turn_total_ms": 2289.853,
+          "adapter_ms": 2267.078397000205,
+          "non_adapter_residual_ms": 22.774602999795206,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 69
+        },
+        {
+          "turn_total_ms": 2520.2619999999997,
+          "adapter_ms": 2498.8923900000373,
+          "non_adapter_residual_ms": 21.36960999996245,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 58
+        },
+        {
+          "turn_total_ms": 1999.761,
+          "adapter_ms": 1977.3412300000928,
+          "non_adapter_residual_ms": 22.419769999907203,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 62
+        }
+      ]
+    },
+    {
+      "session": "F2-task-1-repeat-03",
+      "group": "F2",
+      "session_total_ms": 8823.297,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1614.133,
+          "adapter_ms": 1593.5581690000618,
+          "non_adapter_residual_ms": 20.574830999938285,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 60
+        },
+        {
+          "turn_total_ms": 2565.39,
+          "adapter_ms": 2543.871373999991,
+          "non_adapter_residual_ms": 21.51862600000868,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 72
+        },
+        {
+          "turn_total_ms": 1686.327,
+          "adapter_ms": 1667.0838979998734,
+          "non_adapter_residual_ms": 19.243102000126555,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 64
+        },
+        {
+          "turn_total_ms": 1252.139,
+          "adapter_ms": 1234.062836999783,
+          "non_adapter_residual_ms": 18.076163000216866,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1705.1419999999998,
+          "adapter_ms": 1684.759003000181,
+          "non_adapter_residual_ms": 20.382996999818715,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 64
+        }
+      ]
+    },
+    {
+      "session": "F2-task-1-repeat-04",
+      "group": "F2",
+      "session_total_ms": 14057.561,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 2566.869,
+          "adapter_ms": 2546.518646000095,
+          "non_adapter_residual_ms": 20.35035399990511,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 60
+        },
+        {
+          "turn_total_ms": 2103.571,
+          "adapter_ms": 2082.74921300017,
+          "non_adapter_residual_ms": 20.821786999829783,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 65
+        },
+        {
+          "turn_total_ms": 2270.538,
+          "adapter_ms": 2248.0562209998425,
+          "non_adapter_residual_ms": 22.48177900015753,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 69
+        },
+        {
+          "turn_total_ms": 3049.964,
+          "adapter_ms": 3026.1547029999747,
+          "non_adapter_residual_ms": 23.809297000025254,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 69
+        },
+        {
+          "turn_total_ms": 1873.8300000000002,
+          "adapter_ms": 1852.451285999905,
+          "non_adapter_residual_ms": 21.378714000095215,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 60
+        },
+        {
+          "turn_total_ms": 2192.5910000000003,
+          "adapter_ms": 2171.5276549998634,
+          "non_adapter_residual_ms": 21.063345000136906,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 68
+        }
+      ]
+    },
+    {
+      "session": "F2-task-1-repeat-05",
+      "group": "F2",
+      "session_total_ms": 9652.401,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 2508.608,
+          "adapter_ms": 2486.1462329999995,
+          "non_adapter_residual_ms": 22.46176700000069,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 58
+        },
+        {
+          "turn_total_ms": 1831.6319999999998,
+          "adapter_ms": 1810.776220000207,
+          "non_adapter_residual_ms": 20.85577999979273,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 58
+        },
+        {
+          "turn_total_ms": 993.379,
+          "adapter_ms": 971.0818370003835,
+          "non_adapter_residual_ms": 22.29716299961649,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 30
+        },
+        {
+          "turn_total_ms": 2513.868,
+          "adapter_ms": 2493.146753000019,
+          "non_adapter_residual_ms": 20.72124699998085,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 58
+        },
+        {
+          "turn_total_ms": 1804.7340000000002,
+          "adapter_ms": 1784.206112999982,
+          "non_adapter_residual_ms": 20.527887000018154,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 57
+        }
+      ]
+    },
+    {
+      "session": "F2-task-1-repeat-06",
+      "group": "F2",
+      "session_total_ms": 11313.344000000001,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1787.114,
+          "adapter_ms": 1765.6882309997854,
+          "non_adapter_residual_ms": 21.425769000214586,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 61
+        },
+        {
+          "turn_total_ms": 1231.038,
+          "adapter_ms": 1211.0864850001235,
+          "non_adapter_residual_ms": 19.95151499987651,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 44
+        },
+        {
+          "turn_total_ms": 2398.808,
+          "adapter_ms": 2378.4028860000035,
+          "non_adapter_residual_ms": 20.4051139999965,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 63
+        },
+        {
+          "turn_total_ms": 1721.8880000000001,
+          "adapter_ms": 1699.8083759999645,
+          "non_adapter_residual_ms": 22.079624000035665,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 64
+        },
+        {
+          "turn_total_ms": 1720.555,
+          "adapter_ms": 1699.713943000006,
+          "non_adapter_residual_ms": 20.841056999993953,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 64
+        },
+        {
+          "turn_total_ms": 2453.725,
+          "adapter_ms": 2432.987105000393,
+          "non_adapter_residual_ms": 20.73789499960685,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 63
+        }
+      ]
+    },
+    {
+      "session": "F2-task-1-repeat-07",
+      "group": "F2",
+      "session_total_ms": 8147.525999999999,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1722.5040000000001,
+          "adapter_ms": 1701.7543249999108,
+          "non_adapter_residual_ms": 20.749675000089383,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 58
+        },
+        {
+          "turn_total_ms": 1081.416,
+          "adapter_ms": 1063.3481549998578,
+          "non_adapter_residual_ms": 18.067845000142142,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 36
+        },
+        {
+          "turn_total_ms": 2307.4539999999997,
+          "adapter_ms": 2287.8351680001288,
+          "non_adapter_residual_ms": 19.618831999870963,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 57
+        },
+        {
+          "turn_total_ms": 1382.693,
+          "adapter_ms": 1361.7805429998953,
+          "non_adapter_residual_ms": 20.912457000104723,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 44
+        },
+        {
+          "turn_total_ms": 1653.296,
+          "adapter_ms": 1632.0348189997276,
+          "non_adapter_residual_ms": 21.261181000272472,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 61
+        }
+      ]
+    },
+    {
+      "session": "F2-task-1-repeat-08",
+      "group": "F2",
+      "session_total_ms": 12029.702000000001,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 2563.093,
+          "adapter_ms": 2541.2000060000537,
+          "non_adapter_residual_ms": 21.892993999946157,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 65
+        },
+        {
+          "turn_total_ms": 2092.1349999999998,
+          "adapter_ms": 2069.9522849999994,
+          "non_adapter_residual_ms": 22.18271500000037,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 79
+        },
+        {
+          "turn_total_ms": 1639.9779999999998,
+          "adapter_ms": 1619.581795999693,
+          "non_adapter_residual_ms": 20.396204000306852,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 61
+        },
+        {
+          "turn_total_ms": 2416.794,
+          "adapter_ms": 2394.39712300009,
+          "non_adapter_residual_ms": 22.39687699991009,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 61
+        },
+        {
+          "turn_total_ms": 1653.175,
+          "adapter_ms": 1632.598587999837,
+          "non_adapter_residual_ms": 20.576412000162918,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 61
+        },
+        {
+          "turn_total_ms": 1664.303,
+          "adapter_ms": 1643.5177209996255,
+          "non_adapter_residual_ms": 20.785279000374658,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 60
+        }
+      ]
+    },
+    {
+      "session": "F2-task-1-repeat-09",
+      "group": "F2",
+      "session_total_ms": 8112.102,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1195.509,
+          "adapter_ms": 1173.609494000175,
+          "non_adapter_residual_ms": 21.899505999825124,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1881.441,
+          "adapter_ms": 1866.4674530000411,
+          "non_adapter_residual_ms": 14.973546999958899,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 40
+        },
+        {
+          "turn_total_ms": 1582.551,
+          "adapter_ms": 1561.0511750001024,
+          "non_adapter_residual_ms": 21.499824999897555,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 58
+        },
+        {
+          "turn_total_ms": 1008.9920000000001,
+          "adapter_ms": 989.9157199997717,
+          "non_adapter_residual_ms": 19.076280000228394,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 30
+        },
+        {
+          "turn_total_ms": 2443.469,
+          "adapter_ms": 2422.0527079996828,
+          "non_adapter_residual_ms": 21.4162920003173,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 63
+        }
+      ]
+    },
+    {
+      "session": "F2-task-1-repeat-10",
+      "group": "F2",
+      "session_total_ms": 9088.785,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1121.3770000000002,
+          "adapter_ms": 1101.0829349997948,
+          "non_adapter_residual_ms": 20.294065000205364,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 38
+        },
+        {
+          "turn_total_ms": 1182.3600000000001,
+          "adapter_ms": 1163.2428579996485,
+          "non_adapter_residual_ms": 19.117142000351578,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 2334.029,
+          "adapter_ms": 2314.5644430001084,
+          "non_adapter_residual_ms": 19.464556999891556,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 59
+        },
+        {
+          "turn_total_ms": 993.426,
+          "adapter_ms": 979.3262110001706,
+          "non_adapter_residual_ms": 14.099788999829457,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 30
+        },
+        {
+          "turn_total_ms": 996.7009999999999,
+          "adapter_ms": 978.3600659998228,
+          "non_adapter_residual_ms": 18.34093400017707,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 30
+        },
+        {
+          "turn_total_ms": 2460.701,
+          "adapter_ms": 2440.0182389999827,
+          "non_adapter_residual_ms": 20.682761000017308,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 63
+        }
+      ]
+    },
+    {
+      "session": "F2-task-2-repeat-01",
+      "group": "F2",
+      "session_total_ms": 18468.457000000002,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 2770.721,
+          "adapter_ms": 2748.281220000081,
+          "non_adapter_residual_ms": 22.43977999991921,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 108
+        },
+        {
+          "turn_total_ms": 2755.023,
+          "adapter_ms": 2731.0335010001836,
+          "non_adapter_residual_ms": 23.989498999816533,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 107
+        },
+        {
+          "turn_total_ms": 3071.654,
+          "adapter_ms": 3046.7205800000556,
+          "non_adapter_residual_ms": 24.933419999944363,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 120
+        },
+        {
+          "turn_total_ms": 3791.671,
+          "adapter_ms": 3767.64410099986,
+          "non_adapter_residual_ms": 24.02689900014002,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 120
+        },
+        {
+          "turn_total_ms": 3065.3109999999997,
+          "adapter_ms": 3040.8666240000457,
+          "non_adapter_residual_ms": 24.44437599995399,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 120
+        },
+        {
+          "turn_total_ms": 3013.876,
+          "adapter_ms": 2990.46031700027,
+          "non_adapter_residual_ms": 23.415682999730052,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 117
+        }
+      ]
+    },
+    {
+      "session": "F2-task-2-repeat-02",
+      "group": "F2",
+      "session_total_ms": 24134.875,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 3400.751,
+          "adapter_ms": 3378.0780269999013,
+          "non_adapter_residual_ms": 22.672973000098864,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 103
+        },
+        {
+          "turn_total_ms": 2681.58,
+          "adapter_ms": 2656.462849000036,
+          "non_adapter_residual_ms": 25.117150999963997,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 103
+        },
+        {
+          "turn_total_ms": 4352.464999999999,
+          "adapter_ms": 4326.129737999963,
+          "non_adapter_residual_ms": 26.335262000035982,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 173
+        },
+        {
+          "turn_total_ms": 5059.948,
+          "adapter_ms": 5031.958704999852,
+          "non_adapter_residual_ms": 27.98929500014856,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 173
+        },
+        {
+          "turn_total_ms": 4347.540999999999,
+          "adapter_ms": 4320.599671000309,
+          "non_adapter_residual_ms": 26.941328999690086,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 173
+        },
+        {
+          "turn_total_ms": 4292.379000000001,
+          "adapter_ms": 4265.564094999718,
+          "non_adapter_residual_ms": 26.814905000283034,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 169
+        }
+      ]
+    },
+    {
+      "session": "F2-task-2-repeat-03",
+      "group": "F2",
+      "session_total_ms": 17676.600000000002,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 3432.672,
+          "adapter_ms": 3408.339457999773,
+          "non_adapter_residual_ms": 24.332542000227022,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 104
+        },
+        {
+          "turn_total_ms": 2700.164,
+          "adapter_ms": 2675.8246960002907,
+          "non_adapter_residual_ms": 24.3393039997095,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 104
+        },
+        {
+          "turn_total_ms": 2709.6110000000003,
+          "adapter_ms": 2686.1627849998513,
+          "non_adapter_residual_ms": 23.448215000149048,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 104
+        },
+        {
+          "turn_total_ms": 3495.232,
+          "adapter_ms": 3471.608431000277,
+          "non_adapter_residual_ms": 23.62356899972292,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 104
+        },
+        {
+          "turn_total_ms": 2587.3590000000004,
+          "adapter_ms": 2565.5069299996285,
+          "non_adapter_residual_ms": 21.852070000371896,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 83
+        },
+        {
+          "turn_total_ms": 2751.346,
+          "adapter_ms": 2728.415170000062,
+          "non_adapter_residual_ms": 22.93082999993794,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 105
+        }
+      ]
+    },
+    {
+      "session": "F2-task-2-repeat-04",
+      "group": "F2",
+      "session_total_ms": 17115.369000000002,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 2687.253,
+          "adapter_ms": 2664.78146999998,
+          "non_adapter_residual_ms": 22.471530000020266,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 104
+        },
+        {
+          "turn_total_ms": 3447.0,
+          "adapter_ms": 3423.316467999939,
+          "non_adapter_residual_ms": 23.68353200006095,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 104
+        },
+        {
+          "turn_total_ms": 2574.769,
+          "adapter_ms": 2551.852894000149,
+          "non_adapter_residual_ms": 22.91610599985097,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 90
+        },
+        {
+          "turn_total_ms": 2428.172,
+          "adapter_ms": 2405.827039000087,
+          "non_adapter_residual_ms": 22.344960999912928,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 75
+        },
+        {
+          "turn_total_ms": 3457.434,
+          "adapter_ms": 3433.5593649998373,
+          "non_adapter_residual_ms": 23.874635000162925,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 104
+        },
+        {
+          "turn_total_ms": 2520.543,
+          "adapter_ms": 2496.8035429997144,
+          "non_adapter_residual_ms": 23.73945700028571,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 86
+        }
+      ]
+    },
+    {
+      "session": "F2-task-2-repeat-05",
+      "group": "F2",
+      "session_total_ms": 17629.563000000002,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 2620.39,
+          "adapter_ms": 2595.990568000161,
+          "non_adapter_residual_ms": 24.399431999838725,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 100
+        },
+        {
+          "turn_total_ms": 3365.3979999999997,
+          "adapter_ms": 3342.5966159998097,
+          "non_adapter_residual_ms": 22.801384000189955,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 99
+        },
+        {
+          "turn_total_ms": 2720.507,
+          "adapter_ms": 2697.1478839996053,
+          "non_adapter_residual_ms": 23.359116000394806,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 105
+        },
+        {
+          "turn_total_ms": 2740.509,
+          "adapter_ms": 2715.756607000003,
+          "non_adapter_residual_ms": 24.752392999997028,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 105
+        },
+        {
+          "turn_total_ms": 3496.723,
+          "adapter_ms": 3472.6664370000435,
+          "non_adapter_residual_ms": 24.05656299995644,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 105
+        },
+        {
+          "turn_total_ms": 2685.837,
+          "adapter_ms": 2663.1318360000478,
+          "non_adapter_residual_ms": 22.70516399995222,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 102
+        }
+      ]
+    },
+    {
+      "session": "F2-task-2-repeat-06",
+      "group": "F2",
+      "session_total_ms": 12878.412,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 2417.708,
+          "adapter_ms": 2395.7787870003813,
+          "non_adapter_residual_ms": 21.929212999618812,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 91
+        },
+        {
+          "turn_total_ms": 3167.7200000000003,
+          "adapter_ms": 3145.400867999797,
+          "non_adapter_residual_ms": 22.319132000203354,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 90
+        },
+        {
+          "turn_total_ms": 1947.499,
+          "adapter_ms": 1925.2486069999577,
+          "non_adapter_residual_ms": 22.250393000042322,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 71
+        },
+        {
+          "turn_total_ms": 1677.397,
+          "adapter_ms": 1655.8820609998293,
+          "non_adapter_residual_ms": 21.51493900017067,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 62
+        },
+        {
+          "turn_total_ms": 1497.16,
+          "adapter_ms": 1475.8600459999798,
+          "non_adapter_residual_ms": 21.299954000020307,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 53
+        },
+        {
+          "turn_total_ms": 2170.721,
+          "adapter_ms": 2150.0140250000186,
+          "non_adapter_residual_ms": 20.706974999981412,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 49
+        }
+      ]
+    },
+    {
+      "session": "F2-task-2-repeat-07",
+      "group": "F2",
+      "session_total_ms": 7661.476000000001,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 2850.109,
+          "adapter_ms": 2827.297859000282,
+          "non_adapter_residual_ms": 22.811140999717736,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 110
+        },
+        {
+          "turn_total_ms": 2813.707,
+          "adapter_ms": 2789.7365059998265,
+          "non_adapter_residual_ms": 23.970494000173403,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 109
+        },
+        {
+          "turn_total_ms": 1997.549,
+          "adapter_ms": 1978.3892750001542,
+          "non_adapter_residual_ms": 19.15972499984582,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 42
+        }
+      ]
+    },
+    {
+      "session": "F2-task-2-repeat-08",
+      "group": "F2",
+      "session_total_ms": 21200.634000000002,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 3478.364,
+          "adapter_ms": 3453.2672089999323,
+          "non_adapter_residual_ms": 25.096791000067697,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 143
+        },
+        {
+          "turn_total_ms": 3486.9150000000004,
+          "adapter_ms": 3461.1200959998314,
+          "non_adapter_residual_ms": 25.794904000169026,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 142
+        },
+        {
+          "turn_total_ms": 4259.604,
+          "adapter_ms": 4233.548883999902,
+          "non_adapter_residual_ms": 26.05511600009868,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 144
+        },
+        {
+          "turn_total_ms": 3560.051,
+          "adapter_ms": 3534.0327040003103,
+          "non_adapter_residual_ms": 26.0182959996896,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 144
+        },
+        {
+          "turn_total_ms": 1787.652,
+          "adapter_ms": 1765.7640430002175,
+          "non_adapter_residual_ms": 21.887956999782546,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 66
+        },
+        {
+          "turn_total_ms": 4627.837,
+          "adapter_ms": 4602.083248999861,
+          "non_adapter_residual_ms": 25.753751000139346,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 157
+        }
+      ]
+    },
+    {
+      "session": "F2-task-2-repeat-09",
+      "group": "F2",
+      "session_total_ms": 15831.45,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 3232.332,
+          "adapter_ms": 3207.4785230001908,
+          "non_adapter_residual_ms": 24.853476999809118,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 134
+        },
+        {
+          "turn_total_ms": 3121.848,
+          "adapter_ms": 3096.2853980004184,
+          "non_adapter_residual_ms": 25.562601999581602,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 128
+        },
+        {
+          "turn_total_ms": 3724.863,
+          "adapter_ms": 3699.501329999748,
+          "non_adapter_residual_ms": 25.361670000251706,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 125
+        },
+        {
+          "turn_total_ms": 1210.476,
+          "adapter_ms": 1196.3139539998338,
+          "non_adapter_residual_ms": 14.162046000166356,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 2159.92,
+          "adapter_ms": 2139.2437419999624,
+          "non_adapter_residual_ms": 20.676258000037706,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 85
+        },
+        {
+          "turn_total_ms": 2381.812,
+          "adapter_ms": 2359.359406999829,
+          "non_adapter_residual_ms": 22.452593000170964,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 95
+        }
+      ]
+    },
+    {
+      "session": "F2-task-2-repeat-10",
+      "group": "F2",
+      "session_total_ms": 18474.668,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 3484.0170000000003,
+          "adapter_ms": 3460.402551000243,
+          "non_adapter_residual_ms": 23.614448999757315,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 110
+        },
+        {
+          "turn_total_ms": 2746.996,
+          "adapter_ms": 2723.238369000228,
+          "non_adapter_residual_ms": 23.75763099977212,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 110
+        },
+        {
+          "turn_total_ms": 2868.236,
+          "adapter_ms": 2844.6291579998615,
+          "non_adapter_residual_ms": 23.606842000138386,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 112
+        },
+        {
+          "turn_total_ms": 3623.262,
+          "adapter_ms": 3599.5390339999176,
+          "non_adapter_residual_ms": 23.72296600008258,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 112
+        },
+        {
+          "turn_total_ms": 2903.597,
+          "adapter_ms": 2879.4050700003027,
+          "non_adapter_residual_ms": 24.19192999969755,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 112
+        },
+        {
+          "turn_total_ms": 2848.363,
+          "adapter_ms": 2823.64235499972,
+          "non_adapter_residual_ms": 24.72064500028,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 108
+        }
+      ]
+    },
+    {
+      "session": "F2-task-3-repeat-01",
+      "group": "F2",
+      "session_total_ms": 9115.439,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1922.7099999999998,
+          "adapter_ms": 1904.91255500001,
+          "non_adapter_residual_ms": 17.79744499998992,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 40
+        },
+        {
+          "turn_total_ms": 1192.256,
+          "adapter_ms": 1171.3062190001438,
+          "non_adapter_residual_ms": 20.94978099985633,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1333.421,
+          "adapter_ms": 1312.1097510002073,
+          "non_adapter_residual_ms": 21.311248999792724,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 46
+        },
+        {
+          "turn_total_ms": 2066.451,
+          "adapter_ms": 2046.3046320001013,
+          "non_adapter_residual_ms": 20.146367999898757,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 46
+        },
+        {
+          "turn_total_ms": 1346.796,
+          "adapter_ms": 1325.4722499996205,
+          "non_adapter_residual_ms": 21.323750000379505,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 46
+        },
+        {
+          "turn_total_ms": 1253.628,
+          "adapter_ms": 1233.2197310001902,
+          "non_adapter_residual_ms": 20.408268999809707,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 42
+        }
+      ]
+    },
+    {
+      "session": "F2-task-3-repeat-02",
+      "group": "F2",
+      "session_total_ms": 9646.337000000001,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1189.6789999999999,
+          "adapter_ms": 1171.144201000061,
+          "non_adapter_residual_ms": 18.534798999938857,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1938.348,
+          "adapter_ms": 1919.6436610000092,
+          "non_adapter_residual_ms": 18.704338999990796,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1390.4399999999998,
+          "adapter_ms": 1371.1628299997756,
+          "non_adapter_residual_ms": 19.27717000022426,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 49
+        },
+        {
+          "turn_total_ms": 1397.9660000000001,
+          "adapter_ms": 1376.345700999991,
+          "non_adapter_residual_ms": 21.620299000009027,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 49
+        },
+        {
+          "turn_total_ms": 2176.0640000000003,
+          "adapter_ms": 2152.3922030000904,
+          "non_adapter_residual_ms": 23.67179699990993,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 49
+        },
+        {
+          "turn_total_ms": 1553.648,
+          "adapter_ms": 1532.755570000063,
+          "non_adapter_residual_ms": 20.892429999936894,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 58
+        }
+      ]
+    },
+    {
+      "session": "F2-task-3-repeat-03",
+      "group": "F2",
+      "session_total_ms": 5648.716,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1206.034,
+          "adapter_ms": 1185.3467529999762,
+          "non_adapter_residual_ms": 20.687247000023945,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1924.199,
+          "adapter_ms": 1905.99920700015,
+          "non_adapter_residual_ms": 18.19979299985016,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1281.5559999999998,
+          "adapter_ms": 1261.024129999896,
+          "non_adapter_residual_ms": 20.53187000010371,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 44
+        },
+        {
+          "turn_total_ms": 1236.798,
+          "adapter_ms": 1216.3862089996655,
+          "non_adapter_residual_ms": 20.41179100033446,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 41
+        }
+      ]
+    },
+    {
+      "session": "F2-task-3-repeat-04",
+      "group": "F2",
+      "session_total_ms": 6561.294,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1960.352,
+          "adapter_ms": 1939.1709810001885,
+          "non_adapter_residual_ms": 21.181018999811613,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1185.56,
+          "adapter_ms": 1166.597088999879,
+          "non_adapter_residual_ms": 18.96291100012104,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1389.309,
+          "adapter_ms": 1366.1726390000695,
+          "non_adapter_residual_ms": 23.136360999930503,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 48
+        },
+        {
+          "turn_total_ms": 2025.925,
+          "adapter_ms": 2004.1549759998816,
+          "non_adapter_residual_ms": 21.770024000118383,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 44
+        }
+      ]
+    },
+    {
+      "session": "F2-task-3-repeat-05",
+      "group": "F2",
+      "session_total_ms": 3634.623,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1193.249,
+          "adapter_ms": 1174.82189500015,
+          "non_adapter_residual_ms": 18.427104999849917,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1200.359,
+          "adapter_ms": 1177.5991439999416,
+          "non_adapter_residual_ms": 22.759856000058335,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1240.9060000000002,
+          "adapter_ms": 1221.7175319997295,
+          "non_adapter_residual_ms": 19.188468000270632,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 42
+        }
+      ]
+    },
+    {
+      "session": "F2-task-3-repeat-06",
+      "group": "F2",
+      "session_total_ms": 8708.751,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1955.006,
+          "adapter_ms": 1932.5587369999084,
+          "non_adapter_residual_ms": 22.447263000091652,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1117.154,
+          "adapter_ms": 1098.1651039996905,
+          "non_adapter_residual_ms": 18.988896000309524,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 38
+        },
+        {
+          "turn_total_ms": 1189.897,
+          "adapter_ms": 1169.4633489996704,
+          "non_adapter_residual_ms": 20.43365100032952,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1875.081,
+          "adapter_ms": 1852.6144299999032,
+          "non_adapter_residual_ms": 22.46657000009668,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 38
+        },
+        {
+          "turn_total_ms": 911.5450000000001,
+          "adapter_ms": 898.9262439999948,
+          "non_adapter_residual_ms": 12.618756000005305,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 26
+        },
+        {
+          "turn_total_ms": 1659.875,
+          "adapter_ms": 1638.170541999898,
+          "non_adapter_residual_ms": 21.704458000102022,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 61
+        }
+      ]
+    },
+    {
+      "session": "F2-task-3-repeat-07",
+      "group": "F2",
+      "session_total_ms": 4618.129,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1938.9769999999999,
+          "adapter_ms": 1920.6639220001307,
+          "non_adapter_residual_ms": 18.313077999869165,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1197.7169999999999,
+          "adapter_ms": 1177.6414809996822,
+          "non_adapter_residual_ms": 20.075519000317627,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1481.337,
+          "adapter_ms": 1461.114580999947,
+          "non_adapter_residual_ms": 20.222419000052923,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 56
+        }
+      ]
+    },
+    {
+      "session": "F2-task-3-repeat-08",
+      "group": "F2",
+      "session_total_ms": 5627.077,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1925.21,
+          "adapter_ms": 1903.0966169998464,
+          "non_adapter_residual_ms": 22.11338300015359,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1201.5629999999999,
+          "adapter_ms": 1178.6329139999907,
+          "non_adapter_residual_ms": 22.93008600000917,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1295.559,
+          "adapter_ms": 1275.3897190000316,
+          "non_adapter_residual_ms": 20.16928099996835,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 44
+        },
+        {
+          "turn_total_ms": 1204.608,
+          "adapter_ms": 1183.7147969999933,
+          "non_adapter_residual_ms": 20.89320300000668,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 40
+        }
+      ]
+    },
+    {
+      "session": "F2-task-3-repeat-09",
+      "group": "F2",
+      "session_total_ms": 4651.481000000001,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1944.703,
+          "adapter_ms": 1925.3757930000575,
+          "non_adapter_residual_ms": 19.32720699994252,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1202.829,
+          "adapter_ms": 1182.1151830004055,
+          "non_adapter_residual_ms": 20.713816999594428,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1503.837,
+          "adapter_ms": 1483.4493940002176,
+          "non_adapter_residual_ms": 20.38760599978241,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 57
+        }
+      ]
+    },
+    {
+      "session": "F2-task-3-repeat-10",
+      "group": "F2",
+      "session_total_ms": 9619.12,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1950.7250000000001,
+          "adapter_ms": 1931.783321000239,
+          "non_adapter_residual_ms": 18.941678999761052,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1187.809,
+          "adapter_ms": 1167.7014080000845,
+          "non_adapter_residual_ms": 20.107591999915485,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1201.633,
+          "adapter_ms": 1178.5262920002424,
+          "non_adapter_residual_ms": 23.106707999757646,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 2439.5820000000003,
+          "adapter_ms": 2418.9004609997937,
+          "non_adapter_residual_ms": 20.681539000206612,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 62
+        },
+        {
+          "turn_total_ms": 1013.939,
+          "adapter_ms": 993.4319120002328,
+          "non_adapter_residual_ms": 20.507087999767123,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 30
+        },
+        {
+          "turn_total_ms": 1825.2440000000001,
+          "adapter_ms": 1804.555708999942,
+          "non_adapter_residual_ms": 20.688291000058143,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 71
+        }
+      ]
+    },
+    {
+      "session": "F2-task-4-repeat-01",
+      "group": "F2",
+      "session_total_ms": 9399.817000000001,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1922.51,
+          "adapter_ms": 1901.202259999991,
+          "non_adapter_residual_ms": 21.307740000009062,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1186.639,
+          "adapter_ms": 1169.146974999876,
+          "non_adapter_residual_ms": 17.49202500012393,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1498.4189999999999,
+          "adapter_ms": 1476.2924190004014,
+          "non_adapter_residual_ms": 22.126580999598445,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 56
+        },
+        {
+          "turn_total_ms": 1755.5179999999998,
+          "adapter_ms": 1734.3347370001538,
+          "non_adapter_residual_ms": 21.183262999845965,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 28
+        },
+        {
+          "turn_total_ms": 1363.777,
+          "adapter_ms": 1344.0127919998304,
+          "non_adapter_residual_ms": 19.764208000169674,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 47
+        },
+        {
+          "turn_total_ms": 1672.752,
+          "adapter_ms": 1650.6952810000257,
+          "non_adapter_residual_ms": 22.056718999974237,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 62
+        }
+      ]
+    },
+    {
+      "session": "F2-task-4-repeat-02",
+      "group": "F2",
+      "session_total_ms": 10877.637999999999,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1185.5,
+          "adapter_ms": 1164.7150250000777,
+          "non_adapter_residual_ms": 20.78497499992227,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 2121.591,
+          "adapter_ms": 2098.878974999934,
+          "non_adapter_residual_ms": 22.71202500006575,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 52
+        },
+        {
+          "turn_total_ms": 997.378,
+          "adapter_ms": 978.0445010001131,
+          "non_adapter_residual_ms": 19.333498999886956,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 30
+        },
+        {
+          "turn_total_ms": 1359.924,
+          "adapter_ms": 1338.3600880001723,
+          "non_adapter_residual_ms": 21.563911999827724,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 52
+        },
+        {
+          "turn_total_ms": 2537.3329999999996,
+          "adapter_ms": 2515.8577049996893,
+          "non_adapter_residual_ms": 21.475295000310325,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 63
+        },
+        {
+          "turn_total_ms": 2675.707,
+          "adapter_ms": 2652.684474000125,
+          "non_adapter_residual_ms": 23.022525999874688,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 97
+        }
+      ]
+    },
+    {
+      "session": "F2-task-4-repeat-03",
+      "group": "F2",
+      "session_total_ms": 10172.306,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1190.94,
+          "adapter_ms": 1170.1629610001874,
+          "non_adapter_residual_ms": 20.777038999812703,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1920.493,
+          "adapter_ms": 1899.184088000311,
+          "non_adapter_residual_ms": 21.308911999688917,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 40
+        },
+        {
+          "turn_total_ms": 1008.2660000000001,
+          "adapter_ms": 985.7534070001748,
+          "non_adapter_residual_ms": 22.5125929998253,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 30
+        },
+        {
+          "turn_total_ms": 1147.558,
+          "adapter_ms": 1127.052559999811,
+          "non_adapter_residual_ms": 20.505440000189083,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 40
+        },
+        {
+          "turn_total_ms": 2565.67,
+          "adapter_ms": 2543.464935999964,
+          "non_adapter_residual_ms": 22.205064000036145,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 63
+        },
+        {
+          "turn_total_ms": 2339.174,
+          "adapter_ms": 2315.1820940001926,
+          "non_adapter_residual_ms": 23.991905999807386,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 79
+        }
+      ]
+    },
+    {
+      "session": "F2-task-4-repeat-04",
+      "group": "F2",
+      "session_total_ms": 10519.211000000001,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1382.63,
+          "adapter_ms": 1361.7863159997796,
+          "non_adapter_residual_ms": 20.84368400022049,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 52
+        },
+        {
+          "turn_total_ms": 1532.571,
+          "adapter_ms": 1513.9334279997456,
+          "non_adapter_residual_ms": 18.637572000254295,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 60
+        },
+        {
+          "turn_total_ms": 1839.013,
+          "adapter_ms": 1817.2833899998295,
+          "non_adapter_residual_ms": 21.729610000170396,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 36
+        },
+        {
+          "turn_total_ms": 1668.681,
+          "adapter_ms": 1646.366191999732,
+          "non_adapter_residual_ms": 22.31480800026793,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 64
+        },
+        {
+          "turn_total_ms": 1129.393,
+          "adapter_ms": 1108.4531260003132,
+          "non_adapter_residual_ms": 20.939873999686824,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 36
+        },
+        {
+          "turn_total_ms": 2966.721,
+          "adapter_ms": 2944.425186999979,
+          "non_adapter_residual_ms": 22.2958130000211,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 87
+        }
+      ]
+    },
+    {
+      "session": "F2-task-4-repeat-05",
+      "group": "F2",
+      "session_total_ms": 8882.896999999999,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1197.6119999999999,
+          "adapter_ms": 1175.1074869998774,
+          "non_adapter_residual_ms": 22.504513000122415,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1211.156,
+          "adapter_ms": 1191.492312000264,
+          "non_adapter_residual_ms": 19.663687999735885,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1971.4279999999999,
+          "adapter_ms": 1952.895382999941,
+          "non_adapter_residual_ms": 18.532617000058963,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1006.5930000000001,
+          "adapter_ms": 985.1524810001138,
+          "non_adapter_residual_ms": 21.440518999886308,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 30
+        },
+        {
+          "turn_total_ms": 997.908,
+          "adapter_ms": 978.1659269997363,
+          "non_adapter_residual_ms": 19.74207300026376,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 30
+        },
+        {
+          "turn_total_ms": 2497.998,
+          "adapter_ms": 2476.0685340002055,
+          "non_adapter_residual_ms": 21.929465999794502,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 65
+        }
+      ]
+    },
+    {
+      "session": "F2-task-4-repeat-06",
+      "group": "F2",
+      "session_total_ms": 9110.29,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1323.6619999999998,
+          "adapter_ms": 1301.9965240000602,
+          "non_adapter_residual_ms": 21.665475999939645,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 48
+        },
+        {
+          "turn_total_ms": 1373.173,
+          "adapter_ms": 1352.3515050001151,
+          "non_adapter_residual_ms": 20.821494999884862,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 51
+        },
+        {
+          "turn_total_ms": 1899.888,
+          "adapter_ms": 1880.100979999952,
+          "non_adapter_residual_ms": 19.78702000004796,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 36
+        },
+        {
+          "turn_total_ms": 1709.055,
+          "adapter_ms": 1686.600116000136,
+          "non_adapter_residual_ms": 22.454883999864023,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 67
+        },
+        {
+          "turn_total_ms": 1172.592,
+          "adapter_ms": 1151.4670670003397,
+          "non_adapter_residual_ms": 21.12493299966036,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 38
+        },
+        {
+          "turn_total_ms": 1631.726,
+          "adapter_ms": 1610.509360999913,
+          "non_adapter_residual_ms": 21.21663900008707,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 60
+        }
+      ]
+    },
+    {
+      "session": "F2-task-4-repeat-07",
+      "group": "F2",
+      "session_total_ms": 12340.533000000001,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 4404.621,
+          "adapter_ms": 4379.158091000136,
+          "non_adapter_residual_ms": 25.46290899986434,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 162
+        },
+        {
+          "turn_total_ms": 1399.1499999999999,
+          "adapter_ms": 1380.1616559999275,
+          "non_adapter_residual_ms": 18.988344000072402,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 52
+        },
+        {
+          "turn_total_ms": 1220.4859999999999,
+          "adapter_ms": 1199.377087999892,
+          "non_adapter_residual_ms": 21.10891200010792,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 40
+        },
+        {
+          "turn_total_ms": 2126.673,
+          "adapter_ms": 2107.2537049999482,
+          "non_adapter_residual_ms": 19.419295000051534,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 48
+        },
+        {
+          "turn_total_ms": 1308.748,
+          "adapter_ms": 1287.888619000114,
+          "non_adapter_residual_ms": 20.85938099988607,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 44
+        },
+        {
+          "turn_total_ms": 1880.646,
+          "adapter_ms": 1857.8434519999973,
+          "non_adapter_residual_ms": 22.802548000002616,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 68
+        }
+      ]
+    },
+    {
+      "session": "F2-task-4-repeat-08",
+      "group": "F2",
+      "session_total_ms": 9073.940999999999,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1963.426,
+          "adapter_ms": 1943.322212000112,
+          "non_adapter_residual_ms": 20.103787999888027,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1132.318,
+          "adapter_ms": 1115.5677269998705,
+          "non_adapter_residual_ms": 16.750273000129482,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 40
+        },
+        {
+          "turn_total_ms": 1012.959,
+          "adapter_ms": 989.2553879999468,
+          "non_adapter_residual_ms": 23.703612000053113,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 30
+        },
+        {
+          "turn_total_ms": 2061.687,
+          "adapter_ms": 2039.8869229998127,
+          "non_adapter_residual_ms": 21.80007700018723,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 44
+        },
+        {
+          "turn_total_ms": 1019.574,
+          "adapter_ms": 997.7245609998135,
+          "non_adapter_residual_ms": 21.849439000186408,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 30
+        },
+        {
+          "turn_total_ms": 1883.777,
+          "adapter_ms": 1859.2087060001177,
+          "non_adapter_residual_ms": 24.56829399988237,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 72
+        }
+      ]
+    },
+    {
+      "session": "F2-task-4-repeat-09",
+      "group": "F2",
+      "session_total_ms": 8934.05,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1962.712,
+          "adapter_ms": 1940.2876150002157,
+          "non_adapter_residual_ms": 22.42438499978425,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1125.779,
+          "adapter_ms": 1104.7319949998382,
+          "non_adapter_residual_ms": 21.04700500016179,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 39
+        },
+        {
+          "turn_total_ms": 998.788,
+          "adapter_ms": 977.709164999851,
+          "non_adapter_residual_ms": 21.078835000148956,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 30
+        },
+        {
+          "turn_total_ms": 1141.742,
+          "adapter_ms": 1119.0050889999839,
+          "non_adapter_residual_ms": 22.736911000016107,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 39
+        },
+        {
+          "turn_total_ms": 2382.963,
+          "adapter_ms": 2359.9164920001385,
+          "non_adapter_residual_ms": 23.04650799986166,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 58
+        },
+        {
+          "turn_total_ms": 1321.858,
+          "adapter_ms": 1300.4959230001987,
+          "non_adapter_residual_ms": 21.362076999801275,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 45
+        }
+      ]
+    },
+    {
+      "session": "F2-task-4-repeat-10",
+      "group": "F2",
+      "session_total_ms": 10034.914999999999,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1203.3180000000002,
+          "adapter_ms": 1181.867911000154,
+          "non_adapter_residual_ms": 21.45008899984623,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 2115.108,
+          "adapter_ms": 2093.8546429997587,
+          "non_adapter_residual_ms": 21.25335700024152,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 52
+        },
+        {
+          "turn_total_ms": 1004.6330000000002,
+          "adapter_ms": 982.0443850003358,
+          "non_adapter_residual_ms": 22.5886149996644,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 30
+        },
+        {
+          "turn_total_ms": 1348.2620000000002,
+          "adapter_ms": 1327.2177919998285,
+          "non_adapter_residual_ms": 21.044208000171693,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 52
+        },
+        {
+          "turn_total_ms": 2568.255,
+          "adapter_ms": 2545.5681610001193,
+          "non_adapter_residual_ms": 22.68683899988082,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 63
+        },
+        {
+          "turn_total_ms": 1795.141,
+          "adapter_ms": 1772.6790699998674,
+          "non_adapter_residual_ms": 22.461930000132725,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 70
+        }
+      ]
+    },
+    {
+      "session": "F2-task-5-repeat-01",
+      "group": "F2",
+      "session_total_ms": 4008.224,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1116.186,
+          "adapter_ms": 1098.605105000388,
+          "non_adapter_residual_ms": 17.580894999611928,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 38
+        },
+        {
+          "turn_total_ms": 1771.1200000000001,
+          "adapter_ms": 1747.6303470002676,
+          "non_adapter_residual_ms": 23.48965299973247,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 30
+        },
+        {
+          "turn_total_ms": 1120.814,
+          "adapter_ms": 1100.6630219999352,
+          "non_adapter_residual_ms": 20.150978000064924,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 35
+        }
+      ]
+    },
+    {
+      "session": "F2-task-5-repeat-02",
+      "group": "F2",
+      "session_total_ms": 5170.264,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1117.395,
+          "adapter_ms": 1102.0104070003072,
+          "non_adapter_residual_ms": 15.384592999692813,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 38
+        },
+        {
+          "turn_total_ms": 1115.57,
+          "adapter_ms": 1093.2825620002404,
+          "non_adapter_residual_ms": 22.287437999759504,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 38
+        },
+        {
+          "turn_total_ms": 1752.601,
+          "adapter_ms": 1731.049548000101,
+          "non_adapter_residual_ms": 21.5514519998992,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 30
+        },
+        {
+          "turn_total_ms": 1184.572,
+          "adapter_ms": 1162.9597480000484,
+          "non_adapter_residual_ms": 21.612251999951468,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 38
+        }
+      ]
+    },
+    {
+      "session": "F2-task-5-repeat-03",
+      "group": "F2",
+      "session_total_ms": 5368.9349999999995,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1118.04,
+          "adapter_ms": 1096.8691719999697,
+          "non_adapter_residual_ms": 21.17082800003027,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 38
+        },
+        {
+          "turn_total_ms": 1862.023,
+          "adapter_ms": 1840.4856760002986,
+          "non_adapter_residual_ms": 21.537323999701357,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 38
+        },
+        {
+          "turn_total_ms": 1004.586,
+          "adapter_ms": 983.3065160000842,
+          "non_adapter_residual_ms": 21.279483999915783,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 30
+        },
+        {
+          "turn_total_ms": 1384.15,
+          "adapter_ms": 1362.5528970001142,
+          "non_adapter_residual_ms": 21.59710299988592,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 51
+        }
+      ]
+    },
+    {
+      "session": "F2-task-5-repeat-04",
+      "group": "F2",
+      "session_total_ms": 6056.187000000001,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1861.202,
+          "adapter_ms": 1842.4537790001523,
+          "non_adapter_residual_ms": 18.748220999847717,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 38
+        },
+        {
+          "turn_total_ms": 1112.295,
+          "adapter_ms": 1090.9516739998253,
+          "non_adapter_residual_ms": 21.343326000174784,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 38
+        },
+        {
+          "turn_total_ms": 993.163,
+          "adapter_ms": 976.0515180000766,
+          "non_adapter_residual_ms": 17.1114819999234,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 30
+        },
+        {
+          "turn_total_ms": 2089.407,
+          "adapter_ms": 2066.478368999924,
+          "non_adapter_residual_ms": 22.928631000076166,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 48
+        }
+      ]
+    },
+    {
+      "session": "F2-task-5-repeat-05",
+      "group": "F2",
+      "session_total_ms": 3987.696,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1098.528,
+          "adapter_ms": 1080.589067999881,
+          "non_adapter_residual_ms": 17.93893200011894,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 38
+        },
+        {
+          "turn_total_ms": 996.582,
+          "adapter_ms": 974.5070809999561,
+          "non_adapter_residual_ms": 22.074919000043906,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 30
+        },
+        {
+          "turn_total_ms": 1892.4859999999999,
+          "adapter_ms": 1869.8444769997877,
+          "non_adapter_residual_ms": 22.641523000212146,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 35
+        }
+      ]
+    },
+    {
+      "session": "F2-task-5-repeat-06",
+      "group": "F2",
+      "session_total_ms": 5215.066,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1150.4350000000002,
+          "adapter_ms": 1130.984928000089,
+          "non_adapter_residual_ms": 19.450071999911188,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 38
+        },
+        {
+          "turn_total_ms": 1116.539,
+          "adapter_ms": 1096.137188999819,
+          "non_adapter_residual_ms": 20.401811000180942,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 38
+        },
+        {
+          "turn_total_ms": 1004.0340000000001,
+          "adapter_ms": 986.0154349998993,
+          "non_adapter_residual_ms": 18.018565000100807,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 30
+        },
+        {
+          "turn_total_ms": 1943.932,
+          "adapter_ms": 1924.1824810001162,
+          "non_adapter_residual_ms": 19.749518999883776,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 39
+        }
+      ]
+    },
+    {
+      "session": "F2-task-5-repeat-07",
+      "group": "F2",
+      "session_total_ms": 3995.429,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1042.038,
+          "adapter_ms": 1024.2614089997915,
+          "non_adapter_residual_ms": 17.776591000208555,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 34
+        },
+        {
+          "turn_total_ms": 1004.758,
+          "adapter_ms": 984.4892119999713,
+          "non_adapter_residual_ms": 20.268788000028735,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 30
+        },
+        {
+          "turn_total_ms": 1948.5339999999999,
+          "adapter_ms": 1927.9268620002767,
+          "non_adapter_residual_ms": 20.607137999723136,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 39
+        }
+      ]
+    },
+    {
+      "session": "F2-task-5-repeat-08",
+      "group": "F2",
+      "session_total_ms": 5348.569,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1102.596,
+          "adapter_ms": 1084.1370589996586,
+          "non_adapter_residual_ms": 18.458941000341383,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 38
+        },
+        {
+          "turn_total_ms": 1102.3480000000002,
+          "adapter_ms": 1083.9549270003772,
+          "non_adapter_residual_ms": 18.393072999622973,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 38
+        },
+        {
+          "turn_total_ms": 1975.395,
+          "adapter_ms": 1950.668948999919,
+          "non_adapter_residual_ms": 24.726051000081043,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1168.086,
+          "adapter_ms": 1144.6980650002843,
+          "non_adapter_residual_ms": 23.387934999715753,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 38
+        }
+      ]
+    },
+    {
+      "session": "F2-task-5-repeat-09",
+      "group": "F2",
+      "session_total_ms": 4279.216,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1125.392,
+          "adapter_ms": 1104.1264280001997,
+          "non_adapter_residual_ms": 21.265571999800386,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 38
+        },
+        {
+          "turn_total_ms": 1989.068,
+          "adapter_ms": 1967.5550629999634,
+          "non_adapter_residual_ms": 21.512937000036572,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 42
+        },
+        {
+          "turn_total_ms": 1164.646,
+          "adapter_ms": 1143.3426630001122,
+          "non_adapter_residual_ms": 21.303336999887733,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 38
+        }
+      ]
+    },
+    {
+      "session": "F2-task-5-repeat-10",
+      "group": "F2",
+      "session_total_ms": 5353.365,
+      "submitted": true,
+      "turns": [
+        {
+          "turn_total_ms": 1114.555,
+          "adapter_ms": 1096.299299000293,
+          "non_adapter_residual_ms": 18.25570099970696,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 38
+        },
+        {
+          "turn_total_ms": 1111.311,
+          "adapter_ms": 1095.7564889999958,
+          "non_adapter_residual_ms": 15.55451100000414,
+          "tool": "list_files",
+          "tool_error": false,
+          "completion_tokens": 38
+        },
+        {
+          "turn_total_ms": 1744.627,
+          "adapter_ms": 1723.0651309996574,
+          "non_adapter_residual_ms": 21.56186900034254,
+          "tool": "read_file",
+          "tool_error": false,
+          "completion_tokens": 30
+        },
+        {
+          "turn_total_ms": 1382.744,
+          "adapter_ms": 1362.359467999795,
+          "non_adapter_residual_ms": 20.3845320002049,
+          "tool": "submit_report",
+          "tool_error": false,
+          "completion_tokens": 51
+        }
+      ]
+    },
+    {
+      "session": "N1-task-1-repeat-01",
+      "group": "N1",
+      "session_total_ms": 11.871,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-1-repeat-02",
+      "group": "N1",
+      "session_total_ms": 10.881,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-1-repeat-03",
+      "group": "N1",
+      "session_total_ms": 10.86,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-1-repeat-04",
+      "group": "N1",
+      "session_total_ms": 10.732000000000001,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-1-repeat-05",
+      "group": "N1",
+      "session_total_ms": 10.187,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-1-repeat-06",
+      "group": "N1",
+      "session_total_ms": 10.222,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-1-repeat-07",
+      "group": "N1",
+      "session_total_ms": 9.717,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-1-repeat-08",
+      "group": "N1",
+      "session_total_ms": 9.669,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-1-repeat-09",
+      "group": "N1",
+      "session_total_ms": 9.178,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-1-repeat-10",
+      "group": "N1",
+      "session_total_ms": 10.014000000000001,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-2-repeat-01",
+      "group": "N1",
+      "session_total_ms": 9.667,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-2-repeat-02",
+      "group": "N1",
+      "session_total_ms": 9.488,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-2-repeat-03",
+      "group": "N1",
+      "session_total_ms": 9.785,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-2-repeat-04",
+      "group": "N1",
+      "session_total_ms": 9.780000000000001,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-2-repeat-05",
+      "group": "N1",
+      "session_total_ms": 9.482000000000001,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-2-repeat-06",
+      "group": "N1",
+      "session_total_ms": 9.149,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-2-repeat-07",
+      "group": "N1",
+      "session_total_ms": 9.447000000000001,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-2-repeat-08",
+      "group": "N1",
+      "session_total_ms": 9.341999999999999,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-2-repeat-09",
+      "group": "N1",
+      "session_total_ms": 9.643,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-2-repeat-10",
+      "group": "N1",
+      "session_total_ms": 9.657,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-3-repeat-01",
+      "group": "N1",
+      "session_total_ms": 10.028,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-3-repeat-02",
+      "group": "N1",
+      "session_total_ms": 9.709999999999999,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-3-repeat-03",
+      "group": "N1",
+      "session_total_ms": 10.734,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-3-repeat-04",
+      "group": "N1",
+      "session_total_ms": 9.610999999999999,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-3-repeat-05",
+      "group": "N1",
+      "session_total_ms": 9.587,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-3-repeat-06",
+      "group": "N1",
+      "session_total_ms": 9.350999999999999,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-3-repeat-07",
+      "group": "N1",
+      "session_total_ms": 9.624,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-3-repeat-08",
+      "group": "N1",
+      "session_total_ms": 9.495999999999999,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-3-repeat-09",
+      "group": "N1",
+      "session_total_ms": 9.372,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-3-repeat-10",
+      "group": "N1",
+      "session_total_ms": 9.468,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-4-repeat-01",
+      "group": "N1",
+      "session_total_ms": 9.068,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-4-repeat-02",
+      "group": "N1",
+      "session_total_ms": 9.538,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-4-repeat-03",
+      "group": "N1",
+      "session_total_ms": 8.834,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-4-repeat-04",
+      "group": "N1",
+      "session_total_ms": 9.426,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-4-repeat-05",
+      "group": "N1",
+      "session_total_ms": 8.628,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-4-repeat-06",
+      "group": "N1",
+      "session_total_ms": 9.011999999999999,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-4-repeat-07",
+      "group": "N1",
+      "session_total_ms": 10.381,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-4-repeat-08",
+      "group": "N1",
+      "session_total_ms": 8.956000000000001,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-4-repeat-09",
+      "group": "N1",
+      "session_total_ms": 9.539000000000001,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-4-repeat-10",
+      "group": "N1",
+      "session_total_ms": 9.145,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-5-repeat-01",
+      "group": "N1",
+      "session_total_ms": 9.222,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-5-repeat-02",
+      "group": "N1",
+      "session_total_ms": 10.002,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-5-repeat-03",
+      "group": "N1",
+      "session_total_ms": 9.257,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-5-repeat-04",
+      "group": "N1",
+      "session_total_ms": 9.057,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-5-repeat-05",
+      "group": "N1",
+      "session_total_ms": 9.592,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-5-repeat-06",
+      "group": "N1",
+      "session_total_ms": 9.429,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-5-repeat-07",
+      "group": "N1",
+      "session_total_ms": 9.439,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-5-repeat-08",
+      "group": "N1",
+      "session_total_ms": 9.443,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-5-repeat-09",
+      "group": "N1",
+      "session_total_ms": 9.524,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N1-task-5-repeat-10",
+      "group": "N1",
+      "session_total_ms": 9.343,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-1-repeat-01",
+      "group": "N2",
+      "session_total_ms": 9.542,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-1-repeat-02",
+      "group": "N2",
+      "session_total_ms": 9.978000000000002,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-1-repeat-03",
+      "group": "N2",
+      "session_total_ms": 9.623,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-1-repeat-04",
+      "group": "N2",
+      "session_total_ms": 9.96,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-1-repeat-05",
+      "group": "N2",
+      "session_total_ms": 9.062000000000001,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-1-repeat-06",
+      "group": "N2",
+      "session_total_ms": 9.548,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-1-repeat-07",
+      "group": "N2",
+      "session_total_ms": 9.334,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-1-repeat-08",
+      "group": "N2",
+      "session_total_ms": 9.635,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-1-repeat-09",
+      "group": "N2",
+      "session_total_ms": 9.926,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-1-repeat-10",
+      "group": "N2",
+      "session_total_ms": 9.873,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-2-repeat-01",
+      "group": "N2",
+      "session_total_ms": 10.11,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-2-repeat-02",
+      "group": "N2",
+      "session_total_ms": 10.317,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-2-repeat-03",
+      "group": "N2",
+      "session_total_ms": 9.628,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-2-repeat-04",
+      "group": "N2",
+      "session_total_ms": 10.373000000000001,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-2-repeat-05",
+      "group": "N2",
+      "session_total_ms": 10.511,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-2-repeat-06",
+      "group": "N2",
+      "session_total_ms": 9.817,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-2-repeat-07",
+      "group": "N2",
+      "session_total_ms": 9.334,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-2-repeat-08",
+      "group": "N2",
+      "session_total_ms": 10.085,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-2-repeat-09",
+      "group": "N2",
+      "session_total_ms": 9.551,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-2-repeat-10",
+      "group": "N2",
+      "session_total_ms": 9.622,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-3-repeat-01",
+      "group": "N2",
+      "session_total_ms": 12.486,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-3-repeat-02",
+      "group": "N2",
+      "session_total_ms": 10.414,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-3-repeat-03",
+      "group": "N2",
+      "session_total_ms": 9.68,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-3-repeat-04",
+      "group": "N2",
+      "session_total_ms": 9.57,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-3-repeat-05",
+      "group": "N2",
+      "session_total_ms": 9.162999999999998,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-3-repeat-06",
+      "group": "N2",
+      "session_total_ms": 9.690000000000001,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-3-repeat-07",
+      "group": "N2",
+      "session_total_ms": 10.158999999999999,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-3-repeat-08",
+      "group": "N2",
+      "session_total_ms": 9.753,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-3-repeat-09",
+      "group": "N2",
+      "session_total_ms": 9.454,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-3-repeat-10",
+      "group": "N2",
+      "session_total_ms": 9.462,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-4-repeat-01",
+      "group": "N2",
+      "session_total_ms": 9.393,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-4-repeat-02",
+      "group": "N2",
+      "session_total_ms": 9.582,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-4-repeat-03",
+      "group": "N2",
+      "session_total_ms": 9.667,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-4-repeat-04",
+      "group": "N2",
+      "session_total_ms": 9.742,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-4-repeat-05",
+      "group": "N2",
+      "session_total_ms": 10.452,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-4-repeat-06",
+      "group": "N2",
+      "session_total_ms": 11.941,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-4-repeat-07",
+      "group": "N2",
+      "session_total_ms": 10.248999999999999,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-4-repeat-08",
+      "group": "N2",
+      "session_total_ms": 10.488000000000001,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-4-repeat-09",
+      "group": "N2",
+      "session_total_ms": 10.86,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-4-repeat-10",
+      "group": "N2",
+      "session_total_ms": 10.022,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-5-repeat-01",
+      "group": "N2",
+      "session_total_ms": 9.45,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-5-repeat-02",
+      "group": "N2",
+      "session_total_ms": 10.728,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-5-repeat-03",
+      "group": "N2",
+      "session_total_ms": 9.628,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-5-repeat-04",
+      "group": "N2",
+      "session_total_ms": 10.196,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-5-repeat-05",
+      "group": "N2",
+      "session_total_ms": 10.120000000000001,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-5-repeat-06",
+      "group": "N2",
+      "session_total_ms": 10.565,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-5-repeat-07",
+      "group": "N2",
+      "session_total_ms": 10.527999999999999,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-5-repeat-08",
+      "group": "N2",
+      "session_total_ms": 10.514000000000001,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-5-repeat-09",
+      "group": "N2",
+      "session_total_ms": 9.835,
+      "submitted": true,
+      "turns": []
+    },
+    {
+      "session": "N2-task-5-repeat-10",
+      "group": "N2",
+      "session_total_ms": 9.671000000000001,
+      "submitted": true,
+      "turns": []
+    }
+  ]
+}

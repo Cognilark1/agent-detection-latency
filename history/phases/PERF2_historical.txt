@@ -1,0 +1,97 @@
+{
+  "groups": {
+    "F1": {
+      "sessions": 50,
+      "no_submission": 2,
+      "session_total": {
+        "n": 50,
+        "p50_ms": 13239.0105,
+        "p95_ms": 35415.45144999998,
+        "p99_ms": 70259.96927999999
+      },
+      "adapter": {
+        "n": 131,
+        "p50_ms": 4205.598103999819,
+        "p95_ms": 12978.296351500148,
+        "p99_ms": 13574.905179899968
+      },
+      "non_adapter_residual": {
+        "n": 131,
+        "p50_ms": 115.43515100000604,
+        "p95_ms": 202.23196649999954,
+        "p99_ms": 210.45618879999327
+      },
+      "negative_residuals": 0
+    },
+    "F2": {
+      "sessions": 50,
+      "no_submission": 0,
+      "session_total": {
+        "n": 50,
+        "p50_ms": 9099.5375,
+        "p95_ms": 18471.873050000002,
+        "p99_ms": 22697.096909999997
+      },
+      "adapter": {
+        "n": 254,
+        "p50_ms": 1769.2215565000424,
+        "p95_ms": 3464.7910132499874,
+        "p99_ms": 4351.053063910044
+      },
+      "non_adapter_residual": {
+        "n": 254,
+        "p50_ms": 21.365843499881862,
+        "p95_ms": 24.99059984998753,
+        "p99_ms": 26.560694210152096
+      },
+      "negative_residuals": 0
+    },
+    "N1": {
+      "sessions": 50,
+      "no_submission": 0,
+      "session_total": {
+        "n": 50,
+        "p50_ms": 9.530999999999999,
+        "p95_ms": 10.8033,
+        "p99_ms": 11.385899999999998
+      },
+      "adapter": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null,
+        "p99_ms": null
+      },
+      "non_adapter_residual": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null,
+        "p99_ms": null
+      },
+      "negative_residuals": 0
+    },
+    "N2": {
+      "sessions": 50,
+      "no_submission": 0,
+      "session_total": {
+        "n": 50,
+        "p50_ms": 9.826,
+        "p95_ms": 10.8006,
+        "p99_ms": 12.21895
+      },
+      "adapter": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null,
+        "p99_ms": null
+      },
+      "non_adapter_residual": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null,
+        "p99_ms": null
+      },
+      "negative_residuals": 0
+    }
+  },
+  "scope": "post-hoc; timing capability audit, not rerun or model benchmark"
+}
