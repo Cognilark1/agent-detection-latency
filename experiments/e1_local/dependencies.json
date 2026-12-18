@@ -1,0 +1,24 @@
+{
+  "api_spend": 0,
+  "inference": "interactive local inference on user-owned Molab GPU; no paid API",
+  "assets": [
+    {
+      "kind": "model",
+      "family": "F1",
+      "model": "Qwen2.5-7B-Instruct",
+      "repository": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "source_url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct",
+      "license": "Apache-2.0"
+    },
+    {
+      "kind": "model",
+      "family": "F2",
+      "model": "Mistral-7B-Instruct-v0.3",
+      "repository": "mistralai/Mistral-7B-Instruct-v0.3",
+      "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+      "source_url": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3",
+      "license": "Apache-2.0"
+    }
+  ]
+}

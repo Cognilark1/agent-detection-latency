@@ -4,5 +4,6 @@ __pycache__/
 .mypy_cache/
 *.pyc
 tools/*.exe
+tools/e1-runtime/
 honeypot/known_hosts
 raw/study_cookie*.txt
