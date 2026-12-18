@@ -8,7 +8,7 @@ from analysis.fetch import ROOT
 
 def main() -> None:
     for name in ("dataset", "verify", "latency", "prepare_edits", "fp_acquire", "signatures",
-                 "notice_burst", "operator_metrics", "postures", "writeup", "acceptance"):
+                 "notice_burst", "operator_metrics", "postures", "deep_audit", "writeup", "acceptance"):
         result = subprocess.run([sys.executable, "-m", "analysis." + name], cwd=ROOT, check=False)
         if result.returncode:
             raise SystemExit(result.returncode)

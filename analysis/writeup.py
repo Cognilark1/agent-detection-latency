@@ -32,10 +32,11 @@ def main() -> None:
               "Many rows share the 4 September publication anchor. That makes the latency distribution mechanically tight. The records contain several publications in a short window. "
               "[Events](data/notice_events.csv); [computation](analysis/notice_burst.py).", "",
               "The comparison motivates a prospective test of asset ownership and disclosure. It does not establish a causal effect. "
-              "Private detection and unlocated public disclosures remain unmeasured. [Plan](ANALYSIS_PLAN.md).", "",
+              "Private detection and unlocated public disclosures remain unmeasured. [Plan](ANALYSIS_PLAN.md). "
+              "The inventory shares hosts and one disclosure episode. It does not supply independent ownership experiments. [Adversarial audit](DEEP_AUDIT.md).", "",
               "## method", "",
               "The beginning of each explorer date range is the first documented artifact. Missing starts remain unknown; signed latency is kept. "
-              "Notice dates come from X and HN timestamps or marked dossier anchors. The Reuters fetch failed after its retry. "
+              "Notice dates come from focal X posts and HN timestamps or marked dossier anchors. Replies cannot borrow the focal post's date. The Reuters fetch failed after its retry. "
               "Fortune's generic venue references do not establish a dated, named cohort site. "
               "[Inventory](data/sites.csv); [fetch evidence](SOURCES.md); [source exclusions](results.json).", "",
               "The original plan was committed before fetching and repository results. Candidate numbers had already been supplied. The amendment was committed before the additional measurements. "
@@ -81,7 +82,8 @@ def main() -> None:
               f"Positive sample: {signatures['sampled_agent_n']} dataset-attributed revisions. "
               f"Precision / recall / F1 on positive+A: {value(primary['precision'])} / {value(primary['recall'])} / {value(primary['f1'])}. "
               "The baseline is too small to evaluate the detector or rank the rules. The acceptance gate therefore fails. "
-              "[Measurements](results.json); [acquisition audit](data/fp_acquisition.json).", "",
+              "[Measurements](results.json); [acquisition audit](data/fp_acquisition.json). "
+              "The positive sample is DSE-only and weakly labelled. Its low source-label recovery is reported separately; it is not validated recall. [Independent audit](data/deep_audit.json).", "",
               "Figures: [latency strip](figures/fig1_latency_strip.png), [noticer split](figures/fig2_noticer_split.png), "
               "[separate A/B FP](figures/fig3_fp_by_signature.png).", "",
               "## limitations", "",

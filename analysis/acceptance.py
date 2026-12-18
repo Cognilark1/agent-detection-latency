@@ -136,6 +136,8 @@ def main() -> None:
     generated_burst = burst(events, len(rows))
     asn = results.get("asn_unmeasured_per_edit", {})
     brief = (ROOT / "M3_BRIEF.md").read_text(encoding="utf-8")
+    audit_path = ROOT / "data/deep_audit.json"
+    deep = json.loads(audit_path.read_text()) if audit_path.exists() else {}
     gates = {
         "exact_schema": bool(rows) and list(rows[0]) == FIELDS,
         "source_url_every_data_row_or_explicit_unknown": source_rows,
@@ -160,6 +162,7 @@ def main() -> None:
         "m3_brief_300_words_with_program_source": len(brief.split()) == 300 and "https://m3fellowship.com/" in brief,
         "reproduction_steps": "python.exe -m analysis.run" in (ROOT / "README.md").read_text(),
         "raw_archive_byte_integrity": hashes_ok,
+        "independent_arithmetic_and_source_audit": bool(deep.get("consistency_checks")) and all(deep["consistency_checks"].values()),
         "figures_present": all((ROOT / "figures" / name).exists() and (ROOT / "figures" / name).stat().st_size > 0 for name in ("fig1_latency_strip.png", "fig2_noticer_split.png", "fig3_fp_by_signature.png")),
         "public_repository": publication.get("public") is True and publication.get("pushed") is True and published_commit and verified == publication.get("remote_commit"),
         "honeypot_attempt_auditable": honeypot.get("status") in ("deployed", "attempted") and bool(honeypot.get("attempt_id")) and url(honeypot.get("source_url", "unknown")),

@@ -9,6 +9,8 @@ The current median is **102 days**, from **14 of 30 sites**: **46.67% coverage**
 
 The study is **FAIL**. Set A has no verified saved human revisions; set B has one. Both need at least 50. Precision and recall remain unknown. The [acceptance report](acceptance.json) names each unmet gate. Earlier failures remain in [history](history/acceptance.jsonl).
 
+The [adversarial audit](DEEP_AUDIT.md) checks the full inventory, recomputes statistics independently and cross-checks post clocks. It corrected two omitted notices and temporal edge cases. It also records where sources share an investigation, where dates are approximate and why the ownership contrast cannot establish causation. [Audit data](data/deep_audit.json).
+
 ## Reproduce
 
 Python 3.12. Run from the repository root on Windows:
