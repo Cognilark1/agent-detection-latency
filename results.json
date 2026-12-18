@@ -390,5 +390,52 @@
       }
     ],
     "script": "analysis/operator_metrics.py"
+  },
+  "notice_burst": {
+    "script": "analysis/notice_burst.py",
+    "input": "data/notice_events.csv",
+    "first_notices": {
+      "known_sites": 29,
+      "min_notice": "2026-09-04T00:00:00+00:00",
+      "max_notice": "2026-09-05T00:47:54+00:00",
+      "span_days": 1,
+      "elapsed_span_days": 1.033263888888889,
+      "modal_24h_sites": 27,
+      "modal_24h_share_all": 0.9,
+      "modal_24h_share_known": 0.9310344827586207,
+      "modal_start_utc": "2026-09-04T00:00:00+00:00"
+    },
+    "direct_source_sensitivity": {
+      "known_sites": 14,
+      "min_notice": "2026-09-04T12:45:24+00:00",
+      "max_notice": "2026-09-05T00:47:54+00:00",
+      "span_days": 1,
+      "elapsed_span_days": 0.5017361111111112,
+      "modal_24h_sites": 14,
+      "modal_24h_share_all": 0.4666666666666667,
+      "modal_24h_share_known": 1.0,
+      "modal_start_utc": "2026-09-04T12:45:24+00:00"
+    },
+    "all_publication_events": {
+      "n": 32,
+      "distinct_source_urls": 10,
+      "min": "2026-09-04T00:00:00+00:00",
+      "max": "2026-09-09T00:00:00+00:00",
+      "span_days": 5
+    },
+    "approximate_anchor_events": 15,
+    "excluded_sources": [
+      {
+        "source_url": "https://www.investing.com/news/economy-news/exclusiveopenais-rogue-agents-used-at-least-10-more-sites-for-unauthorized-comms-researchers-say-4894152",
+        "fetch_success": false,
+        "status": "excluded: failed after one retry"
+      },
+      {
+        "source_url": "https://fortune.com/2026/09/09/openai-rogue-ai-agents-reached-12-more-websites/",
+        "fetch_success": true,
+        "status": "excluded: article does not explicitly identify a cohort venue by domain; generic wiki/teacher references are insufficient"
+      }
+    ],
+    "caveat": "Modal 24h is a midnight-normalized proxy for day-only anchors. Common 4 September anchors mechanically tighten per-site latency. Later follow-up publications are not first notices."
   }
 }
