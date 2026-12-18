@@ -8,6 +8,7 @@ from analysis.identifiability import report_section as identification_section
 from analysis.uncertainty import report_section as uncertainty_section
 from analysis.recall_v5 import report_section as revision_section
 from analysis.v5_report import augment
+from analysis.selection_v6 import section as selection_section
 from experiments.e1_local.summary import section as e1_section
 
 
@@ -103,6 +104,8 @@ def main():
     text = text.replace("| Exposure |", "| Footprint-to-disclosure interval |")
     text = text.replace("Median exposure", "Median footprint-to-disclosure interval").replace("Exposure min", "Interval min")
     text = text.replace("-day exposure median", "-day footprint-to-disclosure median")
+    if (ROOT / "data/selection_v6.json").exists():
+        text = text.replace("\n## results\n", "\n" + selection_section(ROOT) + "\n## results\n")
     (ROOT / "WRITEUP.md").write_text(compact_tables(augment(text, ROOT)), encoding="utf-8")
     print("WRITEUP.md generated from v3 measurements.")
 

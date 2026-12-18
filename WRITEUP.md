@@ -34,6 +34,20 @@ Candidate signatures recover source labels; agent identity remains unvalidated. 
 
 Registration preceded repository results, with candidate numbers known. Prior FAILs remain. [Registration](ANALYSIS_PLAN.md); [history](history/acceptance.jsonl).
 
+## Selection dependence
+
+The corpus is source-selected on agent attribution that includes self-identification as OpenAI. Names such as OpenAI* are therefore part of the selection evidence, not an independent agent identity test. The export is not documented as an exclusive OpenAI* filter.
+
+S2 appears in 26/29 composite hits; removing S2 loses 21/29. S2-alone recall measures name-rule matching, while the composite requires another cue. Unlabelled-agent deployments should expect lower recall absent independently validated behavioral signals; this cohort does not measure deployment recall.
+
+|Variant|TP/positive n|Recall|FP/A n|
+|---|---|---|---|
+|S2-alone|36/100|0.36|0/100|
+|S2-removed|8/100|0.08|0/100|
+|composite|29/100|0.29|0/100|
+
+S2-removed scores S1/S3/S7 at the same minimum threshold two and is invariant to name substitution. S3 remains low-observability. S1 A retains its published 2/100 observed firings; the rev-1 audit marks creation-text comparison unmeasured because cmd=full supplies history, while 1.1 text matches the frozen body and differs from 1.2. [Ablation and metadata challenge](data/selection_v6.json); [rev-1 audit](data/rev1_semantics.json).
+
 ## results
 
 |Measure|Value|

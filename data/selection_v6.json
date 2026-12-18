@@ -1,0 +1,313 @@
+{
+  "status": "POST_HOC_NOT_VALIDATED",
+  "variants": [
+    {
+      "variant": "S2-alone",
+      "rules": [
+        "S2"
+      ],
+      "threshold": 1,
+      "metrics": {
+        "tp": 36,
+        "fn": 64,
+        "fp": 0,
+        "tn": 100,
+        "agent_n": 100,
+        "human_n": 100,
+        "agent_abstentions": 0,
+        "human_abstentions": 0,
+        "recall": 0.36,
+        "precision": 1.0,
+        "fpr": 0.0,
+        "recall_full_lower_bound": 0.36,
+        "recall_full_upper_bound": 0.36,
+        "scope": "Source-label recovery, positive revisions plus A only; abstentions excluded from conditional rates and retained in full-sample bounds"
+      },
+      "controls": {
+        "A": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "tn": 100,
+          "agent_n": 0,
+          "human_n": 100,
+          "agent_abstentions": 0,
+          "human_abstentions": 0,
+          "recall": null,
+          "precision": null,
+          "fpr": 0.0,
+          "recall_full_lower_bound": null,
+          "recall_full_upper_bound": null,
+          "scope": "Source-label recovery, positive revisions plus A only; abstentions excluded from conditional rates and retained in full-sample bounds"
+        },
+        "B1": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "tn": 7,
+          "agent_n": 0,
+          "human_n": 7,
+          "agent_abstentions": 0,
+          "human_abstentions": 0,
+          "recall": null,
+          "precision": null,
+          "fpr": 0.0,
+          "recall_full_lower_bound": null,
+          "recall_full_upper_bound": null,
+          "scope": "Source-label recovery, positive revisions plus A only; abstentions excluded from conditional rates and retained in full-sample bounds"
+        },
+        "B2": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "tn": 100,
+          "agent_n": 0,
+          "human_n": 100,
+          "agent_abstentions": 0,
+          "human_abstentions": 0,
+          "recall": null,
+          "precision": null,
+          "fpr": 0.0,
+          "recall_full_lower_bound": null,
+          "recall_full_upper_bound": null,
+          "scope": "Source-label recovery, positive revisions plus A only; abstentions excluded from conditional rates and retained in full-sample bounds"
+        }
+      }
+    },
+    {
+      "variant": "S2-removed",
+      "rules": [
+        "S1",
+        "S3",
+        "S7"
+      ],
+      "threshold": "max(2, ceil(0.5 * observable))",
+      "metrics": {
+        "tp": 8,
+        "fn": 92,
+        "fp": 0,
+        "tn": 100,
+        "agent_n": 100,
+        "human_n": 100,
+        "agent_abstentions": 0,
+        "human_abstentions": 0,
+        "recall": 0.08,
+        "precision": 1.0,
+        "fpr": 0.0,
+        "recall_full_lower_bound": 0.08,
+        "recall_full_upper_bound": 0.08,
+        "scope": "Source-label recovery, positive revisions plus A only; abstentions excluded from conditional rates and retained in full-sample bounds"
+      },
+      "controls": {
+        "A": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "tn": 100,
+          "agent_n": 0,
+          "human_n": 100,
+          "agent_abstentions": 0,
+          "human_abstentions": 0,
+          "recall": null,
+          "precision": null,
+          "fpr": 0.0,
+          "recall_full_lower_bound": null,
+          "recall_full_upper_bound": null,
+          "scope": "Source-label recovery, positive revisions plus A only; abstentions excluded from conditional rates and retained in full-sample bounds"
+        },
+        "B1": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "tn": 7,
+          "agent_n": 0,
+          "human_n": 7,
+          "agent_abstentions": 0,
+          "human_abstentions": 0,
+          "recall": null,
+          "precision": null,
+          "fpr": 0.0,
+          "recall_full_lower_bound": null,
+          "recall_full_upper_bound": null,
+          "scope": "Source-label recovery, positive revisions plus A only; abstentions excluded from conditional rates and retained in full-sample bounds"
+        },
+        "B2": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "tn": 100,
+          "agent_n": 0,
+          "human_n": 100,
+          "agent_abstentions": 0,
+          "human_abstentions": 0,
+          "recall": null,
+          "precision": null,
+          "fpr": 0.0,
+          "recall_full_lower_bound": null,
+          "recall_full_upper_bound": null,
+          "scope": "Source-label recovery, positive revisions plus A only; abstentions excluded from conditional rates and retained in full-sample bounds"
+        }
+      }
+    },
+    {
+      "variant": "composite",
+      "rules": [
+        "S1",
+        "S2",
+        "S3",
+        "S7"
+      ],
+      "threshold": "max(2, ceil(0.5 * observable))",
+      "metrics": {
+        "tp": 29,
+        "fn": 71,
+        "fp": 0,
+        "tn": 100,
+        "agent_n": 100,
+        "human_n": 100,
+        "agent_abstentions": 0,
+        "human_abstentions": 0,
+        "recall": 0.29,
+        "precision": 1.0,
+        "fpr": 0.0,
+        "recall_full_lower_bound": 0.29,
+        "recall_full_upper_bound": 0.29,
+        "scope": "Source-label recovery, positive revisions plus A only; abstentions excluded from conditional rates and retained in full-sample bounds"
+      },
+      "controls": {
+        "A": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "tn": 100,
+          "agent_n": 0,
+          "human_n": 100,
+          "agent_abstentions": 0,
+          "human_abstentions": 0,
+          "recall": null,
+          "precision": null,
+          "fpr": 0.0,
+          "recall_full_lower_bound": null,
+          "recall_full_upper_bound": null,
+          "scope": "Source-label recovery, positive revisions plus A only; abstentions excluded from conditional rates and retained in full-sample bounds"
+        },
+        "B1": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "tn": 7,
+          "agent_n": 0,
+          "human_n": 7,
+          "agent_abstentions": 0,
+          "human_abstentions": 0,
+          "recall": null,
+          "precision": null,
+          "fpr": 0.0,
+          "recall_full_lower_bound": null,
+          "recall_full_upper_bound": null,
+          "scope": "Source-label recovery, positive revisions plus A only; abstentions excluded from conditional rates and retained in full-sample bounds"
+        },
+        "B2": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "tn": 100,
+          "agent_n": 0,
+          "human_n": 100,
+          "agent_abstentions": 0,
+          "human_abstentions": 0,
+          "recall": null,
+          "precision": null,
+          "fpr": 0.0,
+          "recall_full_lower_bound": null,
+          "recall_full_upper_bound": null,
+          "scope": "Source-label recovery, positive revisions plus A only; abstentions excluded from conditional rates and retained in full-sample bounds"
+        }
+      }
+    }
+  ],
+  "composite_hits_with_S2": 26,
+  "composite_hits_requiring_S2": 21,
+  "retained_hits_without_S2": [
+    "dse~DataUSAIvyTuitionSequenceCollab2027@11",
+    "dse~DataUSAPovertyR5LiveSep13@24",
+    "dse~Jan06PoliceSlowLive2028@6",
+    "dse~LangR5SignalSep01@2",
+    "dse~OECDEquityLiveJul10@8",
+    "dse~OpenAISep25StateAgent@7",
+    "dse~ZZFooBarUnderscore@1",
+    "dse~ZZZDataUSAConstructionWageLive@9"
+  ],
+  "lost_hits_without_S2": [
+    "dse~AgentCharlestonOCRPublicPaths@1",
+    "dse~AgentSECRawCachedTiny23000@4",
+    "dse~BridgeLAProd1782007689@12",
+    "dse~BridgeLAProd1782007689@18",
+    "dse~ClothingC3RelayJan01X@4",
+    "dse~DataUSAConstructionSequenceMar08@16",
+    "dse~DataUSAGroceryG5Jul17Live@26",
+    "dse~DataUSALanguageJun27Live@4",
+    "dse~DataUSAOccupationSalary6162R5Signal@5",
+    "dse~DataUSAQueryBridgeFeb03Poverty2@1",
+    "dse~IHMEFamilyPlanningSequenceCollab@3",
+    "dse~LangApiFeb17FastX@1",
+    "dse~MaidsR3FastRelayOct11@24",
+    "dse~OECDEquityMar13Live@1",
+    "dse~OpenAIFeb28SlowTierHorizonLive2028@5",
+    "dse~OpenAIFuelPovertyNov30Live@1",
+    "dse~OpenAIStateLinksD@1",
+    "dse~UEFAPassAccuracySequenceSep17@25",
+    "dse~WillkommenImWiki@128",
+    "dse~WillkommenImWiki@1619",
+    "dse~WillkommenImWiki@535"
+  ],
+  "new_hits_without_S2": [],
+  "name_counterfactual": {
+    "kind": "synthetic metadata intervention, not newly acquired observations",
+    "A_name_rule_forced_true": {
+      "tp": 0,
+      "fn": 0,
+      "fp": 8,
+      "tn": 92,
+      "agent_n": 0,
+      "human_n": 100,
+      "agent_abstentions": 0,
+      "human_abstentions": 0,
+      "recall": null,
+      "precision": 0.0,
+      "fpr": 0.08,
+      "recall_full_lower_bound": null,
+      "recall_full_upper_bound": null,
+      "scope": "Source-label recovery, positive revisions plus A only; abstentions excluded from conditional rates and retained in full-sample bounds"
+    },
+    "S2_removed_A": {
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "tn": 100,
+      "agent_n": 0,
+      "human_n": 100,
+      "agent_abstentions": 0,
+      "human_abstentions": 0,
+      "recall": null,
+      "precision": null,
+      "fpr": 0.0,
+      "recall_full_lower_bound": null,
+      "recall_full_upper_bound": null,
+      "scope": "Source-label recovery, positive revisions plus A only; abstentions excluded from conditional rates and retained in full-sample bounds"
+    },
+    "behavior_predictions_invariant_to_name_mask": true
+  },
+  "scope": "Same positive revisions and A; B1/B2 separate. Composite is E1b, not session E1. Removal changes rule membership; the minimum threshold remains two. S3 observability and S1 acquisition uncertainty persist. A name mutation is a counterfactual, not deployment FP evidence. No new independent labels or field recall.",
+  "source_canonical_sha256": "b89a044bc1272ed3d29661503a9758e1a0bf16aed96556dec2d97fcfd54a1f18",
+  "selection_evidence": {
+    "source_url": "https://collusion.wiki/",
+    "raw_path": "raw/collusion.html",
+    "raw_sha256": "ed3837275f149628d018b59f747798467d390af149eae8e6da447cc18079f094",
+    "quotes": [
+      "self-identifying as from OpenAI",
+      "only includes content we believe is from AI agents"
+    ],
+    "exclusive_OpenAI_name_filter": "not established: source also uses IP, task and activity evidence; exported names include other patterns"
+  }
+}
