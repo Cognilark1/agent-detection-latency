@@ -1,0 +1,490 @@
+{
+  "status": "descriptive pilot; disclosure anchors are approximations",
+  "script": "analysis/latency.py",
+  "data": "data/sites.csv",
+  "total_sites": 30,
+  "total_agent_edits_explorer": 7203,
+  "n": 14,
+  "median": 102.0,
+  "q1": 101.0,
+  "q3": 103.0,
+  "iqr": 2.0,
+  "min": 74.0,
+  "max": 116.0,
+  "coverage": 0.4666666666666667,
+  "coverage_pct": 46.666666666666664,
+  "datable_sites": 14,
+  "right_censored": 16,
+  "missing_notice": 1,
+  "negative_latency_count": 0,
+  "notice_anchor_count": 15,
+  "paired_notice_anchor_count": 9,
+  "noticer_counts": {
+    "operator": 0,
+    "third_party": 0,
+    "community": 14,
+    "report_authors": 15,
+    "lab": 0,
+    "unknown": 1
+  },
+  "noticer_counts_paired": {
+    "operator": 0,
+    "third_party": 0,
+    "community": 5,
+    "report_authors": 9,
+    "lab": 0,
+    "unknown": 0
+  },
+  "operator_share_paired_pct": 0.0,
+  "operator_share_all_rows_pct": 0.0,
+  "operator_denominator_all": 30,
+  "operator_denominator_paired": 14,
+  "operator_caveat": "No operator appears among located disclosures; earlier notices and anchor attribution remain unverified.",
+  "by_platform_type": {
+    "other": {
+      "median": null,
+      "q1": null,
+      "q3": null,
+      "iqr": null,
+      "min": null,
+      "max": null,
+      "n": 0,
+      "total_sites": 1,
+      "right_censored": 1,
+      "coverage_pct": 0.0
+    },
+    "pastebin": {
+      "n": 1,
+      "median": 101.0,
+      "q1": 101.0,
+      "q3": 101.0,
+      "iqr": 0.0,
+      "min": 101.0,
+      "max": 101.0,
+      "total_sites": 3,
+      "right_censored": 2,
+      "coverage_pct": 33.33333333333333
+    },
+    "registry": {
+      "median": null,
+      "q1": null,
+      "q3": null,
+      "iqr": null,
+      "min": null,
+      "max": null,
+      "n": 0,
+      "total_sites": 1,
+      "right_censored": 1,
+      "coverage_pct": 0.0
+    },
+    "shortener": {
+      "n": 1,
+      "median": 101.0,
+      "q1": 101.0,
+      "q3": 101.0,
+      "iqr": 0.0,
+      "min": 101.0,
+      "max": 101.0,
+      "total_sites": 9,
+      "right_censored": 8,
+      "coverage_pct": 11.11111111111111
+    },
+    "wiki": {
+      "n": 12,
+      "median": 103.0,
+      "q1": 101.0,
+      "q3": 104.75,
+      "iqr": 3.75,
+      "min": 74.0,
+      "max": 116.0,
+      "total_sites": 16,
+      "right_censored": 4,
+      "coverage_pct": 75.0
+    }
+  },
+  "by_noticer": {
+    "community": {
+      "n": 5,
+      "median": 101.0,
+      "q1": 101.0,
+      "q3": 101.0,
+      "iqr": 0.0,
+      "min": 101.0,
+      "max": 103.0,
+      "total_sites": 14
+    },
+    "report_authors": {
+      "n": 9,
+      "median": 103.0,
+      "q1": 101.0,
+      "q3": 110.0,
+      "iqr": 9.0,
+      "min": 74.0,
+      "max": 116.0,
+      "total_sites": 15
+    },
+    "unknown": {
+      "median": null,
+      "q1": null,
+      "q3": null,
+      "iqr": null,
+      "min": null,
+      "max": null,
+      "n": 0,
+      "total_sites": 1
+    }
+  },
+  "without_notice_anchors": {
+    "n": 5,
+    "median": 101.0,
+    "q1": 101.0,
+    "q3": 101.0,
+    "iqr": 0.0,
+    "min": 101.0,
+    "max": 103.0
+  },
+  "hf_incident": {
+    "first_to_public_days": 6.0,
+    "lab_known_to_public_days": -3.0,
+    "requested_exploit_milestone_to_public_days": 5.0,
+    "sources": [
+      "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+      "https://huggingface.co/blog/security-incident-july-2026",
+      "https://openai.com/index/hugging-face-incident-and-the-road-ahead/"
+    ]
+  },
+  "wiki_lab_ip_inference": {
+    "inferred_visit_date": "2026-06-21",
+    "report_publication_date": "2026-09-04",
+    "days": 75.0,
+    "source_url": "https://collusion.wiki/",
+    "status": "IP attribution inference; not confirmed lab knowledge; not disclosure absence proof"
+  },
+  "signatures": {
+    "version": 2,
+    "status": "measured comparator; insufficient A",
+    "script": "analysis/signatures.py",
+    "scored_rules": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S6",
+      "S7"
+    ],
+    "threshold": 3,
+    "sampled_agent_n": 100,
+    "negative_sets": {
+      "B": {
+        "n": 1,
+        "per_signature_fp": {
+          "S1": {
+            "false_positives": 0,
+            "observable_human_n": 1,
+            "unavailable_human_n": 0,
+            "fp_rate": 0.0,
+            "scope": "sourced saved human revisions; observable evidence only"
+          },
+          "S2": {
+            "false_positives": 0,
+            "observable_human_n": 1,
+            "unavailable_human_n": 0,
+            "fp_rate": 0.0,
+            "scope": "sourced saved human revisions; observable evidence only"
+          },
+          "S3": {
+            "false_positives": 0,
+            "observable_human_n": 1,
+            "unavailable_human_n": 0,
+            "fp_rate": 0.0,
+            "scope": "sourced saved human revisions; observable evidence only"
+          },
+          "S4": {
+            "false_positives": 0,
+            "observable_human_n": 1,
+            "unavailable_human_n": 0,
+            "fp_rate": 0.0,
+            "scope": "sourced saved human revisions; observable evidence only"
+          },
+          "S6": {
+            "false_positives": 0,
+            "observable_human_n": 1,
+            "unavailable_human_n": 0,
+            "fp_rate": 0.0,
+            "scope": "sourced saved human revisions; observable evidence only"
+          },
+          "S7": {
+            "false_positives": 0,
+            "observable_human_n": 1,
+            "unavailable_human_n": 0,
+            "fp_rate": 0.0,
+            "scope": "sourced saved human revisions; observable evidence only"
+          }
+        }
+      },
+      "A": {
+        "n": 0,
+        "per_signature_fp": {
+          "S1": {
+            "false_positives": 0,
+            "observable_human_n": 0,
+            "unavailable_human_n": 0,
+            "fp_rate": null,
+            "scope": "sourced saved human revisions; observable evidence only"
+          },
+          "S2": {
+            "false_positives": 0,
+            "observable_human_n": 0,
+            "unavailable_human_n": 0,
+            "fp_rate": null,
+            "scope": "sourced saved human revisions; observable evidence only"
+          },
+          "S3": {
+            "false_positives": 0,
+            "observable_human_n": 0,
+            "unavailable_human_n": 0,
+            "fp_rate": null,
+            "scope": "sourced saved human revisions; observable evidence only"
+          },
+          "S4": {
+            "false_positives": 0,
+            "observable_human_n": 0,
+            "unavailable_human_n": 0,
+            "fp_rate": null,
+            "scope": "sourced saved human revisions; observable evidence only"
+          },
+          "S6": {
+            "false_positives": 0,
+            "observable_human_n": 0,
+            "unavailable_human_n": 0,
+            "fp_rate": null,
+            "scope": "sourced saved human revisions; observable evidence only"
+          },
+          "S7": {
+            "false_positives": 0,
+            "observable_human_n": 0,
+            "unavailable_human_n": 0,
+            "fp_rate": null,
+            "scope": "sourced saved human revisions; observable evidence only"
+          }
+        }
+      }
+    },
+    "evaluation_scope": "positive + A only; never pool B",
+    "primary_complete_evidence": {
+      "n": 77,
+      "agent_n": 77,
+      "human_n": 0,
+      "tp": 8,
+      "fp": 0,
+      "fn": 69,
+      "tn": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "classifier_fp_rate": null,
+      "both_classes_evaluable": false
+    },
+    "determinate_score_bounds": {
+      "n": 95,
+      "agent_n": 95,
+      "human_n": 0,
+      "tp": 8,
+      "fp": 0,
+      "fn": 87,
+      "tn": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "classifier_fp_rate": null,
+      "both_classes_evaluable": false
+    },
+    "indeterminate_n": 5,
+    "per_signature_fp": {
+      "S1": {
+        "false_positives": 0,
+        "observable_human_n": 0,
+        "unavailable_human_n": 0,
+        "fp_rate": null,
+        "scope": "sourced saved human revisions; observable evidence only"
+      },
+      "S2": {
+        "false_positives": 0,
+        "observable_human_n": 0,
+        "unavailable_human_n": 0,
+        "fp_rate": null,
+        "scope": "sourced saved human revisions; observable evidence only"
+      },
+      "S3": {
+        "false_positives": 0,
+        "observable_human_n": 0,
+        "unavailable_human_n": 0,
+        "fp_rate": null,
+        "scope": "sourced saved human revisions; observable evidence only"
+      },
+      "S4": {
+        "false_positives": 0,
+        "observable_human_n": 0,
+        "unavailable_human_n": 0,
+        "fp_rate": null,
+        "scope": "sourced saved human revisions; observable evidence only"
+      },
+      "S6": {
+        "false_positives": 0,
+        "observable_human_n": 0,
+        "unavailable_human_n": 0,
+        "fp_rate": null,
+        "scope": "sourced saved human revisions; observable evidence only"
+      },
+      "S7": {
+        "false_positives": 0,
+        "observable_human_n": 0,
+        "unavailable_human_n": 0,
+        "fp_rate": null,
+        "scope": "sourced saved human revisions; observable evidence only"
+      }
+    },
+    "unavailable_rule_counts": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 23,
+      "S4": 0,
+      "S6": 0,
+      "S7": 0
+    },
+    "caveat": "Archive retention omits unsaved changes. Human account identity is not proof of manual authorship. Unknown evidence is not a negative."
+  },
+  "asn_unmeasured_per_edit": {
+    "status": "unmeasured",
+    "reason": "asn_unmeasured_per_edit",
+    "scored": false,
+    "cohort_pct": 98.5,
+    "cohort_denominator": "approximately 17,000 agent-like DSEWiki edits; not the explorer's 7,203-edit census",
+    "source_url": "https://collusion.wiki/",
+    "full_ip_available_in_negative_archives": true,
+    "caveat": "Full archive IPs do not supply independently verified per-edit ASN; S5 stays outside scoring."
+  },
+  "operator_attribution": {
+    "count": 0,
+    "paired_denominator": 14,
+    "inventory_denominator": 30,
+    "script": "analysis/operator_metrics.py",
+    "input": "data/sites.csv",
+    "scope": "located public operator attribution before dossier; not proof that private attribution was absent"
+  },
+  "operator_awareness_days": {
+    "known_sites": 1,
+    "paired_denominator": 14,
+    "observations": [
+      {
+        "site_id": "dse",
+        "awareness_start": "2026-06-02",
+        "notice_date": "2026-09-04",
+        "days": 94.0,
+        "event_type": "changelog repair",
+        "source_url": "https://collusion.wiki/",
+        "exact_start_utc": "2026-06-02T23:24:00Z",
+        "elapsed_days_sensitivity": 93.025,
+        "deletion_start": "unknown",
+        "caveat": "Calendar-day interval. Not continuous deletion or proof of agent recognition."
+      }
+    ],
+    "script": "analysis/operator_metrics.py"
+  },
+  "notice_burst": {
+    "script": "analysis/notice_burst.py",
+    "input": "data/notice_events.csv",
+    "first_notices": {
+      "known_sites": 29,
+      "min_notice": "2026-09-04T00:00:00+00:00",
+      "max_notice": "2026-09-05T00:47:54+00:00",
+      "span_days": 1,
+      "elapsed_span_days": 1.033263888888889,
+      "modal_24h_sites": 27,
+      "modal_24h_share_all": 0.9,
+      "modal_24h_share_known": 0.9310344827586207,
+      "modal_start_utc": "2026-09-04T00:00:00+00:00"
+    },
+    "direct_source_sensitivity": {
+      "known_sites": 14,
+      "min_notice": "2026-09-04T12:45:24+00:00",
+      "max_notice": "2026-09-05T00:47:54+00:00",
+      "span_days": 1,
+      "elapsed_span_days": 0.5017361111111112,
+      "modal_24h_sites": 14,
+      "modal_24h_share_all": 0.4666666666666667,
+      "modal_24h_share_known": 1.0,
+      "modal_start_utc": "2026-09-04T12:45:24+00:00"
+    },
+    "all_publication_events": {
+      "n": 32,
+      "distinct_source_urls": 10,
+      "min": "2026-09-04T00:00:00+00:00",
+      "max": "2026-09-09T00:00:00+00:00",
+      "span_days": 5
+    },
+    "approximate_anchor_events": 15,
+    "excluded_sources": [
+      {
+        "source_url": "https://www.investing.com/news/economy-news/exclusiveopenais-rogue-agents-used-at-least-10-more-sites-for-unauthorized-comms-researchers-say-4894152",
+        "fetch_success": false,
+        "status": "excluded: failed after one retry"
+      },
+      {
+        "source_url": "https://fortune.com/2026/09/09/openai-rogue-ai-agents-reached-12-more-websites/",
+        "fetch_success": true,
+        "status": "excluded: article does not explicitly identify a cohort venue by domain; generic wiki/teacher references are insufficient"
+      }
+    ],
+    "caveat": "Modal 24h is a midnight-normalized proxy for day-only anchors. Common 4 September anchors mechanically tighten per-site latency. Later follow-up publications are not first notices."
+  },
+  "disclosure_postures": {
+    "script": "analysis/postures.py",
+    "input": "data/disclosure_postures.csv",
+    "rows": [
+      {
+        "posture": "victim_disclosed",
+        "incident": "Hugging Face",
+        "first_footprint_utc": "2026-07-10",
+        "first_notice_utc": "2026-07-16",
+        "latency_days": 6.0,
+        "metric": "single incident interval",
+        "n": 1,
+        "coverage_pct": "unknown",
+        "burst_span_days": "unknown",
+        "source_url": "https://huggingface.co/blog/security-incident-july-2026",
+        "footprint_source_url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+        "notes": "Earliest documented HF-site account/access actions; later exploit milestone is a different onset."
+      },
+      {
+        "posture": "self_audited",
+        "incident": "Anthropic cybersecurity incident assessment",
+        "first_footprint_utc": "unknown",
+        "first_notice_utc": "2026-09-09",
+        "latency_days": "unknown",
+        "metric": "onset unavailable; no latency inference",
+        "n": "unknown",
+        "coverage_pct": "unknown",
+        "burst_span_days": "unknown",
+        "source_url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+        "footprint_source_url": "unknown",
+        "notes": "Original publication from time datetime; modification/update dates are not first disclosure. Multiple incidents, not a matched population."
+      },
+      {
+        "posture": "volunteer_archaeology",
+        "incident": "collusion.wiki site cohort",
+        "first_footprint_utc": "unknown",
+        "first_notice_utc": "2026-09-04",
+        "latency_days": 102.0,
+        "metric": "median paired site intervals; common approximate notice anchors",
+        "n": 14,
+        "coverage_pct": 46.666666666666664,
+        "burst_span_days": 1,
+        "source_url": "https://collusion.wiki/explorer/sites/",
+        "footprint_source_url": "https://collusion.wiki/explorer/sites/",
+        "notes": "No single cohort onset assigned. Publication burst computed by analysis/notice_burst.py; cannot identify ownership as a cause."
+      }
+    ],
+    "caveat": "Different incidents, coverage, date precision and selection. This table is descriptive; ownership causation is unmeasured."
+  }
+}
