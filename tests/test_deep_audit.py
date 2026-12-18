@@ -5,12 +5,18 @@ import unittest
 from bs4 import BeautifulSoup
 
 from analysis.acceptance import human_set_valid
-from analysis.dataset import x_notice
+from analysis.dataset import unverified_pointer, x_notice
 from analysis.operator_metrics import attribution
 from analysis.signatures import timing
 
 
 class DeepAuditTests(unittest.TestCase):
+    def test_unverified_pointer_does_not_exclude_confirmed_section(self):
+        quote = "DemoWiki and GruenderWiki. And some pointers, not verified by me: Bitily/MYLABI."
+        self.assertTrue(unverified_pointer("bitily.in_MYLABI", quote))
+        self.assertFalse(unverified_pointer("wikiservice.at_demo", quote))
+        self.assertFalse(unverified_pointer("wikiservice.at_gruender", quote))
+
     def test_reply_marker_is_not_bound_to_focal_timestamp(self):
         html = '''<meta property="og:url" content="https://x.com/user/status/1">
         <meta property="article:published_time" content="2026-09-04T12:00:00Z">

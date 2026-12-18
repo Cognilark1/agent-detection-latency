@@ -182,6 +182,9 @@ def main() -> None:
     text = json.dumps(report, indent=2) + "\n"
     (archive / "acceptance.json").write_text(text, encoding="utf-8")
     (archive / "results.json").write_text(json.dumps(results, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+    if audit_path.exists():
+        (archive / "deep_audit.json").write_text(audit_path.read_text(encoding="utf-8"), encoding="utf-8")
+        (archive / "DEEP_AUDIT.md").write_text((ROOT / "DEEP_AUDIT.md").read_text(encoding="utf-8"), encoding="utf-8")
     with (ROOT / "history/acceptance.jsonl").open("a", encoding="utf-8") as handle:
         handle.write(json.dumps({"recorded_utc": stamp, "status": report["status"], "snapshot": str(archive.relative_to(ROOT)).replace("\\", "/"), "failed_gates": report["failed_gates"]}) + "\n")
     (ROOT / "acceptance.json").write_text(text, encoding="utf-8")

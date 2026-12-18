@@ -220,11 +220,48 @@ def main() -> None:
               "statistics": not statistic_mismatches, "notice_windows": not burst_mismatches,
               "coverage": results["coverage_pct"] == len(pairs) / len(data) * 100,
               "all_scored_rules": not rule_mismatches, "x_id_clocks": all(r["within_metadata_second"] for r in clock_checks)}
+    checks["missing_counts"] = results["right_censored"] == sum(r["first_footprint_utc"] == "unknown" for r in data) and results["missing_notice"] == sum(r["first_notice_utc"] == "unknown" for r in data)
+    checks["noticer_counts"] = all(results["noticer_counts"][name] == sum(r["noticer"] == name for r in data) and
+                                  results["noticer_counts_paired"][name] == sum(r["noticer"] == name for r in pairs)
+                                  for name in results["noticer_counts"])
+    hf = rows("hf_incident.csv")[0]
+    hf_checks = {"first_to_public_days": "first_footprint_utc", "lab_known_to_public_days": "lab_detection_utc",
+                 "requested_exploit_milestone_to_public_days": "requested_exploit_milestone_utc"}
+    checks["hf_signed_intervals"] = all(results["hf_incident"][key] == (stamp(hf["first_notice_utc"]) - stamp(hf[field])).total_seconds() / 86400 for key, field in hf_checks.items())
+    inference = results["wiki_lab_ip_inference"]
+    checks["ip_inference_interval_only"] = inference["days"] == (stamp(inference["report_publication_date"]) - stamp(inference["inferred_visit_date"])).total_seconds() / 86400
+    checks["operator_awareness_intervals"] = all(observation["days"] == (stamp(observation["notice_date"]) - stamp(observation["awareness_start"])).total_seconds() / 86400 and
+                     observation["elapsed_days_sensitivity"] == (stamp(observation["notice_date"]) - stamp(observation["exact_start_utc"])).total_seconds() / 86400
+                     for observation in results["operator_awareness_days"]["observations"])
+    cutoff = stamp("2026-09-04")
+    operators = {r["site_id"] for r in events if r["noticer"] == "operator" and stamp(r["notice_date"]) < cutoff}
+    checks["operator_attribution_events"] = results["operator_attribution"]["count"] == len(operators & set(intervals))
+    fp_checks = []
+    for name in ("A", "B"):
+        for rule, info in results["signatures"]["negative_sets"][name]["per_signature_fp"].items():
+            observed = [r for r in scores if r["set"] == name and r["rules"][rule] is not None]
+            hits = sum(r["rules"][rule] is True for r in observed)
+            fp_checks.append(info["observable_human_n"] == len(observed) and info["false_positives"] == hits and
+                             info["fp_rate"] == (hits / len(observed) if observed else None))
+    checks["separate_fp_denominators"] = all(fp_checks)
     complete = [r for r in scores if r["set"] == "positive" and all(v is not None for v in r["rules"].values())]
     hits = sum(r["prediction"] == "agent" for r in complete)
     tied = Counter((r["site_id"], r["username"], r["timestamp_utc"]) for r in context
                    if r["timestamp_utc"] != "unknown" and r["username"] not in ("unknown", ""))
     uncertainty = Counter(str(json.loads(line)["uncertainty_seconds"]) for line in expanded.splitlines())
+    attempts = defaultdict(set)
+    for source in manifest:
+        for entry in source["attempts"]:
+            attempts[source["url"]].add((entry["fetch_utc"], entry["success"]))
+    repeated_failures = []
+    for source_url, recorded in attempts.items():
+        current = longest = 0
+        for _, success in sorted(recorded):
+            current = 0 if success else current + 1
+            longest = max(longest, current)
+        if longest > 2:
+            repeated_failures.append({"source_url": source_url, "longest_recorded_failure_streak": longest,
+                                      "scope": "Legacy acquisition/probe phases. Failed responses are excluded; the audit did not retry this endpoint."})
     attempt = json.loads((ROOT / "honeypot/attempt.json").read_text())
     metrics = json.loads((ROOT / "honeypot/metrics.json").read_text())
     traffic = [json.loads(line) for line in (ROOT / "honeypot/log.jsonl").read_text().splitlines() if line.strip()]
@@ -251,11 +288,16 @@ def main() -> None:
                     "rows_in_tied_groups": sum(n for n in tied.values() if n > 1),
                     "declared_uncertainty_seconds": dict(uncertainty), "source_url": EXPORT,
                     "scope": "Scores use nominal clocks. Timestamp uncertainty can matter near rule boundaries."},
+             "legacy_repeated_failed_requests": repeated_failures,
              "date_precision_sensitivity": {"nominal_precise_notice_median": statistics.median(exact_notice),
                      "conditional_median_lower": statistics.median(lows), "conditional_median_upper": statistics.median(highs),
                      "scope": "Within-day timing only, conditional on located notices and anchors. Not bounds on true first disclosure."},
              "notice_burst": {"with_anchors": nominal, "direct_sources": direct,
                               "without_explicitly_unverified_pointer": cluster([r for r in events if r["site_id"] != "bitily.in_MYLABI"], len(data))[0]},
+             "burst_change": {"before": baseline["notice_burst"]["first_notices"], "after": nominal},
+             "excluded_notice_candidates": [{"site_id": r["site_id"], "source_url": r["notice_candidate_source_url"],
+                     "post_timestamp": r["notice_candidate_date"], "quote": r["notice_candidate_quote"]}
+                     for r in json.loads((ROOT / "data/site_evidence.json").read_text()) if r["notice_candidate_source_url"] != "unknown"],
              "noticer_change": {"before": baseline["noticer_counts_paired"], "after": results["noticer_counts_paired"],
                                 "corrected_sites": ["ludism.org", "texteditors.org"]},
              "x_clock_checks": clock_checks,
@@ -285,6 +327,8 @@ def write_report(audit):
              "## What changed", "", "HN item 49564286 names Ludism as well as the paste site. The focal X post names TextEditors as well as the chemistry wiki. Both notices were omitted from the mappings.",
              "Sources: https://news.ycombinator.com/item?id=49564286 and https://x.com/j0wimo/status/2095893688140370181.",
              f"Paired community/report-author counts are now {after['community']}/{after['report_authors']}. The median remains {stats['median']:g} days. The source correction changes attribution, not the onset definition.", "",
+             "Bitily was only an explicitly unverified pointer. Its notice date is now unknown; its dated post and quote remain as an excluded candidate in the evidence ledger. This weakens the primary burst. Source: https://x.com/timotheechauvin/status/2095949422421000275.",
+             f"The modal proxy falls from {audit['burst_change']['before']['modal_24h_sites']}/{audit['inventory']['sites']} to {audit['burst_change']['after']['modal_24h_sites']}/{audit['inventory']['sites']}. It is a date-normalized proxy, not an exact physical disclosure interval.", "",
              "X text is now restricted to the focal post, with its canonical URL, expanded links and publication metadata. Replies cannot borrow the focal timestamp. The original Twitter ID implementation independently reproduces the same metadata second for every retained X post. [Clock records](data/deep_audit.json); [implementation source](raw/audit_snowflake.html).", "",
              "S4 now includes all co-timestamped edits. Lexical revision IDs cannot decide which edit sees a burst. Missing page names remain indeterminate when they could supply the third distinct page. S3 does not guess the first member of a tied group. Synthetic counterexamples have regression tests. [Tests](tests/test_deep_audit.py).", "",
              "Operator attribution now considers located operator events before the dossier day, even when a third party disclosed first. Same-day ordering stays unknown. The FP gate rejects impossible and timezone-free revision clocks. The required sample sizes are unchanged.", "",
@@ -301,10 +345,12 @@ def write_report(audit):
               "| Anthropic notice | [Original company publication](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents). | Incident-specific footprint dates and a matched population. |",
               "| Post dates | [X metadata](https://x.com/j0wimo/status/2095893688140370181) plus encoded IDs; [HN epoch timestamp](https://hacker-news.firebaseio.com/v0/item/49564286.json). | These check clocks, not complete discovery history or author identity. |", "",
               "Primary sources were refreshed and saved with UTC times and hashes. Quotations, including unavailable markers, are in [data/audit_sources.json](data/audit_sources.json). Four independent confirmations do not exist for every claim. Multiple URLs from one publisher or one supplied dataset cannot supply them.", "",
+              "A post clock also does not reconstruct edit history. The archived focal text is known; the first appearance of every link within that post has not been independently recovered. Second-precision metadata must not be read as second-precision incident knowledge.", "",
               "## What the classifier actually says", "",
               f"The six-rule threshold predicts agent for {recovery['agent_predictions']}/{recovery['complete_source_labelled_revisions']} complete-evidence source-labelled DSE revisions ({recovery['fraction']:.1%}). This weak-label recovery fraction is not validated recall. Precision and the registered positive+A metrics remain unknown.",
               "The positive sample is restricted to DSE. Export labels are source attribution, not independent ground truth. S1 is a generic software default; names, cadence, ZZZ and relay text are hypotheses rather than exclusive signs of an agent. No performance claim transfers to other platforms.",
               "B's only recovered save is an old dictionary update, not a matched new-page creation sample. Its German-template test is also mismatched to the observed English default. Its zero hit supplies no reliable estimate of S1 on human-created pages. A has no recovered saved human revisions. Do not pool them.", "",
+              "The source ledger also records extra failed requests to a legacy endpoint across acquisition and probe phases. A global two-attempt interpretation was not met there. Those responses are not evidence and were not fetched again in this audit. The record is retained rather than erased. [Request audit](data/deep_audit.json).", "",
               "## Competing explanations", "",
               "The notice burst partly measures a shared publication anchor. The direct-source subset also clusters, but it was found through the same disclosure episode. It is not a random sample of independent incidents. Shared hosts and common authors further reduce independence.",
               "Asset ownership is confounded with incident, platform, institutional resources, access to logs and source selection. The three postures do not identify ownership as a cause. The registered operator-share falsifier tests the descriptive noticer split; it cannot by itself falsify the causal ownership hypothesis.", "",
@@ -315,7 +361,7 @@ def write_report(audit):
               "## Honeypot", "",
               "Traffic counts agree with the independent log replay. Unlabelled requests can include previews or third-party checks. The observed fast sessions do not identify agents. The timer used a monotonic clock; UTC endpoint timestamps differ slightly. This is a listening window with initial external verification, not continuous external-availability measurement.", "",
               "## Remaining verdict", "",
-              "Source and arithmetic errors found in this audit were repaired. Unknowns, weaker results and previous failures remain. The FP sets are still undersized. No ownership effect or validated detector is claimed. [Acceptance](acceptance.json).", ""]
+              "Source mappings and temporal code errors found in this audit were repaired. Arithmetic replay agrees with the inputs. Unknowns, weaker results and previous failures remain. The FP sets are still undersized. No ownership effect or validated detector is claimed. [Acceptance](acceptance.json).", ""]
     (ROOT / "DEEP_AUDIT.md").write_text("\n".join(lines), encoding="utf-8")
 
 

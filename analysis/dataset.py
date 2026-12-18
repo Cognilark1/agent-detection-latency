@@ -87,6 +87,12 @@ def x_notice(soup: BeautifulSoup, expected_url: str, marker: str) -> tuple[str, 
     return stamp.astimezone(timezone.utc).isoformat(), quote
 
 
+def unverified_pointer(site_id: str, quote: str) -> bool:
+    # In the retained Timothee post, Bitily is explicitly in the unverified
+    # pointer list. DemoWiki and GruenderWiki occur in the confirmed section.
+    return site_id == "bitily.in_MYLABI" and "not verified by me" in quote
+
+
 def write_csv(path, fields: list[str], rows: list[dict]) -> None:
     path.parent.mkdir(exist_ok=True)
     with path.open("w", newline="", encoding="utf-8") as handle:
@@ -121,6 +127,7 @@ def main() -> None:
         notice_url = "unknown"
         noticer = "unknown"
         notice_quote = "unknown"
+        candidate_date = candidate_url = candidate_quote = "unknown"
         notes = ["first footprint: beginning of explorer date range; day precision" if first else "first footprint unknown; requested right-censored convention",
                  f"explorer discovery credit: {credit}",
                  "noticer means earliest located public disclosure; search is incomplete"]
@@ -137,13 +144,15 @@ def main() -> None:
             name, marker, category = NOTICE_MAP[site_id]
             post = x_notice(soup_for(name), manifest[name]["url"], marker)
             if manifest[name]["success"] and post is not None:
-                published, notice_quote = post
-                notice = datetime.fromisoformat(published).date().isoformat()
-                notice_url = manifest[name]["url"]
-                noticer = category
-                notes.append(f"X focal post and article:published_time UTC {published}; normalized to UTC day")
-                if "not verified by me" in notice_quote and site_id == "bitily.in_MYLABI":
-                    notes.append("Public pointer explicitly unverified by its author; not independently confirmed attribution")
+                published, quote = post
+                if unverified_pointer(site_id, quote):
+                    candidate_date, candidate_url, candidate_quote = published, manifest[name]["url"], quote
+                    notes.append(f"EXCLUDED unverified public pointer: {published}; source {candidate_url}; author explicitly says not verified by me. Not a located disclosure that the site was used.")
+                else:
+                    notice = datetime.fromisoformat(published).date().isoformat()
+                    notice_url = manifest[name]["url"]
+                    noticer, notice_quote = category, quote
+                    notes.append(f"X focal post and article:published_time UTC {published}; normalized to UTC day")
         elif "report authors" in credit:
             # The current explorer attributes this site to the original authors.
             # Preserve the requested day anchor, explicitly as an approximation.
@@ -177,7 +186,8 @@ def main() -> None:
                          "domain_source_url": manifest["site_coverage"]["url"] if site_id in DOMAIN_ALIASES else detail_url,
                          "footprint_quote": date_tag.get_text(strip=True) if date_tag else "unknown",
                          "discovery_quote": credit, "notice_source_url": notice_url,
-                         "notice_quote": notice_quote})
+                         "notice_quote": notice_quote, "notice_candidate_date": candidate_date,
+                         "notice_candidate_source_url": candidate_url, "notice_candidate_quote": candidate_quote})
     assert len(rows) == 30 and len({r["site_id"] for r in rows}) == 30
     write_csv(ROOT / "data/sites.csv", FIELDS, rows)
     (ROOT / "data/site_evidence.json").write_text(json.dumps(evidence, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

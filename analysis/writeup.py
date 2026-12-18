@@ -37,6 +37,7 @@ def main() -> None:
               "## method", "",
               "The beginning of each explorer date range is the first documented artifact. Missing starts remain unknown; signed latency is kept. "
               "Notice dates come from focal X posts and HN timestamps or marked dossier anchors. Replies cannot borrow the focal post's date. The Reuters fetch failed after its retry. "
+              "Bitily's explicitly unverified pointer is excluded; its notice stays unknown. "
               "Fortune's generic venue references do not establish a dated, named cohort site. "
               "[Inventory](data/sites.csv); [fetch evidence](SOURCES.md); [source exclusions](results.json).", "",
               "The original plan was committed before fetching and repository results. Candidate numbers had already been supplied. The amendment was committed before the additional measurements. "
