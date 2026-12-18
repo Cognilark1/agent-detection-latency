@@ -35,6 +35,6 @@ def main() -> None:
               "controlled_probes": len(probes), "unsolicited_requests": len(traffic) if measured else "unknown",
               "unique_ips": len({r["ip"] for r in traffic}) if measured else "unknown", "user_agent_diversity": len({r["user_agent"] for r in traffic}) if measured else "unknown",
               "sessions_with_cadence_under_2s": bursts if measured else "unknown", "session_definition": "IP and User-Agent pair during observation",
-              "caveat": "Proxy-reported IPs are unverified. Fast cadence does not prove an AI agent. Zero traffic is not evidence of low agent prevalence."}
+              "caveat": "Proxy-reported IPs are unverified. Unlabelled requests may include link previews or third-party checks. Fast cadence does not prove an AI agent. Zero traffic is not evidence of low agent prevalence."}
     (DIRECTORY / "metrics.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(result), flush=True)

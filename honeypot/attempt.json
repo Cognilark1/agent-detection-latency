@@ -1,17 +1,18 @@
 {
   "attempt_id": "962bcd56c25e4e06b4989153dd63f813",
   "status": "deployed",
-  "reason": "verified; observation running",
+  "reason": "public verification and timed observation completed",
   "started_utc": "2026-12-17T23:58:02.073072+00:00",
   "port": 8080,
   "public_url": "https://journalism-somehow-optical-popularity.trycloudflare.com",
   "verified_external": true,
   "observation_start_utc": "2026-12-17T23:58:18.858048+00:00",
-  "observation_end_utc": "unknown",
-  "observation_seconds": 1080.703,
+  "observation_end_utc": "2026-12-18T01:28:18.400836+00:00",
+  "observation_seconds": 5400.016,
   "required_observation_seconds": 5400,
-  "observation_complete": false,
+  "observation_complete": true,
   "script": "honeypot/server.py",
   "source_url": "https://journalism-somehow-optical-popularity.trycloudflare.com",
-  "provider": "cloudflare"
+  "provider": "cloudflare",
+  "closed_utc": "2026-12-18T01:28:18.922686+00:00"
 }
