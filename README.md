@@ -1,6 +1,6 @@
 # Agent detection latency
 
-Status: incomplete measurement pilot. No incident narrative. Latency uses explicit disclosure anchors. The full historical human FP test is unavailable. Acceptance must fail while it is missing. Public publishing also requires working GitHub authentication.
+Status: incomplete measurement pilot. No incident narrative. Latency uses explicit disclosure anchors. The full historical human FP test is unavailable. Acceptance must fail while it is missing. Public repository: https://github.com/Cognilark1/agent-detection-latency. Verified publication is recorded in publication.json.
 
 The registration commit predates fetching and results. Proposed numbers had already been supplied by the requester. This was not blinded. See [ANALYSIS_PLAN.md](ANALYSIS_PLAN.md) and `git log --reverse --oneline`.
 
@@ -15,7 +15,11 @@ python -m venv .venv
 .venv\Scripts\python.exe -m analysis.verify
 .venv\Scripts\python.exe -m analysis.latency
 .venv\Scripts\python.exe -m analysis.prepare_edits
+.venv\Scripts\python.exe -m analysis.fp_acquire
 .venv\Scripts\python.exe -m analysis.signatures
+.venv\Scripts\python.exe -m analysis.operator_metrics
+.venv\Scripts\python.exe -m analysis.notice_burst
+.venv\Scripts\python.exe -m analysis.postures
 .venv\Scripts\python.exe -m analysis.writeup
 .venv\Scripts\python.exe -m analysis.acceptance
 ```
@@ -36,7 +40,7 @@ Every source response is archived under `raw/`. [raw/manifest.json](raw/manifest
 git log --oneline
 ```
 
-Tests use synthetic cases for timing boundaries, missing evidence and denominator handling. They are not measurement data. Acceptance checks raw hashes, sourced rows, commit order, coverage, missing starts, FP availability and the write-up's limitation lines. Engineering checks can pass while study acceptance fails.
+Tests use synthetic cases for timing boundaries, missing evidence and denominator handling. They are not measurement data. Acceptance checks raw hashes, sourced rows, commit order, coverage, missing starts, FP availability and the write-up's five-row limitations table. Engineering checks can pass while study acceptance fails.
 
 ## Honeypot attempt
 
@@ -45,7 +49,7 @@ Tests use synthetic cases for timing boundaries, missing evidence and denominato
 .venv\Scripts\python.exe -m honeypot.metrics
 ```
 
-The attempt stops early if Docker is unavailable. With Docker, it uses one local Cowrie container and a Python config endpoint. Fake keys are constants in the script. The endpoint and repo page bind to localhost. Metrics summarize actual endpoint requests; they remain null when deployment failed.
+The Python endpoint binds to localhost and serves fake keys and a fake repo page. It uses Cloudflare, then Pinggy if necessary. Deployed means the public URL resolved and returned the expected fake JSON. Completed observation requires 90 real minutes. Controlled verification probes and requests outside the observation window are excluded. Failed deployment has unknown traffic counts. See honeypot/README.md.
 
 ## Outputs
 
@@ -59,4 +63,20 @@ The attempt stops early if Docker is unavailable. With Docker, it uses one local
 
 The earliest documented HF activity predates the requested worker-exploit milestone. Both intervals are reported separately. The wiki lab interval is IP attribution, not confirmed continuous lab knowledge. Source links and caveats are in [NOTES.md](NOTES.md).
 
-Publication attempt: [publication.json](publication.json). The available credentials were rejected. `python -m analysis.publish` can publish committed work once noninteractive GitHub authentication works. It never saves credentials. Study acceptance remains separate from repository visibility.
+Publication attempt: [publication.json](publication.json). The browser login succeeded and the public repository was pushed. `python -m analysis.publish` publishes committed work and verifies the remote commit. It never saves credentials. Study acceptance remains separate from repository visibility.
+
+## Amended experiment
+
+A and B are separate. A is DSE saved human revisions from 2025-01-01 through 2026-04-30. B is the same-engine dictionary comparator. Current samples are undersized; read [data/fp_acquisition.json](data/fp_acquisition.json). S5 is unmeasured and outside the six-rule score. [data/notice_events.csv](data/notice_events.csv) preserves exact post dates, day precision and approximate anchors. [data/disclosure_postures.csv](data/disclosure_postures.csv) contains three descriptive arms. The operator repair date is separate from an unknown first deletion date.
+
+Replay without network or services:
+
+```powershell
+.venv\Scripts\python.exe -m analysis.run
+```
+
+The command returns 1 while any research gate fails. Each acceptance run appends snapshots to history/runs and history/acceptance.jsonl. Keep those FAIL records. The initial phase-8 report remains in history/phase8.
+
+Fresh FP acquisition is Windows-specific and optional: `python -m analysis.fp_acquire --fetch`. Read archive metadata before sampled text. This sets a study display name and timezone preference; it never edits wiki content. Cookie files are excluded from git. Current archive responses show a rate limit; do not restart bulk acquisition against a blocked site. Failed responses are not evidence. Use the frozen evidence for replay.
+
+The M3 proposal is [M3_BRIEF.md](M3_BRIEF.md). It maps to incident detection and response. The extra two build months depend on extension; the application has not been submitted.
