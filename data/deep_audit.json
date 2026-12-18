@@ -1,6 +1,6 @@
 {
   "computed_by": "analysis/deep_audit.py",
-  "computed_utc": "2026-12-18T02:22:30.764659+00:00",
+  "computed_utc": "2026-12-18T03:00:19.040618+00:00",
   "baseline_source_url": "https://github.com/Cognilark1/agent-detection-latency/tree/f35e87b4d5979539a2de3e936bfe3f9d04886a78",
   "consistency_checks": {
     "full_inventory": true,
@@ -17,7 +17,11 @@
     "ip_inference_interval_only": true,
     "operator_awareness_intervals": true,
     "operator_attribution_events": true,
+    "operator_attribution_inventory_denominator": true,
+    "primary_direct_burst": true,
+    "five_rules_s4_descriptive": true,
     "separate_fp_denominators": true,
+    "first_save_body_hashes": true,
     "honeypot_counts": true
   },
   "mismatches": {
@@ -30,7 +34,7 @@
   "inventory": {
     "sites": 30,
     "source_url": "https://collusion.wiki/explorer/sites/",
-    "raw_files_checked": 2794,
+    "raw_files_checked": 3862,
     "domain_groups": {
       "prowiki.org": 2,
       "wikiservice.at": 6,
@@ -91,12 +95,20 @@
     }
   ],
   "date_precision_sensitivity": {
-    "nominal_precise_notice_median": 102.33123842592593,
-    "conditional_median_lower": 101.33123842592593,
-    "conditional_median_upper": 102.64934606481481,
+    "nominal_precise_notice_median": 102.59184027777778,
+    "conditional_median_lower": 101.59184027777778,
+    "conditional_median_upper": 102.59184027777778,
     "scope": "Within-day timing only, conditional on located notices and anchors. Not bounds on true first disclosure."
   },
   "notice_burst": {
+    "primary_eight_direct_sites": {
+      "known_sites": 8,
+      "span_days": 1,
+      "elapsed_span_days": 0.5120601851851851,
+      "modal_24h_sites": 8,
+      "modal_24h_share_all": 1.0,
+      "modal_24h_share_known": 1.0
+    },
     "with_anchors": {
       "known_sites": 28,
       "span_days": 1,
@@ -106,11 +118,11 @@
       "modal_24h_share_known": 0.9285714285714286
     },
     "direct_sources": {
-      "known_sites": 15,
+      "known_sites": 18,
       "span_days": 1,
-      "elapsed_span_days": 0.5017361111111112,
-      "modal_24h_sites": 15,
-      "modal_24h_share_all": 0.5,
+      "elapsed_span_days": 0.5120601851851851,
+      "modal_24h_sites": 18,
+      "modal_24h_share_all": 0.6,
       "modal_24h_share_known": 1.0
     },
     "without_explicitly_unverified_pointer": {
@@ -163,8 +175,8 @@
     "after": {
       "operator": 0,
       "third_party": 0,
-      "community": 7,
-      "report_authors": 7,
+      "community": 10,
+      "report_authors": 4,
       "lab": 0,
       "unknown": 0
     },
@@ -223,10 +235,15 @@
       "method_source_url": "https://raw.githubusercontent.com/twitter-archive/snowflake/snowflake-2010/src/main/scala/com/twitter/service/snowflake/IdWorker.scala"
     }
   ],
+  "fp_corpus_sizes": {
+    "A": 100,
+    "B1": 1,
+    "B2": 100
+  },
   "positive_label_recovery": {
-    "agent_predictions": 8,
+    "agent_predictions": 5,
     "complete_source_labelled_revisions": 77,
-    "fraction": 0.1038961038961039,
+    "fraction": 0.06493506493506493,
     "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz",
     "scope": "DSE-only weak-label recovery. Not validated recall or precision; no adequate human baseline."
   },

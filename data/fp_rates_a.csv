@@ -1,7 +1,6 @@
-signature,false_positives,observable_human_n,unavailable_human_n,fp_rate,scope,script,source_url
-S1,0,0,0,unknown,sourced saved human revisions; observable evidence only,analysis/signatures.py,https://wikiservice.at/dse/wiki.cgi?action=index
-S2,0,0,0,unknown,sourced saved human revisions; observable evidence only,analysis/signatures.py,https://wikiservice.at/dse/wiki.cgi?action=index
-S3,0,0,0,unknown,sourced saved human revisions; observable evidence only,analysis/signatures.py,https://wikiservice.at/dse/wiki.cgi?action=index
-S4,0,0,0,unknown,sourced saved human revisions; observable evidence only,analysis/signatures.py,https://wikiservice.at/dse/wiki.cgi?action=index
-S6,0,0,0,unknown,sourced saved human revisions; observable evidence only,analysis/signatures.py,https://wikiservice.at/dse/wiki.cgi?action=index
-S7,0,0,0,unknown,sourced saved human revisions; observable evidence only,analysis/signatures.py,https://wikiservice.at/dse/wiki.cgi?action=index
+signature,false_positives,observable_human_n,total_human_n,unavailable_human_n,fp_rate,population_fp_rate,fp_lower_bound,fp_upper_bound,scope,script,source_url
+S1,2,100,100,0,0.02,0.02,0.02,0.02,sourced saved human revisions; observable evidence only,analysis/signatures.py,https://prowiki.org/dse/wiki.cgi?action=index
+S2,0,100,100,0,0.0,0.0,0.0,0.0,sourced saved human revisions; observable evidence only,analysis/signatures.py,https://prowiki.org/dse/wiki.cgi?action=index
+S3,6,6,100,94,1.0,unknown,0.06,1.0,sourced saved human revisions; observable evidence only,analysis/signatures.py,https://prowiki.org/dse/wiki.cgi?action=index
+S6,0,100,100,0,0.0,0.0,0.0,0.0,sourced saved human revisions; observable evidence only,analysis/signatures.py,https://prowiki.org/dse/wiki.cgi?action=index
+S7,0,100,100,0,0.0,0.0,0.0,0.0,sourced saved human revisions; observable evidence only,analysis/signatures.py,https://prowiki.org/dse/wiki.cgi?action=index

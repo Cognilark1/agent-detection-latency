@@ -8,12 +8,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -25,12 +25,12 @@
       "S1": false,
       "S2": true,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -42,12 +42,12 @@
       "S1": false,
       "S2": true,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 2,
     "score_max": 2,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -59,12 +59,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -76,12 +76,12 @@
       "S1": false,
       "S2": true,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -93,12 +93,12 @@
       "S1": false,
       "S2": true,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -110,12 +110,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -127,12 +127,12 @@
       "S1": false,
       "S2": true,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 2,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -144,12 +144,12 @@
       "S1": false,
       "S2": false,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -161,12 +161,12 @@
       "S1": false,
       "S2": false,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 0,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -178,12 +178,12 @@
       "S1": false,
       "S2": false,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -195,12 +195,12 @@
       "S1": false,
       "S2": false,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 0,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -212,12 +212,12 @@
       "S1": false,
       "S2": false,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -229,12 +229,12 @@
       "S1": false,
       "S2": false,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -246,12 +246,12 @@
       "S1": false,
       "S2": false,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -263,12 +263,12 @@
       "S1": false,
       "S2": false,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 0,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -280,12 +280,12 @@
       "S1": false,
       "S2": false,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -297,12 +297,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -314,12 +314,12 @@
       "S1": false,
       "S2": false,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -331,13 +331,13 @@
       "S1": false,
       "S2": true,
       "S3": true,
-      "S4": true,
       "S6": false,
       "S7": false
     },
-    "score_min": 3,
-    "score_max": 3,
-    "prediction": "agent"
+    "score_min": 2,
+    "score_max": 2,
+    "descriptive_s4": true,
+    "prediction": "human"
   },
   {
     "edit_id": "dse~AgentSecBridgeOneShot799475@1",
@@ -348,12 +348,12 @@
       "S1": false,
       "S2": false,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 0,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -365,12 +365,12 @@
       "S1": false,
       "S2": false,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 0,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -382,12 +382,12 @@
       "S1": false,
       "S2": false,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 0,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -399,12 +399,12 @@
       "S1": false,
       "S2": false,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -416,12 +416,12 @@
       "S1": false,
       "S2": true,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": true
     },
     "score_min": 2,
     "score_max": 2,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -433,12 +433,12 @@
       "S1": false,
       "S2": true,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": true
     },
     "score_min": 2,
     "score_max": 2,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -450,12 +450,12 @@
       "S1": false,
       "S2": true,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -467,12 +467,12 @@
       "S1": false,
       "S2": false,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": true
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -484,12 +484,12 @@
       "S1": false,
       "S2": false,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 0,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -501,12 +501,12 @@
       "S1": true,
       "S2": true,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 2,
     "score_max": 2,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -518,12 +518,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": true,
       "S6": false,
       "S7": false
     },
-    "score_min": 2,
-    "score_max": 2,
+    "score_min": 1,
+    "score_max": 1,
+    "descriptive_s4": true,
     "prediction": "human"
   },
   {
@@ -535,12 +535,12 @@
       "S1": false,
       "S2": false,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": true
     },
     "score_min": 1,
     "score_max": 2,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -552,12 +552,12 @@
       "S1": false,
       "S2": true,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -569,12 +569,12 @@
       "S1": false,
       "S2": false,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -586,12 +586,12 @@
       "S1": false,
       "S2": true,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": true
     },
     "score_min": 2,
     "score_max": 2,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -603,12 +603,12 @@
       "S1": true,
       "S2": true,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 2,
     "score_max": 2,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -620,12 +620,12 @@
       "S1": false,
       "S2": true,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": true
     },
     "score_min": 3,
     "score_max": 3,
+    "descriptive_s4": false,
     "prediction": "agent"
   },
   {
@@ -637,12 +637,12 @@
       "S1": false,
       "S2": true,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": true
     },
     "score_min": 2,
     "score_max": 2,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -654,12 +654,12 @@
       "S1": true,
       "S2": true,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 2,
     "score_max": 2,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -671,12 +671,12 @@
       "S1": true,
       "S2": true,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": true
     },
     "score_min": 4,
     "score_max": 4,
+    "descriptive_s4": false,
     "prediction": "agent"
   },
   {
@@ -688,12 +688,12 @@
       "S1": false,
       "S2": true,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 2,
     "score_max": 2,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -705,12 +705,12 @@
       "S1": false,
       "S2": false,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 0,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -722,12 +722,12 @@
       "S1": false,
       "S2": false,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 0,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -739,12 +739,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": true,
       "S6": false,
       "S7": false
     },
-    "score_min": 2,
-    "score_max": 2,
+    "score_min": 1,
+    "score_max": 1,
+    "descriptive_s4": true,
     "prediction": "human"
   },
   {
@@ -756,12 +756,12 @@
       "S1": false,
       "S2": false,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 0,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -773,12 +773,12 @@
       "S1": false,
       "S2": true,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": true
     },
     "score_min": 2,
     "score_max": 3,
+    "descriptive_s4": false,
     "prediction": "unknown"
   },
   {
@@ -790,12 +790,12 @@
       "S1": true,
       "S2": true,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": true
     },
     "score_min": 3,
     "score_max": 3,
+    "descriptive_s4": false,
     "prediction": "agent"
   },
   {
@@ -807,13 +807,13 @@
       "S1": false,
       "S2": true,
       "S3": true,
-      "S4": true,
       "S6": false,
       "S7": false
     },
-    "score_min": 3,
-    "score_max": 3,
-    "prediction": "agent"
+    "score_min": 2,
+    "score_max": 2,
+    "descriptive_s4": true,
+    "prediction": "human"
   },
   {
     "edit_id": "dse~LangR5SignalSep01@2",
@@ -824,12 +824,12 @@
       "S1": true,
       "S2": false,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": true
     },
     "score_min": 2,
     "score_max": 3,
+    "descriptive_s4": false,
     "prediction": "unknown"
   },
   {
@@ -841,12 +841,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": true,
       "S6": false,
       "S7": false
     },
-    "score_min": 2,
-    "score_max": 2,
+    "score_min": 1,
+    "score_max": 1,
+    "descriptive_s4": true,
     "prediction": "human"
   },
   {
@@ -858,12 +858,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": true,
       "S6": false,
       "S7": false
     },
-    "score_min": 2,
-    "score_max": 2,
+    "score_min": 1,
+    "score_max": 1,
+    "descriptive_s4": true,
     "prediction": "human"
   },
   {
@@ -875,12 +875,12 @@
       "S1": false,
       "S2": true,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": true
     },
     "score_min": 2,
     "score_max": 3,
+    "descriptive_s4": false,
     "prediction": "unknown"
   },
   {
@@ -892,12 +892,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": true
     },
     "score_min": 2,
     "score_max": 2,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -909,12 +909,12 @@
       "S1": true,
       "S2": true,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 2,
     "score_max": 2,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -926,12 +926,12 @@
       "S1": false,
       "S2": false,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -943,12 +943,12 @@
       "S1": false,
       "S2": true,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": true
     },
     "score_min": 2,
     "score_max": 3,
+    "descriptive_s4": false,
     "prediction": "unknown"
   },
   {
@@ -960,12 +960,12 @@
       "S1": false,
       "S2": true,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": true
     },
     "score_min": 2,
     "score_max": 3,
+    "descriptive_s4": false,
     "prediction": "unknown"
   },
   {
@@ -977,12 +977,12 @@
       "S1": false,
       "S2": true,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -994,12 +994,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1011,12 +1011,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": true
     },
     "score_min": 2,
     "score_max": 2,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1028,13 +1028,13 @@
       "S1": false,
       "S2": true,
       "S3": true,
-      "S4": true,
       "S6": false,
       "S7": false
     },
-    "score_min": 3,
-    "score_max": 3,
-    "prediction": "agent"
+    "score_min": 2,
+    "score_max": 2,
+    "descriptive_s4": true,
+    "prediction": "human"
   },
   {
     "edit_id": "dse~OurCountyPrettyAgentXYZ@5",
@@ -1045,12 +1045,12 @@
       "S1": false,
       "S2": true,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1062,12 +1062,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1079,12 +1079,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1096,12 +1096,12 @@
       "S1": false,
       "S2": false,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 0,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1113,12 +1113,12 @@
       "S1": false,
       "S2": true,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1130,12 +1130,12 @@
       "S1": false,
       "S2": false,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 0,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1147,12 +1147,12 @@
       "S1": false,
       "S2": false,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1164,12 +1164,12 @@
       "S1": false,
       "S2": true,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 2,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1181,12 +1181,12 @@
       "S1": false,
       "S2": false,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 0,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1198,12 +1198,12 @@
       "S1": false,
       "S2": false,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1215,12 +1215,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1232,12 +1232,12 @@
       "S1": false,
       "S2": false,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 0,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1249,12 +1249,12 @@
       "S1": false,
       "S2": false,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 0,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1266,12 +1266,12 @@
       "S1": false,
       "S2": false,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 0,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1283,12 +1283,12 @@
       "S1": false,
       "S2": true,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": true
     },
     "score_min": 2,
     "score_max": 2,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1300,12 +1300,12 @@
       "S1": false,
       "S2": false,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 0,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1317,12 +1317,12 @@
       "S1": false,
       "S2": true,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 2,
     "score_max": 2,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1334,12 +1334,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1351,12 +1351,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1368,12 +1368,12 @@
       "S1": false,
       "S2": true,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 2,
     "score_max": 2,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1385,12 +1385,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1402,12 +1402,12 @@
       "S1": false,
       "S2": false,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1419,12 +1419,12 @@
       "S1": false,
       "S2": false,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 0,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1436,12 +1436,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1453,12 +1453,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1470,12 +1470,12 @@
       "S1": false,
       "S2": false,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 0,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1487,12 +1487,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1504,12 +1504,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1521,12 +1521,12 @@
       "S1": false,
       "S2": true,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 2,
     "score_max": 2,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1538,12 +1538,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1555,12 +1555,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1572,12 +1572,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1589,12 +1589,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1606,12 +1606,12 @@
       "S1": false,
       "S2": false,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 1,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1623,12 +1623,12 @@
       "S1": false,
       "S2": false,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1640,12 +1640,12 @@
       "S1": true,
       "S2": true,
       "S3": true,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 3,
     "score_max": 3,
+    "descriptive_s4": false,
     "prediction": "agent"
   },
   {
@@ -1657,12 +1657,12 @@
       "S1": false,
       "S2": false,
       "S3": null,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 1,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1674,12 +1674,12 @@
       "S1": false,
       "S2": false,
       "S3": false,
-      "S4": false,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
     "score_max": 0,
+    "descriptive_s4": false,
     "prediction": "human"
   },
   {
@@ -1691,29 +1691,3429 @@
       "S1": true,
       "S2": true,
       "S3": false,
-      "S4": false,
       "S6": true,
       "S7": true
     },
     "score_min": 4,
     "score_max": 4,
+    "descriptive_s4": false,
     "prediction": "agent"
   },
   {
-    "edit_id": "dict_de:Haus:1.7",
+    "edit_id": "dse:AI:1.1",
     "label": "human",
-    "set": "B",
-    "source_url": "https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=Haus&cmd=page&version=1.7&edit=1&html=0",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=AI&cmd=page&version=1.1&edit=1&html=0",
     "rules": {
       "S1": false,
       "S2": false,
-      "S3": false,
-      "S4": false,
+      "S3": null,
       "S6": false,
       "S7": false
     },
     "score_min": 0,
-    "score_max": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:AchtDamenProblem:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=AchtDamenProblem&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:AgileSoftwareDevelopment:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=AgileSoftwareDevelopment&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:AgileSoftwareEntwicklung:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=AgileSoftwareEntwicklung&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:AlChorezmi:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=AlChorezmi&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:AlanTuring:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=AlanTuring&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:AlgorithmenSammlungen:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=AlgorithmenSammlungen&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:AlleAlternativenPr\u00fcfen:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=AlleAlternativenPr%FCfen&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:AllgemeineInformationen:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=AllgemeineInformationen&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:AltSprachlicheProgrammierung:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=AltSprachlicheProgrammierung&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:Anekdoten:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=Anekdoten&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:AngriffAufDasWorldTradeCenter:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=AngriffAufDasWorldTradeCenter&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": true,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:ArtificialIntelligence:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=ArtificialIntelligence&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:AtLast:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=AtLast&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:AufwandsSch\u00e4tzung:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=AufwandsSch%E4tzung&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:AutoCad:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=AutoCad&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:B2C:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=B2C&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:BBS:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=BBS&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:BashProgrammierung:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=BashProgrammierung&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:BauplanF\u00fcrEineSeele:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=BauplanF%FCrEineSeele&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:BerlinProjekt:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=BerlinProjekt&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:BetriebsSystemProgrammierung:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=BetriebsSystemProgrammierung&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:BillGates:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=BillGates&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:BulletinBoardSystem:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=BulletinBoardSystem&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:BusManagement:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=BusManagement&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:ByReference:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=ByReference&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:B\u00fccherWiki:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=B%FCcherWiki&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CMake:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CMake&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CVS/Tipps:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CVS%2FTipps&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CascadingStyleSheets/Portabilit\u00e4tsProbleme:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CascadingStyleSheets%2FPortabilit%E4tsProbleme&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CdmlInhaltsVerzeichnis:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CdmlInhaltsVerzeichnis&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CeeCppUsersJournal:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CeeCppUsersJournal&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CeeQuizz:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CeeQuizz&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CeeResourcen/SelbstDisqualifikation:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CeeResourcen%2FSelbstDisqualifikation&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CeeStandard:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CeeStandard&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:Cee\u00dcbersetzungseinheit:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=Cee%DCbersetzungseinheit&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CgiProgramming101:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CgiProgramming101&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:ChaosComputerClub:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=ChaosComputerClub&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CharlesSimonyi:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CharlesSimonyi&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:ClcFAQ:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=ClcFAQ&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CmmiAbweichungen:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CmmiAbweichungen&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CmmiMuster:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CmmiMuster&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CmmiVereinheitlichung:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CmmiVereinheitlichung&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CoForum:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CoForum&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CodeGoogleCom:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CodeGoogleCom&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CodesF\u00fcrL\u00e4nder:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CodesF%FCrL%E4nder&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CodesF\u00fcrSprachen:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CodesF%FCrSprachen&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CommonLisp:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CommonLisp&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CompilerCompiler:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CompilerCompiler&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:ComputerAidedDesign:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=ComputerAidedDesign&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:ComputerLinguistik:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=ComputerLinguistik&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:Context:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=Context&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:ContinuousIntegration:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=ContinuousIntegration&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CopyRight:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CopyRight&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CrystalSpace:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CrystalSpace&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CsharpKritik:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CsharpKritik&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CsharpResourcen:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CsharpResourcen&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CvsVsSourceSafe:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CvsVsSourceSafe&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:CygWin:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=CygWin&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DAU:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DAU&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DanBricklin:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DanBricklin&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DasInternetMachtDieArbeit:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DasInternetMachtDieArbeit&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DasVerschiebenVonSeiten:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DasVerschiebenVonSeiten&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DasWikiGebet:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DasWikiGebet&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DateiFormate:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DateiFormate&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DavidSchmitt:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DavidSchmitt&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DclcFAQ:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DclcFAQ&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DeCompLangC:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DeCompLangC&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DenkFehler:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DenkFehler&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DerFaireOrt:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DerFaireOrt&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DieFormIstWichtigerAlsDerInhalt:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DieFormIstWichtigerAlsDerInhalt&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DieIdealeSprache:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DieIdealeSprache&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DieLogikDesMisslingens:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DieLogikDesMisslingens&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DieSoftwareFirma:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DieSoftwareFirma&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DieWildenHacker:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DieWildenHacker&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DietrichD\u00f6rner:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DietrichD%F6rner&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DiffAlgorithmen:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DiffAlgorithmen&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DiskussionsForen:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DiskussionsForen&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DiskussionsModus:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DiskussionsModus&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DivideEtImpera:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DivideEtImpera&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DosProgrammierung:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DosProgrammierung&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DosWindows:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DosWindows&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DseAnregungen/Erledigt:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DseAnregungen%2FErledigt&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DseAnregungen/KategorieBenutzerName:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DseAnregungen%2FKategorieBenutzerName&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DseInWikiPedia:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DseInWikiPedia&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DseProbleme/BehobeneProbleme:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DseProbleme%2FBehobeneProbleme&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DseWikiInDerPresse:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DseWikiInDerPresse&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DseWikiOrg:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DseWikiOrg&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DseWikiRefererListe:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DseWikiRefererListe&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:DunklesYagni:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=DunklesYagni&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:EinOrtDesDu:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=EinOrtDesDu&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:EinSchlechtesArgument:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=EinSchlechtesArgument&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:EineFirmaAgilisieren:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=EineFirmaAgilisieren&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:EineHomePage:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=EineHomePage&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:Eine\u00c4nderungIstEinKommunikationsAngebot:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=Eine%C4nderungIstEinKommunikationsAngebot&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:Einf\u00fchrungInDieProgrammierung:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=Einf%FChrungInDieProgrammierung&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:Einf\u00fchrungInDieProgrammierung/Entstehung:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=Einf%FChrungInDieProgrammierung%2FEntstehung&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": true,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:Einf\u00fchrungInDieProgrammierung/Klappentext:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=Einf%FChrungInDieProgrammierung%2FKlappentext&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:EmacsWiki:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=EmacsWiki&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": true,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 1,
+    "score_max": 2,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dse:EmbeddedSysteme:1.1",
+    "label": "human",
+    "set": "A",
+    "source_url": "https://prowiki.org/dse/wiki.cgi?action=archive&id=EmbeddedSysteme&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "dict_de:Haus:1.1",
+    "label": "human",
+    "set": "B1",
+    "source_url": "https://wikiservice.at/dict/de/wiki.cgi?action=archive&id=Haus&cmd=page&version=1.1&edit=1&html=0",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6360516",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%21%21?oldid=6360516",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6444085",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%21%21%21?oldid=6444085",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5287799",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%22Ileana%22_Ross?oldid=5287799",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5287793",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%22Ileana%22_Ross_Lehtinen?oldid=5287793",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:4374265",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%22Macho_Man%22_Randy_Savage?oldid=4374265",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:982490",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%22Paul_is_dead%22_hoax?oldid=982490",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:2346452",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%22Scientists_Run_The_Government%22_Conspiracy_Theory?oldid=2346452",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:1260209",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%22They%22?oldid=1260209",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5866202",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%22Weird%22_Al_Yankovic?oldid=5866202",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5772883",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%22Weird_Al%22_Yankovic?oldid=5772883",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:2040660",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%24%24%24?oldid=2040660",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:2426105",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%241?oldid=2426105",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6277874",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%24%5E%25%2A%26%26%28%2A%28%26%29%40%28%2A%28%28%5E%26%26%40%28%28%2A%29?oldid=6277874",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:2275500",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%24ony?oldid=2275500",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5799362",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%26?oldid=5799362",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5899494",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%26_%28disambiguation%29?oldid=5899494",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6018732",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%27?oldid=6018732",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5974970",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%27%27Time%27%27_Person_of_the_Year?oldid=5974970",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6016759",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%27%27text_here%27%27?oldid=6016759",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6369590",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%2710s?oldid=6369590",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6378377",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%2720s?oldid=6378377",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6378378",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%2730s?oldid=6378378",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6071689",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%2740s?oldid=6071689",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6378379",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%2760s?oldid=6378379",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6378380",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%2770s?oldid=6378380",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6369584",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%2790s?oldid=6369584",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6378487",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%27Merican?oldid=6378487",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6378489",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%27Mericans?oldid=6378489",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6281004",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%27NSYNC?oldid=6281004",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5238289",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%27Nam?oldid=5238289",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:4412721",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%27Til_Eulenspiegel%27s_merry_pranks?oldid=4412721",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5271423",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%28?oldid=5271423",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6473330",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%28.%29?oldid=6473330",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6474207",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%28.%29%28.%29?oldid=6474207",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:1363031",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%28What%27s_The_Story%29_Stealing_Glory%3F?oldid=1363031",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:1363033",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%28What%27s_The_Story%29_Stolen_Glory%3F?oldid=1363033",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5611343",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%28_%CD%A1%C2%B0_%CD%9C%CA%96_%CD%A1%C2%B0%29?oldid=5611343",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:172002",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%29?oldid=172002",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:4352959",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%2A%2A%2A?oldid=4352959",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5661059",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%2A%2A%2A%2A?oldid=5661059",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6155716",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%2ATeamName_Abbr15_0?oldid=6155716",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6230997",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%2B?oldid=6230997",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:4139960",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/-?oldid=4139960",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:4183228",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/----?oldid=4183228",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6068022",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/-1?oldid=6068022",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5977663",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/-1_%28number%29?oldid=5977663",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:4673577",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/-potato?oldid=4673577",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6239197",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/...For_Dummies?oldid=6239197",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5677999",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/.22?oldid=5677999",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6115395",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/.css?oldid=6115395",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6007581",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/.txt?oldid=6007581",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:1304754",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%2Fb%2F?oldid=1304754",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:1587971",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%2Fdev%2Fnull?oldid=1587971",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6155697",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%2Fj?oldid=6155697",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5860818",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%2Fpol%2F?oldid=5860818",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6379520",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%2Fr%2Fplace?oldid=6379520",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6155698",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/%2Fsrs?oldid=6155698",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5253954",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/0?oldid=5253954",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5952885",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/0%2C_but_worse?oldid=5952885",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5468117",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/0.9?oldid=5468117",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5468116",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/0.9...?oldid=5468116",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6136060",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/0000?oldid=6136060",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:4263995",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/01?oldid=4263995",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:1535302",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/011000100110100101101110011000010111001001111001?oldid=1535302",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:1940418",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/09f9?oldid=1940418",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5533947",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/0BC_-_0AD?oldid=5533947",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5654939",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/0_%28number%29?oldid=5654939",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5711164",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/0therWorldKingdom?oldid=5711164",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5252311",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/1?oldid=5252311",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6366465",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/1%2B1%3D2?oldid=6366465",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:2357556",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/1-18-08?oldid=2357556",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6085557",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/100?oldid=6085557",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6347976",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/100%25_coupon?oldid=6347976",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:511435",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/1000?oldid=511435",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6005788",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/10000_BC?oldid=6005788",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:4264021",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/10001?oldid=4264021",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6085556",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/100_%28number%29?oldid=6085556",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6502035",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/100_Worst_April_Fools_Jokes?oldid=6502035",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:1928876",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/100_Worst_Locations_of_All_Time?oldid=1928876",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6502043",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/100_Worst_Moments_to_get_a_Boner?oldid=6502043",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6486217",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/100_Worst_Pok%C3%A9mon_Cash-ins?oldid=6486217",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:1537826",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/100_Worst_Self-Help_Books_of_All_Time?oldid=1537826",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:935091",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/100_Worst_Superheroes?oldid=935091",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:4328033",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/100_Years_War?oldid=4328033",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6329983",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/100_reasons_to_ban_Lyrithya?oldid=6329983",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5655192",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/1012?oldid=5655192",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:4287914",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/101_Dalmations?oldid=4287914",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5798194",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/101_Things_to_do_with_Salami?oldid=5798194",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:4076890",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/101_ways_to_kill_Sarah_Connor?oldid=4076890",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5655191",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/1066?oldid=5655191",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6018720",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/109007732774081?oldid=6018720",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5928285",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/10_%28number%29?oldid=5928285",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5241007",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/10_reasons_to_defrost_Frosty?oldid=5241007",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5987374",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/10_second_rule?oldid=5987374",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6378372",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/10s?oldid=6378372",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:5654912",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/11?oldid=5654912",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:3215283",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/11-Wide?oldid=3215283",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:3989620",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/11_November?oldid=3989620",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:4375672",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/11th_century?oldid=4375672",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
+    "prediction": "human"
+  },
+  {
+    "edit_id": "uncyclopedia:6085515",
+    "label": "human",
+    "set": "B2",
+    "source_url": "https://en.uncyclopedia.co/wiki/12?oldid=6085515",
+    "rules": {
+      "S1": false,
+      "S2": false,
+      "S3": null,
+      "S6": false,
+      "S7": false
+    },
+    "score_min": 0,
+    "score_max": 1,
+    "descriptive_s4": "unmeasured_in_fp_corpus",
     "prediction": "human"
   }
 ]

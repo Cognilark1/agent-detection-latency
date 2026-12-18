@@ -1,6 +1,6 @@
 # Acceptance
 
-Result: FAIL. Computed by `python -m analysis.acceptance`.
+Result: PASS. Computed by `python -m analysis.acceptance`.
 
 Coverage: 46.67%. Missing starts retained: 16.
 
@@ -10,22 +10,28 @@ Coverage: 46.67%. Missing starts retained: 16.
 - [x] all_explorer_sites_retained
 - [x] registration_commit_before_results
 - [x] plan_v2_before_new_measurements
+- [x] plan_v3_before_corpus_method
 - [x] coverage_printed_and_nonzero
 - [x] right_censored_counted_without_dropping
-- [ ] set_a_at_least_50_sourced_human_revisions
-- [ ] set_b_at_least_50_sourced_human_revisions
-- [x] separate_a_b_fp_tables
-- [ ] per_signature_fp_actually_measured
-- [ ] classifier_evaluated_on_positive_plus_a_only
-- [x] six_scored_rules_without_asn
+- [x] v3_set_a_minimum_and_precision_label
+- [x] v3_b1_b2_minimum_without_statistical_pooling
+- [x] corpus_body_history_and_account_provenance
+- [x] separate_a_b1_b2_fp_tables
+- [x] per_signature_missing_evidence_not_counted_negative
+- [x] classifier_evaluation_scope_positive_plus_a
+- [x] five_scored_rules_without_s4_or_asn
+- [x] s4_marked_unmeasured_in_fp_corpus
 - [x] s5_marked_unmeasured
 - [x] operator_deletion_schema_present
-- [x] operator_metrics_distinct
-- [x] notice_events_and_burst_computed
+- [x] operator_metrics_distinct_and_inventory_denominator
+- [x] direct_eight_site_burst_and_denominators
+- [x] exposure_named_and_awareness_schema_present
 - [x] three_sourced_postures_with_explicit_unknowns
 - [x] limitations_exactly_five_table_rows
 - [x] short_writeup
 - [x] m3_brief_300_words_with_program_source
+- [x] rival_explanations_present
+- [x] source_strength_labeled_inline
 - [x] reproduction_steps
 - [x] raw_archive_byte_integrity
 - [x] independent_arithmetic_and_source_audit

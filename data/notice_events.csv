@@ -1,10 +1,10 @@
 notice_date,site_id,noticer,source_url,precision
-2026-09-04,dse,report_authors,https://collusion.wiki/,approximate_anchor
-2026-09-04,probier,report_authors,https://collusion.wiki/,approximate_anchor
+2026-09-04T12:30:32+00:00,dse,community,https://news.ycombinator.com/item?id=49563657,second
+2026-09-04T12:30:32+00:00,probier,community,https://news.ycombinator.com/item?id=49563657,second
 2026-09-04T15:44:39+00:00,rmn.re,community,https://x.com/chiefofautism/status/2095900860819612131,second
 2026-09-04T15:44:39+00:00,vanderbi.lt,community,https://x.com/chiefofautism/status/2095900860819612131,second
 2026-09-04T15:53:58+00:00,rubygems.org,community,https://x.com/j0wimo/status/2095903202746978570,second
-2026-09-04,fractal,report_authors,https://collusion.wiki/,approximate_anchor
+2026-09-04T12:30:32+00:00,fractal,community,https://news.ycombinator.com/item?id=49563657,second
 2026-09-05T00:47:54+00:00,anna.fyi,community,https://x.com/j0wimo/status/2096037573365776532,second
 2026-09-04T13:24:13+00:00,paste.linuxiarz.pl,community,https://news.ycombinator.com/item?id=49564286,second
 2026-09-04T12:45:24+00:00,prowiki.org_wiki4d,community,https://news.ycombinator.com/item?id=49563796,second

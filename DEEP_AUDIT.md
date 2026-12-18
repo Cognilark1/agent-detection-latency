@@ -1,26 +1,14 @@
-# Adversarial audit
+# Independent v3 audit
 
-The arithmetic can be reproduced. The study is not validated. FP acceptance still fails.
+Arithmetic consistency is not detector validation or ownership causation. All numbers below are computed by [analysis/deep_audit.py](analysis/deep_audit.py). [Inputs](data/deep_audit.json).
 
-All numbers below are computed by [analysis/deep_audit.py](analysis/deep_audit.py). Inputs and checks: [data/deep_audit.json](data/deep_audit.json).
-The comparison starts from the published [baseline](https://github.com/Cognilark1/agent-detection-latency/tree/f35e87b4d5979539a2de3e936bfe3f9d04886a78). The audit was registered after results were known. [Plan](ANALYSIS_PLAN.md).
+## Results
 
-## What changed
+Exposure median/Q1/Q3: 102/101/103 days (single-source). The full-inventory median remains unidentified. Missing starts outnumber paired sites.
+Direct eight-site burst: 1 calendar day, 0.512 elapsed days; modal 24 hours 8/8 (single-source). No dossier anchors enter this subset.
+First-save control sizes A/B1/B2: 100/1/100 (single-source). They are never pooled for FP statistics.
 
-HN item 49564286 names Ludism as well as the paste site. The focal X post names TextEditors as well as the chemistry wiki. Both notices were omitted from the mappings.
-Sources: https://news.ycombinator.com/item?id=49564286 and https://x.com/j0wimo/status/2095893688140370181.
-Paired community/report-author counts are now 7/7. The median remains 102 days. The source correction changes attribution, not the onset definition.
-
-Bitily was only an explicitly unverified pointer. Its notice date is now unknown; its dated post and quote remain as an excluded candidate in the evidence ledger. This weakens the primary burst. Source: https://x.com/timotheechauvin/status/2095949422421000275.
-The modal proxy falls from 27/30 to 26/30. It is a date-normalized proxy, not an exact physical disclosure interval.
-
-X text is now restricted to the focal post, with its canonical URL, expanded links and publication metadata. Replies cannot borrow the focal timestamp. The original Twitter ID implementation independently reproduces the same metadata second for every retained X post. [Clock records](data/deep_audit.json); [implementation source](raw/audit_snowflake.html).
-
-S4 now includes all co-timestamped edits. Lexical revision IDs cannot decide which edit sees a burst. Missing page names remain indeterminate when they could supply the third distinct page. S3 does not guess the first member of a tied group. Synthetic counterexamples have regression tests. [Tests](tests/test_deep_audit.py).
-
-Operator attribution now considers located operator events before the dossier day, even when a third party disclosed first. Same-day ordering stays unknown. The FP gate rejects impossible and timezone-free revision clocks. The required sample sizes are unchanged.
-
-## Independent recomputation
+## Independent checks
 
 | Check | Result |
 | --- | --- |
@@ -38,57 +26,38 @@ Operator attribution now considers located operator events before the dossier da
 | ip inference interval only | consistent |
 | operator awareness intervals | consistent |
 | operator attribution events | consistent |
+| operator attribution inventory denominator | consistent |
+| primary direct burst | consistent |
+| five rules s4 descriptive | consistent |
 | separate fp denominators | consistent |
+| first save body hashes | consistent |
 | honeypot counts | consistent |
 
-Paired median/Q1/Q3: 102/101/103. Python statistics, datetime and a brute-force window calculation were used without importing the measurement helpers.
-Using precise notice times while retaining midnight footprint dates gives a nominal median of 102.331 days. Conditional within-day median bounds are 101.331 to 102.649 days. These do not bound the true first notice.
+The audit uses a standard-library inventory parser, statistics.quantiles and brute-force temporal windows. It does not call measurement helpers. It checks working raw hashes and the publisher's expanded export checksum.
 
-The full-inventory median is unidentified: missing starts outnumber dated sites. Missingness is selected by platform and record retention. More unseen footprints can make measured latency too short; missed earlier notices can make it too long. Their effects do not cancel by assumption.
+## Source corrections
 
-## Source independence
+HN 49563657's epoch is 4 September 2026 12:30:32 UTC, not 3 September. It names DSE, fractal and probier, not Ludism. HN 49564286 names Ludism and paste.linuxiarz at 4 September 13:24:13 UTC. [First item](https://hacker-news.firebaseio.com/v0/item/49563657.json); [second item](https://hacker-news.firebaseio.com/v0/item/49564286.json).
+Existing X notices remain focal-post-specific. Encoded ID clocks agree with metadata seconds; that does not independently reconstruct post edit history or incident knowledge. Bitily's unverified pointer stays excluded. [Source ledger](data/site_evidence.json).
+Operator attribution counts all inventory sites. Missing footprint dates do not remove a site from the denominator. A before-dossier claim still needs dated attribution. The DSE interval is changelog-repair awareness to disclosure, not continuous deletion. [Operator computation](analysis/operator_metrics.py).
 
-| Claim | Evidence families | What is still missing |
-| --- | --- | --- |
-| Wiki starts and inventory | [Explorer](https://collusion.wiki/explorer/sites/), site cards and exports belong to the same dossier family. | Independent recovery of each site's original first artifact. |
-| Moderator repair and employee-IP visit | [Dossier account](https://collusion.wiki/). | Independent operator log; official lab knowledge and its date. |
-| HF site onset | [OpenAI](https://openai.com/index/hugging-face-incident-and-the-road-ahead/) and [METR](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/) accounts. METR used supplied OpenAI records. | Independent earliest-possible onset; shared logs are not separate experiments. |
-| HF public disclosure | [HF publication](https://huggingface.co/blog/security-incident-july-2026); OpenAI explicitly confirms the disclosure day. | Proof that no earlier public disclosure exists. |
-| Anthropic notice | [Original company publication](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents). | Incident-specific footprint dates and a matched population. |
-| Post dates | [X metadata](https://x.com/j0wimo/status/2095893688140370181) plus encoded IDs; [HN epoch timestamp](https://hacker-news.firebaseio.com/v0/item/49564286.json). | These check clocks, not complete discovery history or author identity. |
+## Corpus and temporal evidence
 
-Primary sources were refreshed and saved with UTC times and hashes. Quotations, including unavailable markers, are in [data/audit_sources.json](data/audit_sources.json). Four independent confirmations do not exist for every claim. Multiple URLs from one publisher or one supplied dataset cannot supply them.
+Direct revision=1 and oldid=1 probes returned current content. The documented RCS fallback can recover listed version 1.1. A missing version may yield an empty textarea with a fabricated-looking caption; such responses are excluded. [Acquisition](data/fp_corpus_acquisition.json).
+A selects first saves from a documented human account. This creates author and surviving-page selection. B1 is ProWiki; B2 is MediaWiki with weaker registered non-bot proxies. A historical date or present account group cannot prove manual authorship of each save.
+Five rules are scored. S4 is descriptive and unmeasured in the FP corpus. S5 is not scored. Sparse first-save history cannot prove S3 absence. Located short intervals are measurable positives; other missing chronology stays unknown. Population rates and observable rates have different denominators. [Scores](data/signature_scores.json).
 
-A post clock also does not reconstruct edit history. The archived focal text is known; the first appearance of every link within that post has not been independently recovered. Second-precision metadata must not be read as second-precision incident knowledge.
+## Source strength and competing explanations
 
-## What the classifier actually says
+The dossier inventory, site cards and export belong to one source family. METR used OpenAI-supplied records. HF and OpenAI corroborate the HF disclosure day, but the earliest site action and lab detection have weaker corroboration. Anthropic's original publication time is recorded; onset remains unknown. [Strength table](SOURCE_STRENGTH.md).
+The three postures are consistent with an ownership hypothesis. Victim response capacity, journalist interest and incident severity remain rival explanations. Matching those factors prospectively is necessary to distinguish them. Source selection and shared publication dates can affect exposure.
+A nominal precise-notice sensitivity does not bound true first disclosure. Unseen artifacts may make exposure too short; missed earlier notices may make it too long. The full inventory has selected missingness.
 
-The six-rule threshold predicts agent for 8/77 complete-evidence source-labelled DSE revisions (10.4%). This weak-label recovery fraction is not validated recall. Precision and the registered positive+A metrics remain unknown.
-The positive sample is restricted to DSE. Export labels are source attribution, not independent ground truth. S1 is a generic software default; names, cadence, ZZZ and relay text are hypotheses rather than exclusive signs of an agent. No performance claim transfers to other platforms.
-B's only recovered save is an old dictionary update, not a matched new-page creation sample. Its German-template test is also mismatched to the observed English default. Its zero hit supplies no reliable estimate of S1 on human-created pages. A has no recovered saved human revisions. Do not pool them.
+## Provenance and prospective logs
 
-The source ledger also records extra failed requests to a legacy endpoint across acquisition and probe phases. A global two-attempt interpretation was not met there. Those responses are not evidence and were not fetched again in this audit. The record is retained rather than erased. [Request audit](data/deep_audit.json).
+Prior commits, failed runs and the failed multi-page MediaWiki query remain archived. Legacy extra failed requests are retained and excluded. The v3 corpus does not use recent-changes lookback as historical text evidence.
+Honeypot counts reproduce from the saved logs. Controlled probes are excluded. A listening window with initial route verification does not establish continuous availability or agent identity. [Log metrics](honeypot/metrics.json).
 
-## Competing explanations
+## Verdict
 
-The notice burst partly measures a shared publication anchor. The direct-source subset also clusters, but it was found through the same disclosure episode. It is not a random sample of independent incidents. Shared hosts and common authors further reduce independence.
-Asset ownership is confounded with incident, platform, institutional resources, access to logs and source selection. The three postures do not identify ownership as a cause. The registered operator-share falsifier tests the descriptive noticer split; it cannot by itself falsify the causal ownership hypothesis.
-
-```mermaid
-flowchart LR
-  incident[Incident and platform] --> owner[Asset owner and response]
-  incident --> logs[Available logs]
-  owner --> disclosure[Public disclosure]
-  logs --> selection[Evidence selected for the study]
-  disclosure --> selection
-  anchor[Shared publication anchor] --> measured[Measured latency and burst]
-  selection --> measured
-```
-
-## Honeypot
-
-Traffic counts agree with the independent log replay. Unlabelled requests can include previews or third-party checks. The observed fast sessions do not identify agents. The timer used a monotonic clock; UTC endpoint timestamps differ slightly. This is a listening window with initial external verification, not continuous external-availability measurement.
-
-## Remaining verdict
-
-Source mappings and temporal code errors found in this audit were repaired. Arithmetic replay agrees with the inputs. Unknowns, weaker results and previous failures remain. The FP sets are still undersized. No ownership effect or validated detector is claimed. [Acceptance](acceptance.json).
+The registered v3 corpus gate is reported separately from detector validity. Passing a sample-size/reporting gate cannot certify labels, complete chronology or causal ownership. [Acceptance](acceptance.json).

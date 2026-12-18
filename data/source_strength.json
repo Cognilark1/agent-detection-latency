@@ -1,0 +1,167 @@
+[
+  {
+    "claim": "exposure_median",
+    "value": 102.0,
+    "independent_confirmation_count": 1,
+    "label": "single-source",
+    "source_urls": [
+      "https://collusion.wiki/explorer/sites/"
+    ],
+    "scope": "Artifact starts have only the dossier family; other notices do not corroborate those starts.",
+    "computed_by": "analysis/source_strength.py"
+  },
+  {
+    "claim": "coverage_pct",
+    "value": 46.666666666666664,
+    "independent_confirmation_count": 1,
+    "label": "single-source",
+    "source_urls": [
+      "https://collusion.wiki/explorer/sites/"
+    ],
+    "scope": "Coverage of this source-selected inventory, not the incident universe.",
+    "computed_by": "analysis/source_strength.py"
+  },
+  {
+    "claim": "operator_attribution",
+    "value": "0/30",
+    "independent_confirmation_count": 1,
+    "label": "single-source",
+    "source_urls": [
+      "https://collusion.wiki/",
+      "https://collusion.wiki/explorer/sites/"
+    ],
+    "scope": "One collected evidence ledger. Absence of a located event is not independently confirmed absence.",
+    "computed_by": "analysis/source_strength.py"
+  },
+  {
+    "claim": "awareness_to_disclosure_days",
+    "value": 94.0,
+    "independent_confirmation_count": 1,
+    "label": "single-source",
+    "source_urls": [
+      "https://collusion.wiki/"
+    ],
+    "scope": "Repair time and dossier date share one account.",
+    "computed_by": "analysis/source_strength.py"
+  },
+  {
+    "claim": "wiki_employee_ip_to_dossier_days",
+    "value": 75.0,
+    "independent_confirmation_count": 1,
+    "label": "single-source",
+    "source_urls": [
+      "https://collusion.wiki/"
+    ],
+    "scope": "IP inference only; no official knowledge confirmation.",
+    "computed_by": "analysis/source_strength.py"
+  },
+  {
+    "claim": "hf_exposure_days",
+    "value": 6.0,
+    "independent_confirmation_count": 1,
+    "label": "single-source",
+    "source_urls": [
+      "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+      "https://huggingface.co/blog/security-incident-july-2026",
+      "https://openai.com/index/hugging-face-incident-and-the-road-ahead/"
+    ],
+    "scope": "HF/OpenAI corroborate notice; onset depends on supplied OpenAI records used by METR.",
+    "computed_by": "analysis/source_strength.py"
+  },
+  {
+    "claim": "hf_notice_minus_lab_days",
+    "value": -3.0,
+    "independent_confirmation_count": 1,
+    "label": "single-source",
+    "source_urls": [
+      "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+      "https://huggingface.co/blog/security-incident-july-2026",
+      "https://openai.com/index/hugging-face-incident-and-the-road-ahead/"
+    ],
+    "scope": "Lab detection date comes from OpenAI alone.",
+    "computed_by": "analysis/source_strength.py"
+  },
+  {
+    "claim": "anthropic_notice_date",
+    "value": "2026-09-09",
+    "independent_confirmation_count": 1,
+    "label": "single-source",
+    "source_urls": [
+      "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents"
+    ],
+    "scope": "Original company publication; onset unknown.",
+    "computed_by": "analysis/source_strength.py"
+  },
+  {
+    "claim": "direct_burst_span_days",
+    "value": 1,
+    "independent_confirmation_count": 1,
+    "label": "single-source",
+    "source_urls": [
+      "https://news.ycombinator.com/item?id=49563657",
+      "https://news.ycombinator.com/item?id=49564286",
+      "https://x.com/chiefofautism/status/2095900860819612131",
+      "https://x.com/j0wimo/status/2095903202746978570",
+      "https://x.com/j0wimo/status/2096037573365776532"
+    ],
+    "scope": "Each site's focal disclosure has one dated publication. Different sites' publications are components, not independent replications of the burst.",
+    "computed_by": "analysis/source_strength.py"
+  },
+  {
+    "claim": "direct_modal_24h_share",
+    "value": 1.0,
+    "independent_confirmation_count": 1,
+    "label": "single-source",
+    "source_urls": [
+      "https://news.ycombinator.com/item?id=49563657",
+      "https://news.ycombinator.com/item?id=49564286",
+      "https://x.com/chiefofautism/status/2095900860819612131",
+      "https://x.com/j0wimo/status/2095903202746978570",
+      "https://x.com/j0wimo/status/2096037573365776532"
+    ],
+    "scope": "Each site's focal disclosure has one dated publication. Different sites' publications are components, not independent replications of the burst.",
+    "computed_by": "analysis/source_strength.py"
+  },
+  {
+    "claim": "fp_corpus_B1",
+    "value": 1,
+    "independent_confirmation_count": 1,
+    "label": "single-source",
+    "source_urls": [
+      "https://wikiservice.at/dse/wiki.cgi?HelmutLeitner"
+    ],
+    "scope": "Single source-labelled corpus. Human account evidence does not independently prove manual authorship of each save.",
+    "computed_by": "analysis/source_strength.py"
+  },
+  {
+    "claim": "fp_corpus_B2",
+    "value": 100,
+    "independent_confirmation_count": 1,
+    "label": "single-source",
+    "source_urls": [
+      "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Alpha+Quintesson%7CBarushi%7CCat+the+Colourful%7CCrocotta1%7CDeletedUser0009%7CDeletedUser51be906d%7CEpicDude%7CJabberwock%7CMadMax%7COPOSSUM%7CPentium5dot1%7CSikon&usprop=groups",
+      "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Andorin+Kato%7CCassie%7CDaniPine3%7CDeletedUser51be906d%7CFutbolExput%7CGergdown%7CHindleyite%7CKippy%7CMadMax%7CSikon&usprop=groups",
+      "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Carlb%7CCassie%7CDavid+Gerard%7CDeletedUser51be906d%7CLyrithya%7CMadMax%7CPF4Eva%7CSapplerx%7CTheBigCheese%7CWillMcC%7CXamralco&usprop=groups",
+      "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Cassie%7CHymie+the+SpelChek%E2%84%A2+bot%7CJabberwock%7CMagic+man%7CMrX&usprop=groups",
+      "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Cat+the+Colourful%7CGergdown%7CKeejamdub%7CMadMax%7CMr.+George%7COPOSSUM%7CRadical+Rocko%7CTheBigCheese%7CXamralco&usprop=groups",
+      "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=DaniPine3%7CDeletedUser51be906d%7CHymie+the+SpelChek%E2%84%A2+bot%7CMadMax%7COPOSSUM%7CSquaw+Dee%7CTwasBrillig&usprop=groups",
+      "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=DeletedUser51be906d%7CHymie+the+SpelChek%E2%84%A2+bot%7CMadMax%7CWilly+on+wheels&usprop=groups",
+      "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Fenris2010%7CFrosty%7CJabberwock%7CKaint%40yo%7CMadMax%7CMagicBus%7CMrX%7CRcmurphy%7CSikon%7CSophia%7CTheBigCheese%7CTheUnicycle&usprop=groups",
+      "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Hymie+the+SpelChek%E2%84%A2+bot%7CMadMax%7CRAHB%7CTheBigCheese&usprop=groups",
+      "https://en.uncyclopedia.co/w/api.php?action=query&format=json&list=users&ususers=Hymie+the+SpelChek%E2%84%A2+bot%7CMadMax&usprop=groups"
+    ],
+    "scope": "Single source-labelled corpus. Human account evidence does not independently prove manual authorship of each save.",
+    "computed_by": "analysis/source_strength.py"
+  },
+  {
+    "claim": "fp_corpus_A",
+    "value": 100,
+    "independent_confirmation_count": 1,
+    "label": "single-source",
+    "source_urls": [
+      "https://wikiservice.at/dse/wiki.cgi?HelmutLeitner"
+    ],
+    "scope": "Single source-labelled corpus. Human account evidence does not independently prove manual authorship of each save.",
+    "computed_by": "analysis/source_strength.py"
+  }
+]
