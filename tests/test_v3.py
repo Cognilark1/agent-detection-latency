@@ -9,7 +9,7 @@ from typing import Any
 from analysis.acceptance import corpus_v3_valid
 from analysis.fp_corpus import first_body
 from analysis.operator_metrics import attribution
-from analysis.signatures import prediction, rule_rates, RULES
+from analysis.signatures import prediction, rule_rates, rule_recall, RULES
 
 
 class V3Tests(unittest.TestCase):
@@ -38,6 +38,23 @@ class V3Tests(unittest.TestCase):
         self.assertEqual(rate["observable_human_n"], 1)
         self.assertEqual(rate["fp_lower_bound"], 1 / 3)
         self.assertEqual(rate["fp_upper_bound"], 1)
+
+    def test_per_rule_recall_keeps_unknowns_and_excludes_humans(self):
+        rows: list[dict[str, Any]] = [
+            {"label": "agent", "rules": dict.fromkeys(RULES, True)},
+            {"label": "agent", "rules": dict.fromkeys(RULES, False)},
+            {"label": "agent", "rules": dict.fromkeys(RULES, None)},
+            {"label": "human", "rules": dict.fromkeys(RULES, True)},
+        ]
+        rate = rule_recall(rows)["S3"]
+        self.assertEqual((rate["total_agent_n"], rate["observable_agent_n"], rate["unavailable_agent_n"]), (3, 2, 1))
+        self.assertEqual(rate["recall"], 0.5)
+        self.assertIsNone(rate["population_recall"])
+        self.assertEqual((rate["recall_lower_bound"], rate["recall_upper_bound"]), (1 / 3, 2 / 3))
+        self.assertIsNone(rule_recall([])["S1"]["recall"])
+        self.assertIsNone(rule_recall([])["S1"]["population_recall"])
+        full = rule_recall(rows[:2])["S3"]
+        self.assertEqual(full["population_recall"], 0.5)
 
     def test_missing_footprint_does_not_exclude_operator_attribution(self):
         rows = [dict(site_id="wiki", first_footprint_utc="unknown", first_notice_utc="2026-09-01", noticer="operator")]

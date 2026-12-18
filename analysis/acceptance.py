@@ -160,7 +160,7 @@ def plan_v3_order() -> bool:
 def main() -> None:
     from datetime import datetime, timezone
     from analysis.notice_burst import burst
-    from analysis.signatures import rule_rates
+    from analysis.signatures import rule_rates, rule_recall
     rows = csv_rows(ROOT / "data/sites.csv")
     results = json.loads((ROOT / "results.json").read_text(encoding="utf-8"))
     scores = json.loads((ROOT / "data/signature_scores.json").read_text(encoding="utf-8"))
@@ -175,7 +175,7 @@ def main() -> None:
     source_rows = bool(rows) and all(url(r["footprint_source_url"]) and (url(r["notice_source_url"]) or
                        (r["notice_source_url"] == "unknown" and r["first_notice_utc"] == "unknown")) for r in rows)
     source_rows = source_rows and all(url(r["source_url"]) for r in events + postures + scores + provenance)
-    for path in ("edits.csv", "edit_context.csv", "human_candidates.csv", "fp_archive_metadata.csv", "fp_set_a.csv", "fp_set_b1.csv", "fp_set_b2.csv", "fp_rates_a.csv", "fp_rates_b1.csv", "fp_rates_b2.csv"):
+    for path in ("edits.csv", "edit_context.csv", "human_candidates.csv", "fp_archive_metadata.csv", "fp_set_a.csv", "fp_set_b1.csv", "fp_set_b2.csv", "fp_rates_a.csv", "fp_rates_b1.csv", "fp_rates_b2.csv", "signature_recall.csv"):
         source_rows = source_rows and all(url(r["source_url"]) for r in csv_rows(ROOT / "data" / path))
     source_rows = source_rows and all(url(r[field]) for r in csv_rows(ROOT / "data/hf_incident.csv") for field in
                                      ("footprint_source_url", "notice_source_url", "lab_detection_source_url", "exploit_milestone_source_url"))
@@ -192,6 +192,11 @@ def main() -> None:
                            (info["population_fp_rate"] is None if info["unavailable_human_n"] or not len(sets[name]) else info["population_fp_rate"] == info["false_positives"] / len(sets[name]))
                            for name in sets for info in signatures["negative_sets"][name]["per_signature_fp"].values())
     primary = signatures["primary_complete_evidence"]
+    positives = [r for r in scores if r["set"] == "positive"]
+    complete_positives = [r for r in positives if all(v is not None for v in r["rules"].values())]
+    recalls_honest = signatures.get("per_signature_recall") == rule_recall(positives) and signatures.get("per_signature_recall_complete_evidence") == rule_recall(complete_positives)
+    b1 = signatures.get("b1_provenance", {})
+    b1_honest = b1.get("revision_source_urls") == sorted({r["source_url"] for r in sets["B1"]}) and b1.get("identity_source_urls") == sorted({r["label_source_url"] for r in sets["B1"]}) and b1.get("shared_authors_with_a") == sorted({r["username"] for r in sets["A"]} & {r["username"] for r in sets["B1"]}) and b1.get("shared_identity_sources_with_a") == sorted({r["label_source_url"] for r in sets["A"]} & {r["label_source_url"] for r in sets["B1"]})
     hashes_ok, hash_failures = raw_integrity()
     publication = json.loads((ROOT / "publication.json").read_text(encoding="utf-8"))
     honeypot = json.loads((ROOT / "honeypot/attempt.json").read_text(encoding="utf-8"))
@@ -217,6 +222,9 @@ def main() -> None:
         "corpus_body_history_and_account_provenance": corpus_provenance(sets),
         "separate_a_b1_b2_fp_tables": separate_tables,
         "per_signature_missing_evidence_not_counted_negative": fp_honest,
+        "per_signature_recall_with_separate_positive_denominators": recalls_honest,
+        "b1_revision_venue_and_shared_identity_evidence_reported": b1_honest and "not independent" in writeup,
+        "coordination_scope_and_unmeasured_relay_specificity": signatures.get("signature_scope") == "candidate coordination signatures; not a general agent detector" and signatures.get("relay_specificity") == "unmeasured: no independent relay/non-relay labels" and "This has not been measured here" in writeup,
         "classifier_evaluation_scope_positive_plus_a": signatures["evaluation_scope"] == "positive + A only; never pool B1/B2",
         "five_scored_rules_without_s4_or_asn": RULES == ["S1", "S2", "S3", "S6", "S7"] and signatures["scored_rules"] == RULES and all(set(r["rules"]) == set(RULES) for r in scores),
         "s4_marked_unmeasured_in_fp_corpus": signatures["s4_status"] == "unmeasured_in_fp_corpus" and signatures["s4_scored"] is False and all(r["descriptive_s4"] == "unmeasured_in_fp_corpus" for r in scores if r["set"] != "positive"),
@@ -246,6 +254,7 @@ def main() -> None:
               "fp_set_sizes": {name: len(sets[name]) for name in ("A", "B1", "B2")}, "script": "analysis/acceptance.py",
               "gate_scope": "Registered v3 corpus and reporting requirements; not a certificate of manual-human ground truth or general detector validity.",
               "detector_validation": "unvalidated: selected authors, weak B2 labels and incomplete chronology",
+              "coordination_validation": "unvalidated: no independent relay/non-relay labels; per-rule recall measures source-label recovery",
               "number_provenance": [{"field": key, "computed_by": script, "input": source} for key, script, source in (
                   ("exposure", "analysis/exposure.py", "data/sites.csv"), ("FP", "analysis/signatures.py", "data/fp_set_a.csv and data/fp_set_b1.csv and data/fp_set_b2.csv"),
                   ("operator", "analysis/operator_metrics.py", "data/sites.csv"), ("burst", "analysis/notice_burst.py", "data/notice_events.csv"),

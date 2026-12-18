@@ -29,11 +29,18 @@ def main():
                  for key, field in (("direct_burst_span_days", "span_days"), ("direct_modal_24h_share", "modal_24h_share_known"))])
     for name, info in results["signatures"]["negative_sets"].items():
         data = csv_read(f"fp_set_{name.lower()}.csv")
-        sources = sorted({r["label_source_url"] for r in data}) or ["https://prowiki.org/dse/wiki.cgi?action=index" if name == "A" else "https://en.uncyclopedia.co/w/api.php" if name == "B2" else "https://wikiservice.at/dict/de/wiki.cgi?action=index"]
-        rows.append(("fp_corpus_" + name, info["n"], sources, "Single source-labelled corpus. Human account evidence does not independently prove manual authorship of each save."))
+        sources = sorted({r[key] for r in data for key in ("source_url", "history_source_url", "label_source_url")}) or ["https://prowiki.org/dse/wiki.cgi?action=index" if name == "A" else "https://en.uncyclopedia.co/w/api.php" if name == "B2" else "https://wikiservice.at/dict/de/wiki.cgi?action=index"]
+        scope = "Dictionary revision bodies; author identity is sourced to a DSE biography shared with A. B1 is not an independent human population." if name == "B1" else "Single source-labelled corpus. Human account evidence does not independently prove manual authorship of each save."
+        rows.append(("fp_corpus_" + name, info["n"], sources, scope))
     output = [{"claim": key, "value": value, "independent_confirmation_count": 1,
                "label": "single-source", "source_urls": urls, "scope": scope, "computed_by": "analysis/source_strength.py"}
               for key, value, urls, scope in rows]
+    for item in output:
+        if item["claim"].startswith("fp_corpus_"):
+            name = item["claim"].removeprefix("fp_corpus_")
+            data = csv_read(f"fp_set_{name.lower()}.csv")
+            item["revision_source_urls"] = sorted({r["source_url"] for r in data})
+            item["identity_source_urls"] = sorted({r["label_source_url"] for r in data})
     results["source_strength"] = output
     (ROOT / "data/source_strength.json").write_text(json.dumps(output, indent=2) + "\n", encoding="utf-8")
     (ROOT / "results.json").write_text(json.dumps(results, indent=2, allow_nan=False) + "\n", encoding="utf-8")

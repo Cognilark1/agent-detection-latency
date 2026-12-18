@@ -40,6 +40,8 @@ jobs:
             data/fp_rates_b1.csv
             data/fp_rates_b2.csv
             data/fp_corpus_acquisition.json
+            data/dictionary_retry.json
+            data/signature_recall.csv
             data/source_strength.json
             SOURCE_STRENGTH.md
             data/deep_audit.json

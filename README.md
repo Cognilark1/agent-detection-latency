@@ -55,7 +55,7 @@ The original plan was committed before fetching and repository results. Candidat
 
 The moderator's first documented repair and the first agent attribution are separate measurements. The repair-to-notice interval is a calendar-day gap, not a count of days spent deleting pages. The lab-knowledge date comes from IP attribution. [Operator calculation](analysis/operator_metrics.py) | [Source decisions](NOTES.md).
 
-The FP test scores S1, S2, S3, S6 and S7. S4 is descriptive and unmeasured in the FP corpus. ASN remains outside scoring. A/B1/B2 stay separate; only A enters classifier evaluation with positives. Sparse chronology leaves some S3 evidence unknown. The dictionary language limits the German template test. [Classifier](analysis/signatures.py).
+The candidate coordination signatures score S1, S2, S3, S6 and S7. They are not a general agent detector. [Per-rule recall](data/signature_recall.csv) reports positive-label recovery and missing evidence. S4 and ASN stay unscored. Only positives+A enter composite evaluation. B1 contains dictionary revisions, with the same author/identity evidence as A; it is not an independent human baseline. [Dictionary retry](data/dictionary_retry.json) records achieved n and exclusions. [Signature analysis](analysis/signatures.py).
 
 ## Prospective collection
 

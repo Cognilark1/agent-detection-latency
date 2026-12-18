@@ -1,4 +1,4 @@
-"""Five scored signatures. Separate A, B1 and B2; retain missing cadence."""
+"""Candidate coordination signatures; separate controls and missing evidence."""
 
 import fnmatch
 import json
@@ -142,6 +142,24 @@ def rule_rates(scored: list[dict]) -> dict:
     return rates
 
 
+def rule_recall(scored: list[dict]) -> dict:
+    """Recover source-attributed positives; no independent relay labels exist."""
+    agents = [r for r in scored if r["label"] == "agent"]
+    output = {}
+    for rule in RULES:
+        observed = [r for r in agents if r["rules"][rule] is not None]
+        hits = sum(r["rules"][rule] is True for r in observed)
+        missing = len(agents) - len(observed)
+        output[rule] = {"true_positives": hits, "total_agent_n": len(agents),
+                        "observable_agent_n": len(observed), "unavailable_agent_n": missing,
+                        "recall": hits / len(observed) if observed else None,
+                        "population_recall": hits / len(agents) if agents and not missing else None,
+                        "recall_lower_bound": hits / len(agents) if agents else None,
+                        "recall_upper_bound": (hits + missing) / len(agents) if agents else None,
+                        "scope": "recovery of source-attributed agent revisions; not validated agent or relay detection"}
+    return output
+
+
 def main() -> None:
     from analysis.dataset import source_text, write_csv
     positives = [r for r in pd.read_csv(ROOT / "data/edits.csv", keep_default_na=False).to_dict("records") if r["label"] == "agent"]
@@ -170,11 +188,23 @@ def main() -> None:
     complete = [(r["label"], r["prediction"] == "agent") for r in evaluation if all(v is not None for v in r["rules"].values())]
     bounded = [(r["label"], r["prediction"] == "agent") for r in evaluation if r["prediction"] != "unknown"]
     rates = {name: rule_rates([r for r in scored if r["set"] == name]) for name in ("B1", "B2", "A")}
+    positive_scores = [r for r in scored if r["set"] == "positive"]
+    complete_positives = [r for r in positive_scores if all(v is not None for v in r["rules"].values())]
+    recalls = rule_recall(positive_scores)
+    complete_recalls = rule_recall(complete_positives)
+    b1_provenance = {"revision_source_urls": sorted({r["source_url"] for r in sets["B1"]}),
+                     "identity_source_urls": sorted({r["label_source_url"] for r in sets["B1"]}),
+                     "shared_authors_with_a": sorted({r["username"] for r in sets["A"]} & {r["username"] for r in sets["B1"]}),
+                     "shared_identity_sources_with_a": sorted({r["label_source_url"] for r in sets["A"]} & {r["label_source_url"] for r in sets["B1"]}),
+                     "independence": "not established; shared author and identity evidence with A",
+                     "venue": "ProWiki dictionaries; DSE biography is identity evidence, not the revision venue"}
     primary, bounds = metrics(complete), metrics(bounded)
     if len(sets["A"]) < 50:
         primary["precision"] = bounds["precision"] = "insufficient n"
     result = {"version": 3, "status": "descriptive first-save controls; manual authorship unverified",
               "script": "analysis/signatures.py", "scored_rules": RULES, "threshold": 3,
+              "signature_scope": "candidate coordination signatures; not a general agent detector",
+              "relay_specificity": "unmeasured: no independent relay/non-relay labels",
               "s4_status": "unmeasured_in_fp_corpus", "s4_scored": False,
               "positive_population": "DSE stored revision export only; source-attributed weak labels, not a cross-platform validation set",
               "timing_scope": "Nominal saved-revision clocks. Equal clocks have no assumed ID order. Source timestamp uncertainty is audited separately.",
@@ -182,8 +212,11 @@ def main() -> None:
               "evaluation_scope": "positive + A only; never pool B1/B2", "primary_complete_evidence": primary,
               "determinate_score_bounds": bounds, "indeterminate_n": sum(r["prediction"] == "unknown" for r in evaluation),
               "per_signature_fp": rates["A"],
+              "per_signature_recall": recalls,
+              "per_signature_recall_complete_evidence": complete_recalls,
+              "b1_provenance": b1_provenance,
               "unavailable_rule_counts": {rule: sum(r["rules"][rule] is None for r in evaluation) for rule in RULES},
-              "caveat": "A/B1 are selected first-save controls from documented accounts. B2 uses weaker non-bot proxies. S3 negatives need complete chronology; missing evidence stays unknown. Complete-evidence metrics select on observed cadence. No cross-platform detector validation is claimed."}
+              "caveat": "Candidate coordination signatures, not a general agent detector. Relay specificity is unmeasured. A/B1 share author and identity evidence; B2 uses weaker non-bot proxies. Sparse S3 chronology stays unknown. Complete-evidence metrics select on observed cadence."}
     text = source_text("collusion")
     assert "98.5%" in text and "17,000 edits on DSEWiki" in text
     asn = {"status": "unmeasured", "reason": "asn_unmeasured_per_edit", "scored": False,
@@ -195,6 +228,12 @@ def main() -> None:
     results["asn_unmeasured_per_edit"] = asn
     (ROOT / "results.json").write_text(json.dumps(results, indent=2, allow_nan=False) + "\n", encoding="utf-8")
     (ROOT / "data/signature_scores.json").write_text(json.dumps(scored, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+    recall_rows = [{"population": population, "signature": rule, **info,
+                    "script": "analysis/signatures.py", "source_url": "https://collusion.wiki/explorer/download/revisions.jsonl.gz"}
+                   for population, table in (("all_sourced_positives", recalls), ("complete_evidence_positives", complete_recalls))
+                   for rule, info in table.items()]
+    write_csv(ROOT / "data/signature_recall.csv", list(recall_rows[0]),
+              [{key: "unknown" if val is None else val for key, val in row.items()} for row in recall_rows])
     for name in ("B1", "B2", "A"):
         rows = [{"signature": rule, **info, "script": "analysis/signatures.py", "source_url": "https://en.uncyclopedia.co/w/api.php" if name == "B2" else "https://wikiservice.at/dict/de/wiki.cgi?action=index" if name == "B1" else "https://prowiki.org/dse/wiki.cgi?action=index"}
                 for rule, info in rates[name].items()]
@@ -224,7 +263,8 @@ def main() -> None:
     fig.tight_layout(rect=(0, 0.07, 1, 1))
     fig.savefig(ROOT / "figures/fig3_fp_by_signature.png", dpi=180)
     plt.close(fig)
-    print(json.dumps({"set_sizes": {n: len(rows) for n, rows in sets.items()}, "primary_A": primary, "bounded_A": bounds}))
+    print(json.dumps({"set_sizes": {n: len(rows) for n, rows in sets.items()}, "primary_A": primary,
+                      "bounded_A": bounds, "per_signature_recall": recalls, "complete_positive_recall": complete_recalls}))
 
 
 if __name__ == "__main__":
