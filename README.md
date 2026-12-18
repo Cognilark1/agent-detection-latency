@@ -105,6 +105,8 @@ The [honeypot](honeypot/README.md) completed **90 minutes** of observation; cont
 
 The separate [runtime performance study](experiments/runtime/README.md) records client streaming clocks, instrumentation overhead, tool concurrency and offline replay. It has its own [fixture regression workflow](.github/workflows/runtime.yml); its results do not change the disclosure metric or the E1 research gate.
 
+Control decides what may run; measurement decides what we know ran. The receipt is where they meet. The incident corpus tests sourced field artifacts; runtime archives test controlled execution. [Shared contract](SPEC.md#1-named-events-and-clocks) names those endpoints without equating disclosure, agent classification and execution latency.
+
 ## Author
 
 Rovnag Nadirov | GitHub: [Cognilark1](https://github.com/Cognilark1) | [Contact on LinkedIn](https://linkedin.com/in/rovnag-nadirov-spark).

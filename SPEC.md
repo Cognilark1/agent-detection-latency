@@ -6,6 +6,8 @@ This openly licensed excerpt records the measurement rules from the separately m
 
 ## 1. Named events and clocks
 
+Control decides what may run; measurement decides what we know ran. The receipt is where they meet. The incident corpus tests the measurement half against sourced field artifacts; runtime archives test controlled execution. Neither establishes deployment performance.
+
 An interval must name its start event, end event, observer and clock. S0 decision/declared intent, S1 execution, S2 trace creation, S3 transport, S4 aggregation, S5 machine detection, S6 notification, S7 triage, S8 isolation and S9 public disclosure are event roles. They are not a mandatory chronological order or an OpenTelemetry standard taxonomy.
 
 The incident cohort measures an S2 artifact-date proxy to S9 public disclosure. This is a footprint-to-disclosure interval. Neither a publication anchor nor a footprint date supplies the private detection endpoint. Legacy signature rule IDs S1/S2/etc. belong to a separate namespace.
