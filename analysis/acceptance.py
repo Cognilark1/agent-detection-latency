@@ -14,6 +14,13 @@ from analysis.fetch import ROOT
 from analysis.signatures import RULES
 
 
+def limitations_table_ok(writeup: str) -> bool:
+    section = re.search(r"^## limitations\n(.*?)(?=^## |\Z)", writeup, re.M | re.S)
+    table = [line.strip() for line in section[1].splitlines() if line.strip().startswith("|")] if section else []
+    return bool(len(table) == 7 and table[0].split("|")[1].strip() == "Limitation"
+                and "however" not in " ".join(table).lower())
+
+
 def url(value: str) -> bool:
     parsed = urlparse(value)
     return parsed.scheme in ("http", "https") and bool(parsed.netloc)
@@ -169,8 +176,6 @@ def main() -> None:
     postures = csv_rows(ROOT / "data/disclosure_postures.csv")
     sets = {name: csv_rows(ROOT / f"data/fp_set_{name.lower()}.csv") for name in ("A", "B1", "B2")}
     writeup = (ROOT / "WRITEUP.md").read_text(encoding="utf-8")
-    limitations = re.search(r"^## limitations\n(.*?)(?=^## |\Z)", writeup, re.M | re.S)
-    table = [line.strip() for line in limitations[1].splitlines() if line.strip().startswith("|")] if limitations else []
     inventory = {str(tag["href"]) for tag in soup_for("explorer_sites").select('[data-testid="site-row"]')}
     source_rows = bool(rows) and all(url(r["footprint_source_url"]) and (url(r["notice_source_url"]) or
                        (r["notice_source_url"] == "unknown" and r["first_notice_utc"] == "unknown")) for r in rows)
@@ -234,7 +239,7 @@ def main() -> None:
         "direct_eight_site_burst_and_denominators": bool(events) and all(results["notice_burst"]["primary_eight_site_direct_notices"][k] == v for k, v in generated_burst.items()) and generated_burst["known_sites"] > 0 and generated_burst["modal_24h_share_known"] is not None,
         "exposure_named_and_awareness_schema_present": results.get("measure") == "exposure_days" and "awareness_to_disclosure_days" in rows[0],
         "three_sourced_postures_with_explicit_unknowns": len(postures) == 3 and {r["posture"] for r in postures} == {"victim_disclosed", "self_audited", "volunteer_archaeology"} and all(r["first_footprint_utc"] and r["exposure_days"] for r in postures),
-        "limitations_exactly_five_table_rows": len(table) == 7 and table[0].startswith("| Limitation |") and "however" not in " ".join(table).lower(),
+        "limitations_exactly_five_table_rows": limitations_table_ok(writeup),
         "short_writeup": len(writeup.split()) <= 1800,
         "m3_brief_300_words_with_program_source": len(brief.split()) == 300 and "https://m3fellowship.com/" in brief,
         "rival_explanations_present": all(term in writeup for term in ("Victim investigation capacity", "Journalist interest", "Incident severity", "consistent with")),

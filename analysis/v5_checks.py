@@ -27,11 +27,23 @@ def check_frozen() -> bool:
             hashlib.sha256((PUBLIC / "results.json").read_bytes()).hexdigest() == plan["frozen_results_sha256"])
 
 
+def check_frozen_commit() -> bool:
+    """Portable Git content comparison; local phase checks also require exact bytes."""
+    plan = json.loads((PUBLIC / "plan_v5.json").read_text(encoding="utf-8"))
+    parent = plan["source_commits"]["agent-detection-latency"]
+    paths = ["raw", "experiments/e1_local/sessions", "experiments/e1_local/observations.json",
+             "experiments/e1_local/e1_report.json", "experiments/e1_local/freeze.json",
+             "experiments/e1_local/session_audit.json", "data/sites.csv", "data/notice_events.csv", "results.json"]
+    return subprocess.run(["git", "diff", "--quiet", parent, "--", *paths], cwd=PUBLIC).returncode == 0
+
+
 def run(phase: str, root: Path) -> None:
     if root.resolve() not in (PUBLIC.resolve(), PRIVATE.resolve()):
         raise ValueError("Only the two named project roots may be checked")
-    targets = (["analysis"] if root == PUBLIC else
+    targets = (["analysis", "honeypot", "tests", "experiments", "e1.py", "e2.py", "rates.py", "protocol_gate.py", "test_offline.py"] if root == PUBLIC else
                ["runtime_control", "experiments", "tests", "analysis", "detectors", "harness", "corpus", "stage_gate.py", "check_project.py"])
+    if root == PRIVATE and (root / "integration_gate.py").exists():
+        targets.append("integration_gate.py")
     commands = [(root, ["-m", "ruff", "check", "."]), (root, ["-m", "mypy", *targets]),
                 (root, ["-m", "unittest", "discover", "-s", "tests", "-v"]),
                 (PUBLIC, ["-m", "unittest", "test_offline", "-v"])]

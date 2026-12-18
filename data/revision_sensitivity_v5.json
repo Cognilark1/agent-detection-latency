@@ -9540,5 +9540,10 @@
       ]
     }
   ],
-  "scope": "Changing the revision rules does not change session E1. No independent holdout, population manual labels, deployment validation or causal missingness explanation. Fixed-three retains five rules; comparison with four-rule variants changes both rule membership and threshold."
+  "scope": "Changing the revision rules does not change session E1. No independent holdout, population manual labels, deployment validation or causal missingness explanation. Fixed-three retains five rules; comparison with four-rule variants changes both rule membership and threshold.",
+  "source_canonical_sha256": {
+    "data/signature_scores.json": "b89a044bc1272ed3d29661503a9758e1a0bf16aed96556dec2d97fcfd54a1f18",
+    "results.json": "85d06f74be7c6e5bea70f48c57023bb5d42dff3518ec74a7fa42245555701c54",
+    "experiments/e1_local/e1_report.json": "b6e45a24e7ddef00b9bb759191028cd24da6f6014a4ae9643096122a263fb67a"
+  }
 }

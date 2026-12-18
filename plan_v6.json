@@ -1,0 +1,31 @@
+{
+  "version": 6,
+  "source_commit": "28cdf3f2d11898aff52fd4a27ecb09842f68f4b5",
+  "phases": [
+    "PH49",
+    "PH50",
+    "PH51",
+    "PH52",
+    "PH53"
+  ],
+  "frozen_evidence": {
+    "files": 4117,
+    "aggregate_sha256": "38b996d3643e224f343d973fe79424e7eaeadda717586ce53613f2fff2f893c8"
+  },
+  "frozen_results_sha256": "3a5870d943a415b654811a4ed13d9b14fd55b5a790d68aae327973afb1b8c3bf",
+  "rules": [
+    "Preserve published numbers and all frozen evidence",
+    "New HTTP responses go to evidence/v6, not raw",
+    "Offline replay never fetches",
+    "No new third-party dependencies",
+    "Separate current page, historical revision and RCS creation text",
+    "Source tiers require independent evidence per necessary component; zero is an outcome",
+    "Count rendered PDF pages rather than infer pages from words"
+  ],
+  "hypotheses_to_test": [
+    "S2 accounts for most E1b hits",
+    "S1 A FP is zero",
+    "Archive version 1.1 differs from creation text"
+  ],
+  "scope": "Rev-1 semantics, identity ablation, source dependency tiers and a measured four-page report; no claim of deployment superiority"
+}

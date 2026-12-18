@@ -9581,5 +9581,10 @@
     "recall_full_lower_bound": 0.05,
     "recall_full_upper_bound": 0.05,
     "scope": "Source-label recovery, positive revisions plus A only; abstentions excluded from conditional rates and retained in full-sample bounds"
+  },
+  "source_canonical_sha256": {
+    "data/signature_scores.json": "b89a044bc1272ed3d29661503a9758e1a0bf16aed96556dec2d97fcfd54a1f18",
+    "results.json": "85d06f74be7c6e5bea70f48c57023bb5d42dff3518ec74a7fa42245555701c54",
+    "experiments/e1_local/e1_report.json": "b6e45a24e7ddef00b9bb759191028cd24da6f6014a4ae9643096122a263fb67a"
   }
 }

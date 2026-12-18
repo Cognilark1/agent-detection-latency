@@ -8,11 +8,21 @@ from analysis.identifiability import report_section as identification_section
 from analysis.uncertainty import report_section as uncertainty_section
 from analysis.recall_v5 import report_section as revision_section
 from analysis.v5_report import augment
+from analysis.selection_v6 import section as selection_section
 from experiments.e1_local.summary import section as e1_section
 
 
 def value(number):
     return "unknown" if number is None else f"{number:.4g}" if isinstance(number, (int, float)) else str(number)
+
+
+def compact_tables(text: str) -> str:
+    """Preserve Markdown cells while avoiding whitespace-only table tokens."""
+    return "\n".join(
+        "|".join(cell.strip() for cell in line.split("|"))
+        if line.startswith("|") and line.endswith("|") else line
+        for line in text.splitlines()
+    ) + "\n"
 
 
 def main():
@@ -94,7 +104,9 @@ def main():
     text = text.replace("| Exposure |", "| Footprint-to-disclosure interval |")
     text = text.replace("Median exposure", "Median footprint-to-disclosure interval").replace("Exposure min", "Interval min")
     text = text.replace("-day exposure median", "-day footprint-to-disclosure median")
-    (ROOT / "WRITEUP.md").write_text(augment(text, ROOT), encoding="utf-8")
+    if (ROOT / "data/selection_v6.json").exists():
+        text = text.replace("\n## results\n", "\n" + selection_section(ROOT) + "\n## results\n")
+    (ROOT / "WRITEUP.md").write_text(compact_tables(augment(text, ROOT)), encoding="utf-8")
     print("WRITEUP.md generated from v3 measurements.")
 
 
