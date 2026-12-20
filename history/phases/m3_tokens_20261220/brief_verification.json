@@ -1,0 +1,101 @@
+{
+  "state": "CURRENT",
+  "supersedes": {
+    "path": "history/phases/m3_wga_20261220/brief_verification.json",
+    "sha256": "ebf1f45e78a0711c8b3e5f52d68dd72b1ac7489032d0a17582c3c224060ab241"
+  },
+  "brief": {
+    "path": "M3_BRIEF.md",
+    "sha256": "31b79a5dc9d8303a73e6ff94f7cc5aae289d3b27707e2b5a1d65f39bee27b98d"
+  },
+  "previous_brief": {
+    "path": "history/phases/m3_tokens_20261220/M3_BRIEF_before.md",
+    "sha256": "5813937b9cf9c316237b14d69f94aec904a38eb49b0eb27db388276df511b5de"
+  },
+  "previous_brief_commit": "fee09c9beaed712a8d91a6314f0c7fe0ecf233ce",
+  "word_budget": {
+    "source": "analysis/acceptance.py:244",
+    "criterion": "len(brief.split()) == 300",
+    "external_form_limit": "UNRECORDED"
+  },
+  "total_words": 300,
+  "wga_paragraph_words": 78,
+  "required_wga_expressions": {
+    "FAIL/TIE": true,
+    "exit 1": true,
+    "360/180": true,
+    "latency limb unstable": true,
+    "X9": true,
+    "L3": true,
+    "equivalence remains unconfirmed": true
+  },
+  "wga_source": {
+    "repository": "../wga",
+    "commit": "d539c7333f6afc1951c8c3e25728a10e22b2aad6",
+    "map": {
+      "path": "AUDIT_PACK/regulator/art12_map.md",
+      "sha256": "7877ebe089057888ea717921ed3a1dfaa25cf4e2b7dd6ec53411b7fdd9caf17a"
+    },
+    "map_git_blob_oid": "a16b9dfb4e099ad09fdbcf5dd17d138cbe8bf7f7",
+    "manifest": {
+      "path": "data/regulator_map_v3_3.json",
+      "sha256": "ab7d800ee2d13a184336ae6c61bfde88511b9966b0902a0ca0c39d2cd5c597f2"
+    },
+    "provenance": {
+      "path": "data/epoch_o_provenance.json",
+      "sha256": "fb47a7a282610e324f947d33f540bfa2f1875ce26441286d64e1ba66144d4fab"
+    },
+    "metrics": {
+      "path": "data/semantic_metrics_epoch_o.json",
+      "sha256": "701c754e016da3e674b955676d28ae02219a8f1df90f01e1f7e2d05ff7009489"
+    },
+    "frozen_manifest": {
+      "path": "data/frozen_evidence_phase_a.json",
+      "sha256": "56079d95bd724c0f18a7bff5b330efc4c59fc24dc5b8be8a43182a30259c58ca"
+    },
+    "this_commit": "1658c2560591c4a494167ea60c0ef29de97c8809",
+    "this_commit_scope": "Exact published v3.2 source being revised; the v3.3 addition is not contained in that prior commit"
+  },
+  "frozen_files_checked": 86,
+  "frozen_changes": [],
+  "tournament_rerun": false,
+  "pdf_rendered": false,
+  "checks": {
+    "registered_exact_300_words": true,
+    "no_numeric_threshold_changed": true,
+    "program_source_retained": true,
+    "latency_body_numeric_claims_preserved": true,
+    "required_wga_expressions_present": true,
+    "wga_expressions_not_misattributed_to_e1_e2": true,
+    "wga_stage_counts_and_exit_match_recorded_provenance": true,
+    "wga_fail_and_unrun_statuses_match_provenance": true,
+    "e1_fail_e2_not_run_preserved": true,
+    "qualified_fpr_preserved": true,
+    "three_month_order_preserved": true,
+    "separate_final_wga_paragraph": true,
+    "no_new_heading_scheme": true,
+    "map_statuses_preserved": true,
+    "v3_3_map_matches_commit_blob_and_sha256": true,
+    "all_86_frozen_files_unchanged": true
+  },
+  "check_logs": [
+    {
+      "path": "history/phases/m3_tokens_20261220/ruff.txt",
+      "sha256": "19491cc1cf416ba8042721d788437dba2a43a12de9cd2d99f59590f6eda08e65"
+    },
+    {
+      "path": "history/phases/m3_tokens_20261220/mypy.txt",
+      "sha256": "ce136016900d500ef1a7cc86c896dbe96734d562e9cf638ac4478f5747823a75"
+    },
+    {
+      "path": "history/phases/m3_tokens_20261220/unittest.txt",
+      "sha256": "8ade56155843ef49c4cd5228555e84cad5506a0176e49c17b269a73b9d0c09a1"
+    },
+    {
+      "path": "history/phases/m3_tokens_20261220/test_offline.txt",
+      "sha256": "a83a9d112275b4c4ec9f1d9a019eabe059373ff66c7eb657306b012b7605d6de"
+    }
+  ],
+  "scope": "WGA tournament expressions apply only to WGA; E1 and E2 retain their own evidence and statuses. Map this_commit points to the published v3.2 source; the v3.3 content is resolved by its actual publication commit and blob.",
+  "status": "PASS"
+}
