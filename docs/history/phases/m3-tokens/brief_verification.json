@@ -1,7 +1,7 @@
 {
   "state": "CURRENT",
   "supersedes": {
-    "path": "history/phases/m3_wga_20261220/brief_verification.json",
+    "path": "docs/history/phases/m3-wga/brief_verification.json",
     "sha256": "ebf1f45e78a0711c8b3e5f52d68dd72b1ac7489032d0a17582c3c224060ab241"
   },
   "brief": {
@@ -9,7 +9,7 @@
     "sha256": "31b79a5dc9d8303a73e6ff94f7cc5aae289d3b27707e2b5a1d65f39bee27b98d"
   },
   "previous_brief": {
-    "path": "history/phases/m3_tokens_20261220/M3_BRIEF_before.md",
+    "path": "docs/history/phases/m3-tokens/M3_BRIEF_before.md",
     "sha256": "5813937b9cf9c316237b14d69f94aec904a38eb49b0eb27db388276df511b5de"
   },
   "previous_brief_commit": "fee09c9beaed712a8d91a6314f0c7fe0ecf233ce",
@@ -80,19 +80,19 @@
   },
   "check_logs": [
     {
-      "path": "history/phases/m3_tokens_20261220/ruff.txt",
+      "path": "docs/history/phases/m3-tokens/ruff.txt",
       "sha256": "19491cc1cf416ba8042721d788437dba2a43a12de9cd2d99f59590f6eda08e65"
     },
     {
-      "path": "history/phases/m3_tokens_20261220/mypy.txt",
+      "path": "docs/history/phases/m3-tokens/mypy.txt",
       "sha256": "ce136016900d500ef1a7cc86c896dbe96734d562e9cf638ac4478f5747823a75"
     },
     {
-      "path": "history/phases/m3_tokens_20261220/unittest.txt",
+      "path": "docs/history/phases/m3-tokens/unittest.txt",
       "sha256": "8ade56155843ef49c4cd5228555e84cad5506a0176e49c17b269a73b9d0c09a1"
     },
     {
-      "path": "history/phases/m3_tokens_20261220/test_offline.txt",
+      "path": "docs/history/phases/m3-tokens/test_offline.txt",
       "sha256": "a83a9d112275b4c4ec9f1d9a019eabe059373ff66c7eb657306b012b7605d6de"
     }
   ],

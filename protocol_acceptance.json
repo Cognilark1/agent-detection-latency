@@ -200,7 +200,7 @@
     "results.json": true
   },
   "preservation_paths": {
-    "WRITEUP.md": "history/e1_pre_run/WRITEUP.md"
+    "WRITEUP.md": "docs/history/e1_pre_run/WRITEUP.md"
   },
   "scope": "Preservation covers integrity, provenance and document consistency. Research statuses are separate; a partial controlled pilot is not deployment validation."
 }

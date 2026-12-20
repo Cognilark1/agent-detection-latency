@@ -21,8 +21,8 @@ PLATFORMS = {"wiki": "wiki", "pastebin": "pastebin", "URL shortener": "shortener
 DOMAIN_ALIASES = {
     "dse": "DSEWiki", "probier": "Probier", "fractal": "Fractal", "dorfwiki": "DorfWiki",
     "usemod": "usemod.org", "prowiki.org_wiki4d": "Wiki4D",
-    "wikiservice.at_user_milk": "Milk’s Wiki", "wikiservice.at_dict_sm": "Dictionary Samoan",
-    "wikiservice.at_demo": "DemoWiki", "wikiservice.at_gruender": "GründerWiki",
+    "wikiservice.at_user_milk": "Milk\u2019s Wiki", "wikiservice.at_dict_sm": "Dictionary Samoan",
+    "wikiservice.at_demo": "DemoWiki", "wikiservice.at_gruender": "Gr\u00fcnderWiki",
     "ludism.org": "Ludism", "tmcleod.org_apchem": "tmcleod.org/AP Chemistry",
     "texteditors.org": "texteditors.org", "publictestwiki": "publictestwiki.com",
     "uncyclopedia": "Uncyclopedia",

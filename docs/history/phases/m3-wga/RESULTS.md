@@ -163,7 +163,7 @@ exit: 0
     "sha256": "5813937b9cf9c316237b14d69f94aec904a38eb49b0eb27db388276df511b5de"
   },
   "before": {
-    "path": "history/phases/m3_wga_20261220/M3_BRIEF_before.md",
+    "path": "docs/history/phases/m3-wga/M3_BRIEF_before.md",
     "sha256": "e727ed61ee07fb49a522a951b775c820685faaa44450e8e2396e51a1e6b780b0"
   },
   "total_words": 300,
@@ -202,19 +202,19 @@ exit: 0
   },
   "check_logs": [
     {
-      "path": "history/phases/m3_wga_20261220/ruff.txt",
+      "path": "docs/history/phases/m3-wga/ruff.txt",
       "sha256": "19491cc1cf416ba8042721d788437dba2a43a12de9cd2d99f59590f6eda08e65"
     },
     {
-      "path": "history/phases/m3_wga_20261220/mypy.txt",
+      "path": "docs/history/phases/m3-wga/mypy.txt",
       "sha256": "ce136016900d500ef1a7cc86c896dbe96734d562e9cf638ac4478f5747823a75"
     },
     {
-      "path": "history/phases/m3_wga_20261220/unittest.txt",
+      "path": "docs/history/phases/m3-wga/unittest.txt",
       "sha256": "d0d4b69af7be178e024a819e5b313773a34d00b2f82a700ece02de7262a0b619"
     },
     {
-      "path": "history/phases/m3_wga_20261220/test_offline.txt",
+      "path": "docs/history/phases/m3-wga/test_offline.txt",
       "sha256": "115b97a993c642df1983cf6615974a5fbd1a4bfbaf5c0febfdd3551b251bff24"
     }
   ],

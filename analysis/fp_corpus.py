@@ -215,7 +215,7 @@ def acquire_mediawiki():
 
 
 def acquire():
-    prior = ROOT / "history/v2_before_v3"
+    prior = ROOT / "docs/history/v2_before_v3"
     prior.mkdir(exist_ok=True)
     for name in ("fp_set_a.csv", "fp_set_b.csv", "fp_rates_a.csv", "fp_rates_b.csv", "notice_events.csv", "sites.csv"):
         if not (prior / name).exists():

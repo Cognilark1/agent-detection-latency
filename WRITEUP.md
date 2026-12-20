@@ -32,7 +32,7 @@ browse revision=1 and oldid=1 returned current content. The RCS fallback recover
 
 Candidate signatures recover source labels; agent identity remains unvalidated. Five scored rules: S1, S2, S3, S6, S7; threshold 3. S4 is descriptive and unmeasured in controls; S5 stays unscored. Sparse chronology leaves S3 unknown. A/B1/B2 stay separate. Precision/recall use positives+A only. Relay specificity is unvalidated. [Signature analysis](analysis/signatures.py).
 
-Registration preceded repository results, with candidate numbers known. Prior FAILs remain. [Registration](ANALYSIS_PLAN.md); [history](history/acceptance.jsonl).
+Registration preceded repository results, with candidate numbers known. Prior FAILs remain. [Registration](ANALYSIS_PLAN.md); [history](docs/history/acceptance.jsonl).
 
 ## Selection dependence
 

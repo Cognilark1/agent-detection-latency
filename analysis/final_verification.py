@@ -19,7 +19,7 @@ def numbers(value, path: str = "") -> dict:
 
 
 def main() -> None:
-    baseline = json.loads((ROOT / "history/phases/baseline.json").read_text(encoding="utf-8"))["commit"]
+    baseline = json.loads((ROOT / "docs/history/phases/baseline.json").read_text(encoding="utf-8"))["commit"]
     old = json.loads(subprocess.check_output(["git", "show", baseline + ":results.json"], cwd=ROOT))
     current = json.loads((ROOT / "results.json").read_text(encoding="utf-8"))
     previous_numbers, new_numbers = numbers(old), numbers(current)
