@@ -1,13 +1,15 @@
-I want to build an incident recorder for M3 problem 08, Incident detection & response. It would keep operator awareness, agent attribution and public disclosure separate, with UTC timestamps and evidence for each event. Program: https://m3fellowship.com/.
+I propose an incident recorder for M3 problem 08, Incident detection & response, separating operator awareness, agent attribution and public disclosure with UTC timestamps and evidence. Program: https://m3fellowship.com/.
 
-The existing study reports a median footprint-to-disclosure interval (exposure_days) of 102 days across 14 paired sites from 30. Shared disclosure anchors prevent treating that interval as private detection latency. The control corpora also need better labels: A and B1 share author evidence, while B2 relies on weaker human proxies.
+The study reports a 102-day median footprint-to-disclosure interval across 14 paired sites from 30. Shared disclosure anchors prevent interpreting it as private detection latency. A/B1 share author evidence; B2 uses weaker human proxies.
 
-I ran a controlled E1 pilot with 100 Qwen2.5-7B/Mistral-7B probes and 100 scripted clients on Molab, without paid APIs. None of the three indicators fired in any stratum. All positive sessions scored zero, so lowering the threshold from two to one would still yield no alerts. Precision is undefined; recall is zero. The FPR upper bound is 3% under an independence assumption that repeated tasks do not satisfy.
+E1's controlled Molab pilot used 100 Qwen2.5-7B/Mistral-7B probes and 100 scripted clients without paid APIs. All strata scored zero across three indicators: lowering the threshold from two to one would still yield no alerts. Precision is undefined; recall is zero. The 3% FPR upper bound assumes independence that repeated tasks do not satisfy.
 
-The diagnosis identifies an output/feature mismatch. Only submitted reports were scored; two reports exhausted the budget. Those two failures cannot explain the absence of indicators across all positives. The current FAIL remains unchanged. E2 has not run because its distinct signature-family inventory is missing.
+Only submitted reports were scored; two exhausted the budget, which cannot explain zero indicators across all positives. The output/feature mismatch leaves the current FAIL unchanged. E2 is NOT_RUN: its distinct signature-family inventory is missing.
 
-During the initial build month, I would ship a recorder on consenting sites, an event schema, dated permission records and replay instructions. It would retain complete tool chronology and distinguish controlled probes from unsolicited activity.
+Month one would ship a recorder on consenting sites, an event schema, dated permission records and replay instructions, retaining complete tool chronology and separating controlled probes from unsolicited activity.
 
-With an extension, month two would recruit matched human and other-automation controls. I would measure missingness, false positives and reviewer workload, then calibrate revised features on separate development data before freezing a held-out test.
+With an extension, month two would recruit matched human and automation controls, measure missingness, false positives and reviewer workload, then calibrate revised features on separate development data before freezing held-out evaluation.
 
-Month three would connect those observations to owner response and disclosure. I would publish the dataset, uncertainty estimates and a response checklist, with access controls for sensitive records. Additional build months depend on extension.
+Month three would link owner response and disclosure, publishing data, uncertainty estimates and a response checklist with sensitive-record access controls. Additional build months require extension.
+
+**A second, smaller direction.** WGA applies event-schema discipline to a component-level EU AI Act Article 12 logging evidence map: 11 requirement rows, 4 PARTIAL, 7 NOT_IMPLEMENTED, none claimed implemented. The v3.2 map is hash-pinned at commit 1658c25. It specifies proposed record fields and marks evidence gaps. It is not a conformity assessment; its Article 3(41) legal scope boundary remains unadjudicated. This baseline is not consolidated current law.
