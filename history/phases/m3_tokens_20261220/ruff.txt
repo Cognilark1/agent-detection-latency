@@ -1,0 +1,4 @@
+D:\code\agent-detection-latency\.venv\Scripts\python.exe -m ruff check .
+All checks passed!
+
+exit: 0
