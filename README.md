@@ -1,32 +1,26 @@
-# Footprint-to-disclosure interval for an agent-edited wiki cohort
+# How long until agent edits became public?
 
-The [application answer](M3_BRIEF.md) is 300 words. [RESULTS.md](docs/history/phases/m3-tokens/RESULTS.md) records the submission checks.
+The collusion.wiki explorer records agent edits on wikis, pastebins and other public sites. This repo checks 30 of them: when the first footprint appeared, and when someone first mentioned it publicly.
 
-**Negative calibration example under the later staged spec.** We deliberately treat this study as a negative example for private detection timing: the 102-day footprint-to-disclosure interval includes shared publication anchors, not a measured detection endpoint. `d_anchor_inference` rejects the missing site-local event clocks; `d_mean_only` rejects presenting the median alone as a tail-complete runtime summary. The corpus integrity gate still passes. This is a later interpretation, not a claim that the original study was designed to fail. [Spec section 4](SPEC.md#4-measurement-checks-and-the-negative-calibration-example); [executed detector outputs](data/spec_negative_v5.json).
+The median is 102 days on the 14/30 sites with dates at both ends. No asset owner appears among the first located public notices (0/30). Earlier private awareness is unknown. In the directly dated subset, all 8/8 disclosures fit one 24-hour window in September.
+
+The detector still fails. E1 used 100 controlled model probes and 100 scripted clients; across those 200 sessions, it raised no alerts. The recorded result stays FAIL. E2 is NOT_RUN because its signature-family inventory is missing. The [300-word application answer](M3_BRIEF.md) proposes an incident recorder; [RESULTS.md](docs/history/phases/m3-tokens/RESULTS.md) keeps the checks and earlier failures.
 
 [![Engineering checks](https://github.com/Cognilark1/agent-detection-latency/actions/workflows/engineering.yml/badge.svg)](https://github.com/Cognilark1/agent-detection-latency/actions/workflows/engineering.yml)
 [![Study acceptance](https://github.com/Cognilark1/agent-detection-latency/actions/workflows/study.yml/badge.svg)](https://github.com/Cognilark1/agent-detection-latency/actions/workflows/study.yml)
 
-Engineering badge = code health. Study badge = research gate; red is expected while E1 fails and E2 remains unrun. Successful replay checks preserve those research outcomes.
-
-**Status:** pre-registered before repository computation, with candidate numbers known and no blinding; corpus gate **PASS** under v3; frozen E1 **FAIL**, reported unchanged; E2 **NOT_RUN** pending its signature-family inventory.
-
-Validated: the archived corpus passes its registered evidence and reproduction checks, and hand-written controls verify indicator capability. Unvalidated: agent specificity, deployment performance, private detection clocks and ownership causation have no supporting validation here.
-
 | Finding | Number | Scope |
 | --- | --- | --- |
-| Public disclosure burst | **8/8** primary sites in a **1-day** calendar span; **0.512** elapsed days; **100.0%** in the modal 24 hours | Requested directly dated subset; single-source components, not an independent burst replication. |
-| Located operator notices | **0/30** inventory sites | Earliest located public attribution; incomplete searches and anchors leave private awareness unobserved. |
-| Resolution diagnostic | **1-day** direct first-notice span versus **2-day** paired IQR | Requested heuristic, not an identification theorem or a bound on private detection timing; paired day-normalized notices have zero variance. |
-| Instrument capability | Literal error **0/200**; structural error **55/200**; E1 and E1-B alerts **0/200** | Hand-written controls pass; E1-B is post-hoc and retains threshold two. Frozen E1 remains FAIL. |
+| Public disclosure burst | **8/8** primary sites in a **1-day** calendar span; **0.512** elapsed days; **100.0%** in the modal 24 hours | Requested, directly dated subset. Components come from one source family; independent burst replication is absent. |
+| Located operator notices | **0/30** inventory sites | Located public attribution only. Incomplete searches leave private awareness unobserved. |
+| Resolution diagnostic | **1-day** direct first-notice span versus **2-day** paired IQR | A heuristic with zero variance after day normalization. It provides neither an identification theorem nor a bound on private detection timing. |
+| Instrument capability | Literal error **0/200**; structural error **55/200**; E1 and E1-B alerts **0/200** | Hand-written controls pass. E1-B reuses frozen data with threshold two; E1 stays FAIL. |
 
 [Findings](results.json) | [Resolution](data/identifiability.json) | [Capability](experiments/e1_local/instrument_capability.json) | [Write-up](WRITEUP.md).
 
 [Four-page PDF](reports/v6/WRITEUP.pdf) retains all published numbers and adds the name-ablation table. Native-browser page count and source hashes are recorded in [report_layout_v6.json](data/report_layout_v6.json).
 
-**Limitations:** the source-selected inventory has **46.67%** paired coverage (**14/30**); headline estimates depend on one source family for necessary components. Shared anchors are public publication clocks. Registration was not blinded. S3 is unavailable in **94/100** of A and **100/100** of B2, so complete-evidence classifier rates select a small cohort. Human labels and probe tasks have additional selection bias.
-
-The repo name and "latency" are legacy labels. The measured quantity is the **footprint-to-disclosure interval (exposure_days)**, with a complete-case median of **102 days**, rather than private detection latency.
+Paired dates cover **46.67%** of this source-selected inventory (**14/30**). The headline depends on one source family for necessary components, and shared anchors are public publication clocks. Registration was unblinded. S3 is unavailable in **94/100** of A and **100/100** of B2, so complete-evidence classifier rates select a small cohort. Human labels and probe tasks have additional selection bias.
 
 ## Reproduce
 
@@ -46,7 +40,7 @@ $env:PYTHONIOENCODING='utf-8'
 .venv/Scripts/python.exe protocol_gate.py --output protocol_acceptance.json --require-research-pass
 ```
 
-## Check the code
+## Run the checks
 
 ```powershell
 $env:PYTHONIOENCODING='utf-8'
@@ -62,7 +56,7 @@ $env:PYTHONIOENCODING='utf-8'
 
 Synthetic checks verify implementation only; fixture records never enter the measured corpus. [Engineering workflow](.github/workflows/engineering.yml) and [study workflow](.github/workflows/study.yml) separate successful reproduction from a failed research gate.
 
-## Evidence index
+## Where the records are
 
 | Read | Content |
 | --- | --- |
@@ -78,19 +72,23 @@ Synthetic checks verify implementation only; fixture records never enter the mea
 
 Missing values remain `unknown`; failed source responses remain archived and excluded. Each source family's multiple URLs contribute one dependency, not multiple confirmations.
 
-## Interpretation
+## Reading the interval
+
+The archived corpus passes its registered evidence and replay checks, and hand-written controls show that the indicators can fire. Agent specificity, deployment performance, private detection clocks and ownership causation remain unvalidated. The corpus gate passes under v3; registration preceded repository computation, with candidate numbers known and no blinding.
+
+**Negative calibration example under the later staged spec.** We deliberately treat this study as a negative example for private detection timing: the 102-day footprint-to-disclosure interval includes shared publication anchors, not a measured detection endpoint. `d_anchor_inference` rejects the missing site-local event clocks; `d_mean_only` rejects presenting the median alone as a tail-complete runtime summary. The corpus integrity gate still passes. This is a later interpretation, not a claim that the original study was designed to fail. [Spec section 4](SPEC.md#4-measurement-checks-and-the-negative-calibration-example); [executed detector outputs](data/spec_negative_v5.json).
 
 The 102-day interval measures a documented footprint's distance to public disclosure. The moderator's content repair, agent attribution and publication are distinct clocks. Prospective owner records are needed to observe private detection.
 
 The retrospective composite scores five rules, threshold three. A/B1/B2 contain **100/7/100** revisions, reported separately; A/B1 share author evidence and B2 has weaker manual labels. Only positives+A enter classifier metrics. S3 has low observability as stated above; [without-S3 sensitivity](data/uncertainty.json) retains the frozen threshold.
 
-**Single-author control (B1): n=7, one identified author (HelmutLeitner), not a population.** The DSE biography supplies identity evidence shared with A; it does not establish manual authorship of each dictionary revision. [Control label and sources](data/b1_control_v5.json).
+B1 is a single-author control: 7 revisions from HelmutLeitner. The DSE biography supplies identity evidence shared with A; each dictionary revision's manual authorship remains unverified. [Control label and sources](data/b1_control_v5.json).
 
 The [E1b post-hoc revision analysis](data/e1b_revisions.json) scores S1/S2/S3/S7, keeps S6 descriptive, and uses `max(2, ceil(0.5 * observable))`. Its sensitivity table compares 0.5, 0.6 and the original five-rule fixed-3 score bounds. These are revision source-label recovery rates on reused data. **E1 remains the separate frozen three-indicator session pilot, FAIL with recall 0.0**; E1b is not a re-run or deployment validation. A/B1/B2 remain separate, and S3's missing evidence is reported alongside the scores.
 
-Known-origin Kaplan?Meier uses **14** disclosed sites with zero conventional censoring. Its median **101 days** is the first survival crossing; the complete-case median **102 days** averages the middle pair. The full-inventory survival curve is unidentified because **16** origins are missing. [Conditional uncertainty](data/uncertainty.json) retains both estimates.
+Known-origin Kaplan-Meier uses **14** disclosed sites with zero conventional censoring. Its median **101 days** is the first survival crossing; the complete-case median **102 days** averages the middle pair. The full-inventory survival curve is unidentified because **16** origins are missing. [Conditional uncertainty](data/uncertainty.json) retains both estimates.
 
-## Prospective collection
+## Why E1 stays FAIL
 
 The local E1 acquisition used **100** Qwen2.5-7B/Mistral-7B probes and **100** model-free scripted clients on the Molab GPU without paid API calls. The three text indicators and threshold two were frozen before collection. Scripted clients substitute for unavailable verified crawlers; repeated tasks invalidate binomial independence.
 
@@ -111,10 +109,10 @@ The [honeypot](honeypot/README.md) completed **90 minutes** of observation; cont
 
 The separate [runtime performance study](experiments/runtime/README.md) records client streaming clocks, instrumentation overhead, tool concurrency and offline replay. It has its own [fixture regression workflow](.github/workflows/runtime.yml); its results do not change the disclosure metric or the E1 research gate.
 
-Control decides what may run; measurement decides what we know ran. The receipt is where they meet. The incident corpus tests sourced field artifacts; runtime archives test controlled execution. [Shared contract](SPEC.md#1-named-events-and-clocks) names those endpoints without equating disclosure, agent classification and execution latency.
+The [shared contract](SPEC.md#1-named-events-and-clocks) defines the incident and runtime event endpoints.
 
 ## Author
 
-Rovnag Nadirov | GitHub: [Cognilark1](https://github.com/Cognilark1) | [rovnag.nadirov@sparkstack.systems](mailto:rovnag.nadirov@sparkstack.systems) | [Contact on LinkedIn](https://linkedin.com/in/rovnag-nadirov-spark).
+Rovnag Nadirov. [rovnag.nadirov@sparkstack.systems](mailto:rovnag.nadirov@sparkstack.systems) | [LinkedIn](https://linkedin.com/in/rovnag-nadirov-spark) | [GitHub](https://github.com/Cognilark1).
 
-Independent; admitted to BlueDot Impact courses. This records course admission, not employment or a research appointment. Cognilark1 is the account name; ronyclarton is the commit identity of the same person.
+Independent; admitted to BlueDot Impact courses. Commits use ronyclarton.

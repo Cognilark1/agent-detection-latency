@@ -409,7 +409,7 @@ exit: 1
 
 Phrase pins: PASS (all eleven).
 Word count: 300.
-Brief SHA-256: 52dd262fb52a4e8c86fd59e24c4349798e9bf12f59810f43f2929ae13bb1cf45.
+Brief SHA-256: 107ea232c5ef7ddb0a539cae72b7e143c70cb1aff4bd27d77903dbf0ba760374.
 
 ```text
 D:\code\agent-detection-latency\.venv\Scripts\python.exe -B -m unittest discover -s tests -v
@@ -688,3 +688,9 @@ All tracked Markdown, JSON and Python files were scanned for stale local history
 Public surface: README links the brief and current results. History stays tracked under docs/history, with undated m3-wga and m3-tokens phase names. The two old verification receipts remain explicitly ARCHIVED; current word/phrase/hash checks are above. application/ is ignored scratch. analysis/acceptance.py remains whole because gates and tests import it. Seven recent main commits received the supplied author email; the original archive and older 18 December ancestry retain their identities.
 
 Cold read: No conformity assessment stays terse because it is a real limitation. The existing A second, smaller direction label remains the sole bold span. The baseline warning and undefined-precision sentences remain because dropping them would change the evidence. No further polish justified altering the frozen scope or the word budget. System vocabulary and strict/partial annotation choices were retained rather than renamed.
+
+The README now opens with the sourced interval and the failed detector, before the replay machinery. The aphorism and badge explanation are removed; author details are reduced to contact and course admission. The required later-interpretation note remains below the evidence index. Every previously published README number remains. The source dates do not support a July escape story, and the located public notices do not establish a private-detection upper bound, so neither claim was added.
+
+The brief explains the recorder before the study results. It remains exactly 300 words, with all eleven phrase pins and the 77-word final WGA paragraph. Short sentences fell from 12 to 9, sentence count from 26 to 23. Its v3.3 citation now resolves to `bb883d238ebc7a702698474a4217636f8c30283e`; the original `1658c25` source remains archived. The current brief SHA-256 is `107ea232c5ef7ddb0a539cae72b7e143c70cb1aff4bd27d77903dbf0ba760374`.
+
+The 86-test suite and 22 offline tests passed. Ruff and mypy passed, and both v5/v6 integration gates retained their research outcomes and published numbers. The four-page PDF and its source are unchanged. Prior submission statistics above describe the earlier artifact on `393e587`.
