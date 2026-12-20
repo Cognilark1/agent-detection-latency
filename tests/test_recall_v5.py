@@ -3,11 +3,18 @@ import unittest
 from analysis.recall_v5 import proportional
 from analysis.recall_v5 import FOUR_RULES, build
 from analysis.fetch import ROOT
-from analysis.v5_gate import evaluate as integration_evaluate
+from analysis.v5_gate import evaluate as integration_evaluate, published_numbers_retained
 import json
 
 
 class ProportionalTests(unittest.TestCase):
+    def test_application_label_removal_does_not_allow_lost_measurements(self):
+        measurement = "The honeypot completed 90 minutes."
+        prior = measurement + " [M3 proposal](M3_BRIEF.md) maps the recorder and disclosure study to problem 08."
+        self.assertTrue(published_numbers_retained("README.md", prior, measurement))
+        self.assertFalse(published_numbers_retained("README.md", prior, "The honeypot completed observation."))
+        self.assertFalse(published_numbers_retained("WRITEUP.md", prior, measurement))
+
     def test_missing_rules_leave_the_denominator(self):
         rules = {"a": True, "b": True, "c": False, "d": False, "e": None}
         half = proportional(rules, list(rules), .5)

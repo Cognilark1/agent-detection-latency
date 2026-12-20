@@ -43,6 +43,9 @@ def main() -> None:
     display("results.json", "notice_burst/primary_eight_site_direct_notices/elapsed_span_days", ".3f")
     display("results.json", "notice_burst/primary_eight_site_direct_notices/modal_24h_share_known", ".1f", 100.)
     display("data/uncertainty.json", "km/known_origin_median")
+    display("data/e1b_revisions.json", "sensitivity/0/operating_point")
+    display("data/e1b_revisions.json", "sensitivity/1/operating_point")
+    display("data/report_layout_v6.json", "pages")
     e1_name = "experiments/e1_local/e1_report.json"
     for key in ("positive_n", "negative_n", "tp", "fn", "fp", "tn"):
         display(e1_name, "metrics/" + key)
@@ -50,6 +53,7 @@ def main() -> None:
     display(e1_name, "metrics/deployment_prevalence", ".1f", 100.)
     display(e1_name, "metrics/fpr_upper_95", ".2f", 100.)
     display(e1_name, "metrics/recall", ".2f", 100.)
+    display(e1_name, "metrics/recall", ".1f")
     display(e1_name, "frozen_operating_point/threshold")
     cap_name = "experiments/e1_local/instrument_capability.json"
     display(cap_name, "strata/0/n")
@@ -58,7 +62,7 @@ def main() -> None:
     scores = json.loads((ROOT / "data/signature_scores.json").read_text(encoding="utf-8"))
     capability = json.loads((ROOT / "experiments/e1_local/instrument_capability.json").read_text(encoding="utf-8"))
     metadata = {"python_version": f"{sys.version_info.major}.{sys.version_info.minor}",
-                "modal_window_hours": 24, "proposal_problem_display": "08"}
+                "modal_window_hours": 24}
     derived = {"s3_missing_A": sum(row["rules"]["S3"] is None for row in scores if row["set"] == "A"),
                "s3_missing_B2": sum(row["rules"]["S3"] is None for row in scores if row["set"] == "B2"),
                "structural_error_firings": sum(row["firings"]["F1a-structural"] for row in capability["strata"]),
@@ -78,8 +82,7 @@ def main() -> None:
               "altered_numeric_fields": altered, "protected_evidence_diff": protected_diff,
               "readme_number_tokens": tokens, "unsourced_readme_numbers": missing,
               "display_numbers": displayed_numbers, "metadata": metadata, "derived": derived,
-              "metadata_provenance": {"python_version": "current interpreter", "modal_window_hours": "analysis/notice_burst.py:burst",
-                                      "proposal_problem_display": "M3_BRIEF.md, official program URL retained"},
+              "metadata_provenance": {"python_version": "current interpreter", "modal_window_hours": "analysis/notice_burst.py:burst"},
               "derived_provenance": "data/signature_scores.json, experiments/e1_local/instrument_capability.json, honeypot/metrics.json (completed whole minutes)",
               "readme_sha256": hashlib.sha256((ROOT / "README.md").read_bytes()).hexdigest(),
               "acceptance_exception": {"P2.1": "Full-inventory KM is not identifiable without 16 missing origins; no dates imputed."},

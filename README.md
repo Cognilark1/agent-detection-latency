@@ -4,7 +4,7 @@ The collusion.wiki explorer records agent edits on wikis, pastebins and other pu
 
 The median is 102 days on the 14/30 sites with dates at both ends. No asset owner appears among the first located public notices (0/30). Earlier private awareness is unknown. In the directly dated subset, all 8/8 disclosures fit one 24-hour window in September.
 
-The detector still fails. E1 used 100 controlled model probes and 100 scripted clients; across those 200 sessions, it raised no alerts. The recorded result stays FAIL. E2 is NOT_RUN because its signature-family inventory is missing. The [300-word application answer](M3_BRIEF.md) proposes an incident recorder; [RESULTS.md](docs/history/phases/m3-tokens/RESULTS.md) keeps the checks and earlier failures.
+The detector still fails. E1 used 100 controlled model probes and 100 scripted clients; across those 200 sessions, it raised no alerts. The recorded result stays FAIL. E2 is NOT_RUN because its signature-family inventory is missing.
 
 [![Engineering checks](https://github.com/Cognilark1/agent-detection-latency/actions/workflows/engineering.yml/badge.svg)](https://github.com/Cognilark1/agent-detection-latency/actions/workflows/engineering.yml)
 [![Study acceptance](https://github.com/Cognilark1/agent-detection-latency/actions/workflows/study.yml/badge.svg)](https://github.com/Cognilark1/agent-detection-latency/actions/workflows/study.yml)
@@ -105,7 +105,7 @@ All original indicators fired **0/50** in each stratum; positive scores 0/1/2/3 
 
 Replay the frozen pilot with `python e1.py --input experiments/e1_local/observations.json --output e1_replay.json`; exit 1 records FAIL. New collection requires a fresh registration with task-matched controls, full tool chronology and separate development calibration. E2 waits for its signature inventory and paired collection.
 
-The [honeypot](honeypot/README.md) completed **90 minutes** of observation; controlled health probes are excluded and captured traffic does not establish agent identity. [M3 proposal](M3_BRIEF.md) maps the recorder and disclosure study to problem 08.
+The [honeypot](honeypot/README.md) completed **90 minutes** of observation; controlled health probes are excluded and captured traffic does not establish agent identity.
 
 The separate [runtime performance study](experiments/runtime/README.md) records client streaming clocks, instrumentation overhead, tool concurrency and offline replay. It has its own [fixture regression workflow](.github/workflows/runtime.yml); its results do not change the disclosure metric or the E1 research gate.
 
@@ -114,5 +114,3 @@ The [shared contract](SPEC.md#1-named-events-and-clocks) defines the incident an
 ## Author
 
 Rovnag Nadirov. [rovnag.nadirov@sparkstack.systems](mailto:rovnag.nadirov@sparkstack.systems) | [LinkedIn](https://linkedin.com/in/rovnag-nadirov-spark) | [GitHub](https://github.com/Cognilark1).
-
-Independent; admitted to BlueDot Impact courses. Commits use ronyclarton.

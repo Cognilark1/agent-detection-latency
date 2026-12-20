@@ -5,10 +5,12 @@
   "protected_evidence_diff": [],
   "readme_number_tokens": [
     "0",
+    "0.0",
     "0.00",
     "0.1",
+    "0.5",
     "0.512",
-    "08",
+    "0.6",
     "1",
     "100",
     "100.0",
@@ -23,6 +25,7 @@
     "3.00",
     "3.12",
     "30",
+    "4",
     "46.67",
     "5",
     "50",
@@ -41,6 +44,13 @@
       "scale": 1.0,
       "value": 0
     },
+    "0.0": {
+      "source": "experiments/e1_local/e1_report.json",
+      "field": "metrics/recall",
+      "format": ".1f",
+      "scale": 1.0,
+      "value": 0.0
+    },
     "0.00": {
       "source": "experiments/e1_local/e1_report.json",
       "field": "metrics/recall",
@@ -55,6 +65,13 @@
       "scale": 100.0,
       "value": 0.001
     },
+    "0.5": {
+      "source": "data/e1b_revisions.json",
+      "field": "sensitivity/0/operating_point",
+      "format": "g",
+      "scale": 1.0,
+      "value": 0.5
+    },
     "0.512": {
       "source": "results.json",
       "field": "notice_burst/primary_eight_site_direct_notices/elapsed_span_days",
@@ -62,10 +79,12 @@
       "scale": 1.0,
       "value": 0.5120601851851851
     },
-    "08": {
-      "source": "metadata",
-      "field": "proposal_problem_display",
-      "value": "08"
+    "0.6": {
+      "source": "data/e1b_revisions.json",
+      "field": "sensitivity/1/operating_point",
+      "format": "g",
+      "scale": 1.0,
+      "value": 0.6
     },
     "1": {
       "source": "results.json",
@@ -157,6 +176,13 @@
       "scale": 1.0,
       "value": 30
     },
+    "4": {
+      "source": "data/report_layout_v6.json",
+      "field": "pages",
+      "format": "g",
+      "scale": 1.0,
+      "value": 4
+    },
     "46.67": {
       "source": "results.json",
       "field": "coverage_pct",
@@ -210,8 +236,7 @@
   },
   "metadata": {
     "python_version": "3.12",
-    "modal_window_hours": 24,
-    "proposal_problem_display": "08"
+    "modal_window_hours": 24
   },
   "derived": {
     "s3_missing_A": 94,
@@ -222,11 +247,10 @@
   },
   "metadata_provenance": {
     "python_version": "current interpreter",
-    "modal_window_hours": "analysis/notice_burst.py:burst",
-    "proposal_problem_display": "M3_BRIEF.md, official program URL retained"
+    "modal_window_hours": "analysis/notice_burst.py:burst"
   },
   "derived_provenance": "data/signature_scores.json, experiments/e1_local/instrument_capability.json, honeypot/metrics.json (completed whole minutes)",
-  "readme_sha256": "4f43aa71282417af2c85549a80360f9c51f46b6947ec537d1db541943fccf25b",
+  "readme_sha256": "2466cd51743506110be8e5fd6da4f834e1d27007a0971d4fb0b5a91fa36a1b6e",
   "acceptance_exception": {
     "P2.1": "Full-inventory KM is not identifiable without 16 missing origins; no dates imputed."
   },

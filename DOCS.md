@@ -1,6 +1,6 @@
 # Reading order
 
-Read README, WRITEUP and results first; then the method and audits. Historical registrations remain unchanged. Proposals describe future work.
+Read README, WRITEUP and results first; then the method and audits. Historical registrations remain unchanged.
 
 ## Evidence
 
@@ -40,11 +40,5 @@ Read README, WRITEUP and results first; then the method and audits. Historical r
 | CHANGELOG.md | Release changes affecting interpretation and replay. |
 | docs/history/ | Earlier FAILs, frozen snapshots and exact phase verification output. |
 | protocol_original/ | Supplied original protocol and harnesses. |
-
-## Proposal
-
-| Document | Purpose |
-| --- | --- |
-| M3_BRIEF.md | Proposed recorder and response research for problem 08. |
 
 LICENSE states software reuse terms; CITATION.cff provides software attribution. Source records retain their originating publishers' rights.

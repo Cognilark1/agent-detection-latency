@@ -32,7 +32,6 @@ Coverage: 46.67%. Missing starts retained: 16.
 - [x] three_sourced_postures_with_explicit_unknowns
 - [x] limitations_exactly_five_table_rows
 - [x] short_writeup
-- [x] m3_brief_300_words_with_program_source
 - [x] rival_explanations_present
 - [x] source_strength_labeled_inline
 - [x] reproduction_steps

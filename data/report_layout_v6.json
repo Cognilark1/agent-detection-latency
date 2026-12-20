@@ -1,12 +1,12 @@
 {
   "pages": 4,
-  "words": 1782,
+  "words": 1781,
   "page_size": "A4",
   "body_font_pt": 10,
   "pdf_path": "reports/v6/WRITEUP.pdf",
-  "pdf_sha256": "9d5327e0f521e8c95685884eb179765957b048dab0963039a4d28e3f8db06cdd",
-  "source_canonical_sha256": "1d40cad1ba1b53ff305eb4199ecb445981cfe5af029687a93b2732f1e26a0203",
-  "html_sha256": "d0765b13e6e18189bbdd1d007b93c5e6a480f9dcccdace8b4c07dcba3256c41c",
+  "pdf_sha256": "95b7c8f9724573bfc2b01425383b78e3b9bce5919a44c7c7c12a75a45bb30ac0",
+  "source_canonical_sha256": "33cddb031d8512bff9165663720938e791d5bd3458091a64d31969e6fc940c9d",
+  "html_sha256": "b8c4a33ae001d9aafe60511af1061a31d203598dbc1774055543d87b1b5fe72d",
   "renderer": "msedge.exe",
   "scope": "Actual page objects in a native-browser PDF. Word count is not used to infer page count; no external assets or sources are loaded."
 }

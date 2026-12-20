@@ -210,7 +210,6 @@ def main() -> None:
     from analysis.notice_burst import PRIMARY_SITES
     generated_burst = burst([r for r in events if r["precision"] != "approximate_anchor" and r["site_id"] in PRIMARY_SITES], len(PRIMARY_SITES))
     asn = results.get("asn_unmeasured_per_edit", {})
-    brief = (ROOT / "M3_BRIEF.md").read_text(encoding="utf-8")
     audit_path = ROOT / "data/deep_audit.json"
     deep = json.loads(audit_path.read_text(encoding="utf-8")) if audit_path.exists() else {}
     gates = {
@@ -241,7 +240,6 @@ def main() -> None:
         "three_sourced_postures_with_explicit_unknowns": len(postures) == 3 and {r["posture"] for r in postures} == {"victim_disclosed", "self_audited", "volunteer_archaeology"} and all(r["first_footprint_utc"] and r["exposure_days"] for r in postures),
         "limitations_exactly_five_table_rows": limitations_table_ok(writeup),
         "short_writeup": len(writeup.split()) <= 1800,
-        "m3_brief_300_words_with_program_source": len(brief.split()) == 300 and "https://m3fellowship.com/" in brief,
         "rival_explanations_present": all(term in writeup for term in ("Victim investigation capacity", "Journalist interest", "Incident severity", "consistent with")),
         "source_strength_labeled_inline": bool(results.get("source_strength")) and all(item["label"] == "single-source" and item["source_urls"] for item in results["source_strength"]) and "single-source" in writeup,
         "reproduction_steps": "python.exe -m analysis.run" in (ROOT / "README.md").read_text(encoding="utf-8"),

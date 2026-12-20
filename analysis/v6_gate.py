@@ -11,8 +11,8 @@ from analysis.report_layout_v6 import validate as validate_layout
 from analysis.rev1_semantics import replay as replay_revision
 from analysis.selection_v6 import build as build_selection
 from analysis.source_tiers_v6 import build as build_tiers
-from analysis.v5_gate import evaluate as evaluate_v5
-from protocol_gate import numeric_claims, research_not_run
+from analysis.v5_gate import evaluate as evaluate_v5, published_numbers_retained
+from protocol_gate import research_not_run
 
 
 def read(root: Path, name: str):
@@ -54,7 +54,7 @@ def evaluate(root: Path = ROOT) -> dict:
     plan = read(root, "plan_v6.json")
     for name in ("README.md", "WRITEUP.md", "PROTOCOL.md", "SOURCE_STRENGTH.md"):
         prior = subprocess.check_output(["git", "show", plan["source_commit"] + ":" + name], cwd=root).decode("utf-8")
-        gates["published_numbers_retained_" + name] = numeric_claims(prior) <= numeric_claims((root / name).read_text(encoding="utf-8"))
+        gates["published_numbers_retained_" + name] = published_numbers_retained(name, prior, (root / name).read_text(encoding="utf-8"))
     return {"status": "PASS" if all(gates.values()) else "FAIL", "gate_kind": "audit_integrity_and_report_construction",
             "gates": gates, "failed_gates": [k for k, v in gates.items() if not v], "pages": layout["pages"],
             "recall": {r["variant"]: r["metrics"]["recall"] for r in selection["variants"]},

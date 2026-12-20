@@ -12,6 +12,13 @@ from analysis.v5_report import B1_NOTE, SELF_FAILURE_NOTE, b1_evidence, hf_evide
 from protocol_gate import numeric_claims
 
 
+def published_numbers_retained(name: str, prior: str, current: str) -> bool:
+    if name == "README.md":
+        # The removed fellowship problem number was an application label, not a measurement.
+        prior = prior.replace("[M3 proposal](M3_BRIEF.md) maps the recorder and disclosure study to problem 08.", "")
+    return numeric_claims(prior) <= numeric_claims(current)
+
+
 def evaluate(root: Path = ROOT) -> dict:
     report = build(root, drop_s6=True)
     five = build(root)
@@ -51,7 +58,7 @@ def evaluate(root: Path = ROOT) -> dict:
     parent = plan["source_commits"]["agent-detection-latency"]
     for name in ("README.md", "WRITEUP.md", "PROTOCOL.md", "SOURCE_STRENGTH.md"):
         old = subprocess.check_output(["git", "show", parent + ":" + name], cwd=root).decode("utf-8")
-        gates["published_numbers_retained_" + name] = numeric_claims(old) <= numeric_claims((root / name).read_text(encoding="utf-8"))
+        gates["published_numbers_retained_" + name] = published_numbers_retained(name, old, (root / name).read_text(encoding="utf-8"))
     return {"status": "PASS" if all(gates.values()) else "FAIL", "gate_kind": "additive_replay_and_document_integration",
             "gates": gates, "failed_gates": [k for k, v in gates.items() if not v],
             "E1": report["E1"], "E1b": report["E1b"],

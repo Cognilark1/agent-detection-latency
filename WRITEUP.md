@@ -123,7 +123,7 @@ Source tiers: single-source 13; corroborated 0; replicated 0. [Dependencies](dat
 
 Operator-majority independently verified notices would falsify the noticer claim; matched comparisons test ownership. Relay prediction: "Recall falls to near zero once agents stop relaying; the signatures detect the relay, not the agent." This has not been measured here; independent relay/non-relay labels are required. [Criterion](ANALYSIS_PLAN.md).
 
-Record distinct UTC clocks, complete chronology and matched manual controls; freeze rules before held-out evaluation. [Proposal](M3_BRIEF.md). The [honeypot](honeypot/README.md) retains completed observation and probe exclusions. Registered v3 [corpus gates](analysis/acceptance.py) validate evidence integrity; agent identity requires a separate evaluation.
+Record distinct UTC clocks, complete chronology and matched manual controls; freeze rules before held-out evaluation. The [honeypot](honeypot/README.md) retains completed observation and probe exclusions. Registered v3 [corpus gates](analysis/acceptance.py) validate evidence integrity; agent identity requires a separate evaluation.
 
 ## What this metric can and cannot identify
 
