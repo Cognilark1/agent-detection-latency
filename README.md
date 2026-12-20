@@ -115,6 +115,6 @@ Control decides what may run; measurement decides what we know ran. The receipt 
 
 ## Author
 
-Rovnag Nadirov | GitHub: [Cognilark1](https://github.com/Cognilark1) | [Contact on LinkedIn](https://linkedin.com/in/rovnag-nadirov-spark).
+Rovnag Nadirov | GitHub: [Cognilark1](https://github.com/Cognilark1) | [rovnag.nadirov@sparkstack.systems](mailto:rovnag.nadirov@sparkstack.systems) | [Contact on LinkedIn](https://linkedin.com/in/rovnag-nadirov-spark).
 
 Independent; admitted to BlueDot Impact courses. This records course admission, not employment or a research appointment. Cognilark1 is the account name; ronyclarton is the commit identity of the same person.
