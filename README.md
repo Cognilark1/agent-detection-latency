@@ -1,5 +1,7 @@
 # Footprint-to-disclosure interval for an agent-edited wiki cohort
 
+The [application answer](M3_BRIEF.md) is 300 words. [RESULTS.md](docs/history/phases/m3-tokens/RESULTS.md) records the submission checks.
+
 **Negative calibration example under the later staged spec.** We deliberately treat this study as a negative example for private detection timing: the 102-day footprint-to-disclosure interval includes shared publication anchors, not a measured detection endpoint. `d_anchor_inference` rejects the missing site-local event clocks; `d_mean_only` rejects presenting the median alone as a tail-complete runtime summary. The corpus integrity gate still passes. This is a later interpretation, not a claim that the original study was designed to fail. [Spec section 4](SPEC.md#4-measurement-checks-and-the-negative-calibration-example); [executed detector outputs](data/spec_negative_v5.json).
 
 [![Engineering checks](https://github.com/Cognilark1/agent-detection-latency/actions/workflows/engineering.yml/badge.svg)](https://github.com/Cognilark1/agent-detection-latency/actions/workflows/engineering.yml)

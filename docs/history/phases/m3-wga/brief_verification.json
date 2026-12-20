@@ -63,5 +63,7 @@
   "tournament_rerun": false,
   "status": "PASS",
   "line_endings": "UTF-8 LF, matching repository attributes",
-  "before_commit": "71ed9e9f760d99c90d7943ee73314ab6b06d8229"
+  "before_commit": "71ed9e9f760d99c90d7943ee73314ab6b06d8229",
+  "state": "ARCHIVED",
+  "archive_scope": "Historical receipt; source hashes describe the recorded source on archive/pre-hardening. Current submission checks are recorded in RESULTS.md."
 }

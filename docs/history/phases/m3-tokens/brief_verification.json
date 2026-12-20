@@ -1,5 +1,5 @@
 {
-  "state": "CURRENT",
+  "state": "ARCHIVED",
   "supersedes": {
     "path": "docs/history/phases/m3-wga/brief_verification.json",
     "sha256": "ebf1f45e78a0711c8b3e5f52d68dd72b1ac7489032d0a17582c3c224060ab241"
@@ -97,5 +97,6 @@
     }
   ],
   "scope": "WGA tournament expressions apply only to WGA; E1 and E2 retain their own evidence and statuses. Map this_commit points to the published v3.2 source; the v3.3 content is resolved by its actual publication commit and blob.",
-  "status": "PASS"
+  "status": "PASS",
+  "archive_scope": "Historical receipt; source hashes describe the recorded source on archive/pre-hardening. Current submission checks are recorded in RESULTS.md."
 }
