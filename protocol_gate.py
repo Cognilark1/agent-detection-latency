@@ -41,8 +41,8 @@ def section(text: str, heading: str) -> str:
 def editorial_text(text: str) -> str:
     """Allow removal of prose labels while retaining claims and uncertainty."""
     for old, new in (("ASSERTED", ""), ("MEASURED", "Observed: "), ("UNKNOWN", "Unverified: ")):
-        text = re.sub(r"\*\*" + old + r" · ([^*]+)\.\*\*", lambda match: "**" + new + match[1] + ".**", text)
-    text = (text.replace("**ASSERTED · ", "**").replace("|ASSERTED · ", "|").replace("|UNKNOWN ", "|Unverified ")
+        text = re.sub(r"\*\*" + old + r" \u00b7 ([^*]+)\.\*\*", lambda match: "**" + new + match[1] + ".**", text)
+    text = (text.replace("**ASSERTED \u00b7 ", "**").replace("|ASSERTED \u00b7 ", "|").replace("|UNKNOWN ", "|Unverified ")
             .replace("|Register / role|", "|Role|").replace("|Register / layer|", "|Layer|")
             .replace("|Register / scenario|", "|Scenario|"))
     return re.sub(r"\*\*([a-z][^*\n]*)\*\*", lambda match: "**" + match[1][0].upper() + match[1][1:] + "**", text)

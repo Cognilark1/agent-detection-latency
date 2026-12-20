@@ -7,3 +7,4 @@ tools/*.exe
 tools/e1-runtime/
 honeypot/known_hosts
 raw/study_cookie*.txt
+application/

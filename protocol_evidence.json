@@ -76,6 +76,6 @@
     "source": "results.json:signatures.negative_sets.B1.n"
   },
   "preservation_paths": {
-    "WRITEUP.md": "history/e1_pre_run/WRITEUP.md"
+    "WRITEUP.md": "docs/history/e1_pre_run/WRITEUP.md"
   }
 }

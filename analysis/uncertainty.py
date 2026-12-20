@@ -112,7 +112,7 @@ def report_section(root: Path) -> str:
         return ""
     r = json.loads(path.read_text(encoding="utf-8"))
     def bounds(row: dict) -> str:
-        return "undefined" if row["lower"] is None else f"{row['lower']:.4f}–{row['upper']:.4f}"
+        return "undefined" if row["lower"] is None else f"{row['lower']:.4f}\u2013{row['upper']:.4f}"
     b, e = r["bootstrap"], r["e1_intervals"]
     lines = ["", "## Statistical uncertainty", "",
              f"Known-origin KM median: {r['km']['known_origin_median']:g} days versus complete-case 102: first survival crossing versus middle-pair average. All 14 disclosed; zero conventional censoring. "

@@ -14,7 +14,7 @@ def main() -> None:
     parser.add_argument("--full-chain", action="store_true")
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
-    output = root / "history/phases" / (args.phase + "_checks.txt")
+    output = root / "docs/history/phases" / (args.phase + "_checks.txt")
     output.parent.mkdir(parents=True, exist_ok=True)
     commands = [[sys.executable, "-m", "ruff", "check", "."],
                 [sys.executable, "-m", "mypy", *args.modules],

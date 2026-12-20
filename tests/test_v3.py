@@ -26,8 +26,8 @@ class V3Tests(unittest.TestCase):
             self.assertIsNone(first_body(record))
             path.write_text('<h1>Current content</h1><textarea name="text">body</textarea>', encoding="utf-8")
             self.assertIsNone(first_body(record))
-            path.write_text('<h1>Version 1.1</h1><textarea name="text">Gründer</textarea>', encoding="utf-8")
-            self.assertEqual(first_body(record), "Gründer")
+            path.write_text('<h1>Version 1.1</h1><textarea name="text">Gr\u00fcnder</textarea>', encoding="utf-8")
+            self.assertEqual(first_body(record), "Gr\u00fcnder")
 
     def test_population_fp_is_unknown_when_cadence_missing(self):
         rows: list[dict[str, Any]] = [{"label": "human", "rules": {r: False for r in RULES}} for _ in range(3)]

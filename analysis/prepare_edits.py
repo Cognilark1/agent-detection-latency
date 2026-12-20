@@ -16,7 +16,7 @@ EDIT_FIELDS = ["edit_id", "site_id", "label", "timestamp_utc", "timestamp_local"
                "username", "page_name", "text", "source_ip", "asn", "asn_source_url",
                "source_url", "label_source_url", "context_source_url", "notes"]
 CONTEXT_FIELDS = ["edit_id", "site_id", "timestamp_utc", "timestamp_local", "timestamp_precision", "username", "page_name", "source_url"]
-MONTHS = {"Januar": 1, "Februar": 2, "März": 3, "April": 4, "Mai": 5, "Juni": 6,
+MONTHS = {"Januar": 1, "Februar": 2, "M\u00e4rz": 3, "April": 4, "Mai": 5, "Juni": 6,
           "Juli": 7, "August": 8, "September": 9, "Oktober": 10, "November": 11, "Dezember": 12}
 
 
@@ -55,7 +55,7 @@ def human_candidates() -> list[dict]:
 
 
 def main() -> None:
-    assert "selbständiger SoftwareEntwickler" in source_text("human_helmut")
+    assert "selbst\u00e4ndiger SoftwareEntwickler" in source_text("human_helmut")
     manifest = {r["name"]: r for r in json.loads((ROOT / "raw/manifest.json").read_text(encoding="utf-8"))}
     export_url = manifest["revisions_export"]["url"]
     # The compressed export was fetched once. Split metadata from bodies first.

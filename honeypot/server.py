@@ -134,7 +134,7 @@ def main() -> None:
     previous = DIRECTORY / "attempt.json"
     if previous.exists():
         old = json.loads(previous.read_text(encoding="utf-8"))
-        archive = ROOT / "history/honeypot" / old.get("attempt_id", "initial")
+        archive = ROOT / "docs/history/honeypot" / old.get("attempt_id", "initial")
         archive.mkdir(parents=True, exist_ok=True)
         for name in ("attempt.json", "metrics.json", "verification.json", "tunnel_stdout.log", "STATUS.md", "README.md"):
             source = DIRECTORY / name

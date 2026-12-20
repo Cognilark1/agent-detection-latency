@@ -1,4 +1,4 @@
-"""Fail explicitly when evidence does not meet the requested study gates."""
+"""Fail the study gate when evidence is missing."""
 
 import csv
 import hashlib
@@ -88,7 +88,7 @@ def plan_v2_order() -> bool:
 
 
 def human_set_valid(rows: list[dict], name: str) -> bool:
-    """Historical v2 gate retained for regression and audit."""
+    """Retain the historical v2 gate for regression."""
     def eligible_time(row: dict) -> bool:
         try:
             stamp = datetime.fromisoformat(row["timestamp_utc"].replace("Z", "+00:00"))
@@ -264,7 +264,7 @@ def main() -> None:
                   ("exposure", "analysis/exposure.py", "data/sites.csv"), ("FP", "analysis/signatures.py", "data/fp_set_a.csv and data/fp_set_b1.csv and data/fp_set_b2.csv"),
                   ("operator", "analysis/operator_metrics.py", "data/sites.csv"), ("burst", "analysis/notice_burst.py", "data/notice_events.csv"),
                   ("postures", "analysis/postures.py", "data/disclosure_postures.csv"), ("honeypot", "honeypot/metrics_v2.py", "honeypot/log.jsonl"))]}
-    archive = ROOT / "history/runs" / datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
+    archive = ROOT / "docs/history/runs" / datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
     archive.mkdir(parents=True, exist_ok=True)
     text = json.dumps(report, indent=2) + "\n"
     (archive / "acceptance.json").write_text(text, encoding="utf-8")
@@ -272,14 +272,14 @@ def main() -> None:
     if audit_path.exists():
         (archive / "deep_audit.json").write_text(audit_path.read_text(encoding="utf-8"), encoding="utf-8")
         (archive / "DEEP_AUDIT.md").write_text((ROOT / "DEEP_AUDIT.md").read_text(encoding="utf-8"), encoding="utf-8")
-    with (ROOT / "history/acceptance.jsonl").open("a", encoding="utf-8") as handle:
+    with (ROOT / "docs/history/acceptance.jsonl").open("a", encoding="utf-8") as handle:
         handle.write(json.dumps({"recorded_utc": stamp, "status": report["status"], "snapshot": str(archive.relative_to(ROOT)).replace("\\", "/"), "failed_gates": report["failed_gates"]}) + "\n")
     (ROOT / "acceptance.json").write_text(text, encoding="utf-8")
     lines = ["# Acceptance", "", f"Result: {report['status']}. Computed by `python -m analysis.acceptance`.", "",
              f"Coverage: {results['coverage_pct']:.2f}%. Missing starts retained: {first_missing}.", ""]
     lines += [f"- [{'x' if passed else ' '}] {name}" for name, passed in gates.items()]
     lines += ["", "Missing FP evidence is unknown. Engineering checks cannot substitute for research evidence.",
-              "Previous FAIL outputs are retained in history/phase8 and history/acceptance.jsonl.", "Numeric provenance: acceptance.json."]
+              "Previous FAIL outputs are retained in docs/history/phase8 and docs/history/acceptance.jsonl.", "Numeric provenance: acceptance.json."]
     (ROOT / "ACCEPTANCE.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(json.dumps({k: report[k] for k in ("status", "failed_gates", "coverage_pct", "right_censored", "fp_set_sizes", "raw_hash_failures")}, indent=2))
     raise SystemExit(0 if report["status"] == "PASS" else 1)

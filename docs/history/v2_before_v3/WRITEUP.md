@@ -8,17 +8,17 @@
 | self audited | 2026-09-09 | unknown (onset unavailable; no latency inference) | [Source](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents) |
 | volunteer archaeology | 2026-09-04 | 102 days (median paired site intervals; common approximate notice anchors) | [Source](https://collusion.wiki/explorer/sites/) |
 
-The moderator was already responding to the content: the dossier dates a changelog repair to 2 June. The gap to the notice anchor is 94 calendar days. The exact repair-time calculation gives 93.025 days. The first deletion date and the date of agent recognition are unknown. [Dossier](https://collusion.wiki/); [computation](analysis/operator_metrics.py).
+The moderator was already responding to the content: the dossier dates a changelog repair to 2 June. The gap to the notice anchor is 94 calendar days. Using the repair's UTC timestamp and a midnight notice anchor gives 93.025 days. The first deletion date and the date of agent recognition are unknown. [Dossier](https://collusion.wiki/); [computation](analysis/operator_metrics.py).
 
-The first notices cluster around 4-5 September. Their span is 1 calendar day and 1.033 elapsed days. The midnight-normalized modal 24-hour proxy contains 27/30 sites (90%); among known notices, 93.1%. Without approximate anchors, 14/14 directly dated sites fit within 24 hours. Many rows share the 4 September publication anchor. That makes the latency distribution mechanically tight. The records contain several publications in a short window. [Events](data/notice_events.csv); [computation](analysis/notice_burst.py).
+The first notices cluster around 4-5 September. Their span is 1 calendar day and 1.033 elapsed days. The midnight-normalized modal 24-hour proxy contains 26/30 sites (87%); among known notices, 92.9%. Without approximate anchors, 15/15 directly dated sites fit within 24 hours. Many rows share the 4 September publication anchor. That makes the latency distribution mechanically tight. The records contain several publications in a short window. [Events](data/notice_events.csv); [computation](analysis/notice_burst.py).
 
-The comparison motivates a prospective test of asset ownership and disclosure. It does not establish a causal effect. Private detection and unlocated public disclosures remain unmeasured. [Plan](ANALYSIS_PLAN.md).
+The comparison motivates a prospective test of asset ownership and disclosure. It does not establish a causal effect. Private detection and unlocated public disclosures remain unmeasured. [Plan](ANALYSIS_PLAN.md). The inventory shares hosts and one disclosure episode. It does not supply independent ownership experiments. [Adversarial audit](DEEP_AUDIT.md).
 
 ## method
 
-The beginning of each explorer date range is the first documented artifact. Missing starts remain unknown; signed latency is kept. Notice dates come from X and HN timestamps or marked dossier anchors. The Reuters fetch failed after its retry. Fortune's generic venue references do not establish a dated, named cohort site. [Inventory](data/sites.csv); [fetch evidence](SOURCES.md); [source exclusions](results.json).
+The beginning of each explorer date range is the first documented artifact. Missing starts remain unknown; signed latency is kept. Notice dates come from focal X posts and HN timestamps or marked dossier anchors. Replies cannot borrow the focal post's date. The Reuters fetch failed after its retry. Bitily's explicitly unverified pointer is excluded; its notice stays unknown. Fortune's generic venue references do not establish a dated, named cohort site. [Inventory](data/sites.csv); [fetch evidence](SOURCES.md); [source exclusions](results.json).
 
-The original plan was committed before fetching and repository results. Candidate numbers had already been supplied. The amendment was committed before the additional measurements. The registration was not blinded. [Plan and amendment](ANALYSIS_PLAN.md); [history](history/acceptance.jsonl).
+The original plan was committed before fetching and repository results. Candidate numbers had already been supplied. The amendment was committed before the additional measurements. The registration was not blinded. [Plan and amendment](ANALYSIS_PLAN.md); [history](docs/history/acceptance.jsonl).
 
 Revision lists were read before selected bodies. ProWiki's versioned archive supplies the saved text; its TS field supplies the original save time. Account identity has a separate citation. The archive cannot establish every unsaved change or who manually wrote each save. A uses the registered DSE date window. B uses the dictionary wikis on the same engine. Their FP tables are separate. Only A enters classifier evaluation with the positives. [Acquisition](analysis/fp_acquire.py); [audit](data/fp_acquisition.json).
 
@@ -31,11 +31,11 @@ The score uses S1, S2, S3, S4, S6 and S7, with the registered threshold of 3. Mi
 | Paired sites / inventory | 14 / 30 |
 | Coverage | 46.67% |
 | Missing starts, requested right-censored count | 16 |
-| Missing notice | 1 |
+| Missing notice | 2 |
 | Median / Q1 / Q3 | 102 / 101 / 103 days |
 | Min / max | 74 / 116 days |
 | Located operator attribution, paired | 0 / 14 |
-| Community / report authors, paired | 5 / 9 |
+| Community / report authors, paired | 7 / 7 |
 | HF exploit milestone to notice | 5 days |
 | HF notice minus lab detection | -3 days |
 
@@ -62,7 +62,7 @@ B is shown first because it tests the template rule. The dictionary default obse
 | A | S6 | 0 | unknown | unknown |
 | A | S7 | 0 | unknown | unknown |
 
-A has 0 sourced saved human revisions; B has 1. Positive sample: 100 dataset-attributed revisions. Precision / recall / F1 on positive+A: unknown / unknown / unknown. The baseline is too small to evaluate the detector or rank the rules. The acceptance gate therefore fails. [Measurements](results.json); [acquisition audit](data/fp_acquisition.json).
+A has 0 sourced saved human revisions; B has 1. Positive sample: 100 dataset-attributed revisions. Precision / recall / F1 on positive+A: unknown / unknown / unknown. The baseline is too small to evaluate the detector or rank the rules. The acceptance gate therefore fails. [Measurements](results.json); [acquisition audit](data/fp_acquisition.json). The positive sample is DSE-only and weakly labelled. Its low source-label recovery is reported separately; it is not validated recall. [Independent audit](data/deep_audit.json).
 
 Figures: [latency strip](figures/fig1_latency_strip.png), [noticer split](figures/fig2_noticer_split.png), [separate A/B FP](figures/fig3_fp_by_signature.png).
 

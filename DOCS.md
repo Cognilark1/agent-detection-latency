@@ -38,7 +38,7 @@ Read README, WRITEUP and results first; then the method and audits. Historical r
 | Document | Purpose |
 | --- | --- |
 | CHANGELOG.md | Release changes affecting interpretation and replay. |
-| history/ | Earlier FAILs, frozen snapshots and exact phase verification output. |
+| docs/history/ | Earlier FAILs, frozen snapshots and exact phase verification output. |
 | protocol_original/ | Supplied original protocol and harnesses. |
 
 ## Proposal

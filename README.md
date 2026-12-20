@@ -72,7 +72,7 @@ Synthetic checks verify implementation only; fixture records never enter the mea
 | [experiments/e1_local](experiments/e1_local) | Frozen observations, report, traces, audit and post-hoc diagnosis. |
 | [PROTOCOL.md](PROTOCOL.md), [ANALYSIS_PLAN.md](ANALYSIS_PLAN.md) | Prospective design and historical registrations. |
 | [DEEP_AUDIT.md](DEEP_AUDIT.md), [NOTES.md](NOTES.md) | Corrected source errors and unresolved uncertainty. |
-| [history](history) | Earlier FAIL snapshots, archived write-up and phase checks. |
+| [history](docs/history) | Earlier FAIL snapshots, archived write-up and phase checks. Original commits remain on `archive/pre-hardening`. |
 
 Missing values remain `unknown`; failed source responses remain archived and excluded. Each source family's multiple URLs contribute one dependency, not multiple confirmations.
 
